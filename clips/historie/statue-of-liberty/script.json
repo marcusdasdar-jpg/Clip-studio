@@ -1,0 +1,89 @@
+{
+ "title": "Why does America have the Statue of Liberty?",
+ "category": "Historie",
+ "slug": "statue-of-liberty-gift-from-france",
+ "voice": "en-US-RogerNeural",
+ "rate": "+15%",
+ "pitch": "+0Hz",
+ "scenes": [
+  {
+   "text": "Ever wondered why America has the Statue of Liberty? It was actually a gift from France!",
+   "hl": [
+    "Statue",
+    "Liberty?",
+    "France!"
+   ],
+   "beat": "hook"
+  },
+  {
+   "text": "Back in 1865, a French professor had a big idea: let's celebrate America's freedom and friendship!",
+   "hl": [
+    "1865,",
+    "freedom",
+    "friendship!"
+   ],
+   "beat": "idea"
+  },
+  {
+   "text": "So a sculptor named Bartholdi started building a giant copper lady.",
+   "hl": [
+    "Bartholdi",
+    "copper"
+   ],
+   "beat": "sculpt"
+  },
+  {
+   "text": "And her iron skeleton? That was built by Gustave Eiffel. Yep, the Eiffel Tower guy!",
+   "hl": [
+    "skeleton?",
+    "Eiffel.",
+    "Tower"
+   ],
+   "beat": "eiffel"
+  },
+  {
+   "text": "Then they took her apart, packed her into 214 crates, and shipped her across the ocean.",
+   "hl": [
+    "214",
+    "ocean."
+   ],
+   "beat": "ship"
+  },
+  {
+   "text": "But America had to build the base, and they ran out of money.",
+   "hl": [
+    "base,",
+    "money."
+   ],
+   "beat": "money"
+  },
+  {
+   "text": "So a newspaper asked regular people to chip in, and over 120,000 people did, most with less than a dollar!",
+   "hl": [
+    "newspaper",
+    "120,000",
+    "dollar!"
+   ],
+   "beat": "crowd"
+  },
+  {
+   "text": "In 1886, she was finally standing. And get this: back then, she wasn't green. She was shiny brown, like a new penny!",
+   "hl": [
+    "1886,",
+    "green.",
+    "penny!"
+   ],
+   "beat": "reveal"
+  },
+  {
+   "text": "Pretty cool, right? Follow for more!",
+   "hl": [
+    "Follow"
+   ],
+   "beat": "outro"
+  }
+ ],
+ "caption_y": 1380,
+ "transitions": "whip",
+ "music_seed": 9
+}

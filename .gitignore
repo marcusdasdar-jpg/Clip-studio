@@ -1,0 +1,5 @@
+clips/**/out/
+clips/**/build/
+__pycache__/
+*.pyc
+.DS_Store

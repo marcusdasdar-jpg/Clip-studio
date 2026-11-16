@@ -1,0 +1,57 @@
+{
+ "title": "Octopuses have three hearts",
+ "category": "Dyr",
+ "slug": "octopus-three-hearts",
+ "voice": "en-US-RogerNeural",
+ "rate": "+12%",
+ "pitch": "+0Hz",
+ "scenes": [
+  {
+   "text": "Did you know an octopus has three hearts? Yep, three!",
+   "hl": [
+    "three",
+    "hearts"
+   ],
+   "beat": "hearts"
+  },
+  {
+   "text": "But here's the funny part.",
+   "hl": [
+    "funny"
+   ],
+   "beat": "lookcam"
+  },
+  {
+   "text": "When it swims, one of those hearts actually stops beating.",
+   "hl": [
+    "stops"
+   ],
+   "beat": "swim"
+  },
+  {
+   "text": "So swimming makes it super tired, super fast.",
+   "hl": [
+    "tired",
+    "fast"
+   ],
+   "beat": "tired"
+  },
+  {
+   "text": "That's why octopuses would much rather just crawl around.",
+   "hl": [
+    "crawl"
+   ],
+   "beat": "crawl"
+  },
+  {
+   "text": "Pretty cool, right? Follow for more!",
+   "hl": [
+    "Follow"
+   ],
+   "beat": "wave"
+  }
+ ],
+ "caption_y": 560,
+ "caption_size": 104,
+ "transitions": "none"
+}

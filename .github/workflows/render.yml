@@ -1,0 +1,93 @@
+name: Render clips
+
+# Renders automatically when an agent pushes a new/changed clip (script.json or scenes.py),
+# or manually from the Actions tab ("Run workflow") for any clip folder.
+on:
+  push:
+    paths:
+      - "clips/**/script.json"
+      - "clips/**/scenes.py"
+  workflow_dispatch:
+    inputs:
+      clip:
+        description: "Clip folder, e.g. clips/historie/statue-of-liberty (leave empty = render ALL clips)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fontconfig
+
+      - name: Python packages
+        run: pip install -r requirements.txt
+
+      - name: Font
+        run: |
+          mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
+
+      - name: Which clips to render
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.clip }}" ]; then
+            echo "${{ github.event.inputs.clip }}" > clips.txt
+          elif [ "${{ github.event_name }}" = "workflow_dispatch" ] || ! git rev-parse HEAD~1 >/dev/null 2>&1; then
+            ls -d clips/*/*/ | sed 's:/$::' > clips.txt
+          else
+            git diff --name-only HEAD~1 HEAD | grep '^clips/' | cut -d/ -f1-3 | sort -u > clips.txt || true
+          fi
+          echo "Clips:"; cat clips.txt
+
+      - name: Render
+        run: |
+          while read -r c; do
+            [ -f "$c/script.json" ] && [ -f "$c/scenes.py" ] || continue
+            echo "::group::Render $c"
+            python engine/studio.py "$c"
+            echo "::endgroup::"
+          done < clips.txt
+
+      - name: Upload as workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: clips-${{ github.run_number }}
+          path: clips/**/out/*.mp4
+          if-no-files-found: ignore
+          retention-days: 30
+
+      - name: Publish each clip as a GitHub Release (easy download on phone)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          for f in clips/*/*/out/*.mp4; do
+            [ -f "$f" ] || continue
+            dir=$(dirname "$(dirname "$f")"); cat=$(basename "$(dirname "$dir")"); slug=$(basename "$f" .mp4)
+            tag="clip-$cat-$slug"
+            title=$(python -c "import json,sys;print(json.load(open('$dir/script.json'))['title'])")
+            if gh release view "$tag" >/dev/null 2>&1; then
+              gh release upload "$tag" "$f" --clobber
+            else
+              gh release create "$tag" "$f" --title "[$cat] $title" --notes "Rendered from \`$dir\` (commit ${GITHUB_SHA::7})."
+            fi
+          done
