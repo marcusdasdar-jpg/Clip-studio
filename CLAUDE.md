@@ -44,6 +44,8 @@ clips/<category>/<slug>/
 - Add new props to `props.py` when a topic needs them – keep them generic and reusable.
 
 ## Rules
+- **Never download or save videos to Marcus' Mac** (he is low on disk space). Finished clips live only on GitHub Releases;
+  give Marcus the Release link.
 - Facts checked against at least two reliable sources; list them in the clip's `README.md` or commit message.
 - Real historical people = generic clay figures (no likenesses). No copyrighted characters/brands.
 - Director score < 7/10 → fix before publishing. Log every review in `crew/instruktor-log.md`.
