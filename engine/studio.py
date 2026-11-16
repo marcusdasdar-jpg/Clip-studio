@@ -28,21 +28,39 @@ import styles
 WHIP = 0.17
 
 
+DEFAULT_VOICE = "kokoro:am_puck"   # the channel voice (chosen by Marcus 16 Nov 2026)
+DEFAULT_SPEED = 1.08
+
+
 def ensure_voice(clip, spec):
+    """Generate (and cache) the voice-over + word timings, then remove TTS pauses."""
     b = os.path.join(clip, "build"); os.makedirs(b, exist_ok=True)
     wav, js = os.path.join(b, "voice_t.wav"), os.path.join(b, "voice_t.json")
     stamp = os.path.join(b, "voice.stamp")
-    key = json.dumps([spec["voice"], spec.get("rate"), spec.get("pitch"), [s["text"] for s in spec["scenes"]]])
+    voice = spec.get("voice", DEFAULT_VOICE)
+    key = json.dumps([voice, spec.get("rate"), spec.get("pitch"), spec.get("speed"), [s["text"] for s in spec["scenes"]]])
     if os.path.exists(wav) and os.path.exists(stamp) and open(stamp).read() == key:
         return wav, js
     full = " ".join(s["text"] for s in spec["scenes"])
-    subprocess.run([sys.executable, os.path.join(HERE, "tts.py"), full, spec["voice"], os.path.join(b, "voice.mp3"),
-                    os.path.join(b, "voice.json"), spec.get("rate", "+0%"), spec.get("pitch", "+0Hz")], check=True)
-    n_words = len(json.load(open(os.path.join(b, "voice.json"))))
-    n_toks = len(full.split())
-    if n_words != n_toks:
-        raise SystemExit(f"Word timing mismatch: voice has {n_words} words, script has {n_toks}. Rephrase numbers/symbols.")
-    subprocess.run([sys.executable, os.path.join(HERE, "tighten.py"), os.path.join(b, "voice.mp3"), os.path.join(b, "voice.json"),
+    raw_json = os.path.join(b, "voice.json")
+    if voice.startswith("kokoro:"):
+        raw = os.path.join(b, "voice.wav")
+        kpy = os.environ.get("KOKORO_PYTHON", sys.executable)   # Python that has `kokoro` installed
+        subprocess.run([kpy, os.path.join(HERE, "tts_kokoro.py"), full, voice.split(":", 1)[1], raw, raw_json,
+                        str(spec.get("speed", DEFAULT_SPEED))], check=True)
+    else:   # Microsoft edge-tts voice, e.g. en-US-RogerNeural (older clips)
+        raw = os.path.join(b, "voice.mp3")
+        subprocess.run([sys.executable, os.path.join(HERE, "tts.py"), full, voice, raw, raw_json,
+                        spec.get("rate", "+0%"), spec.get("pitch", "+0Hz")], check=True)
+    words = [w["w"] for w in json.load(open(raw_json))]
+    toks = full.split()
+    if len(words) != len(toks):
+        for i, (a, c) in enumerate(zip(words, toks)):
+            if a.lower() != c.strip(",.?!:;\"'").lower():
+                raise SystemExit(f"Word timing mismatch at word {i}: voice heard {a!r}, script has {c!r}. "
+                                 f"Rephrase (avoid digits, symbols, hyphens). Voice: {len(words)} words, script: {len(toks)}.")
+        raise SystemExit(f"Word timing mismatch: voice has {len(words)} words, script has {len(toks)}.")
+    subprocess.run([sys.executable, os.path.join(HERE, "tighten.py"), raw, raw_json,
                     wav, js, str(spec.get("max_pause", 0.12))], check=True)
     open(stamp, "w").write(key)
     return wav, js

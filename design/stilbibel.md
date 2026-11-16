@@ -1,7 +1,8 @@
 # Stilbibel – det Marcus har godkendt (opdateres løbende)
 
 ## Stemme og tale
-- Stemme: **en-US-RogerNeural** (edge-tts, gratis). Rate **+12–15 %**. *Marcus synes den er for robot-agtig – ny, mere menneskelig stemme er ved at blive valgt.*
+- Stemme: **Kokoro `am_puck`** (gratis, open source, menneskelig), speed **1.08**. Valgt af Marcus 16. nov. (nr. 3 i stemmeprøven). Er standard i motoren – manus skal ikke sætte `voice`.
+- Afvist: Roger (edge-tts) – for robot-agtig. Andrew – for generisk.
 - Tone: **underviser for 8.–9. klasse** – løs og venlig, men fagligt skarp. Forklarer *hvorfor* trin for trin (årsag → virkning), bruger rigtige fagord og forklarer dem. Ingen metaforer "ud af det blå". *(skærpet af Marcus 16. nov.: før var det 6. klasse og for overfladisk)*
 - **Ingen mærkelige pauser**: `tighten.py` køres automatisk (maks. ~0,12 s ekstra pause mellem ord). Ingen indlagte pauser mellem scener.
 - Sprog i klip: **engelsk**. Kommunikation med Marcus: dansk.
@@ -17,7 +18,7 @@
 - **Animationsstilen er godkendt** (både clay og pixel80s – Geminiderne fik ros 16. nov.).
 - **Husets standard er modellervoks / stop-motion** (`clay`): fingeraftryk, bløde skygger, varmt lys, 12 fps med let jitter.
 - **Animatoren må skifte stil pr. klip**, når emne, tidsperiode eller trends taler for det – fx **80'er-pixel/spilkonsol (`pixel80s`) til astronomi**. Marcus har godkendt denne frihed (16. nov. 2026). Instruktøren vurderer om valget løfter klippet.
-- Det der ALDRIG skifter (kanalens genkendelighed): Roger-stemmen, tempo, lærer-tone, ord-for-ord undertekster med gule highlights.
+- Det der ALDRIG skifter (kanalens genkendelighed): Puck-stemmen, tempo, lærer-tone, ord-for-ord undertekster med gule highlights.
 - **Sammenhængende**: samme figur/sted gennem korte klip, kamera der følger uden hårde klip.
 - **Meget bevægelse**: kamerakørsler, tilt, push-in, **POV-vinkler** når vi ser noget fra en persons perspektiv, whip-pan med whoosh mellem scener.
 - Tekst: ord-for-ord undertekster, hvid med mørk kant, nøgleord i gul (font følger stilen: Lilita One til clay, Press Start 2P til pixel80s).

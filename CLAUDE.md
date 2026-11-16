@@ -40,7 +40,8 @@ clips/<category>/<slug>/
 ## Engine (engine/)
 - `studio.py` runner (`--style` to try a look) · `styles.py` visual styles (`clay`, `pixel80s`) · `kit.py` helpers for scenes (`Frame`, `keyed`, `ease`, `pop`, `wt`) · `clay.py` clay renderer
   (height-field shading, fingerprints, shadows, 12 fps on twos) · `props.py` reusable clay props (people, statue, ship,
-  crates, flags, coins, water, text in clay…) · `engine.py` captions, timeline, music · `tts.py` free edge-tts voice ·
+  crates, flags, coins, water, text in clay…) · `engine.py` captions, timeline, music · `tts_kokoro.py` the channel voice (Kokoro `am_puck`, default; locally set
+  `KOKORO_PYTHON=/home/claude/kvenv/bin/python` if the main Python lacks kokoro) · `tts.py` old edge-tts voice ·
   `tighten.py` removes TTS pauses.
 - Add new props to `props.py` when a topic needs them – keep them generic and reusable.
 

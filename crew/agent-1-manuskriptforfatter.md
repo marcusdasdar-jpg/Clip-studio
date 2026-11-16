@@ -34,5 +34,5 @@
  "caption_y": 1380, "transitions": "whip",
  "scenes": [{"text": "...", "hl": ["word"], "beat": "hook", "see": "hvad skal man SE (til Animatoren)"}]}
 ```
-(stemmen sættes centralt – se stilbiblen) + `clips/<kategori>/<slug>/README.md` med manus og kildeliste.
+(stemmen sættes centralt: Kokoro `am_puck` – sæt IKKE `voice`/`rate` i script.json) + `clips/<kategori>/<slug>/README.md` med manus og kildeliste.
 Instruktøren reviewer manus før animation – under 8/10 skrives det om.
