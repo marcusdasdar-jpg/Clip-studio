@@ -1,18 +1,20 @@
 # Stilbibel – det Marcus har godkendt (opdateres løbende)
 
 ## Stemme og tale
-- Stemme: **en-US-RogerNeural** (edge-tts, gratis). Rate **+12–15 %**.
-- Tone: **folkeskolelærer i 6. klasse** – løs, almindelig tale, korte sætninger, "Yep", "Pretty cool, right?". Ikke højtidelig fortæller.
+- Stemme: **en-US-RogerNeural** (edge-tts, gratis). Rate **+12–15 %**. *Marcus synes den er for robot-agtig – ny, mere menneskelig stemme er ved at blive valgt.*
+- Tone: **underviser for 8.–9. klasse** – løs og venlig, men fagligt skarp. Forklarer *hvorfor* trin for trin (årsag → virkning), bruger rigtige fagord og forklarer dem. Ingen metaforer "ud af det blå". *(skærpet af Marcus 16. nov.: før var det 6. klasse og for overfladisk)*
 - **Ingen mærkelige pauser**: `tighten.py` køres automatisk (maks. ~0,12 s ekstra pause mellem ord). Ingen indlagte pauser mellem scener.
 - Sprog i klip: **engelsk**. Kommunikation med Marcus: dansk.
 
 ## Indhold
 - **Én simpel idé** pr. klip ved korte facts – ikke for kompleks (blåt blod + kobber var for meget).
-- Historie-/forklaringsklip: 30–45 s med tydelig fortælling (setup → spænding → payoff).
+- Forklaringsklip 20–35 s · historie 35–50 s, med tydelig fortælling (hook → forklaring → payoff → loop).
 - Fakta tjekkes altid mod mindst to kilder.
-- Den mest overraskende fakta skal **forrest** som hook. Ingen "Follow for more" som sidste linje – slut på payoff/loop. *(foreslået af Instruktøren – afventer Marcus' ok)*
+- Den mest overraskende fakta skal **forrest** som hook. Ingen "Follow for more" som sidste linje – slut på payoff/loop.
+- Instruktøren er **hård**: under 8/10 udgives ikke. Alt vurderes ud fra: gør det profilen mere viral og profitabel?
 
 ## Udseende
+- **Animationsstilen er godkendt** (både clay og pixel80s – Geminiderne fik ros 16. nov.).
 - **Husets standard er modellervoks / stop-motion** (`clay`): fingeraftryk, bløde skygger, varmt lys, 12 fps med let jitter.
 - **Animatoren må skifte stil pr. klip**, når emne, tidsperiode eller trends taler for det – fx **80'er-pixel/spilkonsol (`pixel80s`) til astronomi**. Marcus har godkendt denne frihed (16. nov. 2026). Instruktøren vurderer om valget løfter klippet.
 - Det der ALDRIG skifter (kanalens genkendelighed): Roger-stemmen, tempo, lærer-tone, ord-for-ord undertekster med gule highlights.

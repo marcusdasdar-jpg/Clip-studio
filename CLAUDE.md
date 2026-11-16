@@ -49,5 +49,5 @@ clips/<category>/<slug>/
   give Marcus the Release link.
 - Facts checked against at least two reliable sources; list them in the clip's `README.md` or commit message.
 - Real historical people = generic clay figures (no likenesses). No copyrighted characters/brands.
-- Director score < 7/10 → fix before publishing. Log every review in `crew/instruktor-log.md`.
+- Director score < 8/10 → fix before publishing (the Director is harsh and judges everything by: does this make the profile more viral and profitable?). Audience level: 8th–9th grade, explain the *why*. Log every review in `crew/instruktor-log.md`.
 - Upload note for Marcus: TikTok first (new accounts), use TikTok's AI-generated label, 3–5 hashtags.
