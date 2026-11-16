@@ -158,7 +158,7 @@ def render_clip(clip, preview=None):
     mix.astype(np.float32).tofile(os.path.join(build, "mix.f32"))
 
     raw = os.path.join(build, "raw.mp4")
-    proc = subprocess.Popen(["ffmpeg", "-v", "error", "-y",
+    proc = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y",
                              "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(OUT_FPS), "-i", "-",
                              "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", os.path.join(build, "mix.f32"),
                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
@@ -173,7 +173,7 @@ def render_clip(clip, preview=None):
         surf.flush(); proc.stdin.write(bytes(surf.get_data()))
     proc.stdin.close(); proc.wait()
     out = os.path.join(clip, "out", spec["slug"] + ".mp4")
-    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-c:v", "libx264", "-preset", "veryfast", "-crf", "25",
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", raw, "-c:v", "libx264", "-preset", "veryfast", "-crf", "25",
                     "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
                     "-ar", "48000", "-movflags", "+faststart", out], check=True)
     print("done:", out, round(total, 1), "s")

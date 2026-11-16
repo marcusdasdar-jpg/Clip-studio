@@ -274,7 +274,7 @@ def draw_caption(ctx, chunk, t, end_t, hl, size=104):
 
 # ---------- audio ----------
 def load_audio(path):
-    raw = subprocess.check_output(["ffmpeg", "-v", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"])
+    raw = subprocess.check_output(["ffmpeg", "-nostdin", "-v", "error", "-i", path, "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"])
     return np.frombuffer(raw, dtype=np.float32).copy()
 
 def synth_pop(f0=420, f1=980, dur=0.09):
@@ -352,7 +352,7 @@ def render(spec, scenes, voice, total, visuals, out_path, sfx_events=()):
     mix /= max(1e-6, np.abs(mix).max()) / 0.89
     wav = out_path.replace(".mp4", ".f32")
     mix.astype(np.float32).tofile(wav)
-    proc = subprocess.Popen(["ffmpeg", "-v", "error", "-y",
+    proc = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y",
                              "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
                              "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", wav,
                              "-c:v", "libx264", "-preset", "veryfast", "-crf", "19", "-pix_fmt", "yuv420p",

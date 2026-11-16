@@ -64,7 +64,7 @@ jobs:
           while read -r c; do
             [ -f "$c/script.json" ] && [ -f "$c/scenes.py" ] || continue
             echo "::group::Render $c"
-            python engine/studio.py "$c"
+            python engine/studio.py "$c" < /dev/null
             echo "::endgroup::"
           done < clips.txt
 

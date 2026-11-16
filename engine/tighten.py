@@ -15,6 +15,6 @@ for i, x in enumerate(w):
             segs.append(a[cur:int(c0 * SR)]); cur = int(c1 * SR); shift += c1 - c0
 segs.append(a[cur:])
 b = np.concatenate(segs)
-subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", out_wav], input=b.tobytes(), check=True)
+subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", "-", out_wav], input=b.tobytes(), check=True)
 json.dump(new, open(out_json, "w"))
 print(round(len(a) / SR, 2), "->", round(len(b) / SR, 2))
