@@ -46,8 +46,9 @@ jobs:
           # Kokoro voice (CPU-only torch keeps the install small)
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install kokoro soundfile
-          curl -sSL -o /tmp/en_core_web_sm-3.7.1-py3-none-any.whl https://huggingface.co/spacy/en_core_web_sm/resolve/main/en_core_web_sm-any-py3-none-any.whl
-          pip install /tmp/en_core_web_sm-3.7.1-py3-none-any.whl
+          # English model matching the spaCy that kokoro pulls in (keeps numpy 2 / scipy compatible)
+          pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+          python -c "import numpy, scipy.ndimage, spacy, en_core_web_sm, kokoro; print('deps ok', numpy.__version__, spacy.__version__)"
 
       - name: Cache voice model
         uses: actions/cache@v4
