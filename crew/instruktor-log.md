@@ -59,7 +59,7 @@ Næste gang: fyld åbningen af asteroide-scenen; mere liv i nederste del af bakk
 | Forklaring / faglighed | 8,5/10 | Endelig forstår man *hvorfor*. Komet-støvet er det svageste led visuelt. |
 | Fortælling | 8/10 | Klar kæde årsag → virkning, loop til start. |
 | Visuelt | 8/10 | Kapløbet bullet vs. meteor er klippets højdepunkt; Merkur-dyk + CRACK! sælger pointen. |
-| Lyd | ?/10 | Ny stemme (Puck) – Marcus vurderer. |
+| Lyd | 8/10 | Ny stemme (Puck) – godkendt af Marcus ("den er bedre nu"). |
 | Retention-risiko | 7/10 | Næsten tomt billede ved ~3 s (støvkornet er for lille); mange labels = tæt. |
 | Del-/kommentar-værdi | 8/10 | "30 gange hurtigere end en riffelkugle" + tidsaktuelt. |
 | Profil-værdi | 8/10 | Starter en "Space rocks"-serie; timing 10.–12. dec. |

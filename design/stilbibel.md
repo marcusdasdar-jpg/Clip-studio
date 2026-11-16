@@ -1,7 +1,7 @@
 # Stilbibel – det Marcus har godkendt (opdateres løbende)
 
 ## Stemme og tale
-- Stemme: **Kokoro `am_puck`** (gratis, open source, menneskelig), speed **1.08**. Valgt af Marcus 16. nov. (nr. 3 i stemmeprøven). Er standard i motoren – manus skal ikke sætte `voice`.
+- Stemme: **Kokoro `am_puck`** (gratis, open source, menneskelig), speed **1.08**. Valgt af Marcus 16. nov. (nr. 3 i stemmeprøven) og godkendt i det færdige Geminids v2-klip. Er standard i motoren – manus skal ikke sætte `voice`.
 - Afvist: Roger (edge-tts) – for robot-agtig. Andrew – for generisk.
 - Tone: **underviser for 8.–9. klasse** – løs og venlig, men fagligt skarp. Forklarer *hvorfor* trin for trin (årsag → virkning), bruger rigtige fagord og forklarer dem. Ingen metaforer "ud af det blå". *(skærpet af Marcus 16. nov.: før var det 6. klasse og for overfladisk)*
 - **Ingen mærkelige pauser**: `tighten.py` køres automatisk (maks. ~0,12 s ekstra pause mellem ord). Ingen indlagte pauser mellem scener.
