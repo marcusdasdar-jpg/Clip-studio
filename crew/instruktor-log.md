@@ -30,3 +30,21 @@ Rettelser: 1) Hook: "The Statue of Liberty used to be brown. And she wasn't even
 
 ### Generelle læringer (forslag til stilbiblen)
 - Den mest overraskende fakta forrest som hook · ingen "Follow for more" som sidste linje · overvej fast ler-vært.
+
+---
+## 16. nov. 2026 – "Geminids: shooting stars from a rock" (Astronomi, 25 s, pixel80s) – første klip med hele holdet
+**Manus (Agent 1):** 7,5/10 – stærk overraskelses-hook, én idé, loop-slutning ("wave at the rock"). Faktatjekket mod NASA, EarthSky, RMG, National Geographic. Bevidst uden "120 i timen" (kun under perfekt himmel).
+
+| Kriterie | Score | Hvorfor |
+|---|---|---|
+| Hook | 8/10 | Stjerneskud + POV liggende på bakken fra frame 1; "rock vs comet" på ordet. |
+| Fortælling | 7,5/10 | Klar bue: komet → asteroide → hårdere → lysere → kig op d. 13. "No wonder…" er lidt fyld. |
+| Visuelt | 8/10 | pixel80s passer perfekt til emnet; spil-greb (VS, boss-navneskilt, meters, trofæ), cockpit-POV. |
+| Lyd | 7/10 | Roger + whoosh/boom; ikke lyttet igennem endnu. |
+| Retention-risiko | 7/10 | Tomt pan ved 7,3–8,0 s før "GEMINIDS?" dukker op. |
+| Del-værdi | 7,5/10 | Tidsaktuel (post 10.–12. dec.) + "gå ud og kig" giver grund til at sende videre. |
+
+**Samlet: 7,5/10 · Viral-chance: Middel (Middel-høj hvis postet 10.–12. dec.)**
+Rettet før udgivelse: undertekster 52 → 64 px (for små til TikTok).
+Næste gang: fyld åbningen af asteroide-scenen; mere liv i nederste del af bakke-totalen.
+**Læring:** Hele holdet virker. pixel80s er en stærk stil til astronomi – brug den igen.

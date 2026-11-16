@@ -57,10 +57,11 @@ def tapered(pts, w0, w1):
             ctx.set_line_width(w0 + (w1 - w0) * j / n); ctx.move_to(*pts[j]); ctx.line_to(*pts[j + 1]); ctx.stroke()
     return d
 
-def text(x, y, size, s, rot=0.0):
+def text(x, y, size, s, rot=0.0, font=None):
+    """Filled text path centred on (x, y). font=None -> house clay font; e.g. PIXFONT for pixel80s."""
     def d(ctx):
         ctx.save()
-        ctx.select_font_face(FONT); ctx.set_font_size(size)
+        ctx.select_font_face(font or FONT); ctx.set_font_size(size)
         e = ctx.text_extents(s)
         ctx.translate(x, y); ctx.rotate(rot)
         ctx.move_to(-e.width / 2 - e.x_bearing, -e.height / 2 - e.y_bearing); ctx.text_path(s)
@@ -370,3 +371,371 @@ def lift(pieces, dz):
     for p in pieces:
         if not p.stack: p.z += dz
     return pieces
+
+
+# =====================================================================================
+# ---------- space / night-sky props (made for pixel80s, also work in clay) ----------
+# Colours below are exact NEON80 palette entries, so pixel80s renders them clean (no dither noise).
+PIXFONT = "Press Start 2P"
+N_INK = rgb('#0B0A1F'); N_NIGHT = rgb('#1D1846'); N_PURPLE = rgb('#3A2A7A'); N_VIOLET = rgb('#6A3FB5')
+N_BLUE = rgb('#2B6CD9'); N_CYAN = rgb('#3FC1F0'); N_ICE = rgb('#B8F2FF'); N_WHITE = rgb('#FFFFFF')
+N_PINK = rgb('#FF4FA3'); N_RED = rgb('#FF2E4C'); N_ORANGE = rgb('#FF8A3D'); N_YELLOW = rgb('#FFD23F')
+N_GREEN = rgb('#3BD16F'); N_DGREEN = rgb('#1E7A4C'); N_BROWN = rgb('#8A5A3C'); N_GREY = rgb('#5A5F73')
+
+
+def _lumpy(x, y, r, rot, seed, n=13, amp=0.2):
+    rr = random.Random(seed)
+    rad = [r * (1 + rr.uniform(-amp, amp)) for _ in range(n)]
+    return [(x + math.cos(rot + i * 2 * math.pi / n) * rad[i], y + math.sin(rot + i * 2 * math.pi / n) * rad[i]) for i in range(n)]
+
+
+def smooth_poly(pts):
+    """Closed blob through the midpoints of pts (rounded lumpy outline)."""
+    def d(ctx):
+        n = len(pts)
+        mids = [((pts[i][0] + pts[(i + 1) % n][0]) / 2, (pts[i][1] + pts[(i + 1) % n][1]) / 2) for i in range(n)]
+        ctx.move_to(*mids[-1])
+        for i in range(n):
+            ctx.curve_to(*pts[i], *pts[i], *mids[i])
+        ctx.close_path(); ctx.fill()
+    return d
+
+
+def multi(draws):
+    """Combine several draw functions into ONE piece (cheap for many small things of one colour)."""
+    def d(ctx):
+        for f in draws: f(ctx)
+    return d
+
+
+def star4(x, y, r):
+    """Four-point twinkle star."""
+    w = r * 0.28
+    return poly([(x, y - r), (x + w, y - w), (x + r, y), (x + w, y + w), (x, y + r), (x - w, y + w), (x - r, y), (x - w, y - w)])
+
+
+def starfield(t, n, box, seed=1, size=(6, 12), twinkle=True, screen=False):
+    """World-space stars (they parallax with the camera, unlike backdrop stars). box=(x0, y0, x1, y1)."""
+    rr = random.Random(seed)
+    groups = {0: [], 1: [], 2: []}
+    for k in range(n):
+        x, y = rr.uniform(box[0], box[2]), rr.uniform(box[1], box[3])
+        s = rr.uniform(*size); ph = rr.uniform(0, 6.3); c = rr.choice((0, 0, 1, 2))
+        if twinkle:
+            s *= 0.75 + 0.4 * math.sin(t * rr.uniform(2, 5) + ph)
+        groups[c].append(star4(x, y, s * 1.6) if s > size[1] * 0.85 else rrect(x - s / 2, y - s / 2, s, s, 0))
+    cols = (N_WHITE, N_ICE, N_YELLOW)
+    return [P(multi(g), cols[c], R=4, screen=screen) for c, g in groups.items() if g]
+
+
+def meteor_streaks(streaks, screen=False, cols=(N_PINK, N_ORANGE, N_YELLOW, N_WHITE)):
+    """streaks: list of (hx, hy, dx, dy, length, width) – head position, unit direction of travel.
+    Returns 4 colour layers (tail -> head): long thin pink, orange, yellow, white-hot head."""
+    layers = []
+    for li, (frac, wf) in enumerate(((1.0, 0.75), (0.72, 0.85), (0.45, 0.8), (0.16, 0.6))):
+        draws = []
+        for hx, hy, dx, dy, L, w in streaks:
+            if L < 2 or w < 1: continue
+            ww = w * wf; tx, ty = hx - dx * L * frac, hy - dy * L * frac
+            px, py = -dy * ww / 2, dx * ww / 2
+            draws.append(poly([(tx, ty), (hx + px, hy + py), (hx + dx * ww * 0.3, hy + dy * ww * 0.3), (hx - px, hy - py)]))
+            if li == 3: draws.append(circle(hx, hy, ww * 0.62))
+        if draws: layers.append(P(multi(draws), cols[li], R=6, z=50, gloss=0.6, screen=screen))
+    return layers
+
+
+def meteor_shower(t, n, box, radiant, seed=3, life=(0.45, 0.75), travel=(380, 620), length=(260, 480),
+                  width=(18, 26), period=1.6, density=1.0, screen=False):
+    """Deterministic shower: meteors fly away from `radiant` and start inside box=(x0,y0,x1,y1).
+    Phases are offset so several are mid-flight at ANY time (also frame 0). density 0..1 thins it out."""
+    out = []
+    for k in range(n):
+        rk = random.Random(seed * 1000 + k)
+        per = period * rk.uniform(0.75, 1.3); off = rk.uniform(0, per)
+        cyc, ph = divmod(t + off, per)
+        rc = random.Random(seed * 100000 + k * 997 + int(cyc))
+        if rc.random() > density: continue
+        lf = rc.uniform(*life)
+        if ph > lf: continue
+        f = ph / lf
+        sx, sy = rc.uniform(box[0], box[2]), rc.uniform(box[1], box[3])
+        dx, dy = sx - radiant[0], sy - radiant[1]; dl = math.hypot(dx, dy) or 1; dx, dy = dx / dl, dy / dl
+        tr = rc.uniform(*travel)
+        hx, hy = sx + dx * tr * f, sy + dy * tr * f
+        L = rc.uniform(*length) * min(1, f / 0.3) * (1 - max(0, (f - 0.7) / 0.3))
+        w = rc.uniform(*width) * (1 - 0.6 * max(0, (f - 0.7) / 0.3))
+        out.append((hx, hy, dx, dy, L, w))
+    return meteor_streaks(out, screen=screen)
+
+
+def rock_face(x, y, r, kind='grumpy', look=(0, 0), screen=False):
+    """Cartoon face for round things (asteroids, comets, planets). kind: 'grumpy' | 'happy'."""
+    kw = dict(screen=screen)
+    out = []
+    ex = r * 0.3; ey = y - r * 0.08; er = max(7, r * 0.16)
+    for sgn in (-1, 1):
+        out.append(P(ellipse(x + sgn * ex, ey, er, er * 1.15), N_WHITE, R=er, stack=True, k=0.6, **kw))
+        out.append(P(circle(x + sgn * ex + look[0] * er * 0.4, ey + er * 0.25 + look[1] * er * 0.4, er * 0.55), N_INK, R=er * 0.5, stack=True, k=0.5, **kw))
+    lw = max(8, r * 0.09)
+    if kind == 'grumpy':
+        brows = [line([(x + sg * (ex + er * 1.3), ey - er * 1.9), (x + sg * er * 0.25, ey - er * 1.0)], lw * 1.1) for sg in (-1, 1)]
+        out.append(P(multi(brows), N_INK, R=4, stack=True, k=0.6, **kw))
+        def mouth(ctx):
+            ctx.set_line_width(lw); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            ctx.arc(x, y + r * 0.62, r * 0.26, 1.2 * math.pi, 1.8 * math.pi); ctx.stroke()
+    else:
+        def mouth(ctx):
+            ctx.set_line_width(lw); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            ctx.arc(x, y + r * 0.08, r * 0.3, 0.2 * math.pi, 0.8 * math.pi); ctx.stroke()
+    out.append(P(mouth, N_INK, R=4, stack=True, carve=True, **kw))
+    return out
+
+
+def space_rock(x, y, r, rot=0.0, seed=7, col=N_GREY, patch=N_BROWN, crater=N_PURPLE, face=None, look=(0, 0),
+               screen=False, z=0):
+    """Lumpy asteroid. rot tumbles the outline + craters; face: None | 'grumpy' | 'happy' (face stays upright)."""
+    kw = dict(screen=screen)
+    out = [P(smooth_poly(_lumpy(x, y, r, rot, seed)), col, R=r * 0.6, z=z, gloss=0.15, **kw)]
+    rr = random.Random(seed + 1)
+    craters = []
+    for k in range(4):
+        a = rot + rr.uniform(0, 6.3); d = rr.uniform(0.3, 0.68) * r; cr = rr.uniform(0.12, 0.22) * r
+        cx_, cy_ = x + math.cos(a) * d, y + math.sin(a) * d
+        if k == 0:
+            out.append(P(smooth_poly(_lumpy(cx_, cy_, cr * 1.6, rot, seed + 9, 8, 0.25)), patch, R=cr, stack=True, k=0.4, **kw))
+        else:
+            craters.append(circle(cx_, cy_, cr))
+    out.append(P(multi(craters), crater, R=r * 0.08, stack=True, carve=True, **kw))
+    if face:
+        out += rock_face(x, y, r, face, look, screen)
+    return out
+
+
+def rock_crumbs(t, pts, seed=5, size=(8, 22), cols=(N_GREY, N_BROWN), spin=1.0, screen=False):
+    """Small tumbling rock bits at the given points (e.g. strung along an orbit). One piece per colour."""
+    groups = [[] for _ in cols]
+    for k, (x, y) in enumerate(pts):
+        rr = random.Random(seed * 31 + k)
+        r = rr.uniform(*size)
+        groups[k % len(cols)].append(smooth_poly(_lumpy(x, y, r, t * spin * rr.uniform(-2, 2), seed + k, 7, 0.3)))
+    return [P(multi(g), cols[i], R=6, screen=screen) for i, g in enumerate(groups) if g]
+
+
+def comet(x, y, r, away, t=0.0, seed=4, tail=420, face='happy', screen=False):
+    """Dirty-snowball comet: lumpy icy nucleus with dirt specks and a fluffy tail pointing along `away` (unit vector,
+    normally away from the Sun)."""
+    kw = dict(screen=screen)
+    ax, ay = away
+    out = []
+    for li, (col, sc_) in enumerate(((N_CYAN, 1.0), (N_ICE, 0.72), (N_WHITE, 0.42))):
+        draws = []
+        for j in range(9):
+            u = (j + 1) / 9
+            wob = math.sin(t * 4 + j * 1.3) * r * 0.25 * u
+            cx_ = x + ax * tail * u - ay * wob; cy_ = y + ay * tail * u + ax * wob
+            draws.append(circle(cx_, cy_, r * sc_ * (1.15 - 0.55 * u) * (1 + 0.08 * math.sin(t * 6 + j))))
+        draws.append(circle(x + ax * r * 0.55, y + ay * r * 0.55, r * sc_ * 1.05))
+        out.append(P(multi(draws), col, R=r * 0.5, z=-10, **kw))
+    out.append(P(smooth_poly(_lumpy(x, y, r * 1.1, t * 0.6, seed, 11, 0.15)), N_BLUE, R=r * 0.6, **kw))     # outline
+    out.append(P(smooth_poly(_lumpy(x, y, r, t * 0.6, seed, 11, 0.15)), N_WHITE, R=r * 0.6, gloss=0.4, **kw))
+    rr = random.Random(seed)
+    sp = [circle(x + rr.uniform(-0.62, 0.62) * r, y + rr.uniform(-0.62, 0.62) * r, rr.uniform(0.1, 0.17) * r) for _ in range(7)]
+    out.append(P(multi(sp), N_BROWN, R=4, stack=True, k=0.5, **kw))
+    if face:
+        out += rock_face(x, y, r, face, screen=screen)
+    return out
+
+
+def sun(x, y, r, t=0.0, screen=False):
+    kw = dict(screen=screen)
+    rays = []
+    for k in range(12):
+        a = t * 0.4 + k * math.pi / 6
+        L = r * (1.45 + 0.12 * math.sin(t * 5 + k * 2))
+        rays.append(poly([(x + math.cos(a - 0.12) * r * 0.9, y + math.sin(a - 0.12) * r * 0.9),
+                          (x + math.cos(a) * L, y + math.sin(a) * L),
+                          (x + math.cos(a + 0.12) * r * 0.9, y + math.sin(a + 0.12) * r * 0.9)]))
+    return [P(multi(rays), N_ORANGE, R=10, **kw), P(circle(x, y, r * 1.08), N_ORANGE, R=r * 0.5, **kw),
+            P(circle(x, y, r), N_YELLOW, R=r * 0.6, gloss=0.3, **kw), P(circle(x - r * 0.3, y - r * 0.3, r * 0.35), N_WHITE, R=r * 0.2, stack=True, **kw)]
+
+
+def crescent(x, y, r, lit=0.3, ang=0.6, col=N_ICE, screen=False):
+    """Crescent Moon: lit = width of the lit limb as a fraction of the diameter (0.1 thin sliver .. 1 full).
+    ang = direction (radians) the lit side faces (towards the Sun)."""
+    off = 2 * r * max(0.02, min(1.0, lit))
+    def d(ctx):
+        ctx.save()
+        ctx.arc(x, y, r, 0, 2 * math.pi); ctx.clip()
+        ctx.set_fill_rule(cairo.FILL_RULE_EVEN_ODD)
+        ctx.rectangle(x - r - 2, y - r - 2, 2 * r + 4, 2 * r + 4)
+        ctx.arc(x - math.cos(ang) * off, y - math.sin(ang) * off, r, 0, 2 * math.pi)
+        ctx.fill(); ctx.restore()
+    return [P(d, col, R=r * 0.3, gloss=0.4, screen=screen)]
+
+
+def planet_earth(x, y, r, t=0.0, night=0.5, screen=False):
+    """Pixel-friendly Earth: ocean, drifting continents, atmosphere rim; the right `night` fraction is in shadow."""
+    kw = dict(screen=screen)
+    out = [P(circle(x, y, r * 1.06), N_CYAN, R=r * 0.3, **kw), P(circle(x, y, r), N_BLUE, R=r * 0.7, gloss=0.3, **kw)]
+    def land(ctx):
+        ctx.save(); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.clip()
+        for k, (u, v, s) in enumerate(((-0.4, -0.35, 0.42), (0.25, 0.1, 0.5), (-0.2, 0.5, 0.3), (0.65, -0.45, 0.28))):
+            u = ((u + t * 0.06 + 1) % 2.6) - 1.3
+            smooth_poly(_lumpy(x + u * r, y + v * r, s * r, 0.3 * k, 40 + k, 9, 0.35))(ctx)
+        ctx.restore()
+    out.append(P(land, N_GREEN, R=r * 0.2, stack=True, k=0.5, **kw))
+    if night > 0:
+        def shade(ctx):
+            ctx.save(); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.clip()
+            ctx.rectangle(x + r * (1 - 2 * night), y - r - 2, 2 * r + 4, 2 * r + 4); ctx.fill(); ctx.restore()
+        out.append(P(shade, N_NIGHT, R=r * 0.2, stack=True, k=0.3, **kw))
+    return out
+
+
+def hill(cx, top, rx=1300, ry=800, col=N_DGREEN, rim=N_GREEN, tufts=14, seed=2, screen=False):
+    """Big rounded hill whose crest is at y=top, with a lighter rim and grass tufts."""
+    kw = dict(screen=screen)
+    rr = random.Random(seed)
+    tf = []
+    for k in range(tufts):
+        tx = cx - rx * 0.8 + k * rx * 1.6 / max(1, tufts - 1) + rr.uniform(-20, 20)
+        dx = (tx - cx) / rx
+        if abs(dx) >= 1: continue
+        ty = top + ry - ry * math.sqrt(1 - dx * dx)
+        h = rr.uniform(26, 46)
+        tf.append(poly([(tx - 16, ty + 6), (tx - 8, ty - h), (tx, ty + 2), (tx + 9, ty - h * 0.8), (tx + 16, ty + 6)]))
+    return [P(ellipse(cx, top + ry - 6, rx + 6, ry + 6), rim, R=40, **kw), P(multi(tf), rim, R=6, **kw),
+            P(ellipse(cx, top + ry + 12, rx, ry), col, R=60, **kw)]
+
+
+def lying_person(x, yg, s=1.0, wave=0.0, t=0.0, suit=N_PINK, pants=N_BLUE, hat=N_CYAN, mitt=N_YELLOW, face=N_ORANGE,
+                 shoe=N_WHITE, screen=False):
+    """Side view of a person lying on their back on the ground (y=yg), head at x, knees up, looking at the sky.
+    wave 0..1 raises the right arm and waves it."""
+    kw = dict(screen=screen)
+    out = []
+    S = lambda a, b: (x + a * s, yg - b * s)
+    # back leg + front leg (thigh up to the knee, shin down to the foot)
+    for k, (dx, col) in enumerate(((12, pants * 0.8), (0, pants))):
+        hip, knee, foot = S(175 + dx, 34), S(240 + dx, 118), S(300 + dx, 22)
+        out.append(P(line([hip, knee, foot], 40 * s), col, R=18 * s, **kw))
+        out.append(P(ellipse(foot[0] + 14 * s, foot[1] + 4 * s, 30 * s, 16 * s), shoe, R=10 * s, **kw))
+    out.append(P(ellipse(*S(110, 42), 92 * s, 42 * s), suit, R=40 * s, **kw))            # puffy jacket
+    out.append(P(line([S(60, 50), S(170, 50)], 8 * s), suit * 0.8, R=3 * s, stack=True, carve=True, **kw))
+    hx, hy = S(0, 44)
+    out.append(P(circle(hx, hy, 40 * s), face, R=36 * s, **kw))
+    out.append(P(circle(hx + 10 * s, hy - 14 * s, 7 * s), N_INK, R=5 * s, stack=True, **kw))   # eye looking up
+    def beanie(ctx):
+        ctx.arc(hx, hy, 43 * s, math.pi * 0.55, math.pi * 1.5); ctx.close_path(); ctx.fill()
+    out.append(P(beanie, hat, R=14 * s, **kw))
+    out.append(P(circle(hx - 40 * s, hy - 6 * s, 15 * s), N_WHITE, R=10 * s, **kw))       # pompom
+    # arm: resting on the belly (wave=0) -> raised to the sky and waving (wave=1)
+    sh = S(55, 62)
+    rest_el, rest_hd = S(95, 40), S(150, 62)
+    wa = -math.pi / 2 + 0.35 * math.sin(t * 14)
+    up_el = (sh[0] + 18 * s, sh[1] - 72 * s)
+    up_hd = (up_el[0] + math.cos(wa) * 70 * s, up_el[1] + math.sin(wa) * 70 * s)
+    mix = lambda p, q: (p[0] + (q[0] - p[0]) * wave, p[1] + (q[1] - p[1]) * wave)
+    el, hd = mix(rest_el, up_el), mix(rest_hd, up_hd)
+    out.append(P(line([sh, el, hd], 28 * s), suit * 0.85, R=12 * s, **kw))
+    out.append(P(circle(*hd, 21 * s), mitt, R=14 * s, **kw))
+    return out
+
+
+def calendar_page(x, y, s=1.0, month="DEC", day="13", rot=0.0, screen=False):
+    """Tear-off calendar page centred at (x, y), ~260x300 at s=1."""
+    kw = dict(screen=screen)
+    w, h = 260 * s, 300 * s
+    out = [P(rrect(x - w / 2 + 12 * s, y - h / 2 + 12 * s, w, h, 10 * s, rot=rot, cx=x, cy=y), N_PURPLE, R=20 * s, **kw),
+           P(rrect(x - w / 2, y - h / 2, w, h, 10 * s, rot=rot, cx=x, cy=y), N_WHITE, R=20 * s, **kw),
+           P(rrect(x - w / 2, y - h / 2, w, 90 * s, 10 * s, rot=rot, cx=x, cy=y), N_RED, R=12 * s, stack=True, **kw)]
+    c, sn = math.cos(rot), math.sin(rot)
+    R_ = lambda dx, dy: (x + dx * c - dy * sn, y + dx * sn + dy * c)
+    out.append(P(text(*R_(0, -h / 2 + 47 * s), 48 * s, month, rot=rot, font=PIXFONT), N_WHITE, R=4, stack=True, k=0.6, **kw))
+    out.append(P(text(*R_(0, 50 * s), 120 * s, day, rot=rot, font=PIXFONT), N_INK, R=6, stack=True, k=0.6, **kw))
+    for dx in (-70, 70):
+        out.append(P(rrect(*R_(dx * s - 9 * s, -h / 2 - 22 * s), 18 * s, 44 * s, 8 * s, rot=rot), N_GREY, R=6 * s, **kw))
+    return out
+
+
+def trophy(x, y, s=1.0, col=N_YELLOW, shade=N_ORANGE, screen=False):
+    """Pixel-friendly trophy cup; (x, y) = centre of the cup bowl, ~220 px tall at s=1."""
+    kw = dict(screen=screen)
+    def handles(ctx):
+        ctx.set_line_width(22 * s)
+        for sg in (-1, 1):
+            ctx.new_sub_path(); ctx.arc(x + sg * 78 * s, y - 20 * s, 38 * s, -math.pi / 2, math.pi / 2) if sg > 0 else \
+                ctx.arc_negative(x - 78 * s, y - 20 * s, 38 * s, -math.pi / 2, math.pi / 2)
+            ctx.stroke()
+    def bowl(ctx):
+        ctx.move_to(x - 90 * s, y - 70 * s); ctx.line_to(x + 90 * s, y - 70 * s)
+        ctx.curve_to(x + 90 * s, y + 40 * s, x + 40 * s, y + 70 * s, x, y + 70 * s)
+        ctx.curve_to(x - 40 * s, y + 70 * s, x - 90 * s, y + 40 * s, x - 90 * s, y - 70 * s); ctx.close_path(); ctx.fill()
+    return [P(handles, shade, R=8 * s, **kw), P(bowl, col, R=40 * s, gloss=0.6, **kw),
+            P(rrect(x - 18 * s, y + 60 * s, 36 * s, 50 * s, 4 * s), shade, R=8 * s, **kw),
+            P(rrect(x - 70 * s, y + 105 * s, 140 * s, 40 * s, 8 * s), col, R=10 * s, **kw),
+            P(rrect(x - 45 * s, y - 50 * s, 22 * s, 70 * s, 8 * s), N_WHITE, R=6 * s, stack=True, **kw),
+            P(star4(x + 12 * s, y - 5 * s, 34 * s), shade, R=6 * s, stack=True, **kw)]
+
+
+def meter(x, y, n, filled, w=60, h=36, gap=10, on=N_GREEN, off=N_PURPLE, screen=False):
+    """Segmented game-style bar (left edge x, centre y). filled may be fractional (pops segments in)."""
+    out_on, out_off = [], []
+    for k in range(n):
+        f = max(0.0, min(1.0, filled - k))
+        bx = x + k * (w + gap)
+        out_off.append(rrect(bx, y - h / 2, w, h, 4))
+        if f > 0.05:
+            out_on.append(rrect(bx + w * (1 - f) / 2, y - h * f / 2, w * f, h * f, 4))
+    res = [P(multi(out_off), off, R=6, screen=screen)]
+    if out_on: res.append(P(multi(out_on), on, R=6, screen=screen, z=5))
+    return res
+
+
+def cross_out(x, y, r, p=1.0, col=N_RED, w=34, screen=False):
+    """Big red X (p 0..1 draws the strokes in)."""
+    a = min(1, p * 2); b = max(0, p * 2 - 1)
+    pcs = []
+    if a > 0: pcs.append(P(line([(x - r, y - r), (x - r + 2 * r * a, y - r + 2 * r * a)], w), col, R=w / 2, z=80, screen=screen))
+    if b > 0: pcs.append(P(line([(x + r, y - r), (x + r - 2 * r * b, y - r + 2 * r * b)], w), col, R=w / 2, z=80, screen=screen))
+    return pcs
+
+
+def cockpit(t, blink=True):
+    """Screen-space spaceship cockpit frame for POV shots (window pillars, top bar, dashboard with lights)."""
+    out = [P(poly([(-20, -20), (1100, -20), (1100, 150), (820, 210), (260, 210), (-20, 150)]), N_NIGHT, R=20, screen=True, z=200),
+           P(poly([(-20, 150), (260, 210), (120, 1500), (-20, 1500)]), N_NIGHT, R=20, screen=True, z=200),
+           P(poly([(1100, 150), (820, 210), (960, 1500), (1100, 1500)]), N_NIGHT, R=20, screen=True, z=200),
+           P(multi([line([(-20, 150), (260, 210), (820, 210), (1100, 150)], 14), line([(260, 210), (120, 1500)], 14),
+                    line([(820, 210), (960, 1500)], 14)]), N_VIOLET, R=6, screen=True, z=210),
+           P(poly([(-20, 1500), (1100, 1500), (1100, 1940), (-20, 1940)]), N_PURPLE, R=20, screen=True, z=200),
+           P(line([(-20, 1500), (1100, 1500)], 16), N_VIOLET, R=6, screen=True, z=210),
+           P(rrect(330, 1540, 420, 150, 16), N_INK, R=10, screen=True, z=210)]
+    lights = []
+    for k in range(6):
+        on = (int(t * 6) + k * 3) % 5 < 3 if blink else True
+        if on: lights.append((k, rrect(150 + (k % 3) * 50 if k < 3 else 790 + (k % 3) * 50, 1560, 30, 30, 4)))
+    cols = (N_RED, N_GREEN, N_YELLOW)
+    for ci in range(3):
+        g = [d for k, d in lights if k % 3 == ci]
+        if g: out.append(P(multi(g), cols[ci], R=4, screen=True, z=220))
+    return out
+
+
+def speed_lines(t, n=14, cx=540, cy=900, seed=9, col=N_ICE):
+    """Screen-space warp lines radiating from (cx, cy)."""
+    rr = random.Random(seed); d = []
+    for k in range(n):
+        a = rr.uniform(0, 2 * math.pi); sp = rr.uniform(0.8, 1.4)
+        r0 = ((t * 1400 * sp + rr.uniform(0, 900)) % 900) + 120
+        d.append(line([(cx + math.cos(a) * r0, cy + math.sin(a) * r0), (cx + math.cos(a) * (r0 + 160), cy + math.sin(a) * (r0 + 160))], 10))
+    return [P(multi(d), col, R=4, screen=True, z=150)]
+
+
+def pine(x, yb, h=220, col=N_DGREEN, trunk=N_BROWN, screen=False):
+    """Simple stacked-triangle pine tree standing at (x, yb)."""
+    w = h * 0.5
+    tiers = [poly([(x - w * (1 - k * 0.22), yb - h * 0.12 - k * h * 0.26), (x, yb - h * 0.62 - k * h * 0.26),
+                   (x + w * (1 - k * 0.22), yb - h * 0.12 - k * h * 0.26)]) for k in range(3)]
+    return [P(rrect(x - h * 0.06, yb - h * 0.18, h * 0.12, h * 0.2, 2), trunk, R=6, screen=screen),
+            P(multi(tiers), col, R=h * 0.1, screen=screen)]

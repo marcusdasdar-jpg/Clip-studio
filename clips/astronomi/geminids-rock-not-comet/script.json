@@ -1,0 +1,67 @@
+{
+ "title": "This meteor shower comes from a rock, not a comet",
+ "category": "Astronomi",
+ "slug": "geminids-rock-not-comet",
+ "voice": "en-US-RogerNeural",
+ "rate": "+14%",
+ "pitch": "+0Hz",
+ "style": "pixel80s",
+ "caption_y": 1380,
+ "transitions": "whip",
+ "scenes": [
+  {
+   "text": "These shooting stars come from a rock, not a comet!",
+   "hl": [
+    "rock,",
+    "comet!"
+   ],
+   "beat": "hook",
+   "see": "POV lying on your back on a little hill at night: bright yellow shooting stars streak overhead; a lumpy space rock glows in the corner while a comet icon gets crossed out."
+  },
+  {
+   "text": "Most meteor showers come from comets, dirty snowballs that leave dusty trails.",
+   "hl": [
+    "comets,",
+    "snowballs"
+   ],
+   "beat": "comets",
+   "see": "A comet as a dirty snowball with a fluffy tail drifts past the Sun, leaving a long sparkly dust trail behind it."
+  },
+  {
+   "text": "But the Geminids? They come from an asteroid called Phaethon. Yep, a space rock!",
+   "hl": [
+    "Geminids?",
+    "asteroid"
+   ],
+   "beat": "asteroid",
+   "see": "Whip to a small, grumpy-looking rocky asteroid (no tail) tumbling through space, a trail of rocky crumbs strung along its orbit."
+  },
+  {
+   "text": "Rock is way tougher than comet dust, so the bits burn extra bright.",
+   "hl": [
+    "tougher",
+    "bright."
+   ],
+   "beat": "bright",
+   "see": "Side by side: a fluffy dust speck fizzles out instantly in the atmosphere, while a chunky rock crumb blazes into a long, bright yellow streak."
+  },
+  {
+   "text": "No wonder it's one of the best showers of the year.",
+   "hl": [
+    "best"
+   ],
+   "beat": "best",
+   "see": "Camera pulls up and out: Earth plows through the rocky trail and the night side lights up with dozens of meteors at once; a little trophy/ranking icon pops in."
+  },
+  {
+   "text": "And this year, the Moon is just a thin sliver. So on the night of the thirteenth, look up and wave at the rock!",
+   "hl": [
+    "thirteenth,",
+    "rock!"
+   ],
+   "beat": "payoff",
+   "see": "Back on the hill: a thin crescent Moon sinks below the horizon, the sky goes dark, meteors rain down, the viewer figure waves up at the tiny asteroid in the sky (loops to the hook)."
+  }
+ ],
+ "caption_size": 64
+}
