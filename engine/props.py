@@ -521,13 +521,16 @@ def rock_crumbs(t, pts, seed=5, size=(8, 22), cols=(N_GREY, N_BROWN), spin=1.0, 
     return [P(multi(g), cols[i], R=6, screen=screen) for i, g in enumerate(groups) if g]
 
 
-def comet(x, y, r, away, t=0.0, seed=4, tail=420, face='happy', screen=False):
+def comet(x, y, r, away, t=0.0, seed=4, tail=420, face='happy', screen=False, coma=1.0):
     """Dirty-snowball comet: lumpy icy nucleus with dirt specks and a fluffy tail pointing along `away` (unit vector,
-    normally away from the Sun)."""
+    normally away from the Sun). coma 0..1 scales the glowing gas cloud + tail (0 = bare frozen nucleus far from
+    the Sun)."""
     kw = dict(screen=screen)
     ax, ay = away
     out = []
     for li, (col, sc_) in enumerate(((N_CYAN, 1.0), (N_ICE, 0.72), (N_WHITE, 0.42))):
+        if coma <= 0.03: break
+        sc_ *= coma
         draws = []
         for j in range(9):
             u = (j + 1) / 9
@@ -739,3 +742,138 @@ def pine(x, yb, h=220, col=N_DGREEN, trunk=N_BROWN, screen=False):
                    (x + w * (1 - k * 0.22), yb - h * 0.12 - k * h * 0.26)]) for k in range(3)]
     return [P(rrect(x - h * 0.06, yb - h * 0.18, h * 0.12, h * 0.2, 2), trunk, R=6, screen=screen),
             P(multi(tiers), col, R=h * 0.1, screen=screen)]
+
+
+# ---------- orbit diagrams / explainer props (pixel80s friendly) ----------
+def orbit_point(cx, cy, q, e, peri, th):
+    """Point on a Kepler orbit with the Sun (focus) at (cx, cy): perihelion distance q, eccentricity e,
+    perihelion direction `peri` (radians, screen coords), true anomaly th (radians, 0 = perihelion)."""
+    r = q * (1 + e) / (1 + e * math.cos(th))
+    return cx + math.cos(peri + th) * r, cy + math.sin(peri + th) * r
+
+
+def orbit_pts(cx, cy, q, e, peri, th0=-2.9, th1=2.9, n=160):
+    """Polyline of an orbit between true anomalies th0..th1 (use e=0 for a circle of radius q)."""
+    return [orbit_point(cx, cy, q, e, peri, th0 + (th1 - th0) * k / (n - 1)) for k in range(n)]
+
+
+def dotted(pts, step=40, size=10, col=N_PURPLE, phase=0.0, screen=False):
+    """Square dots every `step` px along a polyline (dotted orbit / path). phase shifts the dots (marching ants)."""
+    out, acc = [], -phase % step
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        L = math.hypot(x1 - x0, y1 - y0)
+        while acc <= L and L > 0:
+            k = acc / L; x, y = x0 + (x1 - x0) * k, y0 + (y1 - y0) * k
+            out.append(rrect(x - size / 2, y - size / 2, size, size, 0)); acc += step
+        acc -= L
+    return [P(multi(out), col, R=4, screen=screen)] if out else []
+
+
+def motion_lines(t, dx, dy, n=16, seed=3, col=N_ICE, speed=2400, length=(90, 220), width=8,
+                 box=(-150, -150, 1230, 2070), screen=True):
+    """Parallel speed lines streaming along the unit direction (dx, dy) – sells 'very fast' (default screen space)."""
+    rr = random.Random(seed); d = []
+    span = (box[2] - box[0]) + (box[3] - box[1])
+    for k in range(n):
+        u, v = rr.uniform(box[0], box[2]), rr.uniform(box[1], box[3])
+        s = (t * speed * rr.uniform(0.7, 1.3) + rr.uniform(0, span)) % span - span / 2
+        x, y = u + dx * s, v + dy * s
+        L = rr.uniform(*length)
+        d.append(line([(x, y), (x - dx * L, y - dy * L)], width))
+    return [P(multi(d), col, R=4, screen=screen)]
+
+
+def ice_cube(x, y, s=1.0, rot=0.0, screen=False):
+    """Pixel ice cube icon (~140 px at s=1) with a white shine."""
+    kw = dict(screen=screen); w = 140 * s
+    return [P(rrect(x - w / 2 - 10 * s, y - w / 2 - 10 * s, w + 20 * s, w + 20 * s, 18 * s, rot=rot, cx=x, cy=y), N_CYAN, **kw),
+            P(rrect(x - w / 2, y - w / 2, w, w, 12 * s, rot=rot, cx=x, cy=y), N_ICE, **kw),
+            P(rrect(x - w * 0.32, y - w * 0.34, w * 0.16, w * 0.42, 4 * s, rot=rot, cx=x, cy=y), N_WHITE, **kw),
+            P(rrect(x - w * 0.1, y - w * 0.34, w * 0.12, w * 0.12, 3 * s, rot=rot, cx=x, cy=y), N_WHITE, **kw)]
+
+
+def stamp(x, y, s, txt, rot=-0.2, col=N_RED, font=None, screen=False):
+    """Rubber-stamp verdict: thick rounded frame + text, rotated. ~ (len(txt)*0.75+1)*96*s wide."""
+    kw = dict(screen=screen)
+    fs = 96 * s; w = fs * (len(txt) * 1.0 + 0.9); h = fs * 1.9; lw = 18 * s
+    c, sn = math.cos(rot), math.sin(rot)
+    def frame(ctx):
+        ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.set_line_width(lw)
+        ctx.rectangle(-w / 2, -h / 2, w, h); ctx.stroke(); ctx.restore()
+    return [P(frame, col, **kw), P(text(x, y, fs, txt, rot=rot, font=font or PIXFONT), col, **kw)]
+
+
+def bullet(x, y, s=1.0, screen=False):
+    """Side view of a rifle bullet pointing right; (x, y) = centre of the casing, ~170 px long at s=1."""
+    kw = dict(screen=screen)
+    return [P(rrect(x - 85 * s, y - 24 * s, 110 * s, 48 * s, 6 * s), N_YELLOW, **kw),
+            P(rrect(x - 85 * s, y - 28 * s, 16 * s, 56 * s, 4 * s), N_ORANGE, **kw),
+            P(poly([(x + 22 * s, y - 22 * s), (x + 55 * s, y - 18 * s), (x + 85 * s, y), (x + 55 * s, y + 18 * s), (x + 22 * s, y + 22 * s)]), N_ORANGE, **kw),
+            P(rrect(x - 60 * s, y - 16 * s, 70 * s, 10 * s, 3 * s), N_WHITE, **kw)]
+
+
+def thermometer(x, y, s=1.0, level=0.0, screen=False):
+    """Vertical thermometer, bulb centre at (x, y); level 0..1 fills the red column (~330 px tall at s=1)."""
+    kw = dict(screen=screen)
+    th = 260 * s; tw = 44 * s
+    out = [P(multi([rrect(x - tw / 2 - 12 * s, y - th - 12 * s, tw + 24 * s, th + 24 * s, 30 * s), circle(x, y, 52 * s)]), N_WHITE, **kw),
+           P(multi([rrect(x - tw / 2, y - th, tw, th, 20 * s), circle(x, y, 40 * s)]), N_NIGHT, **kw)]
+    lv = max(0.0, min(1.0, level))
+    out.append(P(multi([rrect(x - tw / 2 + 8 * s, y - 30 * s - (th - 40 * s) * lv, tw - 16 * s, 30 * s + (th - 40 * s) * lv, 10 * s),
+                        circle(x, y, 32 * s)]), N_RED, **kw))
+    out.append(P(multi([rrect(x + tw / 2 + 8 * s, y - th + k * 50 * s, 26 * s, 8 * s, 0) for k in range(5)]), N_WHITE, **kw))
+    return out
+
+
+def fence(x0, x1, yb, h=110, step=130, col=N_BROWN, rail=N_BROWN, screen=False):
+    """Simple wooden fence: posts every `step` px standing at y=yb, two rails."""
+    kw = dict(screen=screen)
+    posts = [poly([(x - 14, yb), (x - 14, yb - h + 12), (x, yb - h), (x + 14, yb - h + 12), (x + 14, yb)])
+             for x in range(int(x0), int(x1) + 1, step)]
+    rails = [rrect(x0 - 20, yb - h * f - 8, x1 - x0 + 40, 16, 4) for f in (0.35, 0.72)]
+    return [P(multi(rails), rail * 0.8, **kw), P(multi(posts), col, **kw)]
+
+
+def cat_sitting(x, yb, s=1.0, t=0.0, look=0.0, col=N_INK, eye=N_YELLOW, screen=False):
+    """Sitting cat silhouette (back view-ish) at ground y=yb, ~150 px tall at s=1, swishing tail.
+    look -1..1 turns the head/eyes left/right (e.g. to follow meteors)."""
+    kw = dict(screen=screen)
+    S = lambda a, b: (x + a * s, yb - b * s)
+    tw = math.sin(t * 2.2) * 30
+    hx, hy = S(look * 8, 118)
+    body = [ellipse(*S(0, 48), 50 * s, 56 * s), circle(hx, hy, 36 * s),
+            poly([(hx - 34 * s, hy - 8 * s), (hx - 26 * s, hy - 52 * s), (hx - 6 * s, hy - 28 * s)]),
+            poly([(hx + 34 * s, hy - 8 * s), (hx + 26 * s, hy - 52 * s), (hx + 6 * s, hy - 28 * s)])]
+    tail = line([S(40, 12), S(80, 22), S(96 + tw * 0.3, 60), S(84 + tw, 86)], 16 * s)
+    out = [P(multi(body), col, **kw), P(tail, col, **kw)]
+    out.append(P(multi([ellipse(hx + (-14 + look * 6) * s, hy - 4 * s, 7 * s, 9 * s),
+                        ellipse(hx + (14 + look * 6) * s, hy - 4 * s, 7 * s, 9 * s)]), eye, **kw))
+    return out
+
+
+def telescope(x, yb, s=1.0, ang=-0.9, col=N_WHITE, leg=N_GREY, screen=False):
+    """Little telescope on a tripod standing at (x, yb); ang = tube angle (radians, -pi/2 = straight up)."""
+    kw = dict(screen=screen)
+    hx, hy = x, yb - 120 * s
+    legs = line([(x - 55 * s, yb), (hx, hy), (x + 55 * s, yb)], 10 * s)
+    c, sn = math.cos(ang), math.sin(ang)
+    a = (hx - c * 70 * s, hy - sn * 70 * s); b = (hx + c * 110 * s, hy + sn * 110 * s)
+    return [P(multi([legs, line([(hx, hy), (x, yb)], 10 * s)]), leg, **kw), P(line([a, b], 34 * s), col, **kw),
+            P(line([(b[0] - c * 10 * s, b[1] - sn * 10 * s), b], 44 * s), N_CYAN, **kw)]
+
+
+def cabin(x, yb, s=1.0, t=0.0, wall=N_BROWN, roof=N_RED, light=N_YELLOW, smoke=N_GREY, screen=False):
+    """Small cabin standing at (x, yb) with a lit window and chimney smoke puffs (~220 px wide at s=1)."""
+    kw = dict(screen=screen)
+    w, h = 220 * s, 130 * s
+    out = [P(rrect(x + 50 * s, yb - h - 95 * s, 34 * s, 70 * s, 2), wall * 0.8, **kw),
+           P(rrect(x - w / 2, yb - h, w, h, 4 * s), wall, **kw),
+           P(poly([(x - w / 2 - 22 * s, yb - h + 6 * s), (x, yb - h - 90 * s), (x + w / 2 + 22 * s, yb - h + 6 * s)]), roof, **kw),
+           P(multi([rrect(x - 75 * s, yb - 95 * s, 50 * s, 46 * s, 3 * s), rrect(x + 20 * s, yb - 95 * s, 50 * s, 46 * s, 3 * s)]), light, **kw),
+           P(rrect(x - 20 * s, yb - 70 * s, 30 * s, 70 * s, 3 * s), N_INK, **kw)]
+    puffs = []
+    for k in range(4):
+        a = ((t * 0.5 + k / 4) % 1)
+        puffs.append(circle(x + 67 * s + a * 60 * s + math.sin(t * 2 + k) * 10 * s, yb - h - 110 * s - a * 160 * s, (12 + 16 * a) * s))
+    out.append(P(multi(puffs), smoke, **kw))
+    return out

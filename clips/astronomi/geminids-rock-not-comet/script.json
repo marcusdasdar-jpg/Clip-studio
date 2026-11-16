@@ -2,65 +2,81 @@
  "title": "This meteor shower comes from a rock, not a comet",
  "category": "Astronomi",
  "slug": "geminids-rock-not-comet",
- "voice": "en-US-RogerNeural",
- "rate": "+14%",
- "pitch": "+0Hz",
  "style": "pixel80s",
  "caption_y": 1380,
  "transitions": "whip",
  "scenes": [
   {
-   "text": "These shooting stars come from a rock, not a comet!",
+   "text": "These shooting stars come from a rock, not a comet.",
    "hl": [
     "rock,",
-    "comet!"
+    "comet."
    ],
    "beat": "hook",
-   "see": "POV lying on your back on a little hill at night: bright yellow shooting stars streak overhead; a lumpy space rock glows in the corner while a comet icon gets crossed out."
+   "see": "POV lying on your back on a little hill at night: bright yellow shooting stars streak overhead; a lumpy space rock glows in the corner while a comet icon gets crossed out (reuse v1 hook)."
   },
   {
-   "text": "Most meteor showers come from comets, dirty snowballs that leave dusty trails.",
+   "text": "A shooting star is a tiny grain from space hitting our atmosphere so fast it burns up.",
    "hl": [
-    "comets,",
-    "snowballs"
+    "grain",
+    "burns"
+   ],
+   "beat": "meteor",
+   "see": "Zoom in on one streak: it is a tiny glowing grain (label: SAND GRAIN SIZE) diving into a thin glowing atmosphere layer over Earth's curve; speed lines, it heats red-orange-white and fizzles into a bright streak."
+  },
+  {
+   "text": "Most showers come from comets, balls of ice and dust. Near the Sun, the ice turns to gas and frees the dust.",
+   "hl": [
+    "ice",
+    "gas"
    ],
    "beat": "comets",
-   "see": "A comet as a dirty snowball with a fluffy tail drifts past the Sun, leaving a long sparkly dust trail behind it."
+   "see": "Space, Sun on the left: a comet nucleus shown as a ball of ice (cyan) with dust specks (brown) drifts toward the Sun; as it gets close, cyan ice puffs off as gas jets and brown dust grains break loose (reuse v1 comet, add gas puffs)."
   },
   {
-   "text": "But the Geminids? They come from an asteroid called Phaethon. Yep, a space rock!",
+   "text": "That dust forms a trail. When Earth crosses it each year, we get a meteor shower.",
    "hl": [
-    "Geminids?",
-    "asteroid"
+    "trail.",
+    "shower."
+   ],
+   "beat": "trail",
+   "see": "Pull out to an orbit diagram: the comet's path is now lined with a sparkly dust trail; Earth moves along its own orbit into the trail ('EACH YEAR' blinks), dust specks hit Earth and its night side lights up with shooting stars on 'meteor shower'."
+  },
+  {
+   "text": "But the Geminids come from an asteroid called Phaethon. Solid rock. No ice.",
+   "hl": [
+    "asteroid",
+    "Phaethon."
    ],
    "beat": "asteroid",
-   "see": "Whip to a small, grumpy-looking rocky asteroid (no tail) tumbling through space, a trail of rocky crumbs strung along its orbit."
+   "see": "Whip to the grumpy rocky asteroid (no tail) tumbling through space; PHAETHON boss name plate; on 'Solid rock' a ROCK stamp, on 'No ice' an ice cube icon gets crossed out (reuse v1 asteroid scene)."
   },
   {
-   "text": "Rock is way tougher than comet dust, so the bits burn extra bright.",
+   "text": "Here's the trick: it flies closer to the Sun than Mercury. Scientists think the heat cracks it into crumbs.",
    "hl": [
-    "tougher",
-    "bright."
+    "Mercury.",
+    "cracks"
    ],
-   "beat": "bright",
-   "see": "Side by side: a fluffy dust speck fizzles out instantly in the atmosphere, while a chunky rock crumb blazes into a long, bright yellow streak."
+   "beat": "baked",
+   "see": "Orbit diagram: Phaethon's long stretched orbit dives inside Mercury's little orbit, right up to the Sun; then close-up: Phaethon glows red-hot on the Sun side, cracks spread across its surface and small rock crumbs flake off and drift behind it along its orbit."
   },
   {
-   "text": "No wonder it's one of the best showers of the year.",
+   "text": "Those crumbs hit us at thirty five kilometers per second. That's about thirty times faster than a rifle bullet.",
    "hl": [
-    "best"
+    "five",
+    "bullet."
    ],
-   "beat": "best",
-   "see": "Camera pulls up and out: Earth plows through the rocky trail and the night side lights up with dozens of meteors at once; a little trophy/ranking icon pops in."
+   "beat": "speed",
+   "see": "Earth ploughs through the stream of rock crumbs, the night side lights up with meteors (reuse v1 'best' shot); a big counter '35 KM/S' ticks up. On 'bullet': a pixel bullet next to a meteor, the meteor leaves it far behind."
   },
   {
-   "text": "And this year, the Moon is just a thin sliver. So on the night of the thirteenth, look up and wave at the rock!",
+   "text": "On the night of December thirteenth, look up and watch a rock burn.",
    "hl": [
     "thirteenth,",
-    "rock!"
+    "rock"
    ],
    "beat": "payoff",
-   "see": "Back on the hill: a thin crescent Moon sinks below the horizon, the sky goes dark, meteors rain down, the viewer figure waves up at the tiny asteroid in the sky (loops to the hook)."
+   "see": "Back on the hill: calendar page DEC 13 pops in, the sky darkens, meteors rain down, the figure looks up; on 'rock burn' cut to the same POV as the hook frame with Phaethon pulsing in the corner (loops to the hook)."
   }
  ],
  "caption_size": 64

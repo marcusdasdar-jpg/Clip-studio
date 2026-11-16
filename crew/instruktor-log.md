@@ -48,3 +48,22 @@ Rettelser: 1) Hook: "The Statue of Liberty used to be brown. And she wasn't even
 Rettet før udgivelse: undertekster 52 → 64 px (for små til TikTok).
 Næste gang: fyld åbningen af asteroide-scenen; mere liv i nederste del af bakke-totalen.
 **Læring:** Hele holdet virker. pixel80s er en stærk stil til astronomi – brug den igen.
+
+---
+## 16. nov. 2026 – Geminids v2 (Astronomi, 34 s, pixel80s, ny stemme Puck) – nye regler: 8.–9. klasse, grænse 8/10
+**Manus:** 8/10 efter én rettelse (Instruktøren tilføjede "about thirty times faster than a rifle bullet" – tal uden perspektiv deles ikke). Forklarer nu hele mekanismen: meteor → komet-is bliver til gas og frigiver støv → Jorden krydser sporet → Phaethon er sten, kommer tættere på Solen end Merkur og revner. Ærlig "Scientists think…" om det forskerne stadig diskuterer.
+
+| Kriterie | Score | Hvorfor |
+|---|---|---|
+| Hook | 8/10 | Samme stærke åbning som v1: stjerneskud + POV fra frame 0. |
+| Forklaring / faglighed | 8,5/10 | Endelig forstår man *hvorfor*. Komet-støvet er det svageste led visuelt. |
+| Fortælling | 8/10 | Klar kæde årsag → virkning, loop til start. |
+| Visuelt | 8/10 | Kapløbet bullet vs. meteor er klippets højdepunkt; Merkur-dyk + CRACK! sælger pointen. |
+| Lyd | ?/10 | Ny stemme (Puck) – Marcus vurderer. |
+| Retention-risiko | 7/10 | Næsten tomt billede ved ~3 s (støvkornet er for lille); mange labels = tæt. |
+| Del-/kommentar-værdi | 8/10 | "30 gange hurtigere end en riffelkugle" + tidsaktuelt. |
+| Profil-værdi | 8/10 | Starter en "Space rocks"-serie; timing 10.–12. dec. |
+
+**Samlet: 8/10 · Viral-chance: Middel-høj (postet 10.–12. dec.) · Profil-værdi: Middel-høj**
+**Strategisk råd:** Gør det til serie ("Space Rocks, part 1") – næste: "Why the Moon has craters but Earth doesn't".
+**Krav til næste klip:** ingen frames hvor hovedobjektet er under ~10 % af billedet; maks. én label ad gangen.
