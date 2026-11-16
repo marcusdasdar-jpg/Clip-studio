@@ -11,6 +11,7 @@ A clip folder contains:
                    frame(F, t, scenes, i, sc, lt, D) -> (Camera, backdrop_key)
                  plus BACKDROPS() -> {key: backdrop array}
                  and optionally sfx(scenes, add, lib) for custom sound effects.
+Visual style: "style" in script.json (clay | pixel80s), or --style to try another look.
 Output: <clip>/out/<slug>.mp4 (+ voice cache in <clip>/build/)
 """
 import sys, os, json, math, random, subprocess, importlib.util
@@ -22,6 +23,7 @@ from scipy import ndimage as ndi
 import engine as E
 from clay import *
 from kit import Frame
+import styles
 
 WHIP = 0.17
 
@@ -64,16 +66,20 @@ def whip(img, dx):
     return out / n
 
 
-def render_clip(clip, preview=None):
+def render_clip(clip, preview=None, style=None):
     clip = os.path.abspath(clip)
     spec = json.load(open(os.path.join(clip, "script.json")))
+    style = style or spec.get("style", "clay")
+    if style not in styles.STYLES:
+        raise SystemExit(f"Unknown style {style!r}. Available: {styles.STYLES}")
     wav, js = ensure_voice(clip, spec)
     scenes, voice, total = E.build_timeline(spec, wav, js, gap=0.0, tail=spec.get("tail", 0.7))
     mod = load_scenes(clip)
     BACK = mod.BACKDROPS()
     transitions = spec.get("transitions", "whip")
     E.CAPTION_Y = spec.get("caption_y", 1380)
-    csize = spec.get("caption_size", 100)
+    E.FONT = spec.get("caption_font", styles.CAPTION[style][0])
+    csize = spec.get("caption_size", styles.CAPTION[style][1])
 
     def scene_at(t):
         for i, s in enumerate(scenes):
@@ -89,8 +95,7 @@ def render_clip(clip, preview=None):
             cam, bk = mod.frame(F, t, scenes, i, sc, lt, D)
         else:
             cam, bk = mod.SCENES[sc["beat"]](F, t, lt, sc, D)
-        img = composite(F.items, cam, BACK[bk], u, 1 + random.Random(u).uniform(-0.018, 0.018))
-        img = add_grain(upscale(img), u)
+        img = styles.render(style, F.items, cam, BACK[bk], u, 1 + random.Random(u).uniform(-0.018, 0.018))
         if transitions == "whip":
             if i > 0 and lt < WHIP:
                 img = whip(img, int(-(1 - lt / WHIP) * 700))
@@ -182,8 +187,11 @@ def render_clip(clip, preview=None):
 
 if __name__ == "__main__":
     args = sys.argv[1:]
+    style = None
+    if "--style" in args:            # override the clip's style, e.g. to try a look:  --style pixel80s
+        k = args.index("--style"); style = args[k + 1]; del args[k:k + 2]
     if "--preview" in args:
         k = args.index("--preview")
-        render_clip(args[0], [float(x) for x in args[k + 1:]])
+        render_clip(args[0], [float(x) for x in args[k + 1:]], style)
     else:
-        render_clip(args[0])
+        render_clip(args[0], style=style)

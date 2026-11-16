@@ -1,6 +1,7 @@
 # CLIPS Studio – instructions for Claude
 
-Faceless short-form channel: fun-fact clips (spoken **English**) in a **clay / stop-motion** look.
+Faceless short-form channel: fun-fact clips (spoken **English**). House look is **clay / stop-motion**, but the Animator
+may pick another style per clip (e.g. `pixel80s` for astronomy) – see `engine/styles.py` and `crew/agent-2-animator.md`.
 Categories: `dyr` (animals) · `filosofi` · `historie` · `videnskab` (science) · `astronomi`.
 The owner is Marcus. **Talk to Marcus in Danish.**
 
@@ -37,7 +38,7 @@ clips/<category>/<slug>/
   word (studio.py aborts with a clear message if timings don't line up).
 
 ## Engine (engine/)
-- `studio.py` runner · `kit.py` helpers for scenes (`Frame`, `keyed`, `ease`, `pop`, `wt`) · `clay.py` clay renderer
+- `studio.py` runner (`--style` to try a look) · `styles.py` visual styles (`clay`, `pixel80s`) · `kit.py` helpers for scenes (`Frame`, `keyed`, `ease`, `pop`, `wt`) · `clay.py` clay renderer
   (height-field shading, fingerprints, shadows, 12 fps on twos) · `props.py` reusable clay props (people, statue, ship,
   crates, flags, coins, water, text in clay…) · `engine.py` captions, timeline, music · `tts.py` free edge-tts voice ·
   `tighten.py` removes TTS pauses.

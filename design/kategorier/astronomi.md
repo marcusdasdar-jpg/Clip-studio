@@ -4,7 +4,7 @@
 
 | Element | Valg |
 |---|---|
-| Stil | Clay diorama by night: mørkeblå/lilla bagtæppe med ler-stjerner (små perler med høj glans), planeter som store blanke ler-kugler |
+| Stil | **Anbefalet: `pixel80s`** – 80'er-sci-fi-spilkonsol: pixel-stjerner, neon-planeter, CRT-glød, "INSERT COIN"-stemning (uden kopier af rigtige spil). Alternativ: clay diorama by night:  mørkeblå/lilla bagtæppe med ler-stjerner (små perler med høj glans), planeter som store blanke ler-kugler |
 | Palet | Natblå `#141B3D` → violet `#3A2A6B`, glød i guld `#F2B632`, is-cyan `#8FD3F0`, Mars-rød `#C2553A` |
 | Kulisse | En lille ler-bakke/tag med en figur der kigger op (seerens stedfortræder) + himlen som scene |
 | Lys | Køligt måneskin + varm glød fra objekter (meteorer, Solen) |

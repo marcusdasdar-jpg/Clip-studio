@@ -6,6 +6,7 @@ import numpy as np
 import engine as E
 from clay import *
 from props import *
+from styles import clean_gradient
 
 
 def ease(x):

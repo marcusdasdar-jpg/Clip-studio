@@ -13,10 +13,12 @@
 - Den mest overraskende fakta skal **forrest** som hook. Ingen "Follow for more" som sidste linje – slut på payoff/loop. *(foreslået af Instruktøren – afventer Marcus' ok)*
 
 ## Udseende
-- **Modellervoks / stop-motion**: clay-renderer, fingeraftryk, bløde skygger, varmt lys, 12 unikke fps ("on twos") med let jitter.
+- **Husets standard er modellervoks / stop-motion** (`clay`): fingeraftryk, bløde skygger, varmt lys, 12 fps med let jitter.
+- **Animatoren må skifte stil pr. klip**, når emne, tidsperiode eller trends taler for det – fx **80'er-pixel/spilkonsol (`pixel80s`) til astronomi**. Marcus har godkendt denne frihed (16. nov. 2026). Instruktøren vurderer om valget løfter klippet.
+- Det der ALDRIG skifter (kanalens genkendelighed): Roger-stemmen, tempo, lærer-tone, ord-for-ord undertekster med gule highlights.
 - **Sammenhængende**: samme figur/sted gennem korte klip, kamera der følger uden hårde klip.
 - **Meget bevægelse**: kamerakørsler, tilt, push-in, **POV-vinkler** når vi ser noget fra en persons perspektiv, whip-pan med whoosh mellem scener.
-- Tekst: ord-for-ord undertekster, Lilita One, hvid med mørk kant, nøgleord i gul.
+- Tekst: ord-for-ord undertekster, hvid med mørk kant, nøgleord i gul (font følger stilen: Lilita One til clay, Press Start 2P til pixel80s).
 - Hver kategori har sin egen design-manual i `design/kategorier/`.
 
 ## Afvist / undgå
