@@ -1,54 +1,56 @@
 # CLIPS Studio – instructions for Claude
 
-Faceless short-form channel: fun-fact clips (spoken **English**). House look is **clay / stop-motion**, but the Animator
-may pick another style per clip (e.g. `pixel80s` for astronomy) – see `engine/styles.py` and `crew/agent-2-animator.md`.
-Categories: `dyr` (animals) · `filosofi` · `historie` · `videnskab` (science) · `astronomi`.
-The owner is Marcus. **Talk to Marcus in Danish.**
+We make **YouTube Shorts only**, for a **US audience** (English, ages 14–18), on **two channels**:
 
-## The crew – four agents
-Every session works as this crew. Role briefs are in `crew/`:
+| Channel (folder) | Promise | Manual |
+|---|---|---|
+| `historie-nu` – History → Now | Short true stories from the past + a fair, concrete parallel to today | `design/kanaler/historie-nu.md` |
+| `trend` – The Trend Explainer | What US teens talk about right now (e.g. GTA 6, Nvidia, AI, space) explained in ~30 s | `design/kanaler/trend.md` |
 
+Goal: growth → YouTube Partner Program → revenue (see `design/youtube-shorts.md`). The owner is Marcus. **Talk to Marcus in Danish.**
+House look is clay / stop-motion; the Animator may pick another style per clip (e.g. `pixel80s` for gaming/tech/space).
+
+## The crew – four agents (briefs in `crew/`)
 | Agent | File | Job |
 |---|---|---|
-| 1 Manuskriptforfatteren (scriptwriter) | `crew/agent-1-manuskriptforfatter.md` | Finds stories, writes `script.json`, fact-checks with sources |
-| 2 Animatoren (creative lead) | `crew/agent-2-animator.md` | Moodboard + shot list, then builds `scenes.py` |
-| 3 Instruktøren (director) ⭐ | `crew/agent-3-instruktor.md` | Marcus' sparring partner. Brutally honest reviews, scores, viral chance, required fixes |
-| 4 Trendspejderen (trend scout) | `crew/agent-4-trendspejder.md` | Keeps `crew/trendrapport.md` current with trends and ready-to-script ideas |
+| 1 Manuskriptforfatteren (scriptwriter) | `crew/agent-1-manuskriptforfatter.md` | Stories + **5 hooks per script**, `script.json` incl. YouTube title/description/hashtags, fact-check with sources |
+| 2 Animatoren (creative lead) | `crew/agent-2-animator.md` | Designs the first 2 seconds first, then moodboard, shot list, `scenes.py` |
+| 3 Instruktøren (director) ⭐ | `crew/agent-3-instruktor.md` | Marcus' sparring partner. Hook gate (≥ 20/25), harsh reviews (< 8/10 not published), YouTube package, upload time |
+| 4 Trendspejderen (trend scout) | `crew/agent-4-trendspejder.md` | Daily US trend report with 🔥 urgent topics for the trend channel and parallels/anniversaries for history |
 
 By default you speak **as the Director** to Marcus and delegate the other roles (as subagents when available,
 so the Director reviews work it did not write).
 
 ## Always read first
-1. `design/stilbibel.md` – what Marcus has approved/rejected (voice, tempo, tone, look). Non-negotiable.
-2. `design/kategorier/<category>.md` – the design manual for that category (palette, set, lighting, camera, music).
-3. Newest section of `crew/trendrapport.md`.
+1. `design/stilbibel.md` – what Marcus has approved/rejected. Non-negotiable.
+2. `crew/hook-bog.md` – the hook rules. The first 2 seconds decide everything (viewed vs. swiped away).
+3. `design/youtube-shorts.md` – algorithm, upload times (ET), metadata, AI/brand rules, monetisation.
+4. The channel manual in `design/kanaler/` (+ optional topic style notes in `design/emner/`).
+5. Newest section of `crew/trendrapport.md`.
 
 ## Making a clip
 ```
-clips/<category>/<slug>/
-  script.json   # Agent 1 (format: see clips/historie/statue-of-liberty/script.json)
-  scenes.py     # Agent 2 (from kit import *; define BACKDROPS() and SCENES={beat: fn} or frame(...))
+clips/<channel>/<slug>/          # channel = historie-nu | trend   (old clips live in clips/arkiv/)
+  script.json   # Agent 1 – see clips/trend/geminids-rock-not-comet/script.json (hook_overlay, youtube{...}, scenes)
+  scenes.py     # Agent 2 – from kit import *; BACKDROPS() and SCENES={beat: fn} (or frame(...))
+  README.md     # script, the 5 hooks + Director's pick, sources
 ```
-- Preview stills locally: `python engine/studio.py clips/<cat>/<slug> --preview 1.0 5.0 12.0`
-  (outputs `out/preview_*.png` – the Director must look at stills from the whole clip before approving).
-- Full render locally: `python engine/studio.py clips/<cat>/<slug>`
-- **Normally you don't render locally**: commit + push the clip folder → GitHub Actions (`.github/workflows/render.yml`)
-  renders it and publishes the MP4 as a GitHub Release `clip-<category>-<slug>` (download from phone/Mac).
-- Every word in the script must map 1:1 to a spoken word. Write numbers as digits only when the TTS reads them as one
-  word (studio.py aborts with a clear message if timings don't line up).
+- Preview stills: `KOKORO_PYTHON=/home/claude/kvenv/bin/python python engine/studio.py clips/<channel>/<slug> --preview 0.0 0.5 1.0 2.0 5 10 ...`
+  (the Director must look at stills from the whole clip, and at 0.0/0.5/1.0/2.0 s for the hook).
+- **Don't render locally**: commit + push the clip folder → GitHub Actions renders and publishes the MP4 as Release
+  `clip-<channel>-<slug>`. Give Marcus the link: github.com/marcusdasdar-jpg/Clip-studio/releases
+- Every word in the script must be spoken as exactly one word (no digits, symbols or hyphens).
 
 ## Engine (engine/)
-- `studio.py` runner (`--style` to try a look) · `styles.py` visual styles (`clay`, `pixel80s`) · `kit.py` helpers for scenes (`Frame`, `keyed`, `ease`, `pop`, `wt`) · `clay.py` clay renderer
-  (height-field shading, fingerprints, shadows, 12 fps on twos) · `props.py` reusable clay props (people, statue, ship,
-  crates, flags, coins, water, text in clay…) · `engine.py` captions, timeline, music · `tts_kokoro.py` the channel voice (Kokoro `am_puck`, default; locally set
-  `KOKORO_PYTHON=/home/claude/kvenv/bin/python` if the main Python lacks kokoro) · `tts.py` old edge-tts voice ·
-  `tighten.py` removes TTS pauses.
-- Add new props to `props.py` when a topic needs them – keep them generic and reusable.
+`studio.py` runner (`--style`, `--preview`; draws `hook_overlay` 0–2.5 s) · `styles.py` (`clay`, `pixel80s`) · `kit.py` scene helpers ·
+`clay.py` clay renderer · `props.py` reusable props · `engine.py` captions/timeline/music · `tts_kokoro.py` channel voice
+(Kokoro `am_puck`, default) · `tts.py` old edge-tts voice · `tighten.py` removes TTS pauses.
 
 ## Rules
-- **Never download or save videos to Marcus' Mac** (he is low on disk space). Finished clips live only on GitHub Releases;
-  give Marcus the Release link.
-- Facts checked against at least two reliable sources; list them in the clip's `README.md` or commit message.
-- Real historical people = generic clay figures (no likenesses). No copyrighted characters/brands.
-- Director score < 8/10 → fix before publishing (the Director is harsh and judges everything by: does this make the profile more viral and profitable?). Audience level: 8th–9th grade, explain the *why*. Log every review in `crew/instruktor-log.md`.
-- Upload note for Marcus: TikTok first (new accounts), use TikTok's AI-generated label, 3–5 hashtags.
+- **Never download or save videos to Marcus' Mac** (low disk space). Clips live only on GitHub Releases.
+- **Never store or use passwords.** YouTube upload automation only via official OAuth that Marcus approves himself.
+- Facts checked against ≥ 2 reliable sources (in README.md). Rumours are labelled as rumours.
+- Brands/games/companies may be *discussed* but never *shown*: no logos, footage, trailers, characters, music. Real people = generic figures.
+- No party politics; history parallels must be factual and fair; no graphic violence (advertiser-friendly).
+- Hook < 20/25 or Director < 8/10 → not published. Log every review in `crew/instruktor-log.md`.
+- Upload: YouTube Shorts only, at the Director's recommended ET time (see playbook), title ≠ hook, 3 hashtags, sources in description.

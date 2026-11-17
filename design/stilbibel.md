@@ -1,9 +1,15 @@
 # Stilbibel – det Marcus har godkendt (opdateres løbende)
 
+## Platform og kanaler (fra 17. nov. 2026)
+- **Kun YouTube Shorts.** Målgruppe: **USA**, engelsk, 14–18 år. Upload i amerikansk prime time (se `design/youtube-shorts.md`).
+- **To kanaler:** *Historie → nu* (korte historier med parallel til i dag) og *Trend-forklareren* (det unge i USA snakker om lige nu – fx GTA 6, Nvidia – plus "normale" emner). Manualer i `design/kanaler/`.
+- **Hooken er det vigtigste:** 5 hooks pr. manus, Instruktøren vælger, hook-test ≥ 20/25 (`crew/hook-bog.md`). Hook-overlay på skærmen fra frame 1.
+- Varemærker omtales, men vises aldrig (ingen logoer/footage/figurer). Rygter siges som rygter. Ingen partipolitik.
+
 ## Stemme og tale
 - Stemme: **Kokoro `am_puck`** (gratis, open source, menneskelig), speed **1.08**. Valgt af Marcus 16. nov. (nr. 3 i stemmeprøven) og godkendt i det færdige Geminids v2-klip. Er standard i motoren – manus skal ikke sætte `voice`.
 - Afvist: Roger (edge-tts) – for robot-agtig. Andrew – for generisk.
-- Tone: **underviser for 8.–9. klasse** – løs og venlig, men fagligt skarp. Forklarer *hvorfor* trin for trin (årsag → virkning), bruger rigtige fagord og forklarer dem. Ingen metaforer "ud af det blå". *(skærpet af Marcus 16. nov.: før var det 6. klasse og for overfladisk)*
+- Tone: **underviser for 8.–9. klasse (amerikanske teenagere)** – løs og venlig, men fagligt skarp. Forklarer *hvorfor* trin for trin (årsag → virkning), bruger rigtige fagord og forklarer dem. Ingen metaforer "ud af det blå". *(skærpet af Marcus 16. nov.: før var det 6. klasse og for overfladisk)*
 - **Ingen mærkelige pauser**: `tighten.py` køres automatisk (maks. ~0,12 s ekstra pause mellem ord). Ingen indlagte pauser mellem scener.
 - Sprog i klip: **engelsk**. Kommunikation med Marcus: dansk.
 
@@ -22,7 +28,7 @@
 - **Sammenhængende**: samme figur/sted gennem korte klip, kamera der følger uden hårde klip.
 - **Meget bevægelse**: kamerakørsler, tilt, push-in, **POV-vinkler** når vi ser noget fra en persons perspektiv, whip-pan med whoosh mellem scener.
 - Tekst: ord-for-ord undertekster, hvid med mørk kant, nøgleord i gul (font følger stilen: Lilita One til clay, Press Start 2P til pixel80s).
-- Hver kategori har sin egen design-manual i `design/kategorier/`.
+- Hver kanal har sin manual i `design/kanaler/`; emne-noter (astronomi, dyr …) ligger i `design/emner/`.
 
 ## Afvist / undgå
 - Generisk stemme (Andrew) · for langsomt tempo · indholdsmæssigt usammenhængende scener · flad 2D-cartoon (v1).

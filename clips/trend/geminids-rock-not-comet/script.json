@@ -1,6 +1,5 @@
 {
  "title": "This meteor shower comes from a rock, not a comet",
- "category": "Astronomi",
  "slug": "geminids-rock-not-comet",
  "style": "pixel80s",
  "caption_y": 1380,
@@ -79,5 +78,16 @@
    "see": "Back on the hill: calendar page DEC 13 pops in, the sky darkens, meteors rain down, the figure looks up; on 'rock burn' cut to the same POV as the hook frame with Phaethon pulsing in the corner (loops to the hook)."
   }
  ],
- "caption_size": 64
+ "caption_size": 64,
+ "channel": "trend",
+ "hook_overlay": "NOT A COMET.",
+ "youtube": {
+  "title": "These shooting stars are rocks",
+  "description": "The Geminids don't come from a comet but from the asteroid 3200 Phaethon. Peak: night of Dec 13-14. Sources: NASA, EarthSky, Royal Museums Greenwich, Jewitt & Li 2010.",
+  "hashtags": [
+   "#space",
+   "#geminids",
+   "#shorts"
+  ]
+ }
 }

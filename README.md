@@ -1,22 +1,21 @@
 # 🎬 CLIPS Studio
 
-Automatisk fabrik til faceless fun-fact-klip i modellervoks/stop-motion-stil.
-Kategorier: Dyr · Filosofi · Historie · Videnskab · Astronomi.
+Automatisk fabrik til **YouTube Shorts** for amerikanske seere – to kanaler:
+- **Historie → nu** (`clips/historie-nu/`): korte, sande historier med en fair parallel til i dag.
+- **Trend-forklareren** (`clips/trend/`): det unge i USA snakker om lige nu, forklaret på ~30 sekunder.
 
 ## Sådan virker det
-1. **Agenterne** (Claude) skriver et klip: `clips/<kategori>/<slug>/script.json` (manus) + `scenes.py` (animation).
-2. De **pusher** til GitHub → **GitHub Actions renderer videoen** på GitHubs servere (intet fylder på din Mac).
-3. Den færdige MP4 lander under **Releases** (`clip-<kategori>-<slug>`) – download direkte på telefonen og upload til TikTok/Shorts/Reels.
+1. **Agenterne** (Claude) skriver et klip: `clips/<kanal>/<slug>/script.json` (manus + 5 hooks + YouTube-titel) og `scenes.py` (animation).
+2. De **pusher** til GitHub → **GitHub Actions renderer videoen** (intet fylder på din Mac).
+3. Den færdige MP4 ligger under **Releases** (`clip-<kanal>-<slug>`). Hent den og upload som YouTube Short på det tidspunkt Instruktøren anbefaler (amerikansk prime time).
 
-Render igen manuelt: **Actions → Render clips → Run workflow** (skriv klip-mappen, eller lad feltet stå tomt for alle).
+Render igen manuelt: **Actions → Render clips → Run workflow**.
 
 ## Mapper
 | Mappe | Indhold |
 |---|---|
-| `crew/` | De fire agenter (Manuskriptforfatter, Animator, Instruktør, Trendspejder), trendrapport og Instruktør-log |
-| `design/` | Stilbibel + design-manual pr. kategori |
-| `engine/` | Motoren: clay-renderer, props, stemme, undertekster, lyd |
-| `clips/` | Ét klip pr. mappe |
-| `CLAUDE.md` | Instrukser til Claude, når den arbejder i repoet |
-
-Alt er gratis: stemme via edge-tts, rendering via GitHub Actions (private repos har et gratis antal minutter pr. måned).
+| `crew/` | De fire agenter, hook-bogen, trendrapport, Instruktør-log |
+| `design/` | Stilbibel, YouTube Shorts-playbook, kanal-manualer, emne-noter |
+| `engine/` | Motoren: clay/pixel-renderer, stemme (Kokoro Puck), undertekster, hook-overlay, lyd |
+| `clips/` | Ét klip pr. mappe pr. kanal (`arkiv/` = gamle testklip) |
+| `CLAUDE.md` | Instrukser til Claude |

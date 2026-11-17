@@ -133,7 +133,31 @@ def render_clip(clip, preview=None, style=None):
         np.ndarray((H, surf.get_stride() // 4, 4), np.uint8, surf.get_data())[:, :W] = buf
         surf.mark_dirty()
 
+    hook_txt = spec.get("hook_overlay", "").strip()
+    hook_end = spec.get("hook_overlay_seconds", 2.5)
+
+    def hook_overlay(t):
+        """Big hook text in frame 0-2.5 s (works on mute). Pops in, fades out."""
+        if not hook_txt or t >= hook_end:
+            return
+        size = int(csize * 1.35)
+        ctx.select_font_face(E.FONT); ctx.set_font_size(size)
+        words, lines, cur = hook_txt.split(), [], ""
+        for w in words:
+            trial = (cur + " " + w).strip()
+            if cur and ctx.text_extents(trial).x_advance > 900:
+                lines.append(cur); cur = w
+            else:
+                cur = trial
+        lines.append(cur)
+        k = 1 + 0.25 * (1 - E.ease_out_cubic(t / 0.18))
+        a = 1.0 if t < hook_end - 0.3 else max(0.0, (hook_end - t) / 0.3)
+        y0 = spec.get("hook_overlay_y", 330)
+        for li, ln in enumerate(lines):
+            E.draw_text(ctx, ln, W / 2, y0 + li * size * 1.15, size, fill=E.HILITE, scale=k, alpha=a, lw=size * 0.22)
+
     def captions(t):
+        hook_overlay(t)
         i, sc = scene_at(t)
         for ci, ch in enumerate(sc["chunks"]):
             end_t = sc["chunks"][ci + 1][0]["s"] if ci + 1 < len(sc["chunks"]) else sc["end"]

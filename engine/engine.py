@@ -260,7 +260,7 @@ def chunk_scene_words(ctx, words, size, max_w=860):
 def draw_caption(ctx, chunk, t, end_t, hl, size=104):
     if not chunk or t < chunk[0]["s"] or t >= end_t: return
     ctx.select_font_face(FONT); ctx.set_font_size(size)
-    space = size * 0.36
+    space = max(size * 0.36, ctx.text_extents(" ").x_advance * 0.8)
     widths = [ctx.text_extents(w["w"]).x_advance for w in chunk]
     total = sum(widths) + space * (len(chunk) - 1)
     x = W / 2 - total / 2
