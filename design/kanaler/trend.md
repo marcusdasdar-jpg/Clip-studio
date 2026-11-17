@@ -1,4 +1,6 @@
-# Kanal 2: TREND-FORKLAREREN  (arbejdsnavn – Marcus vælger endeligt navn)
+# Kanal 2: PIXEL EXPLAINS  (@PixelExplains – trend-forklareren)
+
+Branding (avatar, banner, kanalbeskrivelse): `branding/pixel-explains/` og `branding/README.md`.
 
 **Løfte til seeren:** *"Det alle snakker om lige nu – forklaret på 30 sekunder, så du faktisk forstår det."*
 Mappe i repoet: `clips/trend/<slug>/`

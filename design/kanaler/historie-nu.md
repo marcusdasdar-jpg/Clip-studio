@@ -1,4 +1,6 @@
-# Kanal 1: HISTORIE → NU  (arbejdsnavn – Marcus vælger endeligt navn)
+# Kanal 1: DÉJÀ HISTORY  (@DejaHistory – historie → nu)
+
+Branding (avatar, banner, kanalbeskrivelse): `branding/deja-history/` og `branding/README.md`.
 
 **Løfte til seeren:** *"Korte, sande historier fra fortiden – og hvorfor de handler om dig i dag."*
 Mappe i repoet: `clips/historie-nu/<slug>/`
