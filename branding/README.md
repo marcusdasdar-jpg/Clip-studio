@@ -2,13 +2,15 @@
 
 Genereres med `python tools/branding.py` (Animatorens motor). Avatar: 800×800 PNG. Banner: 2560×1440 PNG – alt vigtigt ligger i YouTubes sikre område (midten 1546×423), så det ses på mobil, tablet, computer og TV.
 
-## Kanal 1 – Historie → nu: **Déjà History**
-- Handle-forslag: **@DejaHistory** (alternativer: @DejaHistoryShorts, @TheDejaHistory)
-- Idé: "déjà vu" + historie = *det er sket før*. Timeglas + pil i ring = historien gentager sig.
-- Stil: modellervoks (som kanalens klip).
+## Kanal 1 – Historie → nu: **History Did It First**  ✅ valgt af Marcus 18. nov. 2026
+- Handle: **@HistoryDidItFirst** (alternativer: @HistoryDidItFirstShorts, @HistDidItFirst)
+- Idé: navnet *er* kanalens løfte – alt det unge synes er nyt, har historien gjort før. Det fungerer også som hook ("Your sneaker hustle? History did it first.").
+- Profilbillede: **marmorbuste med solbriller og høretelefoner** (fortid møder nutid) – kanalens faste figur, kan dukke op som afslutning i klippene.
+- Stil: modellervoks (som kanalens klip). Farver: orange `#F07A3A`, petrol `#2F7F7A`, marmor, papir.
 - **Kanalbeskrivelse (engelsk):**
-  > History doesn't repeat itself – but it rhymes. Short, true stories from the past and what they mean for you today. New Short every day. Sources in every description.
-- Andre navne overvejet: *History, Again* · *Then Became Now*
+  > Think your generation invented it? History did it first. Short, true stories from the past – and the trend they're secretly behind today. New Short every day. Sources in every description.
+- Fravalgt: *Déjà History* (Marcus kunne ikke lide det), *History Glitch* (findes, 26K abonnenter), navne med *Rewind* (mange findes). Reserver: *Been Here Before*, *History Loop*.
+- Andre profilbillede-forslag ligger i `branding/options/`.
 
 ## Kanal 2 – Trend-forklareren: **Pixel Explains**
 - Handle-forslag: **@PixelExplains** (alternativer: @PixelExplainsShorts, @PixelExplainsIt)

@@ -65,6 +65,11 @@ def loop_arrow(F, cx, cy, r, s=1.0, gid=30, col=RUST):
     F.add([P(line(pts, 46 * s), col, R=22 * s, gloss=0.3), P(poly(head), col, R=26 * s, gloss=0.3)], gid)
 
 
+def hist_avatar():
+    from avatar_options import bust, crop, PAPER
+    return crop(clay_frame(bust, PAPER))
+
+
 def deja_avatar():
     bd = make_backdrop(PAPER_TOP, PAPER_BOT, 31)
     def build(F):
@@ -115,6 +120,49 @@ def deja_banner():
     tw = d.textlength(tag, font=f)
     d.text(((BW - tw) / 2, ytop + th + 30), tag, font=f, fill=(70, 46, 32))
     return banner.convert("RGB")
+
+
+def hist_banner():
+    # Flat paper colour so the clay title can be cut out cleanly (title render minus empty render = alpha)
+    flat = np.ones((IH, IW, 3), np.float32) * rgb('#E2C38F')
+    def title(F):
+        F.add([P(text(540, 880, 175, "HISTORY"), rgb('#E0662C'), R=20, gloss=0.25)], 1)
+        F.add([P(text(540, 1060, 135, "DID IT FIRST"), TEAL, R=18, gloss=0.25)], 2)
+    a = np.asarray(clay_frame(title, flat, u=5)).astype(np.float32) / 255
+    b = np.asarray(clay_frame(lambda F: None, flat, u=5)).astype(np.float32) / 255
+    alpha = np.clip(np.abs(a - b).max(-1) * 6, 0, 1)
+    ys, xs = np.nonzero(alpha > 0.02)
+    y0, y1, x0, x1 = ys.min() - 10, ys.max() + 10, xs.min() - 10, xs.max() + 10
+    rgba = np.dstack([a[y0:y1, x0:x1], alpha[y0:y1, x0:x1]])
+    title_img = Image.fromarray((rgba * 255).astype(np.uint8), "RGBA")
+    # banner background: warm paper with gentle mottling + vignette
+    t = np.linspace(0, 1, BH)[:, None, None]
+    bg = rgb(PAPER_TOP) * (1 - t) + rgb(PAPER_BOT) * t
+    rs = np.random.RandomState(4)
+    mott = np.array(Image.fromarray((rs.rand(90, 160) * 255).astype(np.uint8)).resize((BW, BH), Image.BICUBIC)) / 255.0
+    yy, xx = np.mgrid[0:BH, 0:BW]
+    vig = 1 - 0.25 * np.clip(((xx - BW / 2) / (BW * 0.6)) ** 2 + ((yy - BH / 2) / (BH * 0.7)) ** 2, 0, 1)
+    bg = np.repeat(bg, BW, axis=1) * (0.96 + 0.06 * mott[..., None]) * vig[..., None]
+    banner = to_img(bg).convert("RGBA")
+    # layout inside the safe area: emblem | title, tagline below
+    th = 300
+    title_img = title_img.resize((int(title_img.width * th / title_img.height), th), Image.LANCZOS)
+    emb_size = 300
+    gap = 50
+    total = emb_size + gap + title_img.width
+    x = (BW - total) // 2
+    ytop = (BH - th) // 2 - 40
+    emb = hist_avatar().resize((emb_size, emb_size), Image.LANCZOS)
+    em = Image.new("L", emb.size, 0); ImageDraw.Draw(em).ellipse([4, 4, emb_size - 4, emb_size - 4], fill=255)
+    banner.paste(emb, (x, ytop), em.filter(ImageFilter.GaussianBlur(2)))
+    banner.alpha_composite(title_img, (x + emb_size + gap, ytop))
+    d = ImageDraw.Draw(banner)
+    f = ImageFont.truetype(os.path.join(FONTS, "LilitaOne-Regular.ttf"), 56)
+    tag = "Today's trends? History did it first. New Short daily."
+    tw = d.textlength(tag, font=f)
+    d.text(((BW - tw) / 2, ytop + th + 30), tag, font=f, fill=(70, 46, 32))
+    return banner.convert("RGB")
+
 
 
 # ------------------------------------------------------------------ Pixel Explains (pixel80s)
@@ -200,7 +248,7 @@ def pixel_banner():
 
 
 if __name__ == "__main__":
-    for ch, fns in (("deja-history", (deja_avatar, deja_banner)), ("pixel-explains", (pixel_avatar, pixel_banner))):
+    for ch, fns in (("history-did-it-first", (hist_avatar, hist_banner)), ("pixel-explains", (pixel_avatar, pixel_banner))):
         os.makedirs(os.path.join(OUT, ch), exist_ok=True)
         fns[0]().save(os.path.join(OUT, ch, "avatar.png"))
         fns[1]().save(os.path.join(OUT, ch, "banner.png"))

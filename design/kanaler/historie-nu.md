@@ -1,6 +1,7 @@
-# Kanal 1: DÉJÀ HISTORY  (@DejaHistory – historie → nu)
+# Kanal 1: HISTORY DID IT FIRST  (@HistoryDidItFirst – historie → nu)
 
-Branding (avatar, banner, kanalbeskrivelse): `branding/deja-history/` og `branding/README.md`.
+Branding (avatar, banner, kanalbeskrivelse): `branding/history-did-it-first/` og `branding/README.md`.
+Fast figur: marmorbusten med solbriller og høretelefoner (fra profilbilledet) – brug den gerne som signatur i slutningen af klippene.
 
 **Løfte til seeren:** *"Korte, sande historier fra fortiden – og hvorfor de handler om dig i dag."*
 Mappe i repoet: `clips/historie-nu/<slug>/`

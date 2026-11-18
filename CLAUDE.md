@@ -4,7 +4,7 @@ We make **YouTube Shorts only**, for a **US audience** (English, ages 14–18), 
 
 | Channel (folder) | Promise | Manual |
 |---|---|---|
-| `historie-nu` – **Déjà History** (History → Now) | Short true stories from the past + a fair, concrete parallel to today | `design/kanaler/historie-nu.md` |
+| `historie-nu` – **History Did It First** (History → Now) | Short true stories from the past + a fair, concrete parallel to today | `design/kanaler/historie-nu.md` |
 | `trend` – **Pixel Explains** (Trend Explainer) | What US teens talk about right now (e.g. GTA 6, Nvidia, AI, space) explained in ~30 s | `design/kanaler/trend.md` |
 
 Branding (avatars, banners, channel descriptions): `branding/` (regenerate with `tools/branding.py`). Marcus' partner also runs his own channel "pipexplanins" (separate from these two).
