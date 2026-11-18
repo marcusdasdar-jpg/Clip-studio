@@ -88,10 +88,11 @@ def whip(img, dx):
 # - pixel80s: 6-px pixel grid -> nearest-neighbour x4/3 = exact 8-px pixels at 1440x2560 (YouTube also gives
 #   1440p uploads its better VP9/AV1 encode), CRF 16, tuned for flat animation.
 # - clay: CRF 19 keeps the clay grain and fingerprints instead of turning them into blocks.
+# Capped at 10-12 Mbit/s (YouTube's own 1080p/1440p recommendation) so files stay ~50-70 MB.
 VENC = {
     "pixel80s": ["-vf", "scale=1440:2560:flags=neighbor", "-c:v", "libx264", "-preset", "slow", "-crf", "16",
-                 "-tune", "animation", "-pix_fmt", "yuv420p", "-g", "48"],
-    "clay": ["-c:v", "libx264", "-preset", "slow", "-crf", "19", "-pix_fmt", "yuv420p", "-g", "48"],
+                 "-tune", "animation", "-maxrate", "10M", "-bufsize", "20M", "-pix_fmt", "yuv420p", "-g", "48"],
+    "clay": ["-c:v", "libx264", "-preset", "slow", "-crf", "19", "-maxrate", "12M", "-bufsize", "24M", "-pix_fmt", "yuv420p", "-g", "48"],
 }
 
 
