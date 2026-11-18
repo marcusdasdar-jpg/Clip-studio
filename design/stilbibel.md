@@ -12,6 +12,7 @@
 - Tone: **underviser for 8.–9. klasse (amerikanske teenagere)** – løs og venlig, men fagligt skarp. Forklarer *hvorfor* trin for trin (årsag → virkning), bruger rigtige fagord og forklarer dem. Ingen metaforer "ud af det blå". *(skærpet af Marcus 16. nov.: før var det 6. klasse og for overfladisk)*
 - **Ingen mærkelige pauser**: `tighten.py` køres automatisk (maks. ~0,12 s ekstra pause mellem ord). Ingen indlagte pauser mellem scener.
 - Sprog i klip: **engelsk**. Kommunikation med Marcus: dansk.
+- **Marcus hader regneark/Excel** (18. nov.) – overblik til ham laves som dokument, aldrig som regneark.
 
 ## Indhold
 - **Én simpel idé** pr. klip ved korte facts – ikke for kompleks (blåt blod + kobber var for meget).
