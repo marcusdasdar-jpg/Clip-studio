@@ -93,3 +93,24 @@ Partneren mente, der var noget galt med renderingen. Fund: videoen blev encodet 
 
 **Samlet: 8/10 · Godkendt til render · Viral-chance: Middel-høj hvis uploadet på mødedagen.**
 **Krav til næste historieklip:** maks. ~40 s; kort skal fylde mindst halvdelen af billedet.
+
+---
+## 18. nov. 2026 – "Voyager 1: the worst ping in history" (Pixel Explains, ~38 s, pixel80s) – manus-review
+**Anledning:** Trendspejderens 🔥-emne: Voyager 1 når ét lysdøgn fra Jorden 18. nov. 2026 kl. 10:16 UTC – første menneskeskabte objekt nogensinde. Valgt over Hera/DART (16/20), planet-myten (15/20), AI-datacentre i rummet (14/20) og dværgplanet-kandidaten 2026 ED138 (13/20).
+**Hook-gate:** "This spacecraft has the worst ping in history. Two full days." + overlay "PING: 48 HOURS" – Manuskriptforfatteren 24/25, Instruktøren 22/25. **Bestået.**
+**Manus: 8,5/10.** Gamer-sprog (ping, lag) som bro til fysikken; forklarer *hvorfor* (lysets fart → afstand → forsinkelse) med Måne- og Sol-målestokke. Godt fanget af Manuskriptforfatteren: ping = tur-retur = 48 t, ikke 24 t – ellers var vi blevet rettet i kommentarerne. Miles i stedet for km (amerikansk publikum).
+**Upload:** torsdag 19. nov. kl. 15:00 ET (21:00 dansk) eller senest fredag 20. nov. – trend-klip mister værdi hurtigt.
+
+## 18. nov. 2026 – "Voyager 1" – stills-review (40 stills, 0–37,7 s)
+| Kriterie | Score | Hvorfor |
+|---|---|---|
+| Hook (0–2 s) | 8,5/10 | Sonde + "CONNECTING…" + rød PING 48:00:00 fra frame 0; LAG-stempel på "Two full days". Virker uden lyd. |
+| Forklaring / faglighed | 8,5/10 | Lysets fart → 7,5 omgange på 1 s → Måne 1,3 s / Sol 8 min 20 s som checkpoints → 16 mia. miles → 24 t + 24 t = 48 t. Ping-måleren følger signalet hele vejen. |
+| Fortælling | 8/10 | Ét spil-HUD gennem hele klippet; chatvinduet "TURN ON HEATER?" → "OK!" efter to døgn gør pointen konkret. |
+| Visuelt | 8/10 | Svagest: zoom-ud ved ~19–20 s er mest mørkt rum. |
+| Brand-sikkerhed | 9/10 | Generisk sonde, ingen NASA-tekst/logo; Animatoren fjernede selv en parabol der lignede et bilmærke. |
+| Retention-risiko | 7,5/10 | 37,7 s er i den lange ende for et trend-klip. |
+| Del-/kommentar-værdi | 8,5/10 | Gamere kender ping/lag; slutning "remember who has it worse" + loop. |
+| Profil-værdi | 8/10 | Klassisk Pixel Explains: nyhed + mekanisme + gamer-sprog. |
+
+**Samlet: 8/10 · Godkendt til render · Viral-chance: Middel-høj hvis postet 19.–20. nov.**

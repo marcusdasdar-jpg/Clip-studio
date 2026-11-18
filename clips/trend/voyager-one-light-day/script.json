@@ -1,0 +1,93 @@
+{
+ "title": "Voyager 1 has the worst ping in history",
+ "slug": "voyager-one-light-day",
+ "style": "pixel80s",
+ "caption_y": 1380,
+ "transitions": "whip",
+ "scenes": [
+  {
+   "text": "This spacecraft has the worst ping in history. Two full days.",
+   "hl": [
+    "ping",
+    "days."
+   ],
+   "beat": "hook",
+   "see": "Frame 1 already moving: a generic 8-bit space probe (big white dish, three thin booms, NO logo/NASA text) drifts toward camera over pixel stars; top-right a game-HUD network icon with 1 red bar flashes and a ping meter reads 48:00:00 in red; on 'Two full days' the HUD shakes and a 'LAG' sign blinks."
+  },
+  {
+   "text": "It's Voyager One, launched in nineteen seventy seven. This week, it became the first thing we ever built to reach one light day from Earth.",
+   "hl": [
+    "first",
+    "light"
+   ],
+   "beat": "voyager",
+   "see": "Quick flashback: pixel rocket launch with a '1977' label, the probe flies past a ringed planet, then camera pulls way out: tiny Earth on the left, probe far right, a dotted line between them labelled '1 LIGHT-DAY' with a 'NEW RECORD!' arcade banner."
+  },
+  {
+   "text": "Here's what that means. Radio signals travel at the speed of light, about one hundred eighty six thousand miles every second. That's seven and a half laps around Earth.",
+   "hl": [
+    "light,",
+    "laps"
+   ],
+   "beat": "lightspeed",
+   "see": "A glowing yellow 'MESSAGE' sprite (envelope with radio waves) shoots off a pixel dish antenna on Earth; counter '186,000 MI/S'; on 'laps' the sprite whizzes around Earth's equator 7.5 times in one second (lap counter 1…7.5, timer 1.0 S)."
+  },
+  {
+   "text": "Light from the Moon reaches us in just over one second. From the Sun, about eight minutes.",
+   "hl": [
+    "second.",
+    "minutes."
+   ],
+   "beat": "moonsun",
+   "see": "Race track in space: the message sprite flies Earth → Moon, a split-time pops '1.3 S'; it keeps going past the Sun, split-time '8 MIN 20 S'. Ping meter in the corner keeps counting up."
+  },
+  {
+   "text": "Voyager is about sixteen billion miles away. So even light needs a whole day to get there.",
+   "hl": [
+    "billion",
+    "day"
+   ],
+   "beat": "far",
+   "see": "Camera zooms out and out: Sun and planets shrink to dots, Earth becomes a single pixel, the sprite crawls through empty space toward the tiny probe; label '16 BILLION MI'; a day/night clock (sun → moon icon) spins once and the meter hits 24:00:00."
+  },
+  {
+   "text": "Every command takes a day to arrive, and the reply takes another day to come back. That's a forty eight hour ping.",
+   "hl": [
+    "another",
+    "ping."
+   ],
+   "beat": "ping",
+   "see": "Split screen like a chat app: left a pixel mission-control desk on Earth sends 'TURN ON HEATER?' (generic, no logo); right the probe receives it at 'DAY 1', its reply 'OK!' travels back and lands at 'DAY 2'. Big ping meter 48:00:00 with red bars, a loading spinner, 'LAG' stamp."
+  },
+  {
+   "text": "And it's still flying at thirty eight thousand miles per hour, so the lag keeps growing.",
+   "hl": [
+    "still",
+    "lag"
+   ],
+   "beat": "growing",
+   "see": "The probe speeds away with speed lines, '38,000 MPH' counter; the ping meter ticks past 48:00:01, 48:00:02 …; a slow loading bar below: '1 LIGHT-YEAR AWAY: ~18,000 YEARS' at 0% with a sleepy pixel snail gag."
+  },
+  {
+   "text": "So next time your game lags, remember who has it worse.",
+   "hl": [
+    "lags,",
+    "worse."
+   ],
+   "beat": "loop",
+   "see": "Cut to a teen's generic pixel game screen freezing with a red network icon; the teen groans, then camera whips out the window up into space to the probe with the same red ping meter as frame 1 (match the hook composition so it loops)."
+  }
+ ],
+ "caption_size": 64,
+ "channel": "trend",
+ "hook_overlay": "PING: 48 HOURS",
+ "youtube": {
+  "title": "Why NASA waits 2 days for every reply",
+  "description": "This week Voyager 1 (launched 1977) became the first human-made object one light-day from Earth: about 16.1 billion miles (25.9 billion km). Radio signals move at light speed, so a command needs 24 hours to arrive and the reply 24 more.\nSources: NASA Scientific Visualization Studio, EarthSky, AP, BBC Sky at Night, NASA Glenn Research Center, Royal Museums Greenwich.",
+  "hashtags": [
+   "#space",
+   "#voyager1",
+   "#shorts"
+  ]
+ }
+}

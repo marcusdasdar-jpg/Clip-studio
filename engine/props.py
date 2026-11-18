@@ -1384,3 +1384,209 @@ def small_figure(x, yf, s=1.0, body=None, look=(0.0, 0.0), arms=None, mouth='smi
             ctx.arc(mx, hy + 8 * s, 13 * s, 0.25 * math.pi, 0.75 * math.pi); ctx.stroke()
     out.append(P(m, rgb('#6A2E2A'), R=2 * s, stack=True, carve=True, **kw))
     return out, hand
+
+
+# =====================================================================================
+# ---------- space-comms / game-HUD props (made for pixel80s; Voyager clip, reusable) ----------
+def _xf(draw, x, y, s=1.0, rot=0.0):
+    """Wrap a draw function made in local coords (origin = anchor, unit scale) in translate/rotate/scale."""
+    def d(ctx):
+        ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.scale(s, s); draw(ctx); ctx.restore()
+    return d
+
+
+def space_probe(x, y, s=1.0, rot=0.0, t=0.0, disc=True, screen=False, z=0):
+    """Generic 1977-style deep-space probe (NOT a copy of any official diagram, no insignia/text):
+    big white dish facing the viewer (concentric rings + feed), a small brown body, three long booms, an optional
+    gold disc. (x, y) = dish centre, ~650 px wide incl. booms / dish ~280 px at s=1. rot tilts the whole sprite."""
+    kw = dict(screen=screen, z=z)
+    X = lambda f: _xf(f, x, y, s, rot)
+    bw = 20
+    booms = multi([line([(-70, 40), (-330, 175)], bw),                     # long boom down-left
+                   line([(60, 50), (300, 150)], bw),                       # instrument boom right
+                   line([(10, -90), (95, -330)], bw * 0.8)])               # thin boom up
+    rtg = multi([rrect(-262 + k * 54, 112 + k * 28, 50, 42, 8, rot=0.48) for k in range(3)])
+    inst = multi([rrect(255, 112, 100, 72, 10), rrect(340, 128, 46, 42, 6)])
+    out = [P(X(booms), N_ICE, R=6, **kw), P(X(rtg), N_GREY, R=6, **kw), P(X(inst), N_GREY, R=6, **kw),
+           P(X(rrect(272, 128, 52, 38, 4)), N_ICE, R=4, **kw),
+           P(X(poly([(-95, 30), (95, 30), (120, 95), (60, 140), (-60, 140), (-120, 95)])), N_BROWN, R=10, **kw)]
+    if disc:
+        out += [P(X(circle(-62, 102, 34)), N_YELLOW, R=8, **kw), P(X(circle(-62, 102, 14)), N_ORANGE, R=4, **kw)]
+    out += [P(X(ellipse(0, 0, 142, 134)), N_ICE, R=40, **kw),                 # rim
+            P(X(ellipse(0, -4, 126, 118)), N_WHITE, R=40, gloss=0.4, **kw),   # dish face
+            P(X(ellipse(0, -2, 70, 66)), N_ICE, R=10, **kw),                  # inner ring
+            P(X(ellipse(0, -2, 56, 52)), N_WHITE, R=10, **kw),
+            P(X(circle(0, -2, 24)), N_GREY, R=8, **kw), P(X(circle(-5, -7, 9)), N_WHITE, R=4, **kw)]
+    return out
+
+
+def radio_rings(x, y, t, ang=math.pi, spread=0.7, n=3, r0=150, r1=520, period=1.2, w=12, col=N_YELLOW, screen=False):
+    """Expanding radio-wave arcs leaving (x, y) in direction ang (radians). Always n arcs in flight (also frame 0)."""
+    arcs = []
+    for k in range(n):
+        f = ((t / period) + k / n) % 1.0
+        r = r0 + (r1 - r0) * f
+        if f > 0.92: continue
+        def d(ctx, r=r):
+            ctx.set_line_width(w); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            ctx.new_sub_path(); ctx.arc(x, y, r, ang - spread / 2, ang + spread / 2); ctx.stroke()
+        arcs.append(d)
+    return [P(multi(arcs), col, R=4, screen=screen)] if arcs else []
+
+
+def signal_bars(x, y, level, n=4, s=1.0, on=N_RED, off=N_PURPLE, screen=True):
+    """Phone/game style network-strength icon: n bars, bottom-left at (x, y), `level` bars lit. ~110x90 at s=1."""
+    lit, dim = [], []
+    for k in range(n):
+        h = 90 * s * (k + 1) / n
+        (lit if k < level else dim).append(rrect(x + k * 28 * s, y - h, 20 * s, h, 2))
+    out = [P(multi(dim), off, R=3, screen=screen)] if dim else []
+    if lit: out.append(P(multi(lit), on, R=3, screen=screen))
+    return out
+
+
+def hud_panel(x, y, w, h, fill=N_INK, border=N_VIOLET, bw=8, screen=True, z=0):
+    """Retro game HUD box (top-left x, y). Generic – not copied from any real game."""
+    return [P(rrect(x - bw, y - bw, w + 2 * bw, h + 2 * bw, 10), border, R=6, screen=screen, z=z),
+            P(rrect(x, y, w, h, 6), fill, R=6, screen=screen, z=z)]
+
+
+def loading_bar(x, y, w, h, p, col=N_GREEN, frame=N_WHITE, back=N_INK, segs=10, screen=False):
+    """Segmented progress bar, top-left (x, y); p 0..1 fills segments (the last one partially)."""
+    out = [P(rrect(x - 8, y - 8, w + 16, h + 16, 4), frame, R=4, screen=screen),
+           P(rrect(x, y, w, h, 2), back, R=4, screen=screen)]
+    gap = 6; sw = (w - gap * (segs + 1)) / segs; fill = []
+    for k in range(segs):
+        f = max(0.0, min(1.0, p * segs - k))
+        if f > 0.05: fill.append(rrect(x + gap + k * (sw + gap), y + gap, sw * f, h - 2 * gap, 0))
+    if fill: out.append(P(multi(fill), col, R=3, screen=screen))
+    return out
+
+
+def spinner(x, y, r, t, n=8, col=N_WHITE, dim=N_GREY, size=None, screen=False):
+    """Loading spinner: n square dots on a circle, a bright 'head' runs round."""
+    size = size or r * 0.38; head = int(t * 10) % n; a_, b_ = [], []
+    for k in range(n):
+        a = k * 2 * math.pi / n - math.pi / 2
+        d = rrect(x + math.cos(a) * r - size / 2, y + math.sin(a) * r - size / 2, size, size, 0)
+        ((a_ if (head - k) % n < 3 else b_)).append(d)
+    return [P(multi(b_), dim, R=3, screen=screen), P(multi(a_), col, R=3, screen=screen)]
+
+
+def data_packet(x, y, s=1.0, rot=0.0, col=N_YELLOW, flap=N_ORANGE, waves=True, t=0.0, screen=False, z=0):
+    """A 'message' sprite: envelope with a V flap + two radio arcs in front (direction of travel = +x of rot).
+    ~150x100 at s=1, centred at (x, y)."""
+    kw = dict(screen=screen, z=z)
+    X = lambda f: _xf(f, x, y, s, rot)
+    out = [P(X(rrect(-75, -50, 150, 100, 10)), col, R=10, **kw),
+           P(X(line([(-62, -38), (0, 8), (62, -38)], 12)), flap, R=4, **kw)]
+    if waves:
+        def wv(ctx):
+            ctx.set_line_width(12); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            for k, r in enumerate((95, 130)):
+                ph = 0.12 * math.sin(t * 12 + k)
+                ctx.new_sub_path(); ctx.arc(0, 0, r + 10 * ph, -0.55, 0.55); ctx.stroke()
+        out.append(P(X(wv), col, R=4, **kw))
+    return out
+
+
+def rocket(x, yb, s=1.0, t=0.0, flame=0.0, body=N_WHITE, trim=N_RED, screen=False, z=0):
+    """Generic cartoon launch rocket standing on (x, yb) = bottom of the body, ~420 px tall at s=1 (no logos).
+    flame 0..1 grows the exhaust (flickers with t)."""
+    kw = dict(screen=screen, z=z)
+    X = lambda f: _xf(f, x, yb, s, 0.0)
+    out = []
+    if flame > 0.02:
+        fl = flame * (1 + 0.12 * math.sin(t * 40))
+        for col, wf, lf in ((N_RED, 1.0, 1.0), (N_ORANGE, 0.75, 0.78), (N_YELLOW, 0.5, 0.55), (N_WHITE, 0.28, 0.3)):
+            L = 260 * fl * lf
+            out.append(P(X(poly([(-52 * wf, 0), (52 * wf, 0), (14 * wf, L), (0, L * 1.12), (-14 * wf, L)])), col, R=8, **kw))
+    out += [P(X(multi([poly([(-60, -120), (-115, 0), (-60, 0)]), poly([(60, -120), (115, 0), (60, 0)])])), trim, R=8, **kw),
+            P(X(rrect(-62, -330, 124, 335, 18)), body, R=30, gloss=0.4, **kw),
+            P(X(poly([(-62, -320), (0, -430), (62, -320)])), trim, R=10, **kw),
+            P(X(rrect(-62, -150, 124, 22, 0)), N_GREY, R=4, **kw),
+            P(X(circle(0, -245, 30)), N_CYAN, R=8, **kw), P(X(circle(-8, -253, 10)), N_WHITE, R=3, **kw),
+            P(X(rrect(-40, -4, 80, 22, 4)), N_GREY, R=4, **kw)]
+    return out
+
+
+def checkered_flag(x, yb, s=1.0, t=0.0, cols=(N_WHITE, N_INK), pole=N_GREY, screen=False, z=0):
+    """Racing / checkpoint flag on a pole standing at (x, yb); ~240 px tall at s=1, waving with t."""
+    kw = dict(screen=screen, z=z)
+    ph = t * 6
+    W_, H_, nx, ny = 150 * s, 96 * s, 5, 3
+    top = yb - 240 * s
+    sq = ([], [])
+    for i in range(nx):
+        for j in range(ny):
+            u0, u1 = i / nx, (i + 1) / nx
+            def yo(u): return math.sin(ph + u * 4) * 10 * s * u
+            x0, x1 = x + u0 * W_, x + u1 * W_
+            y0 = top + j * H_ / ny; y1 = y0 + H_ / ny
+            sq[(i + j) % 2].append(poly([(x0, y0 + yo(u0)), (x1, y0 + yo(u1)), (x1, y1 + yo(u1)), (x0, y1 + yo(u0))]))
+    return [P(rrect(x - 7 * s, top - 6 * s, 14 * s, 246 * s, 4), pole, R=4, **kw),
+            P(multi(sq[0]), cols[0], R=4, **kw), P(multi(sq[1]), cols[1], R=4, **kw)]
+
+
+def ground_dish(x, yb, s=1.0, ang=-0.7, col=N_WHITE, base=N_GREY, screen=False, z=0):
+    """Radio-telescope / ground-station dish on a pedestal at (x, yb), bowl pointing along `ang`. ~260 px tall."""
+    kw = dict(screen=screen, z=z)
+    hx, hy = x, yb - 130 * s
+    dx, dy = math.cos(ang), math.sin(ang)
+    px, py = -dy, dx
+    def bowl(ctx):
+        ctx.save(); ctx.translate(hx + dx * 20 * s, hy + dy * 20 * s); ctx.rotate(ang)
+        ctx.move_to(0, -120 * s); ctx.curve_to(-70 * s, -60 * s, -70 * s, 60 * s, 0, 120 * s); ctx.close_path()
+        ctx.restore(); ctx.fill()
+    feed = line([(hx + dx * 20 * s + px * 110 * s, hy + dy * 20 * s + py * 110 * s), (hx + dx * 120 * s, hy + dy * 120 * s),
+                 (hx + dx * 20 * s - px * 110 * s, hy + dy * 20 * s - py * 110 * s)], 7 * s)
+    return [P(poly([(x - 55 * s, yb), (x - 20 * s, hy), (x + 20 * s, hy), (x + 55 * s, yb)]), base, R=8, **kw),
+            P(bowl, col, R=20, **kw), P(feed, base, R=3, **kw),
+            P(circle(hx + dx * 120 * s, hy + dy * 120 * s, 12 * s), N_RED, R=3, **kw)]
+
+
+def ringed_planet(x, y, r, tilt=-0.3, col=N_ORANGE, band=N_BROWN, ring=N_YELLOW, screen=False, z=0):
+    """Generic ringed gas giant: back half of the ring, the ball with a band, front half of the ring."""
+    kw = dict(screen=screen, z=z)
+    def ring_half(front):
+        def d(ctx):
+            ctx.save(); ctx.translate(x, y); ctx.rotate(tilt); ctx.scale(1, 0.28)
+            ctx.set_line_width(r * 0.32 / 0.6)
+            if front: ctx.arc(0, 0, r * 1.75, 0, math.pi)
+            else: ctx.arc(0, 0, r * 1.75, math.pi, 2 * math.pi)
+            ctx.restore(); ctx.stroke()
+        return d
+    def bandf(ctx):
+        ctx.save(); ctx.arc(x, y, r, 0, 2 * math.pi); ctx.clip()
+        ctx.translate(x, y); ctx.rotate(tilt); ctx.rectangle(-r, -r * 0.18, 2 * r, r * 0.3); ctx.fill(); ctx.restore()
+    return [P(ring_half(False), ring, R=4, **kw), P(circle(x, y, r), col, R=r * 0.5, **kw), P(bandf, band, R=4, **kw),
+            P(ring_half(True), ring, R=4, **kw)]
+
+
+def day_clock(x, y, r, phase, day=N_CYAN, night=N_NIGHT, rim=N_WHITE, screen=False):
+    """Day/night dial: top half day (sun), bottom half night (moon), rotating by `phase` turns (1 = one full day)."""
+    kw = dict(screen=screen)
+    a = phase * 2 * math.pi
+    def half(top):
+        def d(ctx):
+            ctx.save(); ctx.translate(x, y); ctx.rotate(a)
+            ctx.arc(0, 0, r, math.pi if top else 0, 2 * math.pi if top else math.pi); ctx.close_path(); ctx.restore(); ctx.fill()
+        return d
+    sx, sy = x + math.cos(a - math.pi / 2) * r * 0.55, y + math.sin(a - math.pi / 2) * r * 0.55
+    mx, my = x + math.cos(a + math.pi / 2) * r * 0.55, y + math.sin(a + math.pi / 2) * r * 0.55
+    return [P(circle(x, y, r + 12), rim, R=6, **kw), P(half(True), day, R=6, **kw), P(half(False), night, R=6, **kw),
+            P(circle(sx, sy, r * 0.24), N_YELLOW, R=4, **kw)] + crescent(mx, my, r * 0.22, 0.45, a + 0.8, N_ICE, screen) + \
+           [P(multi([line([(x, y - r - 30), (x, y - r + 8)], 12)]), N_RED, R=3, **kw)]
+
+
+def chat_bubble(x, y, w, h, lines, side='left', col=N_CYAN, ink=N_INK, size=48, font=None, screen=True, p=1.0):
+    """Chat-app speech bubble centred at (x, y) with a tail on `side`, text lines centred. p = pop scale."""
+    if p <= 0.02: return []
+    w, h, size = w * p, h * p, size * p
+    sg = -1 if side == 'left' else 1
+    tail = poly([(x + sg * (w / 2 - 50 * p), y + h / 2 - 4), (x + sg * (w / 2 + 6 * p), y + h / 2 + 34 * p), (x + sg * (w / 2 - 6 * p), y + h / 2 - 4)])
+    out = [P(multi([rrect(x - w / 2, y - h / 2, w, h, 22 * p), tail]), col, R=8, screen=screen)]
+    n = len(lines)
+    for k, s_ in enumerate(lines):
+        out.append(P(text(x, y + (k - (n - 1) / 2) * size * 1.35, size, s_, font=font or PIXFONT), ink, R=3, screen=screen))
+    return out

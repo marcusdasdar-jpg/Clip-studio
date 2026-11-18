@@ -1,6 +1,76 @@
 # Trendrapport (Agent 4 – Trendspejderen)
 
 ---
+## 18. nov. 2026 (eftermiddag) – Rum, teknologi og videnskab til Pixel Explains
+
+*Opgave fra Marcus:* ét klip mere til Pixel Explains (30–40 s, pixel80s) om rum/teknologi/videnskab, der er varmt **nu** (sidste ~7 dage eller de næste 1–3 uger). Geminiderne er allerede lavet (poster 10/12), og Starship-grebet (14/11) står i morgenens rapport. Derfor er de ikke med her.
+*Frasorteret efter tjek:* Leoniderne (toppede 17.–18/11, og vi har allerede et meteorklip) · Perseverances "komplekse kulstof på Mars" (ScienceDaily bragte den 12/11, men studiet kom ud **24. juni 2026**, så det er ikke nyt) · supersoniske Mars-helikopterblade (JPL-nyhed fra **7. maj 2026**) · Starship Flight 16 (ingen officiel dato) · NASA's Terra-satellit (slutter først feb. 2027, lav talk-value) · uge-nyt om AI-modeller (mest for udviklere, intet som teenagere selv bruger).
+
+### 🔥 HASTER
+**Voyager 1 er ét lysdøgn fra Jorden – i dag, onsdag 18. nov. 2026 kl. 10:16 UTC (05:16 ET).** Post **18.–20. nov.** Se kandidat 1.
+
+### De 5 kandidater
+
+**1. Voyager 1 når ét lysdøgn fra Jorden** 🔥 HASTER
+- **Hvad/hvornår:** Rumsonden blev opsendt 5. sep. 1977 og er nu ca. 25,9 mia. km (16,1 mia. miles, 173 AU) væk. Ingen menneskeskabt genstand har været så langt ude før. Et radiosignal er **24 timer** om at nå frem, så et svar tager to døgn tur-retur. Den flyver ca. 61.000 km/t (38.000 mph). De fleste instrumenter er slukket for at spare strøm (LECP blev slukket i april 2026). Kontakten forsvandt kortvarigt i oktober, og årsagen kendes ikke. Næste milepæl er ét lysår, om ca. 18.000 år. Events: "VGR"-morse med lommelygter (17/11) og Planetary Society-livestream 18/11 kl. 20–21 ET.
+  Kilder: [EarthSky – tidspunkt og tal](https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/), [ITV/AP – fart, instrumenter, kontakttab](https://www.itv.com/news/2026-11-14/nasas-voyager-1-is-nearly-a-light-day-from-earth-a-first-for-humanity), [NASA SVS – officiel forklaring](https://svs.gsfc.nasa.gov/15120)
+- **Hvorfor en teenager gider:** Den er "historisk første gang", sker i dag og er nem at dele. Teenagere kender **ping/lag** fra gaming, og her er historiens værste ping. Det er også en 49 år gammel computer, der stadig virker, og den har Golden Record med om bord.
+- **Hook-idé:** *"This spacecraft has the worst ping in history. Eighty six million milliseconds."* (24 t = 86.400.000 ms én vej). Overlay: **"PING: 24 HOURS"**.
+- **Kerneforklaring:** Radiosignaler bevæger sig med lysets fart, ca. 300.000 km i sekundet, og Voyager er så langt væk, at selv lys skal bruge et helt døgn. Derfor tager hver kommando et døgn frem og svaret et døgn tilbage.
+- **Visuel idé (pixel80s):** En generisk 8-bit sonde med stor parabol (ingen NASA-logo) på en stjernebaggrund. En "message"-sprite forlader Jorden og passerer **Månen (1,3 s)** og **Solen (8 min 20 s)**, mens et ping-meter tæller op til **24:00:00**. Payoff: en loading-bar "1 LIGHT-YEAR: 18,000 YEARS". Loop: den næste besked bliver sendt.
+- **Risici:** Alt er bekræftet af NASA/AP. Der er ingen varemærker, og den er reklamevenlig. Folk vil spørge, "hvorfor ikke Voyager 2?" (den er nærmere, fordi den fløj i en anden retning og lidt langsommere). Lys-tiderne for Månen og Solen er almen viden, som Manuskriptforfatteren skal tjekke. Medierne er mætte i dag, så vores vinkel skal være *ping-mekanismen*, ikke bare "milepæl nået".
+- **Score:** Talk-value 4 · Hast 5 · Forklarbarhed 5 · Visuelt 5 = **19/20**
+
+**2. Hera ankommer til asteroiden, som NASA ramte med vilje (DART, 2022)**
+- **Hvad/hvornår:** ESA meddelte 11. nov., at Hera er fremme ved Didymos/Dimorphos og nu studerer dem fra 25–30 km afstand. I **december** rykker den ind til ca. 20 km og sender to CubeSats (Juventas og Milani) ud. DART ramte i 2022 med 580 kg og 6,1 km/s og gjorde Dimorphos' bane **33 minutter kortere**, hvilket var mere end simuleringerne forudsagde. Det er en "crash site investigation".
+  Kilder: [ScienceDaily/ESA 17/11](https://sciencedaily.com/releases/2026/11/261115085545.htm), [ClickOrlando/AP 11/11](https://www.clickorlando.com/tech/2026/11/11/europes-hera-spacecraft-begins-close-inspections-of-an-asteroid-rammed-by-nasa-in-a-2022-test/)
+- **Hvorfor:** Klippet giver svar på "kan vi stoppe en dræber-asteroide som i filmene?". Det har drama, men ingen vold.
+- **Hook-idé:** *"NASA crashed into an asteroid on purpose. Europe just showed up to inspect the damage."* Overlay: **"CRIME SCENE: SPACE"**.
+- **Kerneforklaring:** Et lille, hurtigt stød ændrer en asteroides fart en anelse, og over mange år vokser den lille ændring til tusindvis af kilometer, så asteroiden misser Jorden.
+- **Visuel idé:** Generisk pixel-sonde med gult "CRIME SCENE"-tape, en ballistisk bue der flytter sig, og en "-33 MIN"-tæller. Sonden flyver i "rektangler" om asteroiden som en Snake-bane.
+- **Risici:** Bekræftet. Hvorfor effekten blev større end ventet er *endnu ikke afklaret*, så det skal siges som "scientists think…". Der er ingen bekræftet fare for Jorden, og vi må ikke skræmme seerne.
+- **Score:** 4 · 3 · 4 · 5 = **16/20** (bedst postet, når de første nærbilleder kommer i december)
+
+**3. Planeter "på række" + Måne-Mars-Jupiter-møde 22. og 30. nov.**
+- **Hvad/hvornår:** Merkur, Venus, Mars og Jupiter står på en diagonal linje før solopgang. Den 22/11 danner Mars, Jupiter og stjernen Regulus en tæt trekant, 25/11 står Uranus i opposition, og natten til 30/11 samles Månen, Jupiter, Mars og Regulus inden for 5,2° (fra New York er det bedst ca. kl. 05:26 ET).
+  Kilder: [BBC Sky at Night](https://www.skyatnightmagazine.com/news/planet-alignment-november-december-2026), [Star Walk – 30/11](https://starwalk.space/en/news/moon-jupiter-mars-regulus-november-30-2026)
+- **Hvorfor:** "Planet alignment"-opslag går viralt hvert år. Klippet passer til serien "Myth or fact?" + "Space Rocks".
+- **Hook-idé:** *"Planets 'lining up' isn't rare. They're always in a line."* Overlay: **"ALIGNMENT = MYTH?"**
+- **Kerneforklaring:** Solsystemet blev dannet af en flad, roterende skive, så alle planeter kredser i næsten samme plan, og set fra Jorden ligger de derfor altid langs den samme linje på himlen (ekliptika).
+- **Visuel idé:** En pixel-pizza/skive der flader ud, derefter et "side view" hvor planeterne ligger på et bræt, og så POV fra Jorden med en lysende linje på himlen.
+- **Risici:** Bekræftet. Formatet minder for meget om Geminids-klippet (endnu en "kig op"-video), og der er hård konkurrence fra hype-klip. Merkur er svær at se, så det skal vi sige ærligt.
+- **Score:** 3 · 4 · 4 · 4 = **15/20**
+
+**4. AI-datacentre i rummet: "rummet er iskoldt, så hvorfor er det svært at køle en computer der?"**
+- **Hvad/hvornår:** Googles Project Suncatcher-prototype (opsendt 1/10) kørte 30/10 som den første en AI-model på en datacenter-chip i kredsløb og sendte et haiku retur. Kapløbet er i gang (SpaceX, Starcloud, kinesiske ADA Space), og næste skridt er i 2027. Det store problem er køling: i vakuum kan varme kun forsvinde som stråling. En enkelt 700 W-chip kræver ca. 1,4 m² radiator, og 1 MW kræver ca. 2.500 m². Prisen er 2,5–10× højere end på Jorden, men raketgenbrug (jf. Starship-grebet 14/11) kan ændre det regnestykke.
+  Kilder: [Google-bloggen 30/10](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/), [Interesting Engineering](https://interestingengineering.com/ai-robotics/google-space-data-center-orbital-poem), [NewSpace Economy – markedsoverblik 4/11](https://newspaceeconomy.ca/2026/11/04/orbital-data-center-market-landscape-2026/)
+- **Hvorfor:** Emnet kobler AI og rummet, og det er en "myte-knuser" om noget, alle tror de ved (at rummet er koldt).
+- **Hook-idé:** *"Space is freezing. It's still a terrible place to cool a computer."* Overlay: **"-270°C… TOO HOT?"**
+- **Kerneforklaring:** På Jorden fjerner luft og vand varmen fra chippen, men i et vakuum er der intet at give varmen videre til. Satellitten kan kun skille sig af med varmen ved at gløde den væk som infrarødt lys gennem store radiatorplader.
+- **Visuel idé:** En generisk pixel-chip der bliver rødglødende (ingen Google-/Nvidia-/TPU-design), en ventilator der blæser ud i det tomme rum, og et "HEAT"-bar der kun falder, når der dukker kæmpe radiator-vinger op.
+- **Risici:** Nyheden er 3 uger gammel, så den er *evergreen*. Virksomhederne må kun omtales, ikke vises. Tallene er branche-estimater og skal siges som "about"/"estimates". Mekanismen er en anelse abstrakt (stråling vs. ledning), men kan klares på 8.–9. klasse-niveau.
+- **Score:** 4 · 2 · 4 · 4 = **14/20**
+
+**5. 2026 ED138: måske solsystemets sjette dværgplanet**
+- **Hvad/hvornår:** Vera Rubin-observatoriet fandt objektet 13/10, og det blev offentliggjort 28.–30/10. Det ligger ca. 46 AU ude (Pluto ~40), er anslået **600–1.500 km** i diameter og har været skjult i et tæt stjernefelt nær Mælkevejens plan. Det er **ikke bekræftet** som dværgplanet, for det kræver infrarøde målinger.
+  Kilder: [IFLScience](https://www.iflscience.com/rubin-observatory-may-have-just-found-the-solar-systems-6th-dwarf-planet-hiding-just-beyond-pluto-85048), [BBC Sky at Night](https://www.skyatnightmagazine.com/space-science/news/2026-ed138-discovery)
+- **Hvorfor:** "Pluto blev degraderet"-memet er evigt, og "en ny verden" har talk-value.
+- **Hook-idé:** *"Pluto might finally get a new neighbor. It was hiding behind the Milky Way."* Overlay: **"NEW WORLD?"**
+- **Kerneforklaring:** Et himmellegeme bliver kun kaldt dværgplanet, hvis det er stort nok til, at dets egen tyngdekraft trækker det rundt, men ikke stort nok til at rydde sin bane. Derfor afhænger det hele af størrelsen, som endnu ikke er målt.
+- **Visuel idé:** En pixel-"lineup" af dværgplaneter som et character select-skærmbillede med et "???"-felt, og et stjernemylder hvor ét pixel bevæger sig.
+- **Risici:** Ubekræftet, så klippet *skal* bruge ordene "candidate"/"might". Nyheden er 3 uger gammel. Det officielle antal dværgplaneter (5) skal tjekkes, da kilden ikke selv nævner tallet.
+- **Score:** 3 · 2 · 4 · 4 = **13/20**
+
+### ⭐ Anbefaling: **Voyager 1 – "the worst ping in history"**
+1. **Timing:** Det sker *i dag*. Et trend-klip er mest værd inden for 24–72 timer, og Voyager-milepælen har en fast dato, som medierne skriver om lige nu. Ingen af de andre kandidater er så præcist timede.
+2. **Én simpel idé:** Lyset er hurtigt, men rummet er så stort, at selv lyset skal bruge et døgn. Klippet forklarer et *hvorfor* (signalforsinkelse), passer til 8.–9. klasse og bruger et rigtigt fagord (lysår/lysdøgn), som bliver forklaret undervejs.
+3. **Hooken taler teenage-sprog:** Ping/lag er noget alle gamere har mærket på egen krop, så hooken virker også uden lyd ("PING: 24 HOURS").
+4. **Bedst egnet til pixel80s:** Sonden er fra 1977, altså fra samme tid som 8-bit-æstetikken, og der er ingen varemærker overhovedet. Ping-meter, loading-bar og Golden Record kan vises som spil-UI.
+5. **Ingen konkurrence internt:** Klippet handler om afstand og signaler, ikke om noget man kigger op på, så det overlapper ikke Geminids-klippet.
+- **Post:** Helst **i aften eller torsdag 19/11 kl. 15:00 ET (21:00 dansk)**, senest fredag 20/11. GTA 6 fylder gaming-feedet 19/11, men rum-nysgerrige seere er et andet publikum.
+- **Reserve:** Hera (#2), hvis Voyager-mætningen bliver for stor, og den poster vi helst i december, når de første nærbilleder kommer. Planet-myten (#3) kan bruges som "Space Rocks"-afsnit omkring 28.–29/11.
+
+---
 ## 18. november 2026
 
 *Kontekst:* GTA 6 udkommer **i morgen**, SpaceX greb for første gang en Starship-overdel med tårnets "spisepinde", og Nvidia fremlagde et rekordregnskab i går – midt i et chef-skifte. Thanksgiving (26/11) og Black Friday (27/11) giver Déjà History stærke "dengang vs. nu"-vinkler. Upload-vindue: hverdage 15:00 ET = **21:00 dansk** (USA er gået af sommertid → 6 timers forskel).
