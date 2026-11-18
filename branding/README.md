@@ -17,7 +17,7 @@ Genereres med `python tools/branding.py` (Animatorens motor). Avatar: 800×800 P
 - Idé: kort, genkendeligt og i familie med "…explains" – passer til 80'er-pixel-stilen. Luppen med "!" = vi kigger nærmere og forklarer.
 - Stil: pixel80s (som kanalens klip).
 - **Kanalbeskrivelse (engelsk):**
-  > Everyone's talking about it. We explain it – in 30 seconds. Games, tech, space and the stuff you actually care about, broken down so it finally makes sense. New Short every day.
+  > Everyone's talking about it. We explain it – fast. Games, tech, space and the stuff you actually care about, broken down so it finally makes sense. New Short every day.
 - Undgået: navne med "Hype" (YouTube har en funktion med det navn) og "Decoded" (stor eksisterende kanal).
 - Andre navne overvejet: *30 Second Why* · *Explain The Buzz*
 

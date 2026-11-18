@@ -84,6 +84,17 @@ def whip(img, dx):
     return out / n
 
 
+# One high-quality encode. YouTube re-encodes everything, so the upload must be clean:
+# - pixel80s: 6-px pixel grid -> nearest-neighbour x4/3 = exact 8-px pixels at 1440x2560 (YouTube also gives
+#   1440p uploads its better VP9/AV1 encode), CRF 16, tuned for flat animation.
+# - clay: CRF 19 keeps the clay grain and fingerprints instead of turning them into blocks.
+VENC = {
+    "pixel80s": ["-vf", "scale=1440:2560:flags=neighbor", "-c:v", "libx264", "-preset", "slow", "-crf", "16",
+                 "-tune", "animation", "-pix_fmt", "yuv420p", "-g", "48"],
+    "clay": ["-c:v", "libx264", "-preset", "slow", "-crf", "19", "-pix_fmt", "yuv420p", "-g", "48"],
+}
+
+
 def render_clip(clip, preview=None, style=None):
     clip = os.path.abspath(clip)
     spec = json.load(open(os.path.join(clip, "script.json")))
@@ -208,7 +219,7 @@ def render_clip(clip, preview=None, style=None):
     proc = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y",
                              "-f", "rawvideo", "-pix_fmt", "bgra", "-s", f"{W}x{H}", "-r", str(OUT_FPS), "-i", "-",
                              "-f", "f32le", "-ar", str(SR), "-ac", "1", "-i", os.path.join(build, "mix.f32"),
-                             "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p",
+                             *VENC[style],
                              "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-shortest", raw], stdin=subprocess.PIPE)
     cache_u, cache = -1, None
     for f in range(int(total * OUT_FPS)):
@@ -220,8 +231,8 @@ def render_clip(clip, preview=None, style=None):
         surf.flush(); proc.stdin.write(bytes(surf.get_data()))
     proc.stdin.close(); proc.wait()
     out = os.path.join(clip, "out", spec["slug"] + ".mp4")
-    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", raw, "-c:v", "libx264", "-preset", "veryfast", "-crf", "25",
-                    "-pix_fmt", "yuv420p", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
+    # video is encoded once (above); this pass only normalises loudness, so no second generation loss
+    subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", raw, "-c:v", "copy", "-af", "loudnorm=I=-15:TP=-1.5:LRA=11", "-c:a", "aac", "-b:a", "192k",
                     "-ar", "48000", "-movflags", "+faststart", out], check=True)
     print("done:", out, round(total, 1), "s")
     return out

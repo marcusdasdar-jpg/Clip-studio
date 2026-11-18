@@ -240,9 +240,9 @@ def pixel_banner():
     tx, ty = (w - tw) / 2, h // 2 - 20
     d.text((tx + 2, ty + 2), title, font=f_big, fill=NEON['pink'])
     d.text((tx, ty), title, font=f_big, fill=NEON['yellow'])
-    tag = "TRENDS EXPLAINED IN 30 SECONDS"
-    sw = d.textlength(tag, font=f_small)
-    d.text(((w - sw) / 2, ty + 28), tag, font=f_small, fill=NEON['cyan'])
+    for k, (tag, col) in enumerate((("WHAT EVERYONE'S TALKING ABOUT", NEON['cyan']), ("- EXPLAINED -", NEON['pink']))):
+        sw = d.textlength(tag, font=f_small)
+        d.text(((w - sw) / 2, ty + 28 + k * 14), tag, font=f_small, fill=col)
     big = img.resize((w * PX, h * PX), Image.NEAREST).crop((0, 0, BW, BH))
     return crt(big)
 
