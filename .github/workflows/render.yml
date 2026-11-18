@@ -26,11 +26,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 90
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           fetch-depth: 2
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: pip
@@ -51,7 +51,7 @@ jobs:
           python -c "import numpy, scipy.ndimage, spacy, en_core_web_sm, kokoro; print('deps ok', numpy.__version__, spacy.__version__)"
 
       - name: Cache voice model
-        uses: actions/cache@v4
+        uses: actions/cache@v6
         with:
           path: ~/.cache/huggingface
           key: kokoro-82m-v1
@@ -82,7 +82,7 @@ jobs:
           done < clips.txt
 
       - name: Upload as workflow artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: clips-${{ github.run_number }}
           path: clips/**/out/*.mp4
