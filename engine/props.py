@@ -877,3 +877,510 @@ def cabin(x, yb, s=1.0, t=0.0, wall=N_BROWN, roof=N_RED, light=N_YELLOW, smoke=N
         puffs.append(circle(x + 67 * s + a * 60 * s + math.sin(t * 2 + k) * 10 * s, yb - h - 110 * s - a * 160 * s, (12 + 16 * a) * s))
     out.append(P(multi(puffs), smoke, **kw))
     return out
+
+
+# =====================================================================================
+# ---------- meeting-room / history-table props (clay; made for historie-nu, generic) ----------
+SEPIA_TONE = (1.10, 0.93, 0.70)
+
+
+def tint(pieces, k, tone=SEPIA_TONE, keep=0.0):
+    """Hand-tinted photo look: mix each piece's colour towards a sepia version by k (0..1).
+    keep>0 keeps that much of the original saturation (e.g. flags in a tinted 1945 photo)."""
+    import numpy as _np
+    if k <= 0: return pieces
+    tn = _np.array(tone, _np.float32)
+    for p in pieces:
+        c = p.color
+        lum = float(c[0] * 0.3 + c[1] * 0.59 + c[2] * 0.11)
+        sep = _np.clip(lum * tn * 0.92 + 0.06, 0, 1).astype(_np.float32)
+        kk = k * (1 - keep)
+        p.color = (c * (1 - kk) + sep * kk).astype(_np.float32)
+    return pieces
+
+
+FLAG_RED = rgb('#C8303A'); FLAG_BLUE = rgb('#253F8F'); FLAG_YEL = rgb('#F2C230'); FLAG_WHITE = rgb('#F4F0E6')
+RU_BLUE = rgb('#2A5BB0'); PL_RED = rgb('#D42A45'); FR_BLUE = rgb('#2F4FA8')
+
+
+def _star_pts(cx, cy, r, rot=-math.pi / 2, inner=0.42):
+    return [(cx + math.cos(rot + i * math.pi / 5) * (r if i % 2 == 0 else r * inner),
+             cy + math.sin(rot + i * math.pi / 5) * (r if i % 2 == 0 else r * inner)) for i in range(10)]
+
+
+def flag(kind, x, y, w, h, t=0.0, amp=None, screen=False, z=0, col=None):
+    """Waving clay flag, top-left at (x, y). kind: USA | UK | USSR | CHINA | RUSSIA | POLAND | FRANCE | BLANK (col=...).
+    Simplified national designs (no emblems beyond stars) – identification only."""
+    amp = h * 0.09 if amp is None else amp
+    kw = dict(screen=screen)
+    def M(px, py):
+        return (x + px, y + py + amp * math.sin(t * 5 - px / max(1, w) * 3.0) * (px / max(1, w)))
+    def outline(ctx):
+        n = 8
+        top = [M(w * i / n, 0) for i in range(n + 1)]
+        bot = [M(w * i / n, h) for i in range(n, -1, -1)]
+        ctx.move_to(*top[0])
+        for p in top[1:] + bot: ctx.line_to(*p)
+        ctx.close_path()
+    def decal(path_pts_list):
+        def d(ctx):
+            ctx.save(); outline(ctx); ctx.clip()
+            for pts in path_pts_list:
+                mp = [M(*p) for p in pts]
+                ctx.move_to(*mp[0])
+                for p in mp[1:]: ctx.line_to(*p)
+                ctx.close_path()
+            ctx.fill(); ctx.restore()
+        return d
+    def rect(u0, v0, u1, v1, n=6):
+        top = [(u0 + (u1 - u0) * i / n, v0) for i in range(n + 1)]
+        return top + [(u0 + (u1 - u0) * i / n, v1) for i in range(n, -1, -1)]
+    def band(a, b, wd):
+        dx, dy = b[0] - a[0], b[1] - a[1]; L = math.hypot(dx, dy) or 1
+        nx, ny = -dy / L * wd / 2, dx / L * wd / 2
+        return [(a[0] + nx, a[1] + ny), (b[0] + nx, b[1] + ny), (b[0] - nx, b[1] - ny), (a[0] - nx, a[1] - ny)]
+    def bg(c):
+        def d(ctx): outline(ctx); ctx.fill()
+        return P(d, c, R=max(2, h * 0.14), z=z, **kw)
+    dk = dict(R=max(1.5, h * 0.05), stack=True, k=0.35, **kw)
+    out = []
+    if kind == 'USA':
+        out.append(bg(FLAG_RED))
+        out.append(P(decal([rect(0, h * (2 * k + 1) / 7, w, h * (2 * k + 2) / 7) for k in range(3)]), FLAG_WHITE, **dk))
+        out.append(P(decal([rect(0, 0, w * 0.42, h * 4 / 7)]), NAVY, **dk))
+        out.append(P(decal([_star_pts(w * (0.08 + 0.13 * i), h * (0.12 + 0.19 * j), h * 0.055) for i in range(3) for j in range(3)]), FLAG_WHITE, **dk))
+    elif kind == 'UK':
+        out.append(bg(FLAG_BLUE))
+        out.append(P(decal([band((0, 0), (w, h), h * 0.22), band((w, 0), (0, h), h * 0.22)]), FLAG_WHITE, **dk))
+        out.append(P(decal([band((0, 0), (w, h), h * 0.07), band((w, 0), (0, h), h * 0.07)]), FLAG_RED, **dk))
+        out.append(P(decal([rect(w / 2 - h * 0.17, 0, w / 2 + h * 0.17, h), rect(0, h * 0.33, w, h * 0.67)]), FLAG_WHITE, **dk))
+        out.append(P(decal([rect(w / 2 - h * 0.1, 0, w / 2 + h * 0.1, h), rect(0, h * 0.4, w, h * 0.6)]), FLAG_RED, **dk))
+    elif kind == 'USSR':
+        out.append(bg(FLAG_RED))
+        cx_, cy_, r_ = w * 0.18, h * 0.5, h * 0.17
+        arc = [(cx_ + math.cos(a) * (r_ + h * 0.035), cy_ + math.sin(a) * (r_ + h * 0.035)) for a in [math.pi * (0.75 + 1.25 * i / 10) for i in range(11)]]
+        arc += [(cx_ + math.cos(a) * (r_ - h * 0.035), cy_ + math.sin(a) * (r_ - h * 0.035)) for a in [math.pi * (2.0 - 1.25 * i / 10) for i in range(11)]]
+        out.append(P(decal([_star_pts(w * 0.2, h * 0.15, h * 0.09), arc,
+                            band((w * 0.09, h * 0.7), (w * 0.27, h * 0.36), h * 0.06), band((w * 0.22, h * 0.29), (w * 0.33, h * 0.42), h * 0.1)]), FLAG_YEL, **dk))
+    elif kind == 'CHINA':
+        out.append(bg(FLAG_RED))
+        st = [_star_pts(w * 5 / 30, h * 5 / 20, h * 3 / 20)]
+        for (u, v) in ((10, 2), (12, 4), (12, 7), (10, 9)):
+            st.append(_star_pts(w * u / 30, h * v / 20, max(2.5, h / 20)))
+        out.append(P(decal(st), FLAG_YEL, **dk))
+    elif kind == 'RUSSIA':
+        out.append(bg(FLAG_WHITE))
+        out.append(P(decal([rect(0, h / 3, w, 2 * h / 3)]), RU_BLUE, **dk))
+        out.append(P(decal([rect(0, 2 * h / 3, w, h)]), FLAG_RED, **dk))
+    elif kind == 'POLAND':
+        out.append(bg(FLAG_WHITE))
+        out.append(P(decal([rect(0, h / 2, w, h)]), PL_RED, **dk))
+    elif kind == 'FRANCE':
+        out.append(bg(FLAG_WHITE))
+        out.append(P(decal([rect(0, 0, w / 3, h)]), FR_BLUE, **dk))
+        out.append(P(decal([rect(2 * w / 3, 0, w, h)]), FLAG_RED, **dk))
+    else:
+        out.append(bg(col if col is not None else WHITE))
+    return out
+
+
+def desk_flag(kind, x, yb, s=1.0, t=0.0, rise=1.0, screen=False, col=None):
+    """Small table flag on a pole standing on the table at (x, yb). rise 0..1 pops it up out of the base."""
+    kw = dict(screen=screen)
+    ph = 170 * s * rise
+    out = [P(ellipse(x, yb, 26 * s, 10 * s), rgb('#7A5A3A'), R=8 * s, **kw)]
+    if rise > 0.03:
+        out.append(P(line([(x, yb), (x, yb - ph)], 7 * s), rgb('#C9A24A'), R=3 * s, gloss=0.5, **kw))
+        out += flag(kind, x + 3 * s, yb - ph, 92 * s * rise, 60 * s * rise, t, screen=screen, col=col)
+        out.append(P(circle(x, yb - ph - 4 * s, 7 * s), rgb('#E2BE5A'), R=5 * s, gloss=0.6, **kw))
+    return out
+
+
+def place_card(x, y, s, txt, paper=None, ink=None, rot=0.0, w=None, size=None, stripe=None, screen=False, z=0):
+    """Tent place card centred at (x, y) with raised lettering. stripe = optional colour band at the bottom."""
+    kw = dict(screen=screen)
+    paper = WHITE if paper is None else paper
+    ink = INKC if ink is None else ink
+    size = 58 * s if size is None else size
+    w = max(150 * s, len(txt) * size * 0.62 + 50 * s) if w is None else w
+    h = size * 1.55
+    out = [P(rrect(x - w / 2 + 8 * s, y - h / 2 + 10 * s, w, h, 8 * s, rot=rot, cx=x, cy=y), paper * 0.55, R=10 * s, z=z, **kw),
+           P(rrect(x - w / 2, y - h / 2, w, h, 8 * s, rot=rot, cx=x, cy=y), paper, R=14 * s, z=z, gloss=0.15, **kw)]
+    if stripe is not None:
+        out.append(P(rrect(x - w / 2, y + h * 0.28, w, h * 0.22, 6 * s, rot=rot, cx=x, cy=y), stripe, R=6 * s, stack=True, k=0.4, **kw))
+    out.append(P(text(x, y - h * 0.04, size, txt, rot=rot), ink, R=max(2, size * 0.06), stack=True, k=0.6, **kw))
+    return out
+
+
+def round_table(cx, cy, rx, ry, top=None, edge=None, skirt=70, cloth=None, scallop=True, screen=False, z=0):
+    """Round table seen from the front and above: top ellipse + front skirt (or a tablecloth drape)."""
+    kw = dict(screen=screen)
+    top = rgb('#F1E4C8') if top is None else top
+    edge = top * 0.8 if edge is None else edge
+    out = []
+    def skirt_d(ctx):
+        n = 28
+        ctx.move_to(cx - rx, cy)
+        for i in range(n + 1):
+            a = math.pi - math.pi * i / n
+            ctx.line_to(cx + math.cos(a) * rx, cy + math.sin(a) * ry * -1 * -1)
+        for i in range(n + 1):
+            a = math.pi * i / n
+            xx = cx + math.cos(a) * rx
+            dy = skirt + (10 * math.sin(i * 1.7) if scallop else 0)
+            ctx.line_to(xx, cy + math.sin(a) * ry + dy)
+        ctx.close_path(); ctx.fill()
+    out.append(P(skirt_d, edge, R=26, z=z, **kw))
+    if cloth is not None and scallop:
+        def folds(ctx):
+            ctx.set_line_width(8); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+            for i in range(1, 12):
+                a = math.pi * i / 12
+                xx = cx + math.cos(a) * rx; yy = cy + math.sin(a) * ry
+                ctx.move_to(xx, yy + 8); ctx.line_to(xx, yy + skirt - 8); ctx.stroke()
+        out.append(P(folds, edge * 0.85, R=3, stack=True, carve=True, **kw))
+    out.append(P(ellipse(cx, cy, rx, ry), top, R=40, z=z, gloss=0.18, **kw))
+    if cloth is not None:
+        out.append(P(ellipse(cx, cy, rx * 0.8, ry * 0.72), cloth, R=10, stack=True, k=0.3, **kw))
+    return out
+
+
+def chair_front(x, yb, s=1.0, wood=None, pad=None, rock=0.0, screen=False, z=0):
+    """Empty chair seen from the front, feet at yb. rock = small rotation (radians) around the right back foot."""
+    kw = dict(screen=screen)
+    wood = WOOD_D if wood is None else wood
+    pad = rgb('#9E2B2B') if pad is None else pad
+    px, py = x + 120 * s, yb
+    c, sn = math.cos(rock), math.sin(rock)
+    def R_(dx, dy):
+        X, Y = x + dx * s - px, yb + dy * s - py
+        return (px + X * c - Y * sn, py + X * sn + Y * c)
+    def pg(pts): return poly([R_(*p) for p in pts])
+    def ln(pts, wd): return line([R_(*p) for p in pts], wd * s)
+    out = []
+    # back legs (shorter, behind)
+    out.append(P(multi([ln([(-95, -260), (-100, -40)], 26), ln([(95, -260), (100, -40)], 26)]), wood * 0.8, R=11 * s, z=z, **kw))
+    # backrest frame + padded panel
+    out.append(P(pg([(-110, -300), (-118, -560), (-60, -610), (60, -610), (118, -560), (110, -300)]), wood, R=30 * s, z=z, gloss=0.3, **kw))
+    out.append(P(pg([(-80, -320), (-86, -540), (-45, -575), (45, -575), (86, -540), (80, -320)]), pad, R=34 * s, z=z + 4, gloss=0.2, **kw))
+    out.append(P(multi([circle(*R_(dx, dy), 7 * s) for dx in (-45, 0, 45) for dy in (-500, -420, -350)]), pad * 0.7, R=4 * s, stack=True, carve=True, **kw))
+    # seat
+    out.append(P(pg([(-150, -250), (150, -250), (165, -185), (-165, -185)]), pad, R=30 * s, z=z + 10, gloss=0.2, **kw))
+    out.append(P(pg([(-168, -190), (168, -190), (160, -150), (-160, -150)]), wood, R=14 * s, z=z + 12, gloss=0.3, **kw))
+    # front legs
+    out.append(P(multi([ln([(-140, -160), (-150, 0)], 32), ln([(140, -160), (150, 0)], 32)]), wood, R=14 * s, z=z + 12, **kw))
+    return out
+
+
+def chair_back(x, ytop, s=1.0, wood=None, pad=None, screen=False, z=0):
+    """High chair backrest seen from the front (for a seated figure to sit in front of). ytop = top of backrest."""
+    kw = dict(screen=screen)
+    wood = WOOD_D if wood is None else wood
+    pad = rgb('#9E2B2B') if pad is None else pad
+    return [P(rrect(x - 105 * s, ytop, 210 * s, 360 * s, 60 * s), wood, R=28 * s, z=z, gloss=0.3, **kw),
+            P(rrect(x - 78 * s, ytop + 28 * s, 156 * s, 320 * s, 46 * s), pad, R=30 * s, z=z, gloss=0.2, **kw)]
+
+
+def seated_figure(x, yt, s=1.0, suit=None, hair=None, tie=None, skin=None, look=(0.0, 0.0), talk=0.0, tap=0.0,
+                  nod=0.0, screen=False, z=0):
+    """GENERIC seated person behind a table (no likeness – same face for everyone). yt = table line where the hands rest.
+    Returns (back, front): add `back` BEFORE the table, `front` (forearms + hands) AFTER it.
+    talk 0..1 raises the right hand in an open-palm 'talking' gesture; tap 0..1 lifts both hands slightly; nod tilts head."""
+    kw = dict(screen=screen)
+    suit = NAVY if suit is None else suit
+    hair = rgb('#5A4636') if hair is None else hair
+    tie = rgb('#D9A23A') if tie is None else tie
+    skin = SKIN if skin is None else skin
+    back, front = [], []
+    hx, hy = x + nod * 6 * s, yt - 300 * s + abs(nod) * 4 * s
+    # torso
+    back.append(P(ellipse(x, yt - 95 * s, 112 * s, 165 * s), suit, R=70 * s, z=z, gloss=0.15, **kw))
+    back.append(P(poly([(x - 34 * s, yt - 238 * s), (x + 34 * s, yt - 238 * s), (x, yt - 140 * s)]), WHITE, R=8 * s, stack=True, k=0.5, **kw))
+    back.append(P(poly([(x - 10 * s, yt - 228 * s), (x + 10 * s, yt - 228 * s), (x + 15 * s, yt - 160 * s), (x, yt - 140 * s), (x - 15 * s, yt - 160 * s)]),
+                  tie, R=6 * s, stack=True, k=0.6, gloss=0.3, **kw))
+    back.append(P(multi([line([(x - 34 * s, yt - 238 * s), (x - 52 * s, yt - 120 * s)], 10 * s),
+                         line([(x + 34 * s, yt - 238 * s), (x + 52 * s, yt - 120 * s)], 10 * s)]), suit * 0.75, R=4 * s, stack=True, carve=True, **kw))
+    # head
+    back.append(P(rrect(hx - 26 * s, hy + 30 * s, 52 * s, 50 * s, 16 * s), skin * 0.92, R=16 * s, z=z, **kw))
+    back.append(P(multi([circle(hx - 60 * s, hy + 4 * s, 15 * s), circle(hx + 60 * s, hy + 4 * s, 15 * s)]), skin * 0.95, R=10 * s, z=z, **kw))
+    back.append(P(circle(hx, hy, 62 * s), skin, R=58 * s, z=z, gloss=0.18, **kw))
+    def cap(ctx):
+        ctx.arc(hx, hy + 2 * s, 66 * s, math.pi * 1.02, math.pi * 1.98)
+        ctx.curve_to(hx + 50 * s, hy - 26 * s, hx - 20 * s, hy - 40 * s, hx - 66 * s, hy - 6 * s)
+        ctx.close_path(); ctx.fill()
+    back.append(P(cap, hair, R=20 * s, stack=True, k=0.8, gloss=0.2, **kw))
+    lx, ly = look
+    back.append(P(multi([circle(hx + dx * s + lx * 5 * s, hy - 2 * s + ly * 4 * s, 8.5 * s) for dx in (-22, 22)]), INKC, R=7 * s, stack=True, k=0.6, gloss=0.6, **kw))
+    back.append(P(ellipse(hx + lx * 4 * s, hy + 14 * s, 11 * s, 13 * s), skin * 0.93, R=10 * s, stack=True, k=0.7, **kw))
+    def m(ctx):
+        ctx.set_line_width(5.5 * s); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.arc(hx + lx * 4 * s, hy + 18 * s, 17 * s, 0.25 * math.pi, 0.75 * math.pi); ctx.stroke()
+    back.append(P(m, rgb('#6A2E2A'), R=3 * s, stack=True, carve=True, **kw))
+    # arms: upper arms (behind table line), forearms + hands on the table (front)
+    lift = tap * 18 * s
+    for side in (-1, 1):
+        sx, sy = x + side * 92 * s, yt - 200 * s
+        ex, ey = x + side * 128 * s, yt - 50 * s
+        back.append(P(line([(sx, sy), (ex, ey)], 46 * s), suit * 0.9, R=22 * s, z=z, **kw))
+        if side == 1 and talk > 0.02:
+            hx2, hy2 = x + 150 * s + 30 * s * talk, yt - 60 * s - 140 * s * talk
+            front.append(P(line([(ex, ey), (hx2, hy2)], 42 * s), suit * 0.9, R=20 * s, z=z + 20, **kw))
+            front.append(P(ellipse(hx2, hy2 - 8 * s, 26 * s, 30 * s, 0.25), skin, R=18 * s, z=z + 24, **kw))
+            fing = [line([(hx2 + (k - 1.5) * 12 * s, hy2 - 20 * s), (hx2 + (k - 1.5) * 15 * s + 4 * s, hy2 - (58 - abs(k - 1.5) * 8) * s)], 11 * s) for k in range(4)]
+            fing.append(line([(hx2 - 20 * s, hy2), (hx2 - 42 * s, hy2 - 22 * s)], 12 * s))
+            front.append(P(multi(fing), skin, R=6 * s, z=z + 26, **kw))
+        else:
+            hx2, hy2 = x + side * 62 * s, yt + 18 * s - lift
+            front.append(P(line([(ex, ey), (hx2, hy2)], 42 * s), suit * 0.9, R=20 * s, z=z + 20, **kw))
+            front.append(P(ellipse(hx2, hy2, 28 * s, 22 * s), skin, R=18 * s, z=z + 24, **kw))
+    return back, front
+
+
+def wall_calendar(x, y, s, head, big=None, head_col=None, rot=0.0, grid=None, circle_day=None, screen=False):
+    """Clay wall calendar page centred at (x, y), ~300x330 at s=1. head = header text, big = large text (optional),
+    grid = number of day boxes in a week row (draws a 7-day strip when big is None); circle_day = index to ring."""
+    kw = dict(screen=screen)
+    head_col = rgb('#D8323F') if head_col is None else head_col
+    w, h = 300 * s, 330 * s
+    c, sn = math.cos(rot), math.sin(rot)
+    R_ = lambda dx, dy: (x + dx * c - dy * sn, y + dx * sn + dy * c)
+    out = [P(rrect(x - w / 2 + 12 * s, y - h / 2 + 14 * s, w, h, 14 * s, rot=rot, cx=x, cy=y), rgb('#3A2E2A') * 0.6, R=16 * s, **kw),
+           P(rrect(x - w / 2, y - h / 2, w, h, 14 * s, rot=rot, cx=x, cy=y), WHITE, R=24 * s, gloss=0.12, **kw),
+           P(rrect(x - w / 2, y - h / 2, w, 100 * s, 14 * s, rot=rot, cx=x, cy=y), head_col, R=14 * s, stack=True, **kw)]
+    fs = min(56 * s, (w - 30 * s) / max(1, len(head)) * 1.6)
+    out.append(P(text(*R_(0, -h / 2 + 52 * s), fs, head, rot=rot), WHITE, R=4 * s, stack=True, k=0.6, **kw))
+    if big is not None:
+        bs = min(130 * s, (w - 30 * s) / max(1, len(big)) * 1.75)
+        out.append(P(text(*R_(0, 50 * s), bs, big, rot=rot), INKC, R=6 * s, stack=True, k=0.6, **kw))
+    else:
+        n = grid or 7
+        bw = (w - 40 * s) / n
+        boxes = []
+        for row in range(3):
+            for i in range(n):
+                bx, by = -w / 2 + 20 * s + i * bw, -h / 2 + 125 * s + row * 62 * s
+                boxes.append(rrect(*R_(bx + 4 * s, by), bw - 8 * s, 48 * s, 6 * s, rot=rot))
+        out.append(P(multi(boxes), rgb('#D9D2C4'), R=4 * s, stack=True, carve=True, **kw))
+        if circle_day is not None:
+            bx = -w / 2 + 20 * s + circle_day * bw + bw / 2
+            def ring(ctx, bx=bx):
+                ctx.set_line_width(9 * s); cx_, cy_ = R_(bx, -h / 2 + 211 * s)
+                ctx.arc(cx_, cy_, 40 * s, 0, 2 * math.pi); ctx.stroke()
+            out.append(P(ring, head_col, R=4 * s, stack=True, k=0.7, **kw))
+    for dx in (-80, 80):
+        out.append(P(rrect(*R_(dx * s - 9 * s, -h / 2 - 24 * s), 18 * s, 46 * s, 8 * s, rot=rot), IRON, R=7 * s, gloss=0.5, **kw))
+    return out
+
+
+def newspaper(x, y, w, h, headline, rot=0.0, sub=None, screen=False, z=0):
+    """Clay newspaper page centred at (x, y). headline: list of lines (big), sub: small top banner text."""
+    kw = dict(screen=screen)
+    c, sn = math.cos(rot), math.sin(rot)
+    R_ = lambda dx, dy: (x + dx * c - dy * sn, y + dx * sn + dy * c)
+    out = [P(rrect(x - w / 2, y - h / 2, w, h, 6, rot=rot, cx=x, cy=y), rgb('#F1ECDF'), R=14, k=0.5, z=z, gloss=0.1, **kw)]
+    if sub:
+        out.append(P(text(*R_(0, -h * 0.40), h * 0.07, sub, rot=rot), INKC, R=3, stack=True, k=0.6, **kw))
+        out.append(P(line([R_(-w * 0.42, -h * 0.34), R_(w * 0.42, -h * 0.34)], 6), INKC, R=2, stack=True, k=0.5, **kw))
+    n = len(headline)
+    hs = min(h * 0.17, w * 0.9 / max(len(s_) for s_ in headline) * 1.55)
+    for i, ln in enumerate(headline):
+        out.append(P(text(*R_(0, -h * 0.2 + i * hs * 1.08), hs, ln, rot=rot), INKC, R=5, stack=True, k=0.7, **kw))
+    def cols(ctx):
+        ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.set_line_width(h * 0.022)
+        y0 = -h * 0.2 + n * hs * 1.08 - hs * 0.2
+        for k in range(6):
+            yy = y0 + k * h * 0.055
+            if yy > h * 0.44: break
+            for (a, b) in ((-0.42, -0.03), (0.03, 0.42)):
+                ctx.move_to(w * a, yy); ctx.line_to(w * (b - (0.12 if (k + (a > 0)) % 3 == 2 else 0)), yy); ctx.stroke()
+        ctx.restore()
+    out.append(P(cols, rgb('#A9A397'), R=2, stack=True, carve=True, **kw))
+    return out
+
+
+def ballot_box(x, yb, s=1.0, label=("FREE", "ELECTIONS"), col=None, screen=False, z=0):
+    """Wooden ballot box (feet at yb) with a slot on top, a paper ballot sticking out and a label."""
+    kw = dict(screen=screen)
+    col = rgb('#B98A5A') if col is None else col
+    w, h = 260 * s, 230 * s
+    out = [P(rrect(x - w / 2, yb - h, w, h, 18 * s), col, R=34 * s, z=z, gloss=0.2, **kw),
+           P(poly([(x - w / 2, yb - h + 10 * s), (x - w / 2 + 40 * s, yb - h - 40 * s), (x + w / 2 + 40 * s, yb - h - 40 * s), (x + w / 2, yb - h + 10 * s)]),
+             col * 1.08, R=20 * s, z=z, **kw),
+           P(rrect(x - 50 * s, yb - h - 22 * s, 120 * s, 16 * s, 6 * s), INKC, R=4 * s, stack=True, carve=True, **kw),
+           P(rrect(x - 30 * s, yb - h - 90 * s, 80 * s, 80 * s, 6 * s, rot=0.12), WHITE, R=8 * s, z=z + 5, **kw),
+           P(rrect(x - w / 2 + 24 * s, yb - h + 40 * s, w - 48 * s, h - 70 * s, 10 * s), WHITE, R=10 * s, stack=True, k=0.4, **kw)]
+    n = len(label)
+    fs = min(52 * s, (w - 70 * s) / max(len(l) for l in label) * 1.6)
+    for i, l in enumerate(label):
+        out.append(P(text(x, yb - h / 2 + (i - (n - 1) / 2) * fs * 1.1 + 6 * s, fs, l), INKC, R=3 * s, stack=True, k=0.6, **kw))
+    return out
+
+
+def envelope(x, y, s=1.0, rot=0.0, seal=None, screen=False, z=0):
+    """Sealed (unopened) envelope centred at (x, y), ~240x160 at s=1, red wax seal."""
+    kw = dict(screen=screen)
+    seal = RED if seal is None else seal
+    w, h = 240 * s, 160 * s
+    c, sn = math.cos(rot), math.sin(rot)
+    R_ = lambda dx, dy: (x + dx * c - dy * sn, y + dx * sn + dy * c)
+    return [P(rrect(x - w / 2, y - h / 2, w, h, 10 * s, rot=rot, cx=x, cy=y), rgb('#F3E6C8'), R=16 * s, z=z, **kw),
+            P(line([R_(-w / 2 + 8 * s, -h / 2 + 8 * s), R_(0, 10 * s), R_(w / 2 - 8 * s, -h / 2 + 8 * s)], 7 * s), rgb('#C9B48C'), R=3 * s, stack=True, carve=True, **kw),
+            P(circle(*R_(0, 12 * s), 24 * s), seal, R=14 * s, stack=True, gloss=0.5, **kw)]
+
+
+def padlock(x, y, s=1.0, closed=1.0, col=None, screen=False, z=0):
+    """Chunky padlock centred on its body at (x, y). closed 0..1 lowers the shackle."""
+    kw = dict(screen=screen)
+    col = GOLD if col is None else col
+    up = (1 - closed) * 50 * s
+    def shackle(ctx):
+        ctx.set_line_width(26 * s); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        ctx.move_to(x - 55 * s, y - 40 * s - up); ctx.line_to(x - 55 * s, y - 95 * s - up)
+        ctx.arc(x, y - 95 * s - up, 55 * s, math.pi, 2 * math.pi); ctx.line_to(x + 55 * s, y - 40 * s - (up if closed < 0.5 else 0))
+        ctx.stroke()
+    return [P(shackle, rgb('#9AA4AE'), R=12 * s, z=z, gloss=0.7, **kw),
+            P(rrect(x - 95 * s, y - 60 * s, 190 * s, 150 * s, 26 * s), col, R=40 * s, z=z + 5, gloss=0.6, **kw),
+            P(multi([circle(x, y, 18 * s), poly([(x - 9 * s, y), (x + 9 * s, y), (x + 5 * s, y + 45 * s), (x - 5 * s, y + 45 * s)])]),
+              INKC, R=4 * s, stack=True, carve=True, **kw)]
+
+
+def banner(x, y, w, h, txt, col=None, ink=None, size=None, screen=False, z=0, sway=0.0):
+    """Hanging cloth banner (top rod at y) with raised text; sway = small rotation."""
+    kw = dict(screen=screen)
+    col = rgb('#3E7FC4') if col is None else col
+    ink = WHITE if ink is None else ink
+    size = h * 0.42 if size is None else size
+    def cloth(ctx):
+        ctx.save(); ctx.translate(x, y); ctx.rotate(sway)
+        ctx.move_to(-w / 2, 0); ctx.line_to(w / 2, 0); ctx.line_to(w / 2, h); ctx.line_to(w / 4, h - h * 0.12)
+        ctx.line_to(0, h); ctx.line_to(-w / 4, h - h * 0.12); ctx.line_to(-w / 2, h); ctx.close_path(); ctx.restore(); ctx.fill()
+    cx_, cy_ = x - math.sin(sway) * h * 0.45, y + math.cos(sway) * h * 0.45
+    return [P(cloth, col, R=22, z=z, gloss=0.15, **kw),
+            P(text(cx_, cy_, size, txt, rot=sway), ink, R=5, stack=True, k=0.6, **kw),
+            P(line([(x - w / 2 - 30, y), (x + w / 2 + 30, y)], 22), WOOD_D, R=10, z=z + 5, gloss=0.3, **kw)]
+
+
+def reach_hand(x, y, ang, s=1.0, sleeve=None, skin=None, length=600, grab=0.0, screen=False, z=0):
+    """A hand reaching in from off-screen: fingertips near (x, y), arm coming from direction ang+pi (radians).
+    grab 0..1 curls the fingers (pinch)."""
+    kw = dict(screen=screen)
+    sleeve = NAVY if sleeve is None else sleeve
+    skin = SKIN if skin is None else skin
+    dx, dy = math.cos(ang), math.sin(ang)
+    px, py = -dy, dx
+    wx, wy = x - dx * 110 * s, y - dy * 110 * s          # wrist
+    out = [P(line([(wx - dx * length * s, wy - dy * length * s), (wx - dx * 30 * s, wy - dy * 30 * s)], 96 * s), sleeve, R=40 * s, z=z, **kw),
+           P(line([(wx - dx * 42 * s, wy - dy * 42 * s), (wx - dx * 20 * s, wy - dy * 20 * s)], 104 * s), WHITE, R=20 * s, z=z + 2, **kw),
+           P(ellipse(wx + dx * 40 * s, wy + dy * 40 * s, 70 * s, 54 * s, ang), skin, R=36 * s, z=z + 4, **kw)]
+    fing = []
+    for k, off in enumerate((-30, -10, 10, 30)):
+        L = (62 - abs(off) * 0.5) * s * (1 - 0.45 * grab)
+        bx, by = wx + dx * 85 * s + px * off * s, wy + dy * 85 * s + py * off * s
+        fing.append(line([(bx, by), (bx + dx * L, by + dy * L)], 22 * s))
+    tx, ty = wx + dx * 40 * s - px * 50 * s, wy + dy * 40 * s - py * 50 * s
+    fing.append(line([(tx, ty), (tx + (dx - px * 0.6) * 50 * s * (1 - 0.3 * grab), ty + (dy - py * 0.6) * 50 * s * (1 - 0.3 * grab))], 24 * s))
+    out.append(P(multi(fing), skin, R=11 * s, z=z + 6, **kw))
+    return out
+
+
+def door(x, yb, w, h, col=None, frame=None, opened=0.0, screen=False, z=0):
+    """Door in a frame, feet at yb, left edge x. opened 0..1 swings the leaf (narrows it towards the hinge)."""
+    kw = dict(screen=screen)
+    col = rgb('#8A5A34') if col is None else col
+    frame = col * 0.7 if frame is None else frame
+    leaf_w = w * (1 - 0.82 * opened)
+    out = [P(rrect(x - 22, yb - h - 22, w + 44, h + 22, 10), frame, R=16, z=z, **kw),
+           P(rrect(x, yb - h, w, h, 6), rgb('#2A2420'), R=6, stack=True, carve=True, **kw),
+           P(rrect(x, yb - h, leaf_w, h, 8), col, R=22, z=z + 4, gloss=0.2, **kw)]
+    if leaf_w > w * 0.4:
+        out.append(P(multi([rrect(x + leaf_w * 0.14, yb - h * 0.9, leaf_w * 0.72, h * 0.34, 8),
+                            rrect(x + leaf_w * 0.14, yb - h * 0.48, leaf_w * 0.72, h * 0.38, 8)]), col * 0.85, R=4, stack=True, carve=True, **kw))
+        out.append(P(circle(x + leaf_w * 0.85, yb - h * 0.47, 14), GOLD, R=10, z=z + 10, gloss=0.7, **kw))
+    return out
+
+
+def medal(x, y, r, txt="1ST", col=None, ribbon=None, screen=False, z=0):
+    """Gold medal with ribbon tails and raised text, disc centred at (x, y)."""
+    kw = dict(screen=screen)
+    col = GOLD if col is None else col
+    ribbon = (BLUE, RED) if ribbon is None else ribbon
+    return [P(poly([(x - r * 0.85, y - r * 2.0), (x - r * 0.35, y - r * 2.0), (x + r * 0.2, y - r * 0.6), (x - r * 0.3, y - r * 0.5)]), ribbon[0], R=r * 0.15, z=z, **kw),
+            P(poly([(x + r * 0.85, y - r * 2.0), (x + r * 0.35, y - r * 2.0), (x - r * 0.2, y - r * 0.6), (x + r * 0.3, y - r * 0.5)]), ribbon[1], R=r * 0.15, z=z, **kw),
+            P(circle(x, y, r), col, R=r * 0.45, z=z + 4, gloss=0.6, **kw),
+            P(circle(x, y, r * 0.74), col * 0.88, R=r * 0.1, stack=True, carve=True, **kw),
+            P(text(x, y + r * 0.02, r * 0.62, txt), col * 0.45, R=r * 0.07, stack=True, k=0.6, gloss=0.5, **kw)]
+
+
+MARBLE = rgb('#EEE8DC'); MARBLE_D = rgb('#C9C0B0'); PHONES = rgb('#2F7F7A')
+
+
+def marble_bust(x, yb, s=1.0, nod=0.0, screen=False, z=0):
+    """The History Did It First mascot: generic marble bust with sunglasses + headphones (base at yb, ~600*s tall)."""
+    kw = dict(screen=screen)
+    cx, cy = x + nod * 8 * s, yb - 430 * s
+    out = [P(ellipse(x, yb - 40 * s, 230 * s, 70 * s), MARBLE_D, R=60 * s, z=z, **kw),
+           P(rrect(x - 50 * s, cy + 120 * s, 100 * s, 140 * s, 30 * s), MARBLE, R=40 * s, z=z, **kw),
+           P(ellipse(x, yb - 100 * s, 210 * s, 90 * s), MARBLE, R=70 * s, z=z, gloss=0.25, **kw),
+           P(ellipse(cx, cy, 125 * s, 150 * s), MARBLE, R=100 * s, z=z, gloss=0.3, **kw)]
+    out.append(P(multi([circle(cx + math.cos(a) * 118 * s, cy - 40 * s + math.sin(a) * 108 * s, 36 * s)
+                        for a in [math.radians(d) for d in range(190, 355, 22)]]), MARBLE_D * 0.5 + MARBLE * 0.5, R=30 * s, z=z, **kw))
+    out.append(P(ellipse(cx, cy + 40 * s, 18 * s, 32 * s), MARBLE, R=20 * s, stack=True, k=0.6, **kw))
+    out.append(P(line([(cx - 32 * s, cy + 100 * s), (cx + 6 * s, cy + 108 * s), (cx + 38 * s, cy + 94 * s)], 9 * s), MARBLE_D * 0.7, R=3 * s, stack=True, carve=True, **kw))
+    out.append(P(multi([rrect(cx - 112 * s, cy - 30 * s, 102 * s, 64 * s, 22 * s), rrect(cx + 10 * s, cy - 30 * s, 102 * s, 64 * s, 22 * s),
+                        line([(cx - 14 * s, cy - 12 * s), (cx + 14 * s, cy - 12 * s)], 12 * s)]), INKC, R=20 * s, gloss=0.95, stack=True, k=0.8, **kw))
+    band = [(cx + math.cos(a) * 152 * s, cy - 20 * s + math.sin(a) * 168 * s) for a in [math.radians(180 + i * 4.5) for i in range(41)]]
+    out.append(P(line(band, 30 * s), PHONES, R=14 * s, gloss=0.4, z=z + 10, **kw))
+    out.append(P(multi([rrect(cx - 182 * s, cy - 60 * s, 66 * s, 124 * s, 28 * s), rrect(cx + 116 * s, cy - 60 * s, 66 * s, 124 * s, 28 * s)]),
+                 PHONES, R=30 * s, gloss=0.4, z=z + 12, **kw))
+    return out
+
+
+def wall_clock(x, y, r, t=0.0, tick=True, screen=False, z=0):
+    """Round wall clock; the minute hand ticks once per second when tick=True."""
+    kw = dict(screen=screen)
+    a = (math.floor(t) if tick else t) * 2 * math.pi / 12 - math.pi / 2
+    return [P(circle(x, y, r), WOOD_D, R=r * 0.3, z=z, **kw), P(circle(x, y, r * 0.82), WHITE, R=r * 0.2, z=z + 2, **kw),
+            P(multi([circle(x + math.cos(k * math.pi / 6) * r * 0.66, y + math.sin(k * math.pi / 6) * r * 0.66, r * 0.05) for k in range(12)]), INKC, R=3, stack=True, k=0.5, **kw),
+            P(multi([line([(x, y), (x + math.cos(a) * r * 0.62, y + math.sin(a) * r * 0.62)], r * 0.08),
+                     line([(x, y), (x + r * 0.35 * math.cos(-2.2), y + r * 0.35 * math.sin(-2.2))], r * 0.1)]), INKC, R=4, stack=True, k=0.7, **kw)]
+
+
+def microphone(x, y, ang, s=1.0, col=None, screen=False, z=0):
+    """Hand-held interview microphone poking in: head at (x, y), handle pointing back along ang+pi."""
+    kw = dict(screen=screen)
+    col = rgb('#3A3F48') if col is None else col
+    dx, dy = math.cos(ang), math.sin(ang)
+    return [P(line([(x - dx * 700 * s, y - dy * 700 * s), (x - dx * 60 * s, y - dy * 60 * s)], 46 * s), col, R=20 * s, z=z, gloss=0.5, **kw),
+            P(circle(x, y, 58 * s), rgb('#9AA4AE'), R=44 * s, z=z + 4, gloss=0.6, **kw),
+            P(multi([line([(x - 40 * s, y + k * 16 * s), (x + 40 * s, y + k * 16 * s)], 4 * s) for k in range(-2, 3)]), rgb('#6E7680'), R=2, stack=True, carve=True, **kw)]
+
+
+def small_figure(x, yf, s=1.0, body=None, look=(0.0, 0.0), arms=None, mouth='smile', skin=None, screen=False, z=0):
+    """Small generic clay person (bean body, round head), feet at yf. look shifts the eyes (-1..1).
+    arms: None | 'crossed' | 'hold' (right hand up at shoulder height – returned as hand position for a flag pole).
+    mouth: 'smile' | 'flat'. Returns (pieces, hand_xy)."""
+    kw = dict(screen=screen)
+    body = BLUE if body is None else body
+    skin = SKIN if skin is None else skin
+    out = [P(multi([ellipse(x - 20 * s, yf - 8 * s, 22 * s, 11 * s), ellipse(x + 20 * s, yf - 8 * s, 22 * s, 11 * s)]), INKC, R=8 * s, z=z, **kw),
+           P(ellipse(x, yf - 85 * s, 52 * s, 78 * s), body, R=44 * s, z=z, gloss=0.15, **kw)]
+    hand = None
+    if arms == 'crossed':
+        out.append(P(rrect(x - 56 * s, yf - 120 * s, 112 * s, 36 * s, 18 * s), body * 0.82, R=15 * s, z=z + 8, **kw))
+        out.append(P(multi([circle(x - 40 * s, yf - 102 * s, 13 * s), circle(x + 40 * s, yf - 102 * s, 13 * s)]), skin, R=10 * s, z=z + 12, **kw))
+    elif arms == 'hold':
+        hand = (x + 52 * s, yf - 128 * s)
+        out.append(P(line([(x + 34 * s, yf - 120 * s), hand], 24 * s), body * 0.85, R=11 * s, z=z + 8, **kw))
+        out.append(P(circle(*hand, 14 * s), skin, R=11 * s, z=z + 14, **kw))
+    hx, hy = x, yf - 195 * s
+    out.append(P(circle(hx, hy, 46 * s), skin, R=42 * s, z=z, gloss=0.15, **kw))
+    out.append(P(multi([circle(hx + dx * s + look[0] * 10 * s, hy - 6 * s + look[1] * 6 * s, 6.5 * s) for dx in (-15, 15)]), INKC, R=5 * s, stack=True, k=0.6, gloss=0.6, **kw))
+    def m(ctx):
+        ctx.set_line_width(5 * s); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        mx = hx + look[0] * 8 * s
+        if mouth == 'flat':
+            ctx.move_to(mx - 11 * s, hy + 20 * s); ctx.line_to(mx + 11 * s, hy + 20 * s); ctx.stroke()
+        else:
+            ctx.arc(mx, hy + 8 * s, 13 * s, 0.25 * math.pi, 0.75 * math.pi); ctx.stroke()
+    out.append(P(m, rgb('#6A2E2A'), R=2 * s, stack=True, carve=True, **kw))
+    return out, hand

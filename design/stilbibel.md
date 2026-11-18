@@ -22,7 +22,8 @@
 
 ## Udseende
 - **Animationsstilen er godkendt** (både clay og pixel80s – Geminiderne fik ros 16. nov.).
-- **Husets standard er modellervoks / stop-motion** (`clay`): fingeraftryk, bløde skygger, varmt lys, 12 fps med let jitter.
+- **Husets standard er modellervoks / stop-motion** (`clay`): fingeraftryk, bløde skygger, varmt lys, 12 fps med let jitter. **Marcus og partneren er store fans af modellervoksen (18. nov. 2026)** – den er førstevalg.
+- `pixel80s`: Marcus kan lide den; partneren syntes, der var noget galt med renderingen. 18. nov. rettet: én encode i høj kvalitet, pixel-klip leveres i 1440×2560 med skarpe 8-px pixels (før: dobbelt encode og kun 1,5 Mbit/s). Afventer partnerens dom på den nye version.
 - **Animatoren må skifte stil pr. klip**, når emne, tidsperiode eller trends taler for det – fx **80'er-pixel/spilkonsol (`pixel80s`) til astronomi**. Marcus har godkendt denne frihed (16. nov. 2026). Instruktøren vurderer om valget løfter klippet.
 - Det der ALDRIG skifter (kanalens genkendelighed): Puck-stemmen, tempo, lærer-tone, ord-for-ord undertekster med gule highlights.
 - **Sammenhængende**: samme figur/sted gennem korte klip, kamera der følger uden hårde klip.
@@ -32,3 +33,5 @@
 
 ## Afvist / undgå
 - Generisk stemme (Andrew) · for langsomt tempo · indholdsmæssigt usammenhængende scener · flad 2D-cartoon (v1).
+- Kanalnavnet "Déjà History" og timeglas-logoet (18. nov.) → nu **History Did It First** med marmorbusten.
+- Taglinen "Trends explained in 30 seconds" (18. nov.) – ingen "30 sekunder"-løfter i branding.

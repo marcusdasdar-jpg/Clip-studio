@@ -67,3 +67,29 @@ Næste gang: fyld åbningen af asteroide-scenen; mere liv i nederste del af bakk
 **Samlet: 8/10 · Viral-chance: Middel-høj (postet 10.–12. dec.) · Profil-værdi: Middel-høj**
 **Strategisk råd:** Gør det til serie ("Space Rocks, part 1") – næste: "Why the Moon has craters but Earth doesn't".
 **Krav til næste klip:** ingen frames hvor hovedobjektet er under ~10 % af billedet; maks. én label ad gangen.
+
+---
+## 18. nov. 2026 – "Big Three: Yalta 1945 ↔ Shenzhen 2026" (History Did It First, ~44 s, clay) – manus-review
+**Anledning:** Marcus' idé. Trump, Xi og Putin holder deres første trepartsmøde nogensinde torsdag 19. nov. på APEC-topmødet i Shenzhen; AP, Reuters og Al Jazeera sammenligner selv med Yalta 1945 → perfekt "History Did It First"-emne og tidsaktuelt.
+**Hook-gate:** A "Three leaders decided a country's future, and that country wasn't even in the room." + overlay "NOT EVEN INVITED." – Manuskriptforfatteren 22/25, Instruktøren 21/25 (stop-power 4: "a country" er lidt abstrakt, men den tomme POLAND-stol løser det visuelt). **Bestået.**
+**Manus: 8/10.** Neutral og fair: ingen vurdering af nogen leder, ingen forudsigelser, parallellen er mønsteret (tre magter ved ét bord, andre lande udenfor) og slutter med et åbent spørgsmål → kommentarer. Ærligt om årsag/virkning (Yalta alene "skabte" ikke Østblokken). Tidssikkert formuleret ("this week … meet").
+**Risici:** politisk emne kan give kommentar-krig (godt for engagement, men moderér). Hvis mødet aflyses/flyttes før upload, skal beat 2 og 8 skrives om – tjek nyheder før upload.
+**Upload:** torsdag 19. nov. kl. 15:00 ET (21:00 dansk), samme dag som mødet.
+
+## 18. nov. 2026 – Teknik: pixel-renderingen
+Partneren mente, der var noget galt med renderingen. Fund: videoen blev encodet to gange (CRF 18 → CRF 25 "veryfast") og endte på ~1,5 Mbit/s – for lidt til skarp pixel-grafik med dithering og scanlines; kanterne smurte ud. **Rettet:** én encode (preset slow), pixel80s skaleres nearest-neighbour ×4/3 til 1440×2560 = præcis 8-px pixels (YouTube giver også 1440p-uploads en bedre encode), clay CRF 19. Geminids gen-renderet: 3,2 Mbit/s, 1440×2560. Release-tag er nu `clip-trend-geminids-rock-not-comet`.
+
+## 18. nov. 2026 – "Big Three: Yalta" – stills-review (34 stills, 0–49 s)
+| Kriterie | Score | Hvorfor |
+|---|---|---|
+| Hook (0–2 s) | 8,5/10 | Tom POLAND-stol forrest + "NOT EVEN INVITED." fra frame 0, kameraet skubber allerede ind. Virker uden lyd. |
+| Forklaring / faglighed | 8/10 | Besættelseszoner, FN, Polen, Den Kolde Krig forklaret i ord og billeder (kort der skilles, hængelås på valgurnen). |
+| Fortælling | 8,5/10 | Én verden: samme rundbord 1945 og nu, kort på bordet, loop tilbage til stolen. |
+| Visuelt | 8/10 | Flot ler. Svagest: det store Europa-kort (33–35 s) er lille og groft, og split-screen er småt. |
+| Neutralitet | 9/10 | Alle ledere er ens, generiske figurer. Instruktøren skiftede "="-mærket i split-screen til "?" – "=" ville være en dom; manus siger "Today's world is different". |
+| Retention-risiko | 7/10 | 49 s er langt for Shorts; kort-sekvensen midt i er hvor folk kan falde fra. |
+| Del-/kommentar-værdi | 8,5/10 | Slutter på "Who isn't in the room?" + dagsaktuelt. |
+| Profil-værdi | 8/10 | Definerer kanalen: historie som forklarer dagens nyhed. Maskot-busten cameo i loopet. |
+
+**Samlet: 8/10 · Godkendt til render · Viral-chance: Middel-høj hvis uploadet på mødedagen.**
+**Krav til næste historieklip:** maks. ~40 s; kort skal fylde mindst halvdelen af billedet.
