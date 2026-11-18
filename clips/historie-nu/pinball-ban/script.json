@@ -1,0 +1,100 @@
+{
+  "title": "New York's pinball ban, 1942 to 1976 - and this week's GTA 6 launch",
+  "channel": "historie-nu",
+  "slug": "pinball-ban",
+  "style": "clay",
+  "hook_overlay": "BANNED FOR 34 YEARS",
+  "caption_y": 1380,
+  "transitions": "whip",
+  "youtube": {
+    "title": "Before GTA 6, New York banned pinball",
+    "description": "In 1942 New York City banned pinball as gambling, and Mayor Fiorello La Guardia smashed seized machines for the press. Early machines had no flippers (they arrived in 1947), so it really was mostly luck. In 1976 writer Roger Sharpe called his shot in front of the City Council, and the 34-year ban ended. This week GTA 6 (rated M, 17+) launched: new game, same old question.\nSources: History.com, 99% Invisible, Mental Floss, Atlas Obscura, 6sqft (pinball ban, flippers, Roger Sharpe); Smithsonian Magazine, Reason, CBLDF (comics, arcade and video game panics); GamingHQ, Timesaver (GTA 6 rating and date).",
+    "hashtags": [
+      "#history",
+      "#gta6",
+      "#shorts"
+    ]
+  },
+  "scenes": [
+    {
+      "beat": "hook",
+      "text": "A mayor smashed this game with a sledgehammer. Not a video game. Pinball.",
+      "hl": [
+        "sledgehammer.",
+        "Pinball."
+      ],
+      "see": "Frame 1 ALREADY MOVING: low angle, slow push-in on a glossy 1940s clay pinball machine (bumpers, lit backglass with an abstract starburst, no text) in a warm, smoky arcade. A generic clay mayor (round, dark suit, hat, no likeness) already mid-swing with a big sledgehammer. Impact lands on 'sledgehammer' (~1.0 s): glass pops, springs and clay balls bounce out - machine only, no person hurt. On 'Pinball.' a steel ball rolls to camera. Overlay 'BANNED FOR 34 YEARS' top from frame 0."
+    },
+    {
+      "beat": "ban",
+      "text": "New York, nineteen forty two. The city banned pinball. Police seized thousands of machines, and Mayor La Guardia smashed them for the cameras.",
+      "hl": [
+        "banned",
+        "cameras."
+      ],
+      "see": "Whip to a sepia clay New York street, '1942' formed in clay on a brick wall. Generic clay police officers wheel pinball machines out of a candy store on hand trucks (a long line of them = 'thousands'). Then a press scene: clay photographers with flash bulbs (white pop + flash sound) as the mayor figure raises the hammer. End on a garbage barge piled with broken machines sliding into grey clay water (confiscated machines really were dumped in the water)."
+    },
+    {
+      "beat": "why",
+      "text": "His reason? Gambling that stole kids' lunch money. And back then, it was mostly luck: no flippers, just launch and hope.",
+      "hl": [
+        "Gambling",
+        "luck:"
+      ],
+      "see": "Close-up of a clay kid's hand dropping a nickel in the coin slot; a paper lunch bag with a sad face beside it (on 'lunch money'). Then top-down POV of an old flipperless playfield: plunger shoots the ball, it bounces randomly between pins; a clay dice icon / '?' pops up on 'luck'. Small tag 'NO FLIPPERS' - one label only."
+    },
+    {
+      "beat": "flippers",
+      "text": "In nineteen forty seven, flippers let you aim, so luck became skill. The ban stayed anyway, for decades.",
+      "hl": [
+        "flippers",
+        "skill."
+      ],
+      "see": "Clay '1947' stamp. Two clay flippers squish into place at the bottom of the playfield and snap upward, sending the ball on a clean aimed line (dotted aim line). The '?' dice icon morphs into a clay target. On 'stayed anyway' cut to a big clay padlock on an arcade door, a clay wall calendar flipping 1947 ... 1960 ... 1976 with dust building up."
+    },
+    {
+      "beat": "sharpe",
+      "text": "Nineteen seventy six. A young writer, Roger Sharpe, stood before the city council and called his shot: middle lane.",
+      "hl": [
+        "called",
+        "shot:"
+      ],
+      "see": "Whip into a 1970s wood-paneled clay hearing room, '1976' in clay. Row of generic council members behind a long desk, arms crossed. A generic young clay man (70s hair, wide collar, no likeness) at a pinball machine. On 'called his shot' he points at the playfield; a glowing arrow draws down the MIDDLE lane. Council members lean in (tension)."
+    },
+    {
+      "beat": "shot",
+      "text": "He pulled the plunger. Middle lane. The ban was over.",
+      "hl": [
+        "plunger.",
+        "over."
+      ],
+      "see": "Extreme close-up of the PLUNGER (the famous shot was a plunger shot, not a flipper shot): spring pulls back, releases. POV ride with the ball down the middle lane, hits exactly the lit target - 'DING'. Cut to the council: a clay gavel bangs; the padlock from the flippers beat pops open; the arcade lights come back on."
+    },
+    {
+      "beat": "parallel",
+      "text": "Comics, pinball, arcades, video games. Each got the same question: is it bad for kids?",
+      "hl": [
+        "same",
+        "kids?"
+      ],
+      "see": "Fast clay conveyor/flip-book of eras, each with a worried clay adult silhouette next to it: a 1950s comic book (blank generic cover, no real characters) -> pinball -> a generic 1980s arcade cabinet (blank screen glow, no real game) -> a generic 1990s game cartridge/console box (no brand shapes). A big clay speech bubble 'BAD FOR KIDS?' stays the same over every one."
+    },
+    {
+      "beat": "now",
+      "text": "This week, GTA Six came out, rated M for seventeen and up. New game, same old question.",
+      "hl": [
+        "week,",
+        "question."
+      ],
+      "see": "Split screen THEN | NOW: left = sepia 1940s pinball machine, right = fresh-colored generic game controller (rounded clay shape, NO real console/brand design, no GTA art, no logos, no game footage). Small generic rating-style badge 'M 17+' on the NOW side (plain square, not the ESRB logo) and a clay calendar 'THIS WEEK'. The same 'BAD FOR KIDS?' speech bubble floats above BOTH halves. Nothing from GTA 6 is shown."
+    },
+    {
+      "beat": "loop",
+      "text": "Once, that question came with a sledgehammer.",
+      "hl": [
+        "sledgehammer."
+      ],
+      "see": "Whip back to the warm 1940s arcade: the exact framing of the hook - low angle push-in on the intact pinball machine, the mayor figure lifting the sledgehammer into the same mid-swing pose as frame 0, so it loops straight into 'A mayor smashed this game...'. Optional: marble-bust signature (sunglasses + headphones) as a tiny clay poster on the arcade wall."
+    }
+  ]
+}

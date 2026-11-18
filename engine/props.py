@@ -1590,3 +1590,530 @@ def chat_bubble(x, y, w, h, lines, side='left', col=N_CYAN, ink=N_INK, size=48, 
     for k, s_ in enumerate(lines):
         out.append(P(text(x, y + (k - (n - 1) / 2) * size * 1.35, size, s_, font=font or PIXFONT), ink, R=3, screen=screen))
     return out
+
+
+# =====================================================================================
+# ---------- pinball / game-panic props (clay; made for the pinball-ban clip, generic) ----------
+# No real machine names, cabinet art, console shapes or rating logos: everything here is a generic stand-in.
+PB_COL = dict(body=rgb('#9E2B2B'), trim=rgb('#EFE0B8'), field=rgb('#F3E8CC'), art=rgb('#1F2A57'),
+              burst=rgb('#F2B632'), burst2=rgb('#E8743B'), chrome=rgb('#C9CED6'), leg=rgb('#8E949E'),
+              bump=(rgb('#D8323F'), rgb('#F2B632'), rgb('#2F57B5')), lamp=(rgb('#FF5A4A'), rgb('#FFD23F'), rgb('#59C3F0')))
+STEEL = rgb('#D5DAE2')
+
+
+def pinball_xy(x, yb, s, u, v):
+    """Playfield coordinates -> world. u 0..1 across (0.89..1 = shooter lane on the right), v 0 (far/top) .. 1 (near)."""
+    y = yb - (895 - 455 * v) * s
+    hw = (218 + 44 * v) * s
+    return (x + (u - 0.5) * 2 * hw, y)
+
+
+PB_LANES = (0.285, 0.445, 0.605)       # the three top rollover lanes (MIDDLE = 0.445, centre of the play area)
+
+
+def steel_ball(x, y, r, screen=False, z=0):
+    """Shiny steel pinball."""
+    kw = dict(screen=screen)
+    return [P(circle(x, y, r), STEEL, R=r * 0.9, z=z + 6, gloss=0.95, **kw),
+            P(circle(x - r * 0.35, y - r * 0.38, r * 0.28), WHITE, R=r * 0.2, stack=True, gloss=1.0, **kw)]
+
+
+def pinball_machine(x, yb, s=1.0, t=0.0, title="PINBALL", flippers=0.0, flip=(0.0, 0.0), pins=True, plunger=0.0,
+                    balls=(), lane_glow=0.0, lane=1, lights=1.0, crack=None, glass=True, col=None, head=True,
+                    legs=True, slings=None, screen=False, z=0):
+    """Generic 1940s-style clay pinball machine seen from the front and above, front legs standing at (x, yb).
+    ~1290*s tall (backglass top), ~570*s wide. Map playfield points with pinball_xy(x, yb, s, u, v).
+    flippers 0..1 pops the two flippers in; flip=(left, right) 0 rest .. 1 up. pins: 1940s pin field.
+    plunger 0..1 pulls the knob back; balls = [(u, v), ...]; lane_glow 0..1 lights top lane `lane` (0, 1=MIDDLE, 2).
+    lights 0..1 = bulb brightness (0 = dead after a smash); crack = (u, v, amount) cracks the glass.
+    col: dict overriding PB_COL keys. title: backglass word (keep it generic)."""
+    C = dict(PB_COL); C.update(col or {})
+    kw = dict(screen=screen)
+    M = lambda u, v: pinball_xy(x, yb, s, u, v)
+    out = []
+    blink = lambda k: 0.55 + 0.45 * (math.sin(t * 7 + k * 1.7) > 0)
+    # legs
+    if legs:
+        out.append(P(multi([line([(x + sg * 190 * s, yb - 440 * s), (x + sg * 196 * s, yb - 115 * s)], 26 * s) for sg in (-1, 1)]),
+                     C['leg'] * 0.75, R=10 * s, z=z, **kw))
+        out.append(P(multi([line([(x + sg * 238 * s, yb - 330 * s), (x + sg * 248 * s, yb - 14 * s)], 36 * s) for sg in (-1, 1)]),
+                     C['leg'], R=14 * s, z=z, gloss=0.6, **kw))
+        out.append(P(multi([ellipse(x + sg * 250 * s, yb - 6 * s, 30 * s, 12 * s) for sg in (-1, 1)]), C['leg'] * 0.6, R=8 * s, z=z, **kw))
+    # cabinet body + front apron
+    out.append(P(poly([(x - 288 * s, yb - 300 * s), (x + 288 * s, yb - 300 * s), (x + 288 * s, yb - 432 * s), (x + 240 * s, yb - 918 * s),
+                       (x - 240 * s, yb - 918 * s), (x - 288 * s, yb - 432 * s)]), C['body'], R=34 * s, z=z, gloss=0.3, **kw))
+    out.append(P(rrect(x - 288 * s, yb - 432 * s, 576 * s, 132 * s, 14 * s), C['body'] * 0.82, R=20 * s, z=z + 4, gloss=0.25, **kw))
+    out.append(P(multi([line([(x - 270 * s, yb - 330 * s), (x - 120 * s, yb - 330 * s)], 10 * s), line([(x + 120 * s, yb - 330 * s), (x + 270 * s, yb - 330 * s)], 10 * s)]),
+                 C['trim'], R=4 * s, stack=True, k=0.5, **kw))
+    out.append(P(line([(x - 284 * s, yb - 436 * s), (x + 284 * s, yb - 436 * s)], 20 * s), C['chrome'], R=9 * s, z=z + 10, gloss=0.8, **kw))
+    # coin door
+    out.append(P(rrect(x - 72 * s, yb - 418 * s, 144 * s, 108 * s, 12 * s), C['chrome'] * 0.8, R=14 * s, z=z + 8, gloss=0.6, **kw))
+    out.append(P(multi([rrect(x - 48 * s, yb - 400 * s, 30 * s, 44 * s, 8 * s), rrect(x + 18 * s, yb - 400 * s, 30 * s, 44 * s, 8 * s)]),
+                 C['lamp'][0] * (0.6 + 0.4 * lights), R=6 * s, stack=True, gloss=0.6, **kw))
+    out.append(P(multi([rrect(x - 37 * s, yb - 394 * s, 8 * s, 32 * s, 3 * s), rrect(x + 29 * s, yb - 394 * s, 8 * s, 32 * s, 3 * s)]),
+                 INKC, R=3 * s, stack=True, carve=True, **kw))
+    # plunger (knob pulled toward the viewer = down on screen)
+    px, py = x + 222 * s, yb - 374 * s
+    L = (34 + 62 * plunger) * s
+    out.append(P(circle(px, py, 22 * s), C['chrome'], R=12 * s, z=z + 12, gloss=0.8, **kw))
+    if plunger > 0.05:
+        n = 6
+        coil = [(px + (14 if i % 2 else -14) * s, py + 10 * s + (L - 18 * s) * i / n) for i in range(n + 1)]
+        out.append(P(line(coil, 6 * s), C['chrome'] * 0.8, R=3 * s, z=z + 14, gloss=0.7, **kw))
+    out.append(P(line([(px, py), (px, py + L)], 12 * s), C['chrome'], R=6 * s, z=z + 14, gloss=0.8, **kw))
+    out.append(P(ellipse(px, py + L + 8 * s, 30 * s, 22 * s), C['trim'], R=14 * s, z=z + 18, gloss=0.5, **kw))
+    out.append(P(ellipse(px, py + L + 8 * s, 14 * s, 9 * s), C['bump'][0], R=6 * s, stack=True, k=0.6, **kw))
+    # playfield
+    out.append(P(poly([M(0, 1.0), M(1, 1.0), M(1, 0), M(0, 0)]), C['field'], R=10 * s, z=z + 6, k=0.4, **kw))
+    out.append(P(multi([line([M(0.89, 0.28), M(0.89, 1.0)], 9 * s),
+                        line([M(0.975, 0.32), M(0.965, 0.12), M(0.86, 0.03), M(0.5, 0.012), M(0.14, 0.03), M(0.035, 0.12), M(0.03, 0.32)], 10 * s)]),
+                 C['chrome'], R=4 * s, stack=True, k=0.8, gloss=0.7, **kw))
+    # top lanes
+    posts = [line([M(u, 0.085), M(u, 0.205)], 11 * s) for u in (0.205, 0.365, 0.525, 0.685)]
+    out.append(P(multi(posts), C['chrome'], R=5 * s, stack=True, k=1.0, gloss=0.7, **kw))
+    if lane_glow > 0.02:
+        lu = PB_LANES[lane]
+        out.append(P(poly([M(lu - 0.07, 0.06), M(lu + 0.07, 0.06), M(lu + 0.075, 0.24), M(lu - 0.075, 0.24)]),
+                     C['burst'] * (0.7 + 0.3 * lane_glow), R=6 * s, stack=True, k=0.3, gloss=0.6, **kw))
+    for i, lu in enumerate(PB_LANES):
+        g = lane_glow if i == lane else 0.0
+        cx_, cy_ = M(lu, 0.16)
+        lc = C['lamp'][i % 3] * (0.55 + 0.45 * lights * blink(i)) if g < 0.02 else WHITE
+        out.append(P(ellipse(cx_, cy_, (14 + 10 * g) * s, (10 + 6 * g) * s), lc, R=6 * s, stack=True, gloss=0.8, **kw))
+    # pins (flipperless era)
+    if pins:
+        pp = []
+        for row in range(6):
+            v = 0.29 + row * 0.1
+            for k in range(7):
+                u = 0.08 + k * 0.12 + (0.06 if row % 2 else 0)
+                if u > 0.84: continue
+                if any((u - bu) ** 2 * 4 + (v - bv) ** 2 * 9 < 0.06 for bu, bv in ((0.28, 0.36), (0.61, 0.36), (0.445, 0.53))): continue
+                X_, Y_ = M(u, v)
+                pp.append(circle(X_, Y_, (6 + 2 * v) * s))
+        out.append(P(multi(pp), C['chrome'], R=4 * s, stack=True, k=1.2, gloss=0.8, **kw))
+    # lamp inserts (arrow pointing up the middle)
+    ins = []
+    for k, (u, v) in enumerate(((0.445, 0.66), (0.405, 0.71), (0.485, 0.71), (0.445, 0.76))):
+        X_, Y_ = M(u, v)
+        ins.append((k, ellipse(X_, Y_, 15 * s, 10 * s)))
+    for k, d in ins:
+        out.append(P(d, C['lamp'][k % 3] * (0.45 + 0.55 * lights * blink(k + 3)), R=5 * s, stack=True, k=0.5, gloss=0.7, **kw))
+    # pop bumpers
+    for i, (u, v) in enumerate(((0.28, 0.36), (0.61, 0.36), (0.445, 0.53))):
+        bx, by = M(u, v); r = (34 + 8 * v) * s
+        lit = 0.6 + 0.4 * lights * blink(i + 7)
+        out.append(P(ellipse(bx, by + r * 0.25, r * 1.12, r * 0.78), WHITE * 0.9, R=r * 0.4, z=z + 14, **kw))
+        out.append(P(ellipse(bx, by - r * 0.05, r, r * 0.7), C['bump'][i] * lit, R=r * 0.6, z=z + 22, gloss=0.6, **kw))
+        out.append(P(ellipse(bx, by - r * 0.12, r * 0.45, r * 0.3), WHITE, R=r * 0.3, stack=True, k=0.5, gloss=0.8, **kw))
+    # slingshots + flippers (from 1947)
+    sl = flippers if slings is None else slings
+    if sl > 0.02:
+        out.append(P(multi([poly([M(0.08, 0.70), M(0.08, 0.83), M(0.08 + 0.12 * sl, 0.86)]), poly([M(0.81, 0.70), M(0.81, 0.83), M(0.81 - 0.12 * sl, 0.86)])]),
+                     C['bump'][0], R=8 * s, z=z + 12, gloss=0.4, **kw))
+    if flippers > 0.02:
+        for side, (u0, fl) in enumerate(((0.30, flip[0]), (0.59, flip[1]))):
+            pxf, pyf = M(u0, 0.885)
+            sg = 1 if side == 0 else -1
+            a = (0.5 - 1.0 * fl)
+            dx, dy = math.cos(a) * sg, math.sin(a)
+            Lf = 84 * s * flippers
+            tip = (pxf + dx * Lf, pyf + dy * Lf)
+            out.append(P(line([(pxf, pyf), tip], 30 * s * flippers), C['bump'][0], R=12 * s, z=z + 16, gloss=0.4, **kw))
+            out.append(P(multi([line([(pxf, pyf), tip], 18 * s * flippers), circle(pxf, pyf, 14 * s * flippers)]), WHITE, R=8 * s, z=z + 20, gloss=0.5, **kw))
+    # apron + drain
+    out.append(P(poly([M(0, 0.93), M(0.89, 0.93), M(0.89, 1.0), M(0, 1.0)]), C['trim'] * 0.92, R=8 * s, stack=True, k=0.6, **kw))
+    dx_, dy_ = M(0.445, 0.955)
+    out.append(P(ellipse(dx_, dy_, 44 * s, 13 * s), INKC, R=5 * s, stack=True, carve=True, **kw))
+    # balls
+    for b in balls:
+        bx, by = M(b[0], b[1])
+        out += steel_ball(bx, by - 6 * s, (15 + 3 * b[1]) * s * (b[2] if len(b) > 2 else 1.0), screen=screen, z=z + 20)
+    # glass: reflections + crack
+    if glass:
+        out.append(P(multi([line([M(0.04, 0.42), M(0.2, 0.1)], 10 * s), line([M(0.1, 0.44), M(0.24, 0.17)], 5 * s)]),
+                     rgb('#FBFDFF'), R=2 * s, stack=True, k=0.05, gloss=0.9, clay=False, **kw))
+    if crack is not None and crack[2] > 0.02:
+        cu, cv, ca = crack
+        cx_, cy_ = M(cu, cv)
+        rr = random.Random(4)
+        lines_ = []
+        for k in range(9):
+            a = k * 2 * math.pi / 9 + rr.uniform(-0.2, 0.2)
+            L1 = rr.uniform(90, 200) * s * ca
+            mid = (cx_ + math.cos(a) * L1 * 0.5 + rr.uniform(-12, 12) * s, cy_ + math.sin(a) * L1 * 0.5 * 0.7)
+            lines_.append(line([(cx_, cy_), mid, (cx_ + math.cos(a) * L1, cy_ + math.sin(a) * L1 * 0.7)], 5 * s))
+        lines_.append(line([(cx_ + math.cos(a) * 50 * s * ca, cy_ + math.sin(a) * 35 * s * ca) for a in [i * 0.7 for i in range(10)]], 5 * s))
+        out.append(P(multi(lines_), WHITE, R=2 * s, z=z + 44, gloss=0.9, clay=False, **kw))
+    # backglass head
+    if head:
+        out.append(P(ellipse(x, yb - 1262 * s, 250 * s, 58 * s), C['body'], R=30 * s, z=z, gloss=0.3, **kw))
+        out.append(P(rrect(x - 250 * s, yb - 1270 * s, 500 * s, 375 * s, 22 * s), C['body'], R=30 * s, z=z + 2, gloss=0.3, **kw))
+        out.append(P(rrect(x - 218 * s, yb - 1242 * s, 436 * s, 318 * s, 14 * s), C['art'], R=12 * s, stack=True, k=0.4, gloss=0.5, **kw))
+        bx, by = x, yb - 1062 * s
+        rays = []
+        for k in range(16):
+            a = k * math.pi / 8 + t * 0.15
+            r1 = (150 if k % 2 == 0 else 105) * s
+            rays.append(poly([(bx + math.cos(a - 0.11) * 30 * s, by + math.sin(a - 0.11) * 30 * s), (bx + math.cos(a) * r1, by + math.sin(a) * r1 * 0.78),
+                              (bx + math.cos(a + 0.11) * 30 * s, by + math.sin(a + 0.11) * 30 * s)]))
+        def clip_art(ctx, rays=rays):
+            ctx.save(); ctx.rectangle(x - 214 * s, yb - 1238 * s, 428 * s, 310 * s); ctx.clip()
+            for f in rays: f(ctx)
+            ctx.restore()
+        out.append(P(clip_art, C['burst2'] * (0.6 + 0.4 * lights), R=5 * s, stack=True, k=0.4, **kw))
+        out.append(P(circle(bx, by, 62 * s), C['burst'] * (0.6 + 0.4 * lights), R=26 * s, stack=True, k=0.6, gloss=0.6, **kw))
+        out.append(P(star4(bx, by, 48 * s), WHITE, R=8 * s, stack=True, k=0.5, gloss=0.6, **kw))
+        if title:
+            fs = min(78 * s, 400 * s / max(1, len(title)) * 1.5)
+            out.append(P(text(x + 4 * s, yb - 1170 * s + 5 * s, fs, title), C['burst2'] * 0.6, R=4 * s, stack=True, k=0.5, **kw))
+            out.append(P(text(x, yb - 1170 * s, fs, title), C['burst'] * (0.7 + 0.3 * lights), R=6 * s, stack=True, k=0.8, gloss=0.5, **kw))
+        # score window
+        out.append(P(rrect(x - 90 * s, yb - 975 * s, 180 * s, 38 * s, 8 * s), INKC, R=5 * s, stack=True, carve=True, **kw))
+        out.append(P(multi([circle(x - 60 * s + k * 40 * s, yb - 956 * s, 9 * s) for k in range(4)]), C['burst'] * (0.4 + 0.6 * lights), R=4 * s, stack=True, gloss=0.6, **kw))
+        # chasing bulbs round the frame
+        bulbs = ([(x - 236 * s + k * 472 * s / 9, yb - 1256 * s) for k in range(10)] +
+                 [(x - 236 * s, yb - 1210 * s + k * 280 * s / 4) for k in range(5)] + [(x + 236 * s, yb - 1210 * s + k * 280 * s / 4) for k in range(5)])
+        on = [circle(bx_, by_, 10 * s) for i, (bx_, by_) in enumerate(bulbs) if lights > 0.3 and (i + int(t * 8)) % 3 == 0]
+        off = [circle(bx_, by_, 10 * s) for i, (bx_, by_) in enumerate(bulbs) if not (lights > 0.3 and (i + int(t * 8)) % 3 == 0)]
+        out.append(P(multi(off), C['trim'] * 0.7, R=6 * s, stack=True, gloss=0.6, **kw))
+        if on:
+            out.append(P(multi(on), rgb('#FFF3B0'), R=6 * s, stack=True, gloss=0.9, **kw))
+    return out
+
+
+def pinball_icon(x, yb, s=1.0, col=None, rot=0.0, screen=False, z=0):
+    """Cheap small pinball machine silhouette (5 pieces) for piles, trucks and hand trucks. ~1290*s tall like the big one."""
+    C = dict(PB_COL); C.update(col or {})
+    kw = dict(screen=screen)
+    c, sn = math.cos(rot), math.sin(rot)
+    R_ = lambda dx, dy: (x + dx * s * c - dy * s * sn, yb + dx * s * sn + dy * s * c)
+    pg = lambda pts: poly([R_(*p) for p in pts])
+    return [P(multi([line([R_(-240, -330), R_(-248, -10)], 36 * s), line([R_(240, -330), R_(248, -10)], 36 * s)]), C['leg'], R=10 * s, z=z, **kw),
+            P(pg([(-288, -300), (288, -300), (288, -432), (240, -918), (-240, -918), (-288, -432)]), C['body'], R=26 * s, z=z, gloss=0.3, **kw),
+            P(pg([(-260, -440), (260, -440), (218, -895), (-218, -895)]), C['field'], R=10 * s, stack=True, k=0.4, **kw),
+            P(pg([(-250, -1270), (250, -1270), (250, -895), (-250, -895)]), C['body'], R=26 * s, z=z + 2, **kw),
+            P(pg([(-200, -1220), (200, -1220), (200, -945), (-200, -945)]), C['art'], R=8 * s, stack=True, k=0.4, **kw),
+            P(multi([circle(*R_(0, -1080), 80 * s), circle(*R_(-110, -560), 40 * s), circle(*R_(110, -560), 40 * s), circle(*R_(0, -700), 40 * s)]),
+              C['burst'], R=10 * s, stack=True, k=0.5, gloss=0.5, **kw)]
+
+
+def sledgehammer(x, y, ang, s=1.0, L=430, head=None, handle=None, screen=False, z=0):
+    """Sledgehammer: handle starts at (x, y) (below the lower hand) and points along `ang` (radians) for L*s;
+    the iron head sits across the end. Use sledgehammer_head() for the strike point."""
+    kw = dict(screen=screen)
+    head = rgb('#59606B') if head is None else head
+    handle = rgb('#B98652') if handle is None else handle
+    dx, dy = math.cos(ang), math.sin(ang)
+    px, py = -dy, dx
+    hx, hy = x + dx * L * s, y + dy * L * s
+    hw, hl = 46 * s, 96 * s
+    pts = [(hx + px * hl - dx * hw, hy + py * hl - dy * hw), (hx + px * hl + dx * hw, hy + py * hl + dy * hw),
+           (hx - px * hl + dx * hw, hy - py * hl + dy * hw), (hx - px * hl - dx * hw, hy - py * hl - dy * hw)]
+    return [P(line([(x, y), (hx, hy)], 26 * s), handle, R=12 * s, z=z, gloss=0.35, **kw),
+            P(poly(pts), head, R=30 * s, z=z + 10, gloss=0.75, **kw),
+            P(multi([line([(hx + px * hl * 0.95 - dx * hw * 0.8, hy + py * hl * 0.95 - dy * hw * 0.8), (hx + px * hl * 0.95 + dx * hw * 0.8, hy + py * hl * 0.95 + dy * hw * 0.8)], 12 * s),
+                     line([(hx - px * hl * 0.95 - dx * hw * 0.8, hy - py * hl * 0.95 - dy * hw * 0.8), (hx - px * hl * 0.95 + dx * hw * 0.8, hy - py * hl * 0.95 + dy * hw * 0.8)], 12 * s)]),
+              head * 0.7, R=4 * s, stack=True, k=0.5, **kw)]
+
+
+def sledgehammer_head(x, y, ang, s=1.0, L=430):
+    return (x + math.cos(ang) * L * s, y + math.sin(ang) * L * s)
+
+
+def standing_figure(x, yf, s=1.0, suit=None, hands=None, hat=None, hair=None, hair_style='short', collar=None,
+                    tie=None, skin=None, look=(0.0, 0.0), mouth='smile', bend=1.0, screen=False, z=0):
+    """GENERIC standing clay person (same round face as seated_figure – no likeness), feet at yf, ~470*s tall.
+    hands = ((lx, ly), (rx, ry)) world targets for the left/right hand (None = arms hang down); elbows bend outward
+    by `bend`. hat: None | 'fedora'. hair_style: 'short' | 'shag' (70s). collar: None | 'wide' (70s shirt collar).
+    Returns (body, arms): draw a held tool between them so the hands sit on top."""
+    kw = dict(screen=screen)
+    suit = NAVY if suit is None else suit
+    hair = rgb('#5A4636') if hair is None else hair
+    skin = SKIN if skin is None else skin
+    body, arms = [], []
+    body.append(P(multi([line([(x + sg * 26 * s, yf - 160 * s), (x + sg * 28 * s, yf - 18 * s)], 42 * s) for sg in (-1, 1)]), suit * 0.8, R=18 * s, z=z, **kw))
+    body.append(P(multi([ellipse(x + sg * 34 * s, yf - 10 * s, 34 * s, 15 * s) for sg in (-1, 1)]), INKC, R=10 * s, z=z, gloss=0.4, **kw))
+    body.append(P(ellipse(x, yf - 230 * s, 86 * s, 118 * s), suit, R=60 * s, z=z, gloss=0.15, **kw))
+    if collar == 'wide':
+        body.append(P(multi([poly([(x - 8 * s, yf - 330 * s), (x - 70 * s, yf - 330 * s), (x - 20 * s, yf - 250 * s)]),
+                             poly([(x + 8 * s, yf - 330 * s), (x + 70 * s, yf - 330 * s), (x + 20 * s, yf - 250 * s)])]), WHITE, R=8 * s, stack=True, k=0.5, **kw))
+        if tie is not None:
+            body.append(P(poly([(x - 14 * s, yf - 318 * s), (x + 14 * s, yf - 318 * s), (x + 26 * s, yf - 210 * s), (x, yf - 190 * s), (x - 26 * s, yf - 210 * s)]),
+                          tie, R=8 * s, stack=True, k=0.6, gloss=0.3, **kw))
+    else:
+        body.append(P(poly([(x - 34 * s, yf - 330 * s), (x + 34 * s, yf - 330 * s), (x, yf - 232 * s)]), WHITE, R=8 * s, stack=True, k=0.5, **kw))
+        tie = rgb('#D9A23A') if tie is None else tie
+        body.append(P(poly([(x - 10 * s, yf - 322 * s), (x + 10 * s, yf - 322 * s), (x + 15 * s, yf - 252 * s), (x, yf - 232 * s), (x - 15 * s, yf - 252 * s)]),
+                      tie, R=6 * s, stack=True, k=0.6, gloss=0.3, **kw))
+        body.append(P(multi([line([(x - 34 * s, yf - 330 * s), (x - 52 * s, yf - 210 * s)], 10 * s), line([(x + 34 * s, yf - 330 * s), (x + 52 * s, yf - 210 * s)], 10 * s)]),
+                      suit * 0.75, R=4 * s, stack=True, carve=True, **kw))
+    hx, hy = x, yf - 398 * s
+    if hair_style == 'shag':
+        body.append(P(ellipse(hx, hy + 4 * s, 82 * s, 80 * s), hair, R=40 * s, z=z, gloss=0.2, **kw))
+    body.append(P(rrect(hx - 26 * s, hy + 34 * s, 52 * s, 50 * s, 16 * s), skin * 0.92, R=16 * s, z=z, **kw))
+    if hair_style != 'shag':
+        body.append(P(multi([circle(hx - 60 * s, hy + 4 * s, 15 * s), circle(hx + 60 * s, hy + 4 * s, 15 * s)]), skin * 0.95, R=10 * s, z=z, **kw))
+    body.append(P(circle(hx, hy, 62 * s), skin, R=58 * s, z=z, gloss=0.18, **kw))
+    if hair_style == 'shag':
+        def bangs(ctx):
+            ctx.arc(hx, hy + 2 * s, 68 * s, math.pi * 1.0, math.pi * 2.0)
+            ctx.curve_to(hx + 40 * s, hy - 14 * s, hx - 30 * s, hy - 30 * s, hx - 68 * s, hy + 2 * s)
+            ctx.close_path(); ctx.fill()
+        body.append(P(bangs, hair, R=20 * s, stack=True, k=0.8, gloss=0.2, **kw))
+    elif hat is None:
+        def cap(ctx):
+            ctx.arc(hx, hy + 2 * s, 66 * s, math.pi * 1.02, math.pi * 1.98)
+            ctx.curve_to(hx + 50 * s, hy - 26 * s, hx - 20 * s, hy - 40 * s, hx - 66 * s, hy - 6 * s)
+            ctx.close_path(); ctx.fill()
+        body.append(P(cap, hair, R=20 * s, stack=True, k=0.8, gloss=0.2, **kw))
+    lx, ly = look
+    body.append(P(multi([circle(hx + dx * s + lx * 6 * s, hy - 2 * s + ly * 4 * s, 8.5 * s) for dx in (-22, 22)]), INKC, R=7 * s, stack=True, k=0.6, gloss=0.6, **kw))
+    body.append(P(ellipse(hx + lx * 5 * s, hy + 14 * s, 11 * s, 13 * s), skin * 0.93, R=10 * s, stack=True, k=0.7, **kw))
+    def m(ctx):
+        ctx.set_line_width(5.5 * s); ctx.set_line_cap(cairo.LINE_CAP_ROUND)
+        mx = hx + lx * 5 * s
+        if mouth == 'flat':
+            ctx.move_to(mx - 13 * s, hy + 32 * s); ctx.line_to(mx + 13 * s, hy + 32 * s); ctx.stroke()
+        elif mouth == 'o':
+            ctx.arc(mx, hy + 32 * s, 9 * s, 0, 2 * math.pi); ctx.fill()
+        else:
+            ctx.arc(mx, hy + 18 * s, 17 * s, 0.25 * math.pi, 0.75 * math.pi); ctx.stroke()
+    body.append(P(m, rgb('#6A2E2A'), R=3 * s, stack=True, carve=True, **kw))
+    if hat == 'fedora':
+        hc = rgb('#6E6A66') if hair is None else hair
+        body.append(P(ellipse(hx, hy - 44 * s, 98 * s, 22 * s), hc, R=14 * s, z=z + 30, gloss=0.2, **kw))
+        body.append(P(rrect(hx - 58 * s, hy - 124 * s, 116 * s, 86 * s, 34 * s), hc, R=34 * s, z=z + 30, gloss=0.2, **kw))
+        body.append(P(rrect(hx - 58 * s, hy - 66 * s, 116 * s, 18 * s, 6 * s), INKC * 1.5, R=6 * s, stack=True, k=0.4, **kw))
+        body.append(P(line([(hx - 20 * s, hy - 118 * s), (hx + 20 * s, hy - 118 * s)], 10 * s), hc * 0.8, R=4 * s, stack=True, carve=True, **kw))
+    # arms
+    for side, sg in ((0, -1), (1, 1)):
+        sx, sy = x + sg * 70 * s, yf - 300 * s
+        if hands is None or hands[side] is None:
+            tx, ty = x + sg * 96 * s, yf - 150 * s
+        else:
+            tx, ty = hands[side]
+        mx, my = (sx + tx) / 2, (sy + ty) / 2
+        dl = math.hypot(tx - sx, ty - sy) or 1
+        reach = 250 * s
+        bulge = math.sqrt(max(0.0, (reach / 2) ** 2 - (dl / 2) ** 2)) * bend
+        nx, ny = -(ty - sy) / dl, (tx - sx) / dl
+        if nx * sg < 0: nx, ny = -nx, -ny
+        if ny < -0.2 and abs(nx) < 0.5: nx, ny = sg * 0.8, 0.6
+        ex, ey = mx + nx * bulge, my + ny * bulge
+        arms.append(P(line([(sx, sy), (ex, ey), (tx, ty)], 40 * s), suit * 0.9, R=18 * s, z=z + 20, **kw))
+        arms.append(P(circle(tx, ty, 26 * s), skin, R=18 * s, z=z + 30, **kw))
+    return body, arms
+
+
+def press_camera(x, y, s=1.0, flash=0.0, facing=1, screen=False, z=0):
+    """1940s press camera in profile (lens pointing along `facing` ±1) with a round flash reflector.
+    (x, y) = body centre, ~260*s wide. flash 0..1 = flash-bulb burst."""
+    kw = dict(screen=screen)
+    f = facing
+    out = [P(rrect(x - 80 * s, y - 62 * s, 160 * s, 124 * s, 14 * s), rgb('#2E2C2F'), R=24 * s, z=z, gloss=0.4, **kw),
+           P(poly([(x + f * 60 * s, y - 52 * s), (x + f * 140 * s, y - 40 * s), (x + f * 140 * s, y + 40 * s), (x + f * 60 * s, y + 52 * s)]), rgb('#3A3A3E'), R=20 * s, z=z, **kw),
+           P(multi([line([(x + f * (70 + k * 16) * s, y - 46 * s), (x + f * (70 + k * 16) * s, y + 46 * s)], 5 * s) for k in range(4)]), rgb('#1E1C1F'), R=3 * s, stack=True, carve=True, **kw),
+           P(ellipse(x + f * 150 * s, y, 22 * s, 46 * s), rgb('#9AA4AE'), R=14 * s, z=z + 6, gloss=0.8, **kw),
+           P(ellipse(x + f * 158 * s, y, 12 * s, 30 * s), rgb('#3C5A7A'), R=8 * s, stack=True, gloss=0.95, **kw),
+           P(line([(x - f * 30 * s, y - 60 * s), (x - f * 30 * s, y - 120 * s)], 14 * s), rgb('#8E949E'), R=6 * s, z=z, **kw)]
+    fx, fy = x - f * 30 * s + f * 16 * s, y - 175 * s
+    out.append(P(ellipse(fx, fy, 30 * s, 62 * s), rgb('#D5DAE2'), R=20 * s, z=z + 4, gloss=0.9, **kw))
+    out.append(P(circle(fx + f * 12 * s, fy, 14 * s), rgb('#FFF7D6') if flash > 0.05 else rgb('#E8E2D0'), R=10 * s, z=z + 8, gloss=0.9, **kw))
+    if flash > 0.02:
+        out.append(P(star4(fx + f * 20 * s, fy, (60 + 110 * flash) * s), rgb('#FFFBEA'), R=14 * s, z=z + 60, gloss=0.9, **kw))
+        out.append(P(circle(fx + f * 20 * s, fy, (30 + 30 * flash) * s), WHITE, R=20 * s, z=z + 70, gloss=0.9, **kw))
+    return out
+
+
+def game_controller(x, y, s=1.0, rot=0.0, col=None, accent=None, screen=False, z=0):
+    """GENERIC clay gamepad (no console's shape or button colours): rounded body + two grips, d-pad left,
+    four same-coloured buttons right. ~380*s wide, centred at (x, y)."""
+    kw = dict(screen=screen)
+    col = rgb('#3FB6A8') if col is None else col
+    accent = rgb('#F6F1E6') if accent is None else accent
+    c, sn = math.cos(rot), math.sin(rot)
+    R_ = lambda dx, dy: (x + dx * s * c - dy * s * sn, y + dx * s * sn + dy * s * c)
+    body = multi([rrect(x - 150 * s, y - 70 * s, 300 * s, 130 * s, 60 * s, rot=rot, cx=x, cy=y),
+                  ellipse(*R_(-125, 40), 70 * s, 95 * s, rot + 0.45), ellipse(*R_(125, 40), 70 * s, 95 * s, rot - 0.45)])
+    dpad = multi([rrect(R_(-110, -10)[0] - 15 * s, R_(-110, -10)[1] - 45 * s, 30 * s, 90 * s, 8 * s, rot=rot),
+                  rrect(R_(-110, -10)[0] - 45 * s, R_(-110, -10)[1] - 15 * s, 90 * s, 30 * s, 8 * s, rot=rot)])
+    btns = multi([circle(*R_(110 + dx, -10 + dy), 17 * s) for dx, dy in ((0, -34), (34, 0), (0, 34), (-34, 0))])
+    return [P(body, col, R=40 * s, z=z, gloss=0.4, **kw),
+            P(dpad, col * 0.45, R=8 * s, stack=True, k=0.7, gloss=0.4, **kw),
+            P(btns, accent, R=9 * s, stack=True, k=0.9, gloss=0.6, **kw),
+            P(multi([rrect(*R_(-38, -40), 30 * s, 12 * s, 6 * s, rot=rot), rrect(*R_(10, -40), 30 * s, 12 * s, 6 * s, rot=rot)]), col * 0.6, R=4 * s, stack=True, k=0.5, **kw)]
+
+
+def comic_book(x, y, s=1.0, rot=0.0, col=None, screen=False, z=0):
+    """Generic blank comic book standing up, centred at (x, y), ~300x420*s: title band with squiggles (no letters),
+    abstract burst + lightning bolt (no characters), page edges on the right."""
+    kw = dict(screen=screen)
+    col = rgb('#3E7FC4') if col is None else col
+    c, sn = math.cos(rot), math.sin(rot)
+    R_ = lambda dx, dy: (x + dx * s * c - dy * s * sn, y + dx * s * sn + dy * s * c)
+    pg = lambda pts: poly([R_(*p) for p in pts])
+    bx, by = 0, 40
+    burst = [(bx + math.cos(k * math.pi / 8) * (120 if k % 2 == 0 else 72), by + math.sin(k * math.pi / 8) * (120 if k % 2 == 0 else 72)) for k in range(16)]
+    return [P(pg([(-140, -205), (160, -200), (160, 215), (-140, 210)]), WHITE * 0.92, R=10 * s, z=z, **kw),
+            P(pg([(-150, -210), (150, -210), (150, 210), (-150, 210)]), col, R=16 * s, z=z + 2, gloss=0.25, **kw),
+            P(pg([(-130, -195), (130, -195), (130, -110), (-130, -110)]), rgb('#F2C230'), R=8 * s, stack=True, k=0.5, **kw),
+            P(multi([line([R_(-105, -165), R_(-60, -145), R_(-20, -165), R_(20, -145), R_(60, -165), R_(100, -145)], 16 * s)]), RED, R=5 * s, stack=True, k=0.6, **kw),
+            P(pg(burst), rgb('#F2C230'), R=12 * s, stack=True, k=0.5, **kw),
+            P(pg([(-20, -30), (40, -30), (10, 30), (50, 30), (-30, 120), (-5, 55), (-40, 55)]), RED, R=8 * s, stack=True, k=0.8, gloss=0.4, **kw),
+            P(pg([(-130, 165), (-60, 165), (-60, 195), (-130, 195)]), WHITE, R=5 * s, stack=True, k=0.5, **kw)]
+
+
+def arcade_cabinet(x, yb, s=1.0, t=0.0, col=None, glow=None, screen=False, z=0):
+    """Generic upright arcade cabinet (front view), feet at (x, yb), ~560*s tall, ~300*s wide. Blank glowing marquee,
+    a screen with abstract blocks (no real game), joystick + two buttons, coin door."""
+    kw = dict(screen=screen)
+    col = rgb('#5A3FA0') if col is None else col
+    glow = rgb('#59E0F0') if glow is None else glow
+    out = [P(poly([(x - 150 * s, yb), (x + 150 * s, yb), (x + 150 * s, yb - 560 * s), (x - 150 * s, yb - 560 * s)]), col, R=26 * s, z=z, gloss=0.25, **kw),
+           P(rrect(x - 130 * s, yb - 545 * s, 260 * s, 70 * s, 10 * s), rgb('#FFD23F'), R=10 * s, stack=True, k=0.5, gloss=0.6, **kw),
+           P(multi([line([(x - 100 * s + k * 50 * s, yb - 528 * s), (x - 80 * s + k * 50 * s, yb - 492 * s)], 12 * s) for k in range(5)]), rgb('#FF4FA3'), R=4 * s, stack=True, k=0.6, **kw),
+           P(rrect(x - 118 * s, yb - 455 * s, 236 * s, 190 * s, 16 * s), rgb('#151530'), R=10 * s, stack=True, carve=True, **kw)]
+    blk = []
+    for k in range(4):
+        bx = x - 80 * s + ((k * 47 + t * 60 * (1 + k % 2)) % 160) * s
+        by = yb - 420 * s + k * 40 * s
+        blk.append(rrect(bx, by, 26 * s, 22 * s, 4 * s))
+    out.append(P(multi(blk), glow, R=5 * s, stack=True, k=0.6, gloss=0.8, **kw))
+    out.append(P(poly([(x - 160 * s, yb - 255 * s), (x + 160 * s, yb - 255 * s), (x + 175 * s, yb - 200 * s), (x - 175 * s, yb - 200 * s)]), col * 0.75, R=14 * s, z=z + 10, **kw))
+    out.append(P(line([(x - 70 * s, yb - 228 * s), (x - 70 * s, yb - 280 * s)], 12 * s), INKC, R=5 * s, z=z + 14, **kw))
+    out.append(P(circle(x - 70 * s, yb - 288 * s, 22 * s), RED, R=14 * s, z=z + 18, gloss=0.7, **kw))
+    out.append(P(multi([circle(x + 40 * s, yb - 228 * s, 16 * s), circle(x + 90 * s, yb - 228 * s, 16 * s)]), rgb('#FFD23F'), R=8 * s, z=z + 14, gloss=0.6, **kw))
+    out.append(P(rrect(x - 50 * s, yb - 150 * s, 100 * s, 90 * s, 8 * s), col * 0.6, R=8 * s, stack=True, carve=True, **kw))
+    out.append(P(multi([rrect(x - 30 * s, yb - 130 * s, 18 * s, 34 * s, 4 * s), rrect(x + 12 * s, yb - 130 * s, 18 * s, 34 * s, 4 * s)]), RED, R=4 * s, stack=True, gloss=0.6, **kw))
+    return out
+
+
+def speech_bubble(x, y, w, h, txt, tail=(0.0, 1.0), col=None, ink=None, size=None, p=1.0, screen=False, z=0):
+    """Clay speech bubble centred at (x, y) with raised text; tail = (dx, dy) direction of the tail tip (unit-ish).
+    p 0..1 = pop scale."""
+    if p <= 0.02: return []
+    kw = dict(screen=screen)
+    col = WHITE if col is None else col
+    ink = INKC if ink is None else ink
+    w, h = w * p, h * p
+    size = (h * 0.5 if size is None else size) * p
+    tx, ty = tail
+    bx, by = x + tx * w * 0.2, y + ty * h * 0.35
+    tip = (x + tx * (w * 0.35 + 70 * p), y + ty * (h * 0.5 + 70 * p))
+    shape = multi([rrect(x - w / 2, y - h / 2, w, h, min(h / 2, 60 * p)),
+                   poly([(bx - 34 * p, by), (bx + 34 * p, by), tip])])
+    return [P(shape, col, R=22 * p, z=z, gloss=0.2, **kw),
+            P(text(x, y, size, txt), ink, R=5 * p, stack=True, k=0.7, **kw)]
+
+
+def rating_badge(x, y, s=1.0, big="M", small="17+", rot=0.0, screen=False, z=0):
+    """Plain round age badge (NOT any rating board's logo): orange coin, white letter + age."""
+    kw = dict(screen=screen)
+    w, h = 190 * s, 230 * s
+    c, sn = math.cos(rot), math.sin(rot)
+    R_ = lambda dx, dy: (x + dx * s * c - dy * s * sn, y + dx * s * sn + dy * s * c)
+    # deliberately unlike any rating board's icon: round orange coin, white letters, no black square frame
+    r = 120 * s
+    return [P(circle(x, y, r + 10 * s), rgb('#B8501F'), R=16 * s, z=z, **kw),
+            P(circle(x, y, r), rgb('#F07A3A'), R=40 * s, z=z + 4, gloss=0.4, **kw),
+            P(text(*R_(0, -22), 130 * s, big, rot=rot), WHITE, R=6 * s, stack=True, k=0.7, **kw),
+            P(text(*R_(0, 62), 50 * s, small, rot=rot), WHITE, R=4 * s, stack=True, k=0.6, **kw)]
+
+
+def prohibition_sign(x, y, r, p=1.0, col=None, screen=False, z=0):
+    """Red 'no' sign (ring + slash) – put an icon behind it first. p = pop scale."""
+    if p <= 0.02: return []
+    kw = dict(screen=screen)
+    col = RED if col is None else col
+    r = r * p
+    def ring(ctx):
+        ctx.set_line_width(r * 0.2); ctx.arc(x, y, r * 0.9, 0, 2 * math.pi); ctx.stroke()
+    return [P(ring, col, R=r * 0.08, z=z + 30, gloss=0.4, **kw),
+            P(line([(x - r * 0.64, y - r * 0.64), (x + r * 0.64, y + r * 0.64)], r * 0.2), col, R=r * 0.08, z=z + 30, gloss=0.4, **kw)]
+
+
+def police_truck(x, yb, s=1.0, t=0.0, col=None, moving=0.0, screen=False, z=0):
+    """Generic 1940s flatbed truck facing right (no markings), wheels on yb, ~760*s long, cab centred ~x+250*s.
+    Returns (back, front): put cargo between them. moving 0..1 spins the hubcaps."""
+    kw = dict(screen=screen)
+    col = rgb('#2B3A5C') if col is None else col
+    back = [P(rrect(x - 380 * s, yb - 170 * s, 560 * s, 60 * s, 8 * s), WOOD, R=16 * s, z=z, **kw),
+            P(rrect(x + 170 * s, yb - 340 * s, 200 * s, 230 * s, 40 * s), col, R=40 * s, z=z, gloss=0.35, **kw),
+            P(rrect(x + 210 * s, yb - 310 * s, 120 * s, 90 * s, 18 * s), rgb('#BFE3F0'), R=10 * s, stack=True, k=0.4, gloss=0.8, **kw),
+            P(smooth_poly([(x + 340 * s, yb - 230 * s), (x + 470 * s, yb - 220 * s), (x + 480 * s, yb - 120 * s), (x + 340 * s, yb - 110 * s)]), col, R=40 * s, z=z, gloss=0.35, **kw),
+            P(circle(x + 470 * s, yb - 190 * s, 26 * s), rgb('#FFF3B0'), R=14 * s, z=z + 10, gloss=0.8, **kw),
+            P(circle(x + 270 * s, yb - 352 * s, 20 * s), RED * (0.7 + 0.3 * (math.sin(t * 9) > 0)), R=12 * s, z=z + 4, gloss=0.8, **kw)]
+    front = [P(multi([rrect(x - 380 * s + k * 140 * s, yb - 260 * s, 18 * s, 100 * s, 6 * s) for k in range(4)]), WOOD_D, R=8 * s, z=z + 30, **kw)]
+    rot = t * 8 * moving
+    for wx in (x - 250 * s, x + 330 * s):
+        front.append(P(circle(wx, yb - 60 * s, 62 * s), INKC, R=30 * s, z=z + 30, **kw))
+        front.append(P(circle(wx, yb - 60 * s, 30 * s), rgb('#C9CED6'), R=12 * s, z=z + 40, gloss=0.8, **kw))
+        front.append(P(line([(wx + math.cos(rot) * 22 * s, yb - 60 * s + math.sin(rot) * 22 * s), (wx - math.cos(rot) * 22 * s, yb - 60 * s - math.sin(rot) * 22 * s)], 8 * s),
+                       rgb('#8E949E'), R=3 * s, stack=True, k=0.5, **kw))
+    front.append(P(multi([ellipse(x - 250 * s, yb - 110 * s, 90 * s, 40 * s), ellipse(x + 330 * s, yb - 110 * s, 90 * s, 40 * s)]), col * 0.85, R=20 * s, z=z + 20, **kw))
+    return back, front
+
+
+def barge(x, y, s=1.0, t=0.0, col=None, screen=False, z=0):
+    """Flat, generic garbage barge (waterline at y) gently bobbing, ~800*s long."""
+    kw = dict(screen=screen)
+    col = rgb('#5A5048') if col is None else col
+    b = 6 * s * math.sin(t * 1.8)
+    return [P(poly([(x - 400 * s, y - 70 * s + b), (x + 340 * s, y - 70 * s + b), (x + 410 * s, y - 20 * s + b), (x + 350 * s, y + 30 * s + b), (x - 400 * s, y + 30 * s + b)]),
+              col, R=30 * s, z=z, gloss=0.2, **kw),
+            P(line([(x - 390 * s, y - 40 * s + b), (x + 360 * s, y - 40 * s + b)], 10 * s), col * 0.7, R=4 * s, stack=True, carve=True, **kw),
+            P(multi([circle(x - 300 * s + k * 160 * s, y - 10 * s + b, 12 * s) for k in range(5)]), rgb('#C9A24A'), R=6 * s, stack=True, gloss=0.6, **kw)]
+
+
+def dice(x, y, s=1.0, rot=0.0, face=5, col=None, screen=False, z=0):
+    """Clay die (rounded square, pips) centred at (x, y), ~120*s."""
+    kw = dict(screen=screen)
+    col = WHITE if col is None else col
+    c, sn = math.cos(rot), math.sin(rot)
+    R_ = lambda dx, dy: (x + dx * s * c - dy * s * sn, y + dx * s * sn + dy * s * c)
+    pos = {1: [(0, 0)], 2: [(-1, -1), (1, 1)], 3: [(-1, -1), (0, 0), (1, 1)], 4: [(-1, -1), (1, -1), (-1, 1), (1, 1)],
+           5: [(-1, -1), (1, -1), (0, 0), (-1, 1), (1, 1)], 6: [(-1, -1), (1, -1), (-1, 0), (1, 0), (-1, 1), (1, 1)]}[face]
+    return [P(rrect(x - 60 * s, y - 60 * s, 120 * s, 120 * s, 26 * s, rot=rot, cx=x, cy=y), col, R=26 * s, z=z, gloss=0.3, **kw),
+            P(multi([circle(*R_(px * 30, py * 30), 11 * s) for px, py in pos]), INKC, R=5 * s, stack=True, carve=True, **kw)]
+
+
+def target_icon(x, y, r, col=None, screen=False, z=0):
+    """Bullseye target (red/white rings)."""
+    kw = dict(screen=screen)
+    col = RED if col is None else col
+    return [P(circle(x, y, r), col, R=r * 0.3, z=z, gloss=0.3, **kw), P(circle(x, y, r * 0.68), WHITE, R=r * 0.1, stack=True, k=0.4, **kw),
+            P(circle(x, y, r * 0.4), col, R=r * 0.1, stack=True, k=0.5, **kw), P(circle(x, y, r * 0.14), WHITE, R=r * 0.05, stack=True, k=0.6, **kw)]
+
+
+def pinball_pile(x, yb, s=1.0, rows=(6, 5, 4, 3), col=None, seed=3, n=None, screen=False, z=0):
+    """A heap of small pinball machines (pyramid, slightly tilted) drawn as only 6 pieces (one per colour).
+    (x, yb) = bottom centre; each machine ~1290*s tall, ~580*s wide. n limits how many are shown (pop-in)."""
+    C = dict(PB_COL); C.update(col or {})
+    kw = dict(screen=screen)
+    rr = random.Random(seed)
+    layers = {k: [] for k in ('leg', 'body', 'field', 'art', 'burst')}
+    cnt = 0
+    for ri, m in enumerate(rows):
+        for k in range(m):
+            if n is not None and cnt >= n: break
+            cnt += 1
+            cx = x + (k - (m - 1) / 2) * 560 * s + rr.uniform(-40, 40) * s
+            by = yb - ri * 760 * s
+            rot = rr.uniform(-0.35, 0.35)
+            c, sn = math.cos(rot), math.sin(rot)
+            R_ = lambda dx, dy, cx=cx, by=by, c=c, sn=sn: (cx + dx * s * c - dy * s * sn, by + dx * s * sn + dy * s * c)
+            pg = lambda pts: poly([R_(*p) for p in pts])
+            layers['leg'].append(multi([line([R_(-240, -330), R_(-248, -10)], 36 * s), line([R_(240, -330), R_(248, -10)], 36 * s)]))
+            layers['body'].append(pg([(-288, -300), (288, -300), (288, -432), (240, -918), (-240, -918), (-288, -432)]))
+            layers['body'].append(pg([(-250, -1270), (250, -1270), (250, -895), (-250, -895)]))
+            layers['field'].append(pg([(-260, -440), (260, -440), (218, -895), (-218, -895)]))
+            layers['art'].append(pg([(-200, -1220), (200, -1220), (200, -945), (-200, -945)]))
+            layers['burst'].append(multi([circle(*R_(0, -1080), 80 * s), circle(*R_(-110, -560), 40 * s), circle(*R_(110, -560), 40 * s)]))
+    # draw back rows first: build per-colour pieces (one piece per colour keeps it cheap)
+    out = []
+    for key, cc, R, st in (('leg', C['leg'], 10, False), ('body', C['body'], 24, False), ('field', C['field'], 8, True),
+                           ('art', C['art'], 6, True), ('burst', C['burst'], 6, True)):
+        if layers[key]:
+            out.append(P(multi(layers[key]), cc, R=R * s * 3, z=z, stack=st, k=0.4 if st else 1.0, gloss=0.3, **kw))
+    return out

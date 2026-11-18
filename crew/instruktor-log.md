@@ -114,3 +114,24 @@ Partneren mente, der var noget galt med renderingen. Fund: videoen blev encodet 
 | Profil-værdi | 8/10 | Klassisk Pixel Explains: nyhed + mekanisme + gamer-sprog. |
 
 **Samlet: 8/10 · Godkendt til render · Viral-chance: Middel-høj hvis postet 19.–20. nov.**
+
+---
+## 18. nov. 2026 – "Before GTA 6, New York banned pinball" (History Did It First, ~38 s, clay) – manus-review
+**Anledning:** Marcus ville have GTA 6 (launch 19. nov.) ind på historiekanalen uden at bryde kanalens identitet. Instruktørens vinkel: New Yorks pinball-forbud 1942–1976 → mønstret "nyt spil → panik → bliver normalt". Neutralt: ingen dom over GTA 6 eller videospil, intet GTA-indhold beskrevet eller vist.
+**Hook-gate:** "A mayor smashed this game with a sledgehammer. Not a video game. Pinball." + overlay "BANNED FOR 34 YEARS" – Manuskriptforfatteren 22/25, Instruktøren 21/25. **Bestået.**
+**Manus: 8/10.** Forklarer *hvorfor* det blev set som hasard (ingen flippers før 1947) og hvordan det endte (Roger Sharpe kaldte sit skud med plungeren, 1976). Ærlig om uenige kilder (hvor maskinerne blev dumpet → ikke sagt). 143 ord ≈ 38 s – overholder kravet om maks. ~40 s.
+**Instruktørens rettelse:** titel → "Before GTA 6, New York banned pinball" (søgbar i GTA-ugen; ≠ hook) og hashtag #gaming → #gta6.
+**Upload:** tidligst torsdag 19. nov. (manus siger "came out"); bedst fredag 20. nov. kl. 21:00 dansk, så den ikke konkurrerer med Yalta samme aften.
+
+## 18. nov. 2026 – "Pinball ban" – stills-review (35 stills, 0–38,9 s)
+| Kriterie | Score | Hvorfor |
+|---|---|---|
+| Hook (0–2 s) | 8/10 | Stor pinballmaskine + generisk borgmester med hammer + pressefoto fra frame 0; slaget lander på "sledgehammer". Hammeren er lidt lille i frame 0. |
+| Forklaring | 8,5/10 | LUCK (ingen flippers) → flippers 1947 → SKILL er klippets stærkeste forklaring; plunger-skuddet i MIDDLE-banen sælger pointen. |
+| Fortælling | 8/10 | Ét arkade-univers, loop tilbage til hammeren. |
+| Visuelt | 8/10 | Svagest: gaden 1942 (4–6 s) er tom mursten. |
+| Neutralitet / brand | 8,5/10 | Intet fra GTA vises. Instruktøren ændrede aldersmærket "M 17+" fra hvid firkant med sort kant (for tæt på ESRB-ikonet) til en orange ler-mønt. |
+| Retention-risiko | 7,5/10 | 38,9 s – overholder ≤ 40 s. |
+| Del-/kommentar-værdi | 8,5/10 | "New game, same old question" + GTA-ugen = kommentarer. |
+
+**Samlet: 8/10 · Godkendt til render · Viral-chance: Middel-høj hvis postet 19.–21. nov.**
