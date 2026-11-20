@@ -1,5 +1,11 @@
 # Stilbibel – det Marcus har godkendt (opdateres løbende)
 
+## ⚠️ NY RETNING 20. nov. 2026 (gælder over alt nedenfor)
+- De første videoer performede ikke → **de gamle kanaler og formater er lagt på hylden** (intet slettes).
+- **To helt nye kanaler**, begge med **3D Roblox-stil** (små klodsfigurer) og **opdigtede jeg-historier** med en snakkende rytme og et lyd-omkvæd ("huss huss huss"). Opskrift: `design/ny-retning-roblox.md`.
+- **Længde 30–45 s** (Marcus' valg). Jeg-fortæller, fiktive historier.
+- Idéspejderen (Agent 4) finder tidsrelevante historier i stedet for fakta-trends.
+
 ## Platform og kanaler (fra 17. nov. 2026)
 - **Kun YouTube Shorts.** Målgruppe: **USA**, engelsk, 14–18 år. Upload i amerikansk prime time (se `design/youtube-shorts.md`).
 - **To kanaler:** *Historie → nu* (korte historier med parallel til i dag) og *Trend-forklareren* (det unge i USA snakker om lige nu – fx GTA 6, Nvidia – plus "normale" emner). Manualer i `design/kanaler/`.

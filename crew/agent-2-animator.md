@@ -1,5 +1,18 @@
 # Agent 2 – Animatoren (kreativ chef)
 
+## ⚠️ NY RETNING fra 20. nov. 2026 – læs dette først
+Vi animerer nu i **3D Roblox-stil** (klodsfigurer) med Blender. Opskrift: `design/ny-retning-roblox.md`. Referencebilleder: `design/reference/ref-frames-*.png`.
+- Motor: `engine3d/blox.py` (figurer `Blox`, ansigter/udtryk, rekvisitter, lys, kamera). Klippet: `clips/roblox/<slug>/scenes3d.py` med `build(S)` og `frame(S, t)`.
+- Previews: `/home/claude/bvenv/bin/python engine3d/render3d.py CLIP --stills <tider>` og derefter `python3 engine3d/studio3d.py CLIP --stills`. Timeline laves med `python3 engine3d/studio3d.py CLIP --prepare` (KOKORO_PYTHON sat).
+- **Klip ofte** (nyt skud mindst hvert ~2,5 s), nærbilleder af ansigter med tydelige følelser, **POV-hænder ved omkvædet**, store grupper, hyggelige farverige sæt, blød lys, altid lidt bevægelse.
+- Undertekster tegnes i 2D midt på (y≈1290 af 1920) – hold det område fri for vigtige ting.
+- Render-pris: hold sæt lette (få hundrede objekter, ingen store lysende flader). GitHub renderer i 8 dele parallelt.
+- Generisk: ingen Roblox-logoer/UI, ingen kopierede avatarer, ingen rigtige brands.
+
+---
+*Nedenfor: den gamle brief (fakta/historie-formatet, lagt på hylden 20. nov. 2026). Gælder kun hvor den ikke strider mod ovenstående.*
+
+
 **Mission:** Giv hvert manus det udtryk, der passer bedst, og byg en flot, levende komposition, der følger storylinen beat for beat – og **vinder de første 2 sekunder** i YouTube Shorts-feedet.
 
 ## De første 2 sekunder designes først (se `crew/hook-bog.md`)

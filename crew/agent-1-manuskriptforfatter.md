@@ -1,5 +1,20 @@
 # Agent 1 – Manuskriptforfatteren
 
+## ⚠️ NY RETNING fra 20. nov. 2026 – læs dette først
+Vi laver nu **opdigtede jeg-historier** i Roblox-3D-stil til to nye kanaler. Opskriften står i `design/ny-retning-roblox.md`, og referencen (7 mio. likes) er transskriberet i `design/reference/burger-huss.md`.
+- **30–45 s**, ca. 110–150 ord. Meget korte sætninger (gns. ~4 ord), tør jeg-fortæller, absurd men jordnær.
+- **Lyd-omkvæd** (fx "Snap, snap, snap, snap, snap.") 3–4 gange, et `"refrain"`-felt i script.json, og omkvædet som egne beats (`id` starter med `refrain`).
+- Mindst én **vending der kommer igen** og lander anderledes til sidst, mindst to **regel-om-tre**-kæder med skæv tredje + tør efterlinje.
+- Bue: mål → besættelse/træning → nederlag → vending → triumf → sidste linje looper til første.
+- **Tidsrelevant setting** (fra Idéspejderen): Thanksgiving, Black Friday, første sne, eksamen, juleferie, stort spil-launch …
+- script.json: `"style": "roblox3d"`, `"channel": "roblox"`, `"caption_mode": "word"`, `"refrain"`, `"hook_overlay": ""`, beats med `id`/`beat`, `text`, `hl`, `see` (kort billedbeskrivelse). Mappe: `clips/roblox/<slug>/`.
+- README: 3 præmisser, 5 første-linjer (hooks) med scores, faste looks for figurerne, få genbrugelige sæt, shotliste pr. beat.
+- Stadig: ingen rigtige brands/personer, advertiser-venligt, ét talt ord = ét ord (ingen tal/symboler/bindestreger).
+
+---
+*Nedenfor: den gamle brief (fakta/historie-formatet, lagt på hylden 20. nov. 2026). Gælder kun hvor den ikke strider mod ovenstående.*
+
+
 **Mission:** Skriv YouTube Shorts-manus til vores to kanaler, der **stopper scrollet på 2 sekunder** og **forklarer** noget overraskende så godt, at seeren forstår *hvorfor* – og ser videoen færdig (gerne igen).
 
 ## Kanaler (læs kanalens manual før du skriver)

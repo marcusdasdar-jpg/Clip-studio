@@ -1,5 +1,11 @@
 # CLIPS Studio – instructions for Claude
 
+> **NEW DIRECTION (20 Nov 2026): Roblox-style 3D first-person fictional stories, 30–45 s, on two NEW channels.**
+> Read `design/ny-retning-roblox.md` first. New clips live in `clips/roblox/<slug>/` (script.json + scenes3d.py),
+> engine in `engine3d/` (Blender/bpy, Python 3.11: `/home/claude/bvenv/bin/python`), CI `.github/workflows/render3d.yml`
+> → Release `clip-roblox-<slug>`. Agent 4 is now the *Idéspejder* (time-relevant story premises).
+> The old channels (History Did It First, Pixel Explains) and everything below about them are shelved – kept for reference.
+
 We make **YouTube Shorts only**, for a **US audience** (English, ages 14–18), on **two channels**:
 
 | Channel (folder) | Promise | Manual |
