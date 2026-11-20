@@ -1,0 +1,136 @@
+name: Render 3D clips (roblox3d)
+
+# New format (Nov 2026): blocky 3D story clips in clips/roblox/<slug>/ (script.json + scenes3d.py).
+# 1) prepare: voice + timeline   2) render: Blender (Cycles CPU) in 8 parallel parts   3) assemble: captions + audio -> MP4 -> Release
+on:
+  push:
+    paths:
+      - "clips/roblox/**/script.json"
+      - "clips/roblox/**/scenes3d.py"
+  workflow_dispatch:
+    inputs:
+      clip:
+        description: "Clip folder, e.g. clips/roblox/wishbone-grandma"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render3d-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  PARTS: 8
+
+jobs:
+  prepare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      clip: ${{ steps.pick.outputs.clip }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 2
+      - name: Which clip
+        id: pick
+        run: |
+          if [ -n "${{ github.event.inputs.clip }}" ]; then c="${{ github.event.inputs.clip }}"
+          else c=$(git diff --name-only HEAD~1 HEAD | grep '^clips/roblox/' | cut -d/ -f1-3 | sort -u | head -1); fi
+          [ -f "$c/scenes3d.py" ] || { echo "No scenes3d.py in '$c' – nothing to render"; c=""; }
+          echo "clip=$c" >> "$GITHUB_OUTPUT"; echo "Clip: $c"
+      - uses: actions/setup-python@v7
+        if: steps.pick.outputs.clip != ''
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Packages
+        if: steps.pick.outputs.clip != ''
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fontconfig espeak-ng
+          pip install -r requirements.txt
+          pip install torch --index-url https://download.pytorch.org/whl/cpu
+          pip install kokoro soundfile
+          pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+      - uses: actions/cache@v6
+        if: steps.pick.outputs.clip != ''
+        with:
+          path: ~/.cache/huggingface
+          key: kokoro-82m-v1
+      - name: Voice + timeline
+        if: steps.pick.outputs.clip != ''
+        run: python engine3d/studio3d.py "${{ steps.pick.outputs.clip }}" --prepare < /dev/null
+      - uses: actions/upload-artifact@v7
+        if: steps.pick.outputs.clip != ''
+        with:
+          name: prepared
+          path: ${{ steps.pick.outputs.clip }}/build/
+          retention-days: 3
+
+  render:
+    needs: prepare
+    if: needs.prepare.outputs.clip != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: true
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.11"
+          cache: pip
+      - name: Blender (bpy)
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq libxrender1 libxi6 libxkbcommon0 libsm6 libgl1 libegl1
+          pip install bpy
+      - uses: actions/download-artifact@v7
+        with:
+          name: prepared
+          path: ${{ needs.prepare.outputs.clip }}/build/
+      - name: Render part ${{ matrix.part }}
+        run: python engine3d/render3d.py "${{ needs.prepare.outputs.clip }}" --part ${{ matrix.part }}/${{ env.PARTS }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: frames-${{ matrix.part }}
+          path: ${{ needs.prepare.outputs.clip }}/build/frames/
+          retention-days: 3
+
+  assemble:
+    needs: [prepare, render]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Packages
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libcairo2-dev pkg-config fontconfig
+          pip install -r requirements.txt
+          mkdir -p ~/.fonts && cp assets/fonts/*.ttf ~/.fonts/ && fc-cache -f
+      - uses: actions/download-artifact@v7
+        with:
+          name: prepared
+          path: ${{ needs.prepare.outputs.clip }}/build/
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: frames-*
+          merge-multiple: true
+          path: ${{ needs.prepare.outputs.clip }}/build/frames/
+      - name: Captions + audio + MP4
+        run: python engine3d/studio3d.py "${{ needs.prepare.outputs.clip }}" --assemble < /dev/null
+      - name: Publish as GitHub Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          dir="${{ needs.prepare.outputs.clip }}"
+          f=$(ls "$dir"/out/*.mp4 | head -1); slug=$(basename "$f" .mp4); tag="clip-roblox-$slug"
+          title=$(python -c "import json;print(json.load(open('$dir/script.json'))['title'])")
+          if gh release view "$tag" >/dev/null 2>&1; then gh release upload "$tag" "$f" --clobber
+          else gh release create "$tag" "$f" --title "[roblox] $title" --notes "Rendered from \`$dir\` (commit ${GITHUB_SHA::7})."; fi

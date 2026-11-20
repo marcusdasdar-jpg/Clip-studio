@@ -1,0 +1,200 @@
+{
+ "title": "Grandma has never lost the wishbone",
+ "slug": "wishbone-grandma",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "SNAP",
+ "hook_overlay": "",
+ "transitions": "cut",
+ "fictional": true,
+ "post_window": "2026-11-22 to 2026-11-26 (Thanksgiving Thu 26 Nov)",
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "In my family, everybody wants the turkey. Except me. I want the wishbone.",
+   "hl": [
+    "turkey.",
+    "wishbone."
+   ],
+   "see": "Dining room, Thanksgiving table: the whole blocky family lunges at the turkey with forks; hero sits still, deadpan, holding up a tiny wishbone between two fingers."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Snap, snap, snap, snap, snap.",
+   "hl": [
+    "snap"
+   ],
+   "see": "POV hands snapping breadsticks one per word, fast cuts; giant text SNAP!"
+  },
+  {
+   "id": "champ",
+   "beat": "champ",
+   "text": "My grandma has won forty years straight. Grandma never loses.",
+   "hl": [
+    "forty",
+    "never"
+   ],
+   "see": "Grandma in front of a wall of forty framed wishbones; slow push-in to her smug face."
+  },
+  {
+   "id": "train",
+   "beat": "train",
+   "text": "So I train. Two hundred breadsticks before breakfast.",
+   "hl": [
+    "train.",
+    "breakfast."
+   ],
+   "see": "Kitchen at dawn, hero in a sweatband over his beanie, mountain of breadsticks on the counter, counter display ticking up."
+  },
+  {
+   "id": "three",
+   "beat": "three",
+   "text": "I snap celery. I snap pretzels. I snapped the remote.",
+   "hl": [
+    "celery.",
+    "pretzels.",
+    "remote."
+   ],
+   "see": "Three quick POV snaps: celery, pretzel, TV remote (third one is a shock beat)."
+  },
+  {
+   "id": "remote",
+   "beat": "remote",
+   "text": "The remote is fine. It only shows parades now.",
+   "hl": [
+    "fine.",
+    "parades"
+   ],
+   "see": "Living room: dad presses the taped-up remote, TV flips between parade, parade, parade."
+  },
+  {
+   "id": "chant",
+   "beat": "chant",
+   "text": "Grip. Pull. Twist. Again.",
+   "hl": [
+    "grip.",
+    "again."
+   ],
+   "see": "Training montage: hero practises with a wishbone tied to a door handle, one cut per word."
+  },
+  {
+   "id": "pull",
+   "beat": "pull",
+   "text": "Thanksgiving. Grandma took one side. I took the other.",
+   "hl": [
+    "thanksgiving.",
+    "other."
+   ],
+   "see": "Dining room, family gathered, dramatic standoff over the turkey: grandma and hero each pinch one end of the wishbone."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Snap, snap, snap, snap, snap.",
+   "hl": [
+    "snap"
+   ],
+   "see": "Extreme close-ups, fast cuts: fingers, eyes, the bone bending; big SNAP!"
+  },
+  {
+   "id": "flew",
+   "beat": "flew",
+   "text": "I pulled. I flew. Past the turkey. Past the pie. Into the potatoes.",
+   "hl": [
+    "flew.",
+    "potatoes."
+   ],
+   "see": "Hero launches backwards across the table in slow motion, past turkey, past pie, face first into the mashed potato bowl."
+  },
+  {
+   "id": "potatoes",
+   "beat": "potatoes",
+   "text": "The potatoes have my face now. Grandma never loses.",
+   "hl": [
+    "face",
+    "never"
+   ],
+   "see": "Hero lifts his head: a perfect face print in the potatoes. Grandma holds up the big piece, smug."
+  },
+  {
+   "id": "secret",
+   "beat": "secret",
+   "text": "She told me her secret. She never pulls. She holds still.",
+   "hl": [
+    "secret.",
+    "still."
+   ],
+   "see": "Front porch at dusk, grandma leans in and whispers; hero shocked."
+  },
+  {
+   "id": "rematch",
+   "beat": "rematch",
+   "text": "Luckily, Uncle Gary brought a backup turkey.",
+   "hl": [
+    "backup",
+    "turkey."
+   ],
+   "see": "Front door swings open: Uncle Gary holds up a second whole turkey like a trophy."
+  },
+  {
+   "id": "standoff",
+   "beat": "standoff",
+   "text": "We held still. One hour. Two hours. The dog sneezed.",
+   "hl": [
+    "still.",
+    "sneezed."
+   ],
+   "see": "Dining room, same pose, wall clock jumps, family asleep in chairs; the dog under the table sneezes."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Snap, snap, snap, snap, snap.",
+   "hl": [
+    "snap"
+   ],
+   "see": "Grandma flinches; fast cuts of the bone breaking from every angle; big SNAP!"
+  },
+  {
+   "id": "win",
+   "beat": "win",
+   "text": "I got the big piece. Grandma smiled. That was my wish, she said.",
+   "hl": [
+    "big",
+    "wish,"
+   ],
+   "see": "Hero stares at the big piece in his hand; grandma smiles warmly and pats his beanie."
+  },
+  {
+   "id": "callback",
+   "beat": "callback",
+   "text": "Grandma never loses.",
+   "hl": [
+    "never",
+    "loses."
+   ],
+   "see": "Close-up grandma, tiny smug wink."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "I wished for next year's wishbone.",
+   "hl": [
+    "wishbone."
+   ],
+   "see": "Hero at the table, deadpan, as the family lunges at the turkey again (same composition as the hook frame)."
+  }
+ ],
+ "youtube": {
+  "title": "Grandma hasn't lost this in 40 years",
+  "description": "I trained all year to beat my grandma at the Thanksgiving wishbone. It did not go as planned.\nA made-up story. Who is undefeated at your table?",
+  "hashtags": [
+   "#thanksgiving",
+   "#storytime",
+   "#shorts"
+  ]
+ }
+}
