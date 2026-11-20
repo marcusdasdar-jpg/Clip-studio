@@ -135,3 +135,12 @@ Partneren mente, der var noget galt med renderingen. Fund: videoen blev encodet 
 | Del-/kommentar-værdi | 8,5/10 | "New game, same old question" + GTA-ugen = kommentarer. |
 
 **Samlet: 8/10 · Godkendt til render · Viral-chance: Middel-høj hvis postet 19.–21. nov.**
+
+---
+## 20. nov. 2026 – NY RETNING · "Grandma hasn't lost this in 40 years" (Roblox-3D, 39 s) – første klip
+**Format:** opdigtet jeg-historie, Thanksgiving-setting, omkvæd "SNAP" ×3, callback "Grandma never loses" ×3, loop.
+**Manus: 8/10 · Hook 22/25** ("In my family, everybody wants the turkey. Except me. I want the wishbone.").
+**Animation: 8/10.** 61 kameraopstillinger, POV-hænder på hvert "snap", tydelige ansigtsudtryk bærer jokes, loop ender i første frame.
+Svagt: hook-totalen har små ansigter på mobil; to ekstreme nærbilleder af ønskebenet er utydelige; meget hurtig klipning (gns. 0,64 s) – referencen klipper ca. hvert 1,5 s. Test om det er for hektisk.
+**Teknik:** første render på GitHub lykkedes (8 parallelle Blender-jobs, ~25 s/billede, ~1 time i alt). Forbrug ca. 230 runner-minutter pr. klip → med privat repo (2.000 gratis min./md.) ca. 8 klip om måneden. Skal optimeres (cache, færre objekter/samples) eller repoet gøres offentligt.
+**Upload:** 22.–26. nov. (før Thanksgiving), når den nye kanal findes.
