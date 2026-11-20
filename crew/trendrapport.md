@@ -1,6 +1,101 @@
 # Trendrapport (Agent 4 – Trendspejderen)
 
 ---
+## 20. november 2026 (morgen)
+
+*Kontekst:* GTA 6 kom ud i går, og de første salgstal er **estimater fra Sensor Tower: ca. 24,6 mio. kopier og ca. $2,36 mia. på dag ét** (inkl. forudbestillinger). Take-Two har ikke bekræftet et eneste tal endnu. Samme dag fik Anthropic **den største børsnotering nogensinde** ($81,3 mia.), og USA's tre største skoledistrikter (NYC, LA, Chicago) truer med at droppe Google Søgning, fordi Google ikke vil levere en version uden AI-svar. *Hunger Games: Sunrise on the Reaping* har premiere i dag, og Farm Bureau har lige regnet Thanksgiving-middagen ud (+6 %). Upload-vindue: hverdage 15:00 ET = **21:00 dansk**, weekend 11:00 ET = 17:00 dansk.
+*Status fra i går:* Ingen nye klip er lavet efter Voyager og pinball. Idéerne fra 19/11 (H1 Thanksgiving 1934, H3 Flopnik, H4 Beanie Babies, H5 Ponzi, T2 Siri-loft, T3 Charizard, T4 kalkun-myten) gælder stadig og gentages ikke her. **Ændring:** T1 "99 vs 99" bør flyttes til **8.–10. dec.** (op til The Game Awards), fordi salgstallet nu er den friskeste GTA-vinkel (se HASTER 1). **T5 Vulcan, opdatering:** ULA siger nu *foreløbigt*, at boosterne fik for lidt brændstof fra raketten, og at det ikke var motorerne (BE-4), der svigtede.
+*Frasorteret:* DEFIANCE Act/deepfake-porno (seksuelt indhold og Kongres-politik) · Grok-retssagen (virkelig person, seksualiseret) · AI-Musk-kryptosvindlen på livestream (virkelig person; kan højst bruges som timing til Ponzi-idéen H5 fra 19/11) · GPT-6.2 og Gemini 4 Neon (mest for udviklere) · Finsk skærmtidsstudie som trend-klip (kun 260 børn og kun sammenhæng, ikke årsag; bruges i stedet som parallel i H4) · Dance-trends med ophavsretlig musik.
+
+### 🔥 HASTER (Pixel Explains – lav inden for 24–72 t)
+1. **GTA 6 tjente "$2,36 mia. på én dag". Men tallet er et *gæt*, og ingen hos Rockstar har sagt det.** Sensor Tower anslår 24,6 mio. kopier og $2,36 mia. (75 % på PlayStation, 25 % på Xbox). Om morgenen var estimatet $1,84 mia., og det steg ca. $520 mio. i løbet af dagen. Tallet *inkluderer forudbestillinger* og *trækker ikke refunderinger fra*. Til sammenligning meldte Take-Two selv **$800 mio. på dag ét og $1 mia. på tre dage** for GTA V i 2013. Take-Two-chefen siger, at officielle tal kommer "snart", og selskabet forventer rekord-omsætning på $8,1 mia. i kvartalet. Vinkel: **hvordan analysefirmaer gætter salgstal**, når firmaet selv tier (de bruger data fra butikker og downloads). Post **fre. 20/11 kl. 15 ET eller lør. 21/11 kl. 11 ET**, før de officielle tal kommer og gør vinklen gammel.
+   Kilder: [Make Tech Easier 20/11](https://maketecheasier.com/gta-6-first-day-sales-estimate/), [TweakTown 19/11](https://www.tweaktown.com/news/114795/gta-6-day-one-sales-estimates-break-24-5-million-with-dollars2-36-billion-earned/index.html), [Deadline](https://deadline.com/2026/11/gta-6-sales-launch-day-surge-videogame-1237229514/), [Game Developer – GTA V $1 mia. på 3 dage (2013)](https://gamedeveloper.com/business/gta-steals-1-billion-in-first-three-days-of-release), [GamesRadar – GTA V $800 mio. dag ét](https://www.gamesradar.com/uk/first-day-sales-gta-5-clear-800-million)
+2. **USA's største skoledistrikter overvejer at droppe Google Søgning på elevernes computere.** Google slår Gemini-værktøjerne fra som standard for skoleelever fra 2027, men vil *ikke* lave en søgning uden AI-svar (AI Overviews/AI Mode), for det er ifølge Google "deeply integrated". NYC's skolechef siger, at de vil se på andre søgemaskiner, hvis Google ikke ændrer kurs. Chicago (CPS) har skrevet det samme til forældrene (13/11), og LA har allerede slået AI Overviews fra for elever og kan skifte standard-søgemaskine "literally overnight". Bing og DuckDuckGo nævnes som alternativer, fordi de kan slå AI-svar fra. **Intet distrikt har skiftet endnu**, så vi siger "considering". Vinkel: **hvorfor kan Google ikke bare slukke for AI'en?** (AI-svaret sidder øverst i selve søgeresultatet og er ikke en separat app). Det rammer alle 14–18-årige med en skole-Chromebook. Post **20.–23/11**.
+   Kilder: [Digital Trends 18/11](https://www.digitaltrends.com/computing/nyc-la-and-chicago-may-yank-google-search-off-student-chromebooks/), [University Herald 19/11](https://www.universityherald.com/articles/80687/20261119/nyc-la-chicago-may-ditch-google-over-ai-features-student-search.htm), [New Republic](https://newrepublic.com/post/218162/google-force-schools-use-ai-tools-backfiring)
+3. *(timet til Thanksgiving)* **Thanksgiving-middagen til 10 personer koster $58,63 i år, 6 % mere end sidste år. Kalkunen steg 10 %.** En frossen kalkun på 16 pund koster i snit $23,68 (+$2,38). Farm Bureau begrunder det med "strong demand and tight inventories" og en kalkunbestand, der stadig er ved at komme sig efter flere års sygdom. Grøntsagsbakken blev 3,7 % billigere. Prisen er stadig ca. 8 % under rekorden fra 2022. Farm Bureau har brugt den *samme indkøbsliste siden 1986*, så den fungerer som et mini-inflationsindeks. Post **23.–25/11**.
+   Kilder: [Farm Bureau 18/11](https://www.fb.org/newsline/farm-bureau-survey-shows-thanksgiving-cost-higher-in-2026), [Farm Bureau Market Intel](https://www.fb.org/intel/markets/thanksgiving-dinner-cost-ticks-upward-in-2026), [PBS NewsHour](https://www.pbs.org/newshour/economy/americans-will-pay-more-for-thanksgiving-dinners-this-year-says-farm-bureau-survey), [UPI 19/11](https://www.upi.com/Top_News/US/2026/11/19/thanksgiving-meal-prices-rise/3171795119493)
+
+### Top 3 trends
+1. **GTA 6-økonomien.** Efter anmeldelserne (99 på Metacritic) handler snakken nu om penge: dag ét-tal, PS5 mod Xbox (3 ud af 4 solgte på PS5) og "biggest entertainment launch ever". Det virker, fordi alle kender spillet. Mætningen er høj, så der skal én tydelig mekanisme til (estimater) og ikke flere "GTA er ude"-klip. Officielle tal fra Take-Two kommer "soon", og de bliver en ny nyhed, når de kommer.
+   Kilder: [Make Tech Easier](https://maketecheasier.com/gta-6-first-day-sales-estimate/), [Anadolu – GTA 6 ud over gaming](https://www.aa.com.tr/en/culture/-from-time-off-to-billion-dollar-forecasts-gta-6-s-impact-reaches-beyond-gaming/4127890)
+2. **AI rammer pengepungen og skolen.** Anthropic blev børsnoteret 19/11 til $83 pr. aktie. Selskabet rejste **$81,3 mia.**, mere end SpaceX' rekord på $75 mia. fra juni. Aktien åbnede på $111,50 (+34 %) og lukkede omkring $97 (+17 %). Samtidig er der skolekampen om Google (HASTER 2). Unge spørger "hvad er en børsnotering?" og "er AI en boble?". Begge spørgsmål har stærke historiske paralleller (se H1 og H5).
+   Kilder: [Anthropic – prisfastsættelse](https://www.anthropic.com/news/anthropic-prices-initial-public-offering), [Forbes live 19/11](https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-shares-pop-34-to-open-at-11150/)
+3. **Feriesæsonen starter: biograf, Thanksgiving og "recap"-trends.** *Sunrise on the Reaping* åbner i dag med forventet $100 mio.+. På TikTok fylder kalkun-charcuteribrætter, Mariah-"It's time"-lyden (ophavsret, ikke brugbar), og en ny **"I feel like I haven't done anything this year"-trend**, hvor folk viser ét billede pr. måned fra januar til december. Det er et *årsrecap-format*, som vi kan låne til en "2026 in 12 months"-idé i december (vores egen grafik og lyd).
+   Kilder: [Boxoffice Pro](https://www.boxofficepro.com/weekend-preview-hunger-games-sunrise-on-the-reaping-looking-at-100m-debut/), [New Engen – TikTok-trends nov.](https://newengen.com/insights/tiktok-trends/), [Señora Era 20/11](https://senoraera.com/i-feel-like-i-havent-done-anything-this-year-trend)
+
+### Kalender – 20. nov. til 18. dec. (begge kanaler)
+| Dato | Begivenhed | Kanal |
+|---|---|---|
+| **20/11** | *Sunrise on the Reaping* i biografen · TGA-deadline kl. 21 PT | Trend |
+| 21/11 | 1783: første bemandede ballonflyvning | Historie |
+| **23/11** | **Amazon Leo LE-04: 36 satellitter på Ariane 64 fra Fransk Guyana (tidligst)** · 1889: første "jukebox" | Trend · Historie |
+| 24/11 | 55 år siden D.B. Cooper · 1859: *On the Origin of Species* | Historie |
+| 25/11 | Thanksgiving Eve: Packers–Rams på Netflix · Uranus i opposition | Historie |
+| **26/11** | **Thanksgiving** (Bears–Lions, samme opgør som i 1934) | Historie (H1 fra 19/11) · Trend (HASTER 3) |
+| 27/11 | Black Friday · 30/11 Cyber Monday | Historie/Trend |
+| **29/11** | **1972: *Pong* udkommer som arkadespil** | Historie (H3) |
+| 1/12 | 1913: Fords samlebånd · 1955: Rosa Parks | Historie |
+| 2/12 | 1942: Chicago Pile-1 | Historie |
+| **3/12** | **1992: verdens første sms ("Merry Christmas")** | Historie (H2) |
+| 6/12 | 1957: Vanguard TV3 – "Flopnik" | Historie |
+| 7/12 | 85 år siden Pearl Harbor (kun respektfuldt) | Historie |
+| 9/12 | 1968: "Mother of All Demos" *(skal tjekkes)* | Historie |
+| **10/12** | **The Game Awards (GTA 6 vs. Ocarina → T1 "99 vs 99")** · Nobel 125 år | Trend · Historie |
+| 12/12 | 125 år: Marconis signal over Atlanten | Historie |
+| 13–14/12 | Geminiderne (klip klar, post 10.–12/12) | Trend |
+| 14/12 | 1911: Amundsen når Sydpolen | Historie |
+| 16/12 | 1773: Boston Tea Party | Historie |
+| 17/12 | 1903: Wright-brødrenes første flyvning | Historie |
+| **18/12** | **"Dunesday"** (Avengers: Doomsday + Dune: Part Three) | Trend |
+
+### 5 klar-til-manus idéer – Pixel Explains (trend)
+| # | Hook (engelsk, talt) | Overlay | Vinkel (mekanismen) | Stil | Post |
+|---|---|---|---|---|---|
+| T1 🔥 | "Nobody at Rockstar has said what GTA Six made. So who counted two billion dollars?" | "$2.36B… SAYS WHO?" | Analysefirmaer som Sensor Tower *anslår* salg ud fra butiks- og downloaddata, fordi Take-Two ikke har meldt noget ud. Estimatet voksede med ca. $520 mio. på én dag, fordi data blev ved med at komme ind. Det tæller forudbestillinger med og trækker ikke refunderinger fra. Sammenlign med det *officielle* tal for GTA V i 2013: $800 mio. på dag ét. Payoff: "The real number comes soon. Then we'll know who guessed right." Loop til første frame (tæller der står og blinker). Ét fagord: *estimate*. | pixel80s (en generisk spilæske uden titel, en tæller der tikker op, et stort "ESTIMATE"-stempel og en PS/Xbox-fordeling som 75/25-søjler i generiske farver uden logoer) | **20.–21/11** |
+| T2 🔥 | "America's biggest school districts might drop Google. Because of one AI box." | "BYE, GOOGLE?" | Gemini-apps kan slås fra, men AI-svaret sidder *inde i* søgeresultatet, og Google siger, det ikke kan skilles ad. Derfor overvejer NYC, LA og Chicago andre søgemaskiner, hvor AI kan slås fra. LA har allerede slået AI Overviews fra for elever. Sig "considering", for intet er besluttet. Neutral tone: begge sider får én sætning. | clay (en generisk ler-laptop med søgefelt, hvor en lysende "AI-boble" er limet fast; en elev prøver at pille den af; intet Google-logo eller farvede bogstaver) | **20.–23/11** |
+| T3 | "Thanksgiving for ten costs fifty eight dollars. The turkey is the reason it went up." | "TURKEY +10%" | Farm Bureau har købt *samme* indkøbsliste siden 1986, så den virker som et inflations-termometer. Kalkunen steg 10 % pga. stor efterspørgsel og få fugle (bestanden er stadig ved at komme sig efter sygdom). Grøntsagsbakken faldt. Payoff: "Less than six dollars a person. Still cheaper than one fast food meal." (*fastfood-sammenligningen skal tjekkes med en kilde eller droppes*). Lav T3 *eller* kalkun-myten (T4 fra 19/11), ikke begge. | clay (en ler-kalkun på en vægt, prisskilte der vokser, en grøntsagsbakke der skrumper) | 23.–25/11 |
+| T4 | "A company just sold eighty one billion dollars of itself. That's a world record." | "BIGGEST IPO EVER" | Hvad er en IPO? Firmaet sælger små ejerandele (aktier) til alle. Prisen sættes aftenen før, og hvis flere vil købe end der er aktier, "popper" prisen den første dag (åbnede +34 %, lukkede ca. +17 %). Rekorden fra juni (SpaceX $75 mia.) holdt kun fem måneder. **Ingen investeringsråd**, ingen "buy/sell". Serie: "How much does it really cost?". | pixel80s (en pixel-"pizza" der skæres i millioner af slices, en kø af små figurer, et kursbord der hopper; intet logo) | 20.–22/11 |
+| T5 | "This fish looks up through its own forehead." | "SEE-THROUGH HEAD" | Barreleye-fisken har et gennemsigtigt hoved, og dens grønne øjne kan dreje *inde i* hovedet: opad for at spotte byttets silhuet, fremad for at spise. MBARI filmede den i 4K for første gang (ca. 600 m nede). Det er kun 11. gang på næsten 40 år og ca. 7.000 dyk. Ét fagord: *ROV* (undervandsrobot). Evergreen "awe", som er godt til weekenden. | clay (en ler-fisk med et klart plastik-"kuppel"-hoved og lysende øjne der drejer, en mørk dybhavskulisse; **vi bruger ikke MBARI's video**) | 21.–24/11 |
+
+*Reserve:* "This dead star spins every eight minutes and pings us with radio." (ICRAR/Nature Astronomy, 15/11, passer til "Space Rocks") · Amazon Leo på Ariane 64 23/11 (kun hvis opsendelsen går galt eller rekordagtigt, ellers lav nyhedsværdi).
+
+### 5 klar-til-manus idéer – History Did It First (historie → nu)
+| # | Hook (engelsk, talt) | Overlay | Historie → parallel | Stil | Post |
+|---|---|---|---|---|---|
+| H1 | "In nineteen ninety eight, a website's stock jumped six hundred percent. In one day." | "+606% IN ONE DAY" | 13/11 1998: theglobe.com (et tidligt socialt netværk) blev børsnoteret til $9 pr. aktie, åbnede omkring $87 og lukkede på $63,50, hvilket var rekord for første dag (+606 %). Firmaet tjente ikke penge, og få år senere var aktien næsten intet værd (*præcis dato og kurs tjekkes*). **Nu:** Anthropics børsnotering (19/11) slog alle rekorder for *størrelse*. Fair pointe: et hop på første dag måler *begejstring*, ikke om et firma tjener penge. **Vi forudsiger intet om Anthropic.** Serie: "History Repeats". | pixel80s (90'er-hjemmeside med hit-tæller og "under construction"-gif'er, en aktiekurve der skyder op og falder; ingen rigtige logoer) | 21.–24/11 |
+| H2 | "The first text message ever sent got no reply. The phone couldn't text back." | "SEEN. NO REPLY." | 3/12 1992: ingeniøren Neil Papworth sendte "Merry Christmas" fra en *computer* til en Vodafone-chefs mobiltelefon i England. Telefonen kunne modtage, men ikke sende sms'er, så der kom aldrig et svar. **Nu:** amerikanske teenagere skriver hundredvis af beskeder om dagen, og "left on read" er en hel følelse. Serie: "The First…". | clay (en kæmpe 90'er-ler-mobil med lille grønt display, en julehilsen der "triller" ind; sidste frame: "Read 1992") | **1.–3/12** |
+| H3 | "The first hit arcade game stopped working. It was too full of quarters." | "BROKEN BY QUARTERS" | 1972: en prototype af *Pong* blev stillet i Andy Capp's Tavern i Sunnyvale, Californien. Ifølge historien gik den i stå, fordi møntkassen (en mælkekarton) var fyldt med 25-cent-mønter. Spillet blev solgt fra 29/11 1972. **Nu:** launch-dage hvor efterspørgslen knækker systemerne (servere, butikker, køer). Vi nævner ikke GTA i titlen. **Advarsel:** detaljerne i mønt-historien bliver kaldt pyntede af nogle kilder, så sig "the story goes" og brug Computer History Museum. Pong må omtales, men vi viser kun et *generisk* to-baner-boldspil. | pixel80s (en bar i 70'er-pixel, en maskine hvor mønter vælter ud, en "OUT OF ORDER"-seddel) | 27.–29/11 |
+| H4 | "In nineteen fifty four, comic books went on trial in the US Senate." | "COMICS ON TRIAL" | Psykiateren Fredric Wertham påstod i bogen *Seduction of the Innocent* (1954), at tegneserier gjorde børn kriminelle. Senatet holdt høringer i april 1954, og forlagene indførte "Comics Code" for at censurere sig selv. Senere fandt forskeren Carol Tilley (2012), at Wertham havde pyntet på sine data. **Nu:** hvert nyt medie (radio, tegneserier, tv, spil, mobiler) får skylden. Et nyt finsk studie (260 børn i 8 år) fandt *mere* skærmtid forbundet med bedre tænkning som teenager, men kun som en sammenhæng og ikke bevist årsag. Fair pointe: "every new screen gets blamed; good research takes time". Ingen partipolitik (høringen var tværpolitisk). | clay (en retssal i ler, hvor en tegneserie sidder på anklagebænken; split THEN/NOW: tegneserie | telefon) | 22.–27/11 |
+| H5 | "Two thousand four hundred years ago, a famous teacher warned that writing would ruin students' memory." | "WRITING = BAD?" | I Platons *Phaidros* (ca. 370 f.Kr.) fortæller Sokrates en myte om en egyptisk konge, der siger, at skrift vil gøre folk glemsomme: de vil "virke kloge uden at være det". **Nu:** skoler kæmper om AI i søgning (HASTER 2). Fair pointe: det handler ikke om, at Sokrates tog fejl. Hvert nyt værktøj ændrer, *hvad* vi husker, og striden er 2.400 år gammel. Vi tager ikke parti i AI-debatten. Serie: "History Repeats". | clay med stenrelief-look (græsk søjlegang, en ler-Sokrates med en vokstavle; THEN/NOW: vokstavle | laptop med AI-boble) | **20.–24/11** (sammen med T2) |
+
+*Reserve:* "2026 in 12 months"-recap (december, i "I feel like I haven't done anything this year"-formatet) · Pong og H3 kan også køres som Pixel Explains-klip.
+
+### Stil-signaler til Animatoren
+- **AI-remix-skabeloner dominerer TikTok** (de fleste top-trends på ViralRemix-listen er AI-foto-remixer). Det gør *håndlavet* clay og bevidst pixel endnu mere tydeligt anderledes, så vi skal fortsat vise fingeraftryk, 12 fps-ryk og "fejl". ([ViralRemix 13/11](https://viralremix.org/tiktok-trends/2026-11-13))
+- **Retro-tegnefilmsfiltre trender** (Rugrats-agtig 90'er-tegnefilm, Charlie Brown-jul, blyant→farve-overgang). Det bekræfter, at **nostalgi-æstetik** virker. Brug vores *egne* 90'er-looks (H1 hjemmeside-gif'er, H2 grønt mobildisplay) og kopier ingen kendte tegnefilm.
+- **Fan Transition** (en blæser der "wiper" mellem to billeder) er et let overgangsgreb, der passer til THEN/NOW-skiftet. Vi kan lave en ler-ventilator som visker. ([New Engen](https://newengen.com/insights/tiktok-trends/))
+- **"Én pr. måned"-recap-format** (12 hurtige klip) er godt til december og kan laves i begge stilarter.
+- **Store tal med et stempel** ("ESTIMATE", "BIGGEST IPO EVER", "+606%") virker mute-first og passer til T1, T4 og H1.
+- **Mætning:** Dame Hombro og Chipmunks-dansen bruger beskyttet musik, så de er uegnede. "Why would I deceive you?" er ved at blive slidt op.
+
+### Advarsler
+- **GTA-mætning (vigtigst):** Vi har pinball/GTA (historie, 20/11). Laver vi både T1 i dag *og* "99 vs 99" fra i går, bliver det for meget. Lav **T1 "Says who?" nu** og gem "99 vs 99" til 8.–10/12. Ingen spilgrafik, logoer, figurer eller trailere. Rated M: kun økonomi.
+- **Salgstal = estimater:** Sig "about", "an estimate" og "Sensor Tower estimates". Sig *ikke* "record" som fakta, før Take-Two bekræfter. Tallene ændrer sig (24,58 mod 24,59 mio.), så rund af ("about twenty five million").
+- **Google/skoler:** Det er "considering", ikke en beslutning. Begge sider skal med (Google: "We hear parents' and teachers' concerns"). Vis ingen Google-logo, farvede bogstaver eller Chromebook-design.
+- **Anthropic-IPO:** Ingen investeringsråd, og vi forudsiger ikke kursen. H1 må ikke antyde, at Anthropic "ender som theglobe" – pointen er mønstret om begejstring på første dag. *Bemærk:* Trendspejderen kører selv på Claude (Anthropic), så Instruktøren bør dobbelttjekke, at vinklen er neutral. Lukkekursen (~$97) kommer kun fra en Forbes-overskrift, så Manuskriptforfatteren skal bekræfte den.
+- **Thanksgiving-tal:** Farm Bureaus egne sider er ikke helt enige om, hvor mange varer der faldt i pris, så brug kun total, kalkun og grøntsagsbakke. Fastfood-sammenligningen kræver en kilde.
+- **Pong-mønterne (H3):** Historien er bredt fortalt, men nogle kilder kalder detaljerne overdrevne, så sig "the story goes".
+- **Skærmtidsstudiet (H4):** Det er kun 260 børn og kun en sammenhæng. Sig *ikke* "screens make you smarter".
+- **Barreleye (T5):** Brug ikke MBARI's video eller stillbilleder. Vi bygger vores egen ler-version.
+- **YouTube-nyt:** Ingen nye Shorts-algoritme- eller AI-mærkningsregler i perioden 13.–20/11. Som opsamling: TV-co-viewers tælles med i offentlige visningstal (16/11, påvirker ikke YPP), Hype med Jewels udvides (for YPP-kanaler med 500–500.000 abonnenter), **YouTubes AI-musikværktøj** (royalty-fri instrumental-musik) udvides uden for USA, og udbetalingsgrænsen på $20 er stadig en test. YPP-kravet om 20 mio. visninger fra 1/2 2027 er uændret. ([SocialBee 16/11](https://socialbee.com/blog/youtube-updates-news-features/), [Mediasat 18/11](https://mediasat.info/en/2026/11/18/youtube-view-counts-now-include-estimated-tv-co-viewers))
+
+**Kilder til historie-idéerne:** H1 [CNN Money 13/11 1998](https://money.cnn.com/1998/11/13/technology/theglobe/), [CNN Money – dot-com-flops](https://money.cnn.com/gallery/technology/2015/03/02/dot-com-flops/5.html), [Anthropic](https://www.anthropic.com/news/anthropic-prices-initial-public-offering) · H2 [History.com](https://www.history.com/this-day-in-history/december-3/first-sms-text-message-sent), [NPR](https://www.npr.org/2017/12/04/568393428/the-first-text-messages-celebrates-25-years), [Vodafone](https://www.vodafone.com/news/technology/25-anniversary-text-message) · H3 [Computer History Museum](https://www.computerhistory.org/revolution/computer-games/16/183), [Sound & Vision – Flashback 1972](https://www.soundandvision.com/content/flashback-1972-atari-tests-pong), [myte-tjek-blog](https://allincolorforaquarter.blogspot.com/2013/05/video-game-mythbusters-malfunctioning.html) · H4 [Library of Congress](https://blogs.loc.gov/law/2022/10/the-senate-comic-book-hearings-of-1954/), [PBS](https://www.pbs.org/wgbh/cultureshock/flashpoints/visualarts/comiccode.html), [ScienceDaily – skærmtidsstudiet](https://www.sciencedaily.com/releases/2026/11/261116014725.htm) · H5 [Phaidros-tekst (Perseus)](https://cts.perseids.org/read/greekLit/tlg0059/tlg012/perseus-eng2/275), [History of Information](https://www.historyofinformation.com/detail.php?id=3439) · T5 [ScienceDaily/MBARI 17/11](https://www.sciencedaily.com/releases/2026/11/261117033917.htm) · Reserve [ScienceDaily/ICRAR 15/11](https://www.sciencedaily.com/releases/2026/11/261114202136.htm) · Vulcan [Via Satellite 18/11](https://www.satellitetoday.com/launch/2026/11/18/ula-reports-launch-failure-not-tied-to-engine-issue/), [Amazon – LE-04](https://www.aboutamazon.com/news/innovation-at-amazon/project-kuiper-satellite-rocket-launch-progress-updates)
+
+### ⭐ Bedste idé at lave næste
+- **Pixel Explains: T1 "$2.36B… says who?"** – post **fre. 20/11 kl. 15 ET (21:00 dansk)** eller senest lør. 21/11 kl. 11 ET (17:00 dansk).
+- **History Did It First: H5 "Writing = bad?"** – post **lør. 21/11 kl. 11 ET** eller man. 23/11 kl. 15 ET, mens skole-Google-sagen kører.
+
+---
 ## 19. november 2026 (morgen)
 
 *Kontekst:* GTA 6 er ude i dag (midnat ET; vestkysten fik den allerede onsdag kl. 21 PT). Anmeldelserne landede i går: **Metacritic 99**, samme score som *Ocarina of Time* fra 1998, som også er nomineret til årets spil i år (remake på Switch 2). Apple tester **daglige grænser for Siri-AI**, ULA's Vulcan-raket mistede **40 Amazon-satellitter** (15/11), og Thanksgiving-kampen **Bears–Lions** er den samme opgør som i 1934. Upload-vindue: hverdage 15:00 ET = **21:00 dansk**, weekend 11:00 ET = 17:00 dansk.
@@ -246,38 +341,3 @@
 - **Franksgiving 1939** var et partipolitisk stridspunkt dengang → fortæl neutralt, ingen partinavne som pointe.
 - **YouTube-nyt (nov.):** Shorts kan nu organiseres i **sæsoner og episoder** → brug det til vores serier ("Explained in 30", "History Repeats"). YouTube tester udbetalingsgrænse på $20 (fra $100) i USA. Ingen nye AI-mærknings- eller algoritmeændringer fundet i perioden; YPP-kravet om 20 mio. visninger fra 1. feb. 2027 gælder stadig (se playbook). ([SocialBee – YouTube-opdateringer](https://socialbee.com/blog/youtube-updates-news-features/))
 
----
-## 16. november 2026
-
-### Top 3 trends
-1. **Claymation er "modgiften" til AI-slop.** Clay/stop-motion med fingeraftryk, 12 fps-ryk og varmt lys fylder TikToks For You-sider i 2026 og opleves som håndværk frem for glat AI. **Tilbagevendende figurer** giver hurtigt tilknytning, flere profilklik og follows – de bedste konti kører serier med samme hovedperson. → *Vi bør have en fast ler-vært/maskot.*
-   Kilde: [Opus – Claymation AI](https://www.opus.pro/blog/claymation-ai)
-2. **Fortælling slår lister.** Narrative klip med setup → spænding → payoff holder bedre på seerne end "5 facts about…". Hook i sek. 1–3, build til ~25 s, payoff til sidst, og **åbne loops**. Payoff tæt på loop-punktet kan give genafspilninger.
-   Kilde: [EasyViral – 500 virale faceless Shorts](https://easyviral.ai/api/blog-md/we-analyzed-500-viral-faceless-shorts)
-3. **Udslidte hooks virker billige.** "Wait for it…" og "You won't believe…" signalerer nu lav kvalitet. De første 1–2 sekunder afgør stadig alt.
-   Kilde: [ShortSync – How to make viral videos 2026](https://shortsync.app/resources/how-to-make-viral-videos-2026)
-
-### Tommelfingerregler
-- Længde: enkelt fact 13–18 s · historie 30–50 s.
-- Ærefrygt (awe) og overraskelse deles mest – sorg mindst.
-- Nye konti: **TikTok først** – næsten dobbelt så mange visninger pr. video som Shorts. ([Metricool](https://metricool.com/the-state-of-short-form-social-media/))
-- Brug 3–5 hashtags. ([viral.app](https://viral.app/blog/insights/short-form-video-trends))
-
-### Kalender – næste 4-6 uger
-- **17.–19. nov.:** Leonidernes meteorsværm
-- **25. nov.:** Uranus i opposition
-- **13.–14. dec.:** **Geminiderne** – årets bedste meteorsværm, mørk himmel i 2026; kommer fra en asteroide (3200 Phaethon), ikke en komet. ([NASA](https://www.nasa.gov/blogs/watch-the-skies/2026/01/16/most-notable-2026-astronomical-events-a-year-of-watching-the-skies), [Almanac](https://cdn.almanac.com/best-skywatching-events-2026))
-- **21. dec.:** Vintersolhverv · **24. dec.:** Årets største supermåne
-
-### 5 klar-til-manus idéer
-| Kategori | Hook (engelsk) | Hvorfor nu |
-|---|---|---|
-| Astronomi | "This meteor shower comes from a rock, not a comet." | Geminiderne 13.–14. dec. – post 10.–12. dec. |
-| Astronomi | "Christmas Eve gets the biggest Moon of the year." | Supermåne 24. dec. – post ~20. dec. |
-| Dyr | "Octopuses have three hearts…" som **serie** med blæksprutten som fast vært | Tilbagevendende figur = follows |
-| Historie | "The Statue of Liberty used to be brown." (genklip med payoff først) | Stærkere hook |
-| Videnskab | "Your body makes a new stomach lining every few days." | Awe + krop = høj del-værdi (faktatjekkes) |
-
-### Advarsler
-- YouTube: masseproduceret, skabelon-agtigt AI-indhold kan miste indtægt – hold hvert klip unikt.
-- TikTok: brug "AI-generated content"-mærket ved upload.
