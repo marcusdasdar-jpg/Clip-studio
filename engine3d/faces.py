@@ -26,6 +26,12 @@ def _eyes(d, kind="dot", y=225, gap=100):
             d.rounded_rectangle([x - 36, y - 8, x + 36, y + 16], 10, fill=INK)
         elif kind == "half":
             d.chord([x - 24, y - 34, x + 24, y + 34], 0, 180, fill=INK)
+        elif kind == "wink":    # left (viewer's left) eye open, right eye closed arc
+            if sx < 0:
+                d.rounded_rectangle([x - 30, y - 46, x + 30, y + 46], 28, fill=INK)
+                d.ellipse([x - 14, y - 34, x + 6, y - 14], fill=WHITE)
+            else:
+                d.arc([x - 40, y - 26, x + 40, y + 44], 200, 340, fill=INK, width=20)
         elif kind == "heart":
             d.polygon([(x, y + 30), (x - 32, y - 2), (x - 18, y - 26), (x, y - 12), (x + 18, y - 26), (x + 32, y - 2)], fill=RED)
 
@@ -88,6 +94,7 @@ FACES = {
     "talk": ("dot", "flat", "open"),
     "cry": ("happy", "sad", "open"),
     "love": ("heart", "up", "smile"),
+    "wink": ("wink", "smug", "smile"),
 }
 
 
@@ -95,7 +102,7 @@ def draw(expr):
     eyes, brows, mouth = FACES[expr]
     im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    if expr in ("love", "happy", "grin"):
+    if expr in ("love", "happy", "grin", "wink"):
         for sx in (-1, 1):
             d.ellipse([S / 2 + sx * 150 - 34, 290, S / 2 + sx * 150 + 34, 330], fill=PINK)
     _eyes(d, eyes); _brows(d, brows); _mouth(d, mouth)

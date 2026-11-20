@@ -105,6 +105,32 @@ def cone(r1, r2, h, loc=(0, 0, 0), m="#CCCCCC", verts=32, rot=(0, 0, 0), parent=
     return _finish(o, m, 0.02, parent, rot)
 
 
+def torus(R, r, loc=(0, 0, 0), m="#CCCCCC", rot=(0, 0, 0), parent=None, name="torus", seg=32, mseg=12):
+    bpy.ops.mesh.primitive_torus_add(major_radius=R, minor_radius=r, major_segments=seg, minor_segments=mseg, location=loc)
+    o = bpy.context.object; o.name = name
+    return _finish(o, m, 0, parent, rot)
+
+
+def join(objs, name="joined"):
+    """Merge several mesh objects (same parent space) into one object = cheaper scenes. Returns the merged object."""
+    objs = [o for o in objs if o is not None]
+    if len(objs) == 1: return objs[0]
+    a = objs[0]
+    with bpy.context.temp_override(active_object=a, object=a, selected_objects=objs, selected_editable_objects=objs):
+        bpy.ops.object.join()
+    a.name = name
+    return a
+
+
+def place_between(o, p0, p1, thick=None):
+    """Stretch an object whose length runs along local z (size 1) between two world points (strings, sticks)."""
+    p0, p1 = Vector(p0), Vector(p1); d = p1 - p0
+    o.location = (p0 + p1) / 2
+    o.rotation_mode = 'QUATERNION'; o.rotation_quaternion = d.to_track_quat('Z', 'Y')
+    o.scale = (thick or o.scale[0], thick or o.scale[1], max(1e-4, d.length))
+    return o
+
+
 def empty(loc=(0, 0, 0), parent=None, name="pivot"):
     o = bpy.data.objects.new(name, None)
     bpy.context.collection.objects.link(o)
@@ -137,7 +163,7 @@ def show(o, on=True):
 
 
 # ----------------------------------------------------------------------------- faces
-EXPRESSIONS = ("neutral", "happy", "grin", "sad", "angry", "determined", "shocked", "smug", "worried", "sleepy", "talk", "cry", "love")
+EXPRESSIONS = ("neutral", "happy", "grin", "sad", "angry", "determined", "shocked", "smug", "worried", "sleepy", "talk", "cry", "love", "wink")
 
 
 def _ensure_faces():
@@ -222,6 +248,7 @@ class Blox:
         self.shL = empty((-1.5, 0, 1.95), self.hip, name + "_shL"); self.shR = empty((1.5, 0, 1.95), self.hip, name + "_shR")
         self.armL = box((0.96, 0.96, 2.0), (0, 0, -0.95), armcol, 0.07, parent=self.shL, name=name + "_armL")
         self.armR = box((0.96, 0.96, 2.0), (0, 0, -0.95), armcol, 0.07, parent=self.shR, name=name + "_armR")
+        self.shL.rotation_mode = self.shR.rotation_mode = 'YXZ'   # sideways first, then forward: 'side' stays outward when the arm is raised
         self.lgL = empty((-0.5, 0, 0.02), self.hip, name + "_lgL"); self.lgR = empty((0.5, 0, 0.02), self.hip, name + "_lgR")
         self.legL = box((0.97, 0.97, 2.0), (0, 0, -1.0), pants, 0.06, parent=self.lgL, name=name + "_legL")
         self.legR = box((0.97, 0.97, 2.0), (0, 0, -1.0), pants, 0.06, parent=self.lgR, name=name + "_legR")
@@ -253,6 +280,15 @@ class Blox:
             for x in (-0.45, 0, 0.45):
                 for y in (-0.35, 0.15, 0.6):
                     ball(0.36, (x, y, 1.25), col, parent=hp)
+        elif kind == "ponytail":
+            box((1.40, 1.35, 0.42), (0, 0.04, 1.22), col, 0.15, parent=hp)
+            box((1.40, 0.35, 0.9), (0, 0.55, 0.85), col, 0.12, parent=hp)
+            box((0.45, 0.45, 1.1), (0, 0.85, 0.55), col, 0.15, rot=(0.35, 0, 0), parent=hp)
+        elif kind == "pigtails":
+            box((1.40, 1.35, 0.42), (0, 0.04, 1.22), col, 0.15, parent=hp)
+            box((1.40, 0.35, 0.9), (0, 0.55, 0.85), col, 0.12, parent=hp)
+            for sx in (-1, 1):
+                ball(0.3, (sx * 0.85, 0.25, 0.85), col, sz=1.3, parent=hp)
         elif kind == "bald":
             pass
 
@@ -297,6 +333,31 @@ class Blox:
             box((1.1, 0.25, 0.55), (0, -0.55, 0.18), col, 0.12, parent=self.headpiv)
         elif kind == "stripe":           # shirt stripe band
             box((2.04, 1.04, 0.35), (0, 0, 1.2), col, 0.05, parent=self.hip)
+        elif kind == "hands":            # skin-coloured hand blocks at the end of (sleeve-coloured) arms
+            hc = self.skin if col in (None, "#222222") else col
+            self.handL = box((1.0, 1.0, 0.55), (0, 0, -1.68), hc, 0.07, parent=self.shL, name=self.name + "_handL")
+            self.handR = box((1.0, 1.0, 0.55), (0, 0, -1.68), hc, 0.07, parent=self.shR, name=self.name + "_handR")
+        elif kind == "hood":             # bunched hood behind the neck
+            box((1.7, 0.55, 0.45), (0, 0.42, 2.1), col, 0.15, parent=self.hip)
+        elif kind == "roundglasses":     # ring glasses (torus lenses), sit on the drawn eyes
+            for x in (-0.26, 0.26):
+                torus(0.23, 0.045, (x, -0.68, 0.74), col, rot=(math.pi / 2, 0, 0), parent=self.headpiv)
+            box((0.12, 0.05, 0.05), (0, -0.69, 0.76), col, 0.01, parent=self.headpiv)
+        elif kind == "pearls":           # necklace: small balls in a U on the chest
+            for i in range(9):
+                a = (i / 8 - 0.5) * 2.2
+                ball(0.09, (math.sin(a) * 0.55, -0.53, 1.88 - math.cos(a) * 0.35 + 0.35), col, parent=self.hip)
+        elif kind == "placket":          # open cardigan: lighter blouse strip down the front
+            box((0.6, 0.06, 1.96), (0, -0.51, 1.0), col, 0.02, parent=self.hip)
+        elif kind == "plaid":            # flannel: dark bands across a coloured shirt
+            for z in (0.55, 1.35):
+                box((2.04, 1.04, 0.16), (0, 0, z), col, 0.03, parent=self.hip)
+            for x in (-0.5, 0.5):
+                box((0.16, 1.04, 2.02), (x, 0, 1.0), col, 0.03, parent=self.hip)
+        elif kind == "headphones":       # resting round the neck
+            torus(0.75, 0.1, (0, -0.05, 2.08), col, rot=(0.25, 0, 0), parent=self.hip)
+            for x in (-0.62, 0.62):
+                cyl(0.26, 0.22, (x, -0.35, 1.95), col2 or col, rot=(0, math.pi / 2, 0), parent=self.hip)
         elif kind == "logo_free_star":   # simple generic shirt badge
             ball(0.22, (0.45, -0.52, 1.5), col, sy=0.3, parent=self.hip)
 
@@ -308,19 +369,80 @@ class Blox:
         else: self.head.data.materials.append(m)
         return self
 
-    def at(self, x, y, yaw=None, z=0.0):
+    def at(self, x, y, yaw=None, z=0.0, tilt=None):
+        """tilt=(rx, ry) degrees: tip the whole figure (falls, flying)."""
+        self.root.rotation_mode = 'XYZ'
         self.root.location = (x, y, z)
-        if yaw is not None: self.root.rotation_euler = (0, 0, math.radians(yaw))
+        if yaw is not None:
+            tx, ty = tilt or (0, 0)
+            self.root.rotation_euler = (math.radians(tx), math.radians(ty), math.radians(yaw))
+        return self
+
+    def sit(self, x, y, yaw=0, seat=1.3, **pose):
+        """Sit on a seat whose top is at z=seat+0.125 (chair(..., seat=...)). Legs stick forward (R6 style)."""
+        s = self.root.scale[0]
+        pose.setdefault("legL", 88); pose.setdefault("legR", 88)
+        self.at(x, y, yaw, z=seat + 0.125 - 1.515 * s)
+        return self.pose(**pose)
+
+    def idle(self, t, seed=0, amt=1.0, armL=(0, 0), armR=(0, 0), head=(0, 0, 0), bob=0.0, **kw):
+        """pose() plus subtle life: breathing bob, small arm swing, head drift (amt scales it)."""
+        a = amt
+        b = 0.035 * a * math.sin(t * 2.4 + seed)
+        sw = 3.5 * a * math.sin(t * 1.9 + seed * 1.3)
+        hy = 4.0 * a * math.sin(t * 0.9 + seed * 2.1)
+        hp = 2.0 * a * math.sin(t * 1.4 + seed * 0.7)
+        return self.pose(armL=(armL[0] + sw, armL[1] + 2 * a), armR=(armR[0] - sw, armR[1] + 2 * a),
+                         head=(head[0] + hy, head[1] + hp, head[2]), bob=bob + b, **kw)
+
+    def _chain(self, *objs):
+        m = Matrix.Identity(4)
+        for o in objs:
+            m = m @ o.matrix_basis
+        return m
+
+    def hand(self, side="R", along=1.95):
+        """World position of the hand end of an arm (works without a depsgraph update)."""
+        sh = self.shR if side == "R" else self.shL
+        return self._chain(self.root, self.hip, sh) @ Vector((0, 0, -along))
+
+    def head_pos(self, fwd=0.0, up=0.0):
+        """World position of the head centre (+fwd along the face direction, +up along the head's up)."""
+        return self._chain(self.root, self.hip, self.neck, self.headpiv) @ Vector((0, -fwd, 0.66 + up))
+
+    def face_dir(self):
+        m = self._chain(self.root, self.hip, self.neck, self.headpiv).to_3x3()
+        return (m @ Vector((0, -1, 0))).normalized()
+
+    def hold(self, obj, side="R", off=(0, 0, -2.05), rot=(0, 0, 0)):
+        """Parent a prop to a hand (local: -z runs along the arm, beyond the hand)."""
+        obj.parent = self.shR if side == "R" else self.shL
+        obj.location = off; obj.rotation_euler = Euler(rot)
+        return obj
+
+    def orient(self, head_dir, face_dir, head_at=None):
+        """Point the whole figure: head_dir = where the top of the head points, face_dir = where the face looks
+        (made perpendicular). If head_at is given, the root is moved so the head centre lands there."""
+        z = Vector(head_dir).normalized()
+        f = Vector(face_dir); f = (f - z * f.dot(z)).normalized()
+        y = -f; x = y.cross(z)
+        R = Matrix((x, y, z)).transposed()
+        self.root.rotation_mode = 'QUATERNION'
+        self.root.rotation_quaternion = R.to_quaternion()
+        if head_at is not None:
+            s = self.root.scale[0]
+            self.root.location = Vector(head_at) - R @ Vector((0, 0, 4.66 * s))
         return self
 
     def pose(self, armL=(0, 0), armR=(0, 0), legL=0, legR=0, head=(0, 0, 0), lean=0, twist=0, bob=0.0, squash=1.0):
         """armX=(forward deg, sideways deg), legX = forward deg, head=(yaw, pitch(+down), roll)."""
         r = math.radians
-        self.shL.rotation_euler = (r(armL[0]), r(-armL[1]), 0)
-        self.shR.rotation_euler = (r(armR[0]), r(armR[1]), 0)
-        self.lgL.rotation_euler = (r(legL), 0, 0)
-        self.lgR.rotation_euler = (r(legR), 0, 0)
-        self.headpiv.rotation_euler = (r(-head[1]), r(head[2]), r(head[0]))
+        # (signs fixed 20 Nov 2026: +fwd now really swings forward (-y), +side outward, +leg forward, +pitch looks down)
+        self.shL.rotation_euler = (r(-armL[0]), r(armL[1]), 0)
+        self.shR.rotation_euler = (r(-armR[0]), r(-armR[1]), 0)
+        self.lgL.rotation_euler = (r(-legL), 0, 0)
+        self.lgR.rotation_euler = (r(-legR), 0, 0)
+        self.headpiv.rotation_euler = (r(head[1]), r(head[2]), r(head[0]))
         self.hip.rotation_euler = (r(lean), 0, r(twist))
         self.hip.location = (0, 0, 2.0 + bob)
         self.hip.scale = (1 / math.sqrt(squash), 1 / math.sqrt(squash), squash)
@@ -400,13 +522,14 @@ def table(loc, size=(6, 3), h=2.6, top="#8A5A34", legs=None, cloth=None):
     return z + h + 0.15
 
 
-def chair(loc, yaw=0, m="#8A5A34"):
+def chair(loc, yaw=0, m="#8A5A34", seat=1.8):
+    """seat = height of the seat board centre (use Blox.sit(..., seat=same))."""
     p = empty(loc, name="chair"); p.rotation_euler = (0, 0, math.radians(yaw))
-    box((1.8, 1.8, 0.25), (0, 0, 1.8), m, 0.05, parent=p)
-    box((1.8, 0.25, 2.2), (0, 0.8, 3.0), m, 0.05, parent=p)
+    box((1.8, 1.8, 0.25), (0, 0, seat), m, 0.05, parent=p)
+    box((1.8, 0.25, 2.2), (0, 0.8, seat + 1.2), m, 0.05, parent=p)
     for sx in (-0.75, 0.75):
         for sy in (-0.75, 0.75):
-            box((0.25, 0.25, 1.8), (sx, sy, 0.9), m, 0.03, parent=p)
+            box((0.25, 0.25, seat), (sx, sy, seat / 2), m, 0.03, parent=p)
     return p
 
 
@@ -461,19 +584,19 @@ def string_lights(p0, p1, n=12, sag=0.8, cols=("#FFD34A", "#FF6B6B", "#6BD1FF", 
     return out
 
 
-def confetti(center, n=60, spread=6, seed=1, cols=("#FF5A5A", "#FFD34A", "#5AC8FF", "#7CE07C", "#C77DFF")):
+def confetti(center, n=60, spread=6, seed=1, cols=("#FF5A5A", "#FFD34A", "#5AC8FF", "#7CE07C", "#C77DFF"), size=(0.18, 0.04, 0.3), parent=None):
     rs = random.Random(seed)
     bits = []
     for i in range(n):
-        o = box((0.18, 0.04, 0.3), center, cols[i % len(cols)], 0.0, name="confetti")
+        o = box(size, center, cols[i % len(cols)], 0.0, parent=parent, name="confetti")
         bits.append((o, Vector((rs.uniform(-1, 1), rs.uniform(-1, 1), rs.uniform(0.3, 1))) * spread, rs.uniform(0, 6.28)))
     return bits
 
 
-def confetti_at(bits, center, u):
-    """u: 0..1 burst progress (falls with gravity)."""
+def confetti_at(bits, center, u, gravity=9.0, down=(0, 0, -1)):
+    """u: 0..1 burst progress (falls with gravity along `down`, e.g. (0,-1,0) for bits parented to a camera)."""
     for o, v, ph in bits:
-        o.location = Vector(center) + v * u + Vector((0, 0, -9 * u * u))
+        o.location = Vector(center) + v * u + Vector(down) * gravity * u * u
         o.rotation_euler = (ph + u * 9, ph * 2 + u * 7, u * 5)
         o.hide_render = u <= 0 or u >= 1
 
@@ -579,3 +702,168 @@ def setup_render(quality="final", res=50, samples=None, fps=12):
     except Exception: pass
     sc.render.image_settings.file_format = 'PNG'
     sc.render.image_settings.color_mode = 'RGB'
+
+
+# ----------------------------------------------------------------------------- more generic props (20 Nov 2026)
+def area_light(loc, target, power=800, size=6, col="#FFFFFF"):
+    """Soft area light at loc aimed at target."""
+    bpy.ops.object.light_add(type='AREA', location=loc); a = bpy.context.object
+    a.data.energy = power; a.data.size = size; a.data.color = srgb(col)
+    d = Vector(target) - Vector(loc)
+    a.rotation_euler = d.to_track_quat('-Z', 'Y').to_euler()
+    return a
+
+
+class Wishbone:
+    """A generic wishbone (a V with a knob at the bottom) that can snap: big piece = knob + one arm (+stub), small = the other arm.
+    Local frame: V in the x/z plane, knob at origin, tips at (+-0.5, 0, 1.0). Use .between(pA, pB) to hang it between two hands."""
+
+    def __init__(self, loc=(0, 0, 0), s=1.0, m="#F1E1BE", parent=None, name="wishbone"):
+        self.s = s
+        self.root = empty(loc, parent, name)
+        r = 0.075
+        a1 = cyl(r, 1.12, (-0.25, 0, 0.5), m, 12, 0.0, rot=(0, -math.atan2(0.5, 1.0), 0), parent=self.root)
+        kn = ball(0.16, (0, 0, -0.02), m, sx=1.3, sy=0.8, sz=0.9, parent=self.root)
+        stub = cyl(r, 0.32, (0.07, 0, 0.14), m, 12, 0.0, rot=(0, math.atan2(0.5, 1.0), 0), parent=self.root)
+        self.big = join([kn, a1, stub], name + "_big")
+        # small piece pivots at the break point (on the right arm, 28% up)
+        self.brk = empty((0.14, 0, 0.28), self.root, name + "_brk")
+        self.small = cyl(r, 0.81, (0.18, 0, 0.36), m, 12, 0.0, rot=(0, math.atan2(0.5, 1.0), 0), parent=self.brk, name=name + "_small")
+        for t in (-1, 1):
+            ball(r * 1.25, (t * 0.5 - 0.14 * (t > 0), 0, 1.0 - 0.28 * (t > 0)), m, parent=self.brk if t > 0 else self.big)
+        self.root.scale = (s, s, s)
+
+    def snap(self, u, spin=1.0):
+        """u = 0 whole, 0..1 bending (crack), >1 broken: small piece flies off along +x/up."""
+        if u <= 1:
+            self.brk.location = (0.14, 0, 0.28); self.brk.rotation_euler = (0, math.radians(-14 * u), 0)
+        else:
+            k = min(u - 1, 1.5)
+            self.brk.location = (0.14 + 0.5 * k, 0, 0.28 + 0.25 * k - 0.3 * k * k)
+            self.brk.rotation_euler = (0, math.radians(-14 - 70 * k * spin), math.radians(20 * k))
+
+    def between(self, pA, pB, up=(0, 0, 1), lift=0.0):
+        """Place so the left tip is at pA and the right tip at pB (scales to fit), V opening 'up'."""
+        pA, pB = Vector(pA), Vector(pB)
+        x = (pB - pA); L = max(0.2, x.length); x.normalize()
+        z = Vector(up); z = (z - x * z.dot(x)).normalized(); y = z.cross(x)
+        R = Matrix((x, y, z)).transposed()
+        self.root.rotation_mode = 'QUATERNION'; self.root.rotation_quaternion = R.to_quaternion()
+        sc = L / 1.0
+        self.root.scale = (sc, sc, sc)
+        self.root.location = (pA + pB) / 2 - R @ Vector((0, 0, 1.0 * sc)) + Vector((0, 0, lift))
+        return self
+
+
+def stick(length, r, m, loc=(0, 0, 0), axis="x", parent=None, name="stick", verts=12):
+    """A rod (breadstick, celery, pretzel rod) along an axis, centred at loc."""
+    rot = {"x": (0, math.pi / 2, 0), "y": (math.pi / 2, 0, 0), "z": (0, 0, 0)}[axis]
+    return cyl(r, length, loc, m, verts, 0.02, rot=rot, parent=parent, name=name)
+
+
+def fork(parent=None, loc=(0, 0, 0), rot=(0, 0, 0), m="#D8DCE3"):
+    """A fork along local -z (handle at origin, prongs at -z)."""
+    p = empty(loc, parent, "fork"); p.rotation_euler = Euler(rot)
+    parts = [box((0.1, 0.06, 1.0), (0, 0, -0.5), m, 0.01, parent=p),
+             box((0.42, 0.06, 0.12), (0, 0, -1.05), m, 0.01, parent=p)]
+    for x in (-0.16, 0, 0.16):
+        parts.append(box((0.05, 0.05, 0.38), (x, 0, -1.28), m, 0.0, parent=p))
+    join(parts, "fork_mesh")
+    return p
+
+
+def bowl(loc, r=1.0, h=0.7, m="#5A8BD6", fill="#F6EBD0", parent=None):
+    """Bowl with a dome of food (mashed potatoes by default). Returns (pivot, food)."""
+    p = empty(loc, parent, "bowl")
+    cyl(r, h, (0, 0, h / 2), m, 32, 0.08, parent=p)
+    cyl(r * 0.6, 0.12, (0, 0, 0.06), m, 24, 0.03, parent=p)
+    food = ball(r * 0.92, (0, 0, h), fill, sz=0.45, parent=p)
+    return p, food
+
+
+def candle(loc, h=1.6, m="#FFF4DA", parent=None):
+    """Returns (pivot, wax, flame). Burn down: wax.scale.z = h2; flame.location.z = h2 + 0.48."""
+    p = empty(loc, parent, "candle")
+    cyl(0.32, 0.18, (0, 0, 0.09), "#C9A227", 16, 0.03, parent=p)
+    wax = cyl(0.17, 1.0, (0, 0, 0.18), m, 16, 0.0, parent=p)
+    wax.data.transform(Matrix.Translation((0, 0, 0.5)))      # origin at the bottom: wax.scale.z = height
+    wax.scale = (1, 1, h)
+    flame = ball(0.11, (0, 0, h + 0.48), mat("#FFB347", 0.3, emit=6.0), sz=1.7, parent=p)
+    return p, wax, flame
+
+
+def pumpkin(loc, s=1.0, m="#E8761E", parent=None):
+    p = empty(loc, parent, "pumpkin")
+    ball(0.8 * s, (0, 0, 0.55 * s), m, sz=0.72, parent=p)
+    cyl(0.1 * s, 0.35 * s, (0, 0, 1.15 * s), "#5C7A2E", 8, 0.02, parent=p)
+    return p
+
+
+class WallClock:
+    """Round wall clock facing -y. set(hours) moves both hands (e.g. 7.0, 8.25)."""
+
+    def __init__(self, loc, r=1.1, rim="#6B3A1E", face="#FFF8EA"):
+        self.root = empty(loc, name="clock")
+        cyl(r, 0.25, (0, 0, 0), face, 40, 0.03, rot=(math.pi / 2, 0, 0), parent=self.root)
+        torus(r, 0.12, (0, -0.1, 0), rim, rot=(math.pi / 2, 0, 0), parent=self.root)
+        ticks = []
+        for i in range(12):
+            a = i * math.pi / 6
+            ticks.append(box((0.08, 0.04, 0.2 if i % 3 else 0.32), (math.sin(a) * r * 0.8, -0.14, math.cos(a) * r * 0.8), "#333333", 0.0,
+                             rot=(0, a, 0), parent=self.root))
+        join(ticks, "clock_ticks")
+        self.hh = empty((0, -0.17, 0), self.root, "clock_h"); self.mh = empty((0, -0.2, 0), self.root, "clock_m")
+        box((0.12, 0.04, r * 0.5), (0, 0, r * 0.22), "#222222", 0.0, parent=self.hh)
+        box((0.08, 0.04, r * 0.75), (0, 0, r * 0.34), "#C0392B", 0.0, parent=self.mh)
+        ball(0.09, (0, -0.22, 0), "#222222", parent=self.root)
+
+    def set(self, hours):
+        self.hh.rotation_euler = (0, math.radians((hours % 12) * 30), 0)
+        self.mh.rotation_euler = (0, math.radians((hours % 1) * 360), 0)
+
+
+class Dog:
+    """Small blocky dog (generic). Faces -y at yaw 0. Origin between the feet."""
+
+    def __init__(self, name="dog", fur="#C8913F", dark="#8A5A2B", collar="#D8262A", scale=1.0):
+        self.root = empty((0, 0, 0), name=name); self.root.scale = (scale,) * 3
+        self.body = empty((0, 0, 1.0), self.root, name + "_body")
+        box((1.3, 2.4, 1.1), (0, 0, 0.45), fur, 0.18, parent=self.body)
+        self.legs = []
+        for sx in (-0.42, 0.42):
+            for sy in (-0.85, 0.85):
+                lp = empty((sx, sy, 0.2), self.body, name + "_lp")
+                box((0.42, 0.42, 1.2), (0, 0, -0.6), fur, 0.08, parent=lp); self.legs.append(lp)
+        self.neck = empty((0, -1.05, 1.0), self.body, name + "_neck")
+        box((1.36, 0.3, 0.3), (0, 0.2, -0.35), collar, 0.06, parent=self.neck)
+        self.headpiv = empty((0, 0, 0), self.neck, name + "_head")
+        box((1.15, 1.05, 1.0), (0, -0.35, 0.35), fur, 0.2, parent=self.headpiv)
+        box((0.66, 0.6, 0.48), (0, -1.05, 0.12), "#E0B070", 0.12, parent=self.headpiv)
+        box((0.3, 0.14, 0.2), (0, -1.36, 0.28), "#1E1A1A", 0.05, parent=self.headpiv)
+        self.eyes = [box((0.17, 0.06, 0.22), (sx, -0.88, 0.5), "#1E1A1A", 0.03, parent=self.headpiv) for sx in (-0.27, 0.27)]
+        self.ears = []
+        for sx in (-1, 1):
+            ep = empty((sx * 0.58, -0.3, 0.75), self.headpiv, name + "_ear")
+            box((0.22, 0.55, 0.8), (sx * 0.06, 0, -0.38), dark, 0.08, parent=ep); self.ears.append(ep)
+        self.tail = empty((0, 1.15, 0.8), self.body, name + "_tail")
+        box((0.25, 0.25, 0.9), (0, 0, 0.42), fur, 0.06, parent=self.tail)
+        self.mouth = box((0.4, 0.05, 0.08), (0, -1.36, -0.02), "#5A2020", 0.0, parent=self.headpiv)
+
+    def at(self, x, y, yaw=0, z=0.0):
+        self.root.location = (x, y, z); self.root.rotation_euler = (0, 0, math.radians(yaw)); return self
+
+    def pose(self, head=(0, 0), tail=0, ears=0, eyes="open", sit=0.0, squash=1.0, mouth=0.0):
+        """head=(yaw, pitch +down), tail wag deg, ears flap deg, eyes open|sleepy|shut|wide, sit 0..1, mouth 0..1 open."""
+        r = math.radians
+        self.headpiv.rotation_euler = (r(head[1]), 0, r(head[0]))
+        self.tail.rotation_euler = (r(-35 + 0), r(tail), 0)
+        for i, e in enumerate(self.ears): e.rotation_euler = (0, r(ears * (1 if i else -1)), 0)
+        k = {"open": 1.0, "sleepy": 0.25, "shut": 0.1, "wide": 1.5}[eyes]
+        for e in self.eyes: e.scale = (1.0 if eyes != "wide" else 1.3, 1, k)
+        self.body.rotation_euler = (r(-25 * sit), 0, 0)
+        self.body.location = (0, 0.25 * sit, 1.0 - 0.25 * sit)
+        for i, lp in enumerate(self.legs):
+            lp.rotation_euler = (r(25 * sit) if i % 2 else r(-60 * sit), 0, 0)
+        self.body.scale = (1 / math.sqrt(squash), 1 / math.sqrt(squash), squash)
+        self.mouth.scale = (1, 1, 1 + 4 * mouth)
+        return self
