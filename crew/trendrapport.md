@@ -1,6 +1,97 @@
 # Trendrapport (Agent 4 – Trendspejderen)
 
 ---
+## 21. november 2026 (lørdag) – første rapport som *Idéspejder* (Roblox-3D jeg-historier)
+
+*Kontekst:* Fra 20/11 laver vi **opdigtede jeg-historier i Roblox-3D-stil på to nye kanaler** (`design/ny-retning-roblox.md`). Rapporten følger derfor den **nye** brief: situationer og øjeblikke som amerikanske 14–18-årige oplever nu, lavet til præmisser med lyd-omkvæd. Overskrifterne er de samme som før, så holdet kan finde rundt. De gamle idé-tabeller (Pixel Explains / History Did It First) nedenfor ligger på hylden og laves ikke.
+*Den vigtigste nyhed i dag:* **Vores referenceformat er lige nu et meme i fuld fart.** Det oprindelige Roblox-klip "In this town, everybody goes out partying, except me" (med "huss, huss, huss") blev lagt op på TikTok **13/11** og havde ifølge Know Your Meme **36 mio.+ visninger på seks dage**. Derefter fulgte remixes og lip-dubs (3–5 mio. hver). Yahoo/KYM skrev 20/11, at kommentarfelterne kalder "huss" "the new 6-7". Vi er altså tidligt ude med en idé, der passer til et format, som feedet vil have *lige nu*. Til gengæld lukker vinduet hurtigt.
+*Status:* Klip #1 *Wishbone Grandma* (SNAP, 39 s, 8/10) er renderet og venter kun på, at den nye kanal bliver oprettet. Upload: hverdage 15:00 ET = **21:00 dansk**, weekend 11:00 ET = **17:00 dansk**.
+*Frasorteret:* lip-dub af den originale lyd (den er en andens, og vi laver ikke lip-dubs) · ordet "huzz" (seksualiseret slang, må ikke forveksles med "huss") · basketball-træning som tema (det er originalens tema, så vi ville ligne en kopi) · Black Friday-"stampede"-jokes med folk der bliver trampet ned (vold/skade) · college-afslag som pointe (for sårbart for målgruppen; kun som baggrund) · brand-trends som Lululemon-/Alo-hauls (varemærker).
+
+### 🔥 HASTER (lav inden for 24–72 t)
+1. **Udgiv *Wishbone Grandma* NU, mens "In this town … except me"-formatet topper.** Vores første linje ("In my family, everybody wants the turkey. Except me.") har præcis samme form som memet, men egen historie, eget omkvæd (SNAP) og egen lyd. Thanksgiving er **tors. 26/11**, så klippet skal op **søn. 22/11 kl. 11 ET (17:00 dansk)** eller senest **man. 23/11 kl. 15 ET (21:00 dansk)**, så algoritmen får 3–4 dage til at teste det før helligdagen. **Kræver at Marcus opretter den nye kanal i dag/i morgen** (navn, handle, avatar). Uden kanal mister vi både memet og Thanksgiving.
+   Kilder: [Know Your Meme – "In This Town Everybody Goes Out Partying Except Me" (19/11)](https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me), [Yahoo/KYM Weekly Meme Roundup (20/11)](https://www.yahoo.com/entertainment/articles/weekly-meme-roundup-pterodactyl-mexico-201500462.html), [GenZ Decoded – "huss huss huss" (17/11)](https://genzdecoded.com/blog/huss-huss-huss/)
+2. **Klip #2 til kanal 2: "the new game"-ugen.** Det store spil-launch 19/11 (GTA 6) betyder, at "alle i skolen spiller det nye spil" er en situation, *alle* amerikanske teenagere kender lige nu. Præmisse B1 nedenfor: "This week, everybody in my school stayed home to play the new game. Except me. I came to school." Vi nævner og viser **intet** spil, kun en generisk lysende spilæske. Post **tirs.–ons. 24.–25/11 kl. 15 ET**, før Thanksgiving-pausen tømmer skolerne (så passer historien også til virkeligheden).
+   Kilder: [Make Tech Easier – GTA 6 dag-ét-estimater (20/11)](https://maketecheasier.com/gta-6-first-day-sales-estimate/), [Anadolu – folk tager fri for GTA 6](https://www.aa.com.tr/en/culture/-from-time-off-to-billion-dollar-forecasts-gta-6-s-impact-reaches-beyond-gaming/4127890)
+3. **Thanksgiving-rejsen som klip #2 til kanal 1 (A1 "the pie").** Onsdag 25/11 er årets travleste rejsedag, og NOAA's Climate Prediction Center melder risiko for kraftig sne i Sierra Nevada og Rocky Mountains (25.–28/11) og kraftig regn i Sydøst/Golfkysten (25.–27/11). Det giver en naturlig "rejse-kaos"-baggrund. Post **tirs. 24/11 kl. 15 ET** eller **ons. 25/11 kl. 12 ET**, ellers bliver den gammel samme aften.
+   Kilde: [Men's Journal via Yahoo – NOAA's Thanksgiving-prognose (18/11)](https://www.yahoo.com/news/weather-news/articles/noaas-thanksgiving-forecast-flags-heavy-145105502.html) *(kun én læst kilde om vejret; vi siger aldrig en bestemt by/vejrmelding i manus)*
+
+### Top 3 trends (situationer og stemninger lige nu)
+1. **"In this town … except me" + "huss".** Formatet (en deadpan jeg-fortæller, der er den eneste i byen som træner til noget, mens de andre fester, og et åndedræts-omkvæd) er det hotteste lydmeme på TikTok netop nu. "Huss" betyder at løbe/træne fuld gas (åndedrættet ved en spurt) og har været på vej siden sommeren 2026. **Hvorfor det virker for os:** seerne kender allerede rytmen, så vores klip "giver mening" på 1 sekund. **Men** vi skal være *vores egen* version: eget omkvæd, egen situation og ingen kopi af lyd eller sætning.
+   Kilder: [KYM](https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me), [KYM – "Huss" (slang)](https://knowyourmeme.com/memes/huss-slang), [GenZ Decoded](https://genzdecoded.com/blog/huss-huss-huss/)
+2. **Thanksgiving-ugen, men "på teenage-måden".** Friendsgiving er stabilt populært hos Gen Z (YPulse 8/10). Ifølge en Napa Cellars-undersøgelse (The Manual 9/11) vil 67 % helst holde det *om dagen* ("brunch-giving" 36 %), og **mac and cheese er årets vigtigste tilbehør (40 %)**, før kartoffelmos (25 %). Black Friday kommer lige efter: ifølge en Omni Calculator-undersøgelse vil 35 % af Gen Z skære ned på takeaway for at have råd til Black Friday-tilbud. Det er konkrete, hverdagsnære situationer, som jeg-historier kan foregå i.
+   Kilder: [YPulse (8/10)](https://www.ypulse.com/article/2026/10/08/is-gen-z-having-a-friendsgiving-dinner-this-year/), [The Manual (9/11)](https://www.themanual.com/food-and-drink/friendsgiving-2026-trend/), [Omni Calculator – Black Friday 2026](https://www.omnicalculator.com/insights/finance/35-percent-of-gen-z-cut-back-takeout-before-black-friday)
+3. **"Human" mod "AI".** Cambridge Dictionary valgte **"human"** som årets ord 2026 (18/11), fordi AI udvisker grænsen mellem mennesker og maskiner, og slangen "that's so AI" (= det føles falsk/generisk) er på listerne over nye ord. Det er godt nyt for os: håndlavede, *menneskelige* jokes og tydelig personlighed i figurerne skiller sig ud fra "AI-slop". Det må gerne vises: små skæve detaljer, timing og ansigtsudtryk.
+   Kilder: [ITV/AP (18/11)](https://www.itv.com/news/2026-11-18/cambridge-dictionary-names-human-as-2026-word-of-the-year), [Slangwise – 2026 watchlist (3/11)](https://slangwise.com/35-new-slang-words-taking-over-the-internet-right-now-2026-watchlist/)
+
+### Kalender – 21. nov. til 19. dec. (begge nye kanaler)
+| Dato | Øjeblik for amerikanske teenagere | Præmisse / brug | Post senest |
+|---|---|---|---|
+| **lør. 21/11–ons. 25/11** | Op til Thanksgiving, skoleuge kort (mange har fri ons–fre), "the new game"-uge | **Wishbone (klar)** · B1 · A1 | Wishbone 22–23/11 · B1 24–25/11 · A1 24–25/11 |
+| 22/11 (søn) | Mange holder Friendsgiving i weekenden før | B5 (pancakes) | 22/11 kl. 11 ET *(eller gem til næste år)* |
+| **ons. 25/11** | Årets travleste rejsedag; sne i bjergene, regn i Sydøst (NOAA) | A1 (pie) | 25/11 kl. 12 ET |
+| **tors. 26/11** | **Thanksgiving** (parade om morgenen, amerikansk fodbold, madkoma) | Wishbone kører · ingen ny upload nødvendig | – |
+| **fre. 27/11** | Black Friday · rester i køleskabet | A2 (leftover-sandwich) · A5 (Black Friday-dørene) | 27/11 kl. 11–12 ET |
+| 28/11–30/11 | Small Business Saturday · Cyber Monday · julelys op | A3 (lys) starter | – |
+| 1/12–4/12 | December begynder: "countdown to break", første sne mange steder | B2 (snow day) – ligger klar til den første store sne-dag | Dagen efter sne-varsel |
+| **fre. 4/12 aften–lør. 12/12** | **Hanukkah** (første lys 4/12) | Kan bruges respektfuldt som baggrund i en familieklip-variant; vi gør det ikke til en joke om religion | – |
+| 4/12–16/12 | Svar på Early Decision/Early Action fra colleges (fx Case Western 5/12, Johns Hopkins/UF/WashU 11/12, NYU 15/12, Yale 16/12; mange "mid-December") | Kun som baggrund for 17-18-årige (B4 handler om ventetiden, ikke om afslag) | – |
+| 7/12–18/12 | Finals/eksamensuge før juleferien | B3 (håndskrift-træning) | 8.–10/12 |
+| **tors. 10/12** | Den store årlige spilprisshow-aften (The Game Awards, vi nævner ikke navnet) | Reserve "speech" (B-reserve) | 9.–10/12 |
+| 13–14/12 | Meteorsværm om natten (Geminiderne) | Reserve: "everybody watches the sky, except me…" | 12/12 |
+| 14/12–18/12 | Ugly sweater-fester, Secret Santa i klassen, sidste skoledag | A4 (sweater) · B-reserve (Secret Santa) | 14.–17/12 |
+| **fre. 18/12–lør. 19/12** | Juleferien starter for de fleste; stor biografweekend | Næste rapport: juleferie-præmisser | – |
+
+### 5 klar-til-manus præmisser – Kanal 1 (forslag: *familie og højtider*)
+*Forslag til opdeling (Marcus bestemmer): Kanal 1 = hjemme, familie og højtider · Kanal 2 = skole, venner, hobbyer og spil. Begge kører samme opskrift: jeg-fortæller, omkvæd, tre-regel, callback og loop.*
+
+| # | Første linje (engelsk, talt fra 0,0 s) | Omkvæd | Fast vending / tre-regel | Sæt | Post |
+|---|---|---|---|---|---|
+| A1 🔥 | "Every Thanksgiving, my family flies to Grandma. My job is the pie." | **WOBBLE** (pie-fyldet der vipper) | Vending: "The pie must not touch anything." · Tre-regel: "I carried it through the airport. Through security. Through a man's lunch." *(efterlinje: "He shared.")* | Lufthavn i Roblox-stil (generisk, ingen flyselskaber), kø ved security, flysæde, Grandmas hoveddør | **24.–25/11** |
+| A2 | "After Thanksgiving, my family eats leftovers for eleven days. Except me. I build the sandwich." | **STACK** | Vending: "One more layer." · Tre-regel: "Turkey. Stuffing. The whole cranberry can." | Køleskab om natten (POV-hænder i lyset fra køleskabet), køkkenbord, sandwich højere end hovedpersonen | **27–28/11** |
+| A3 | "On my street, everybody hangs a few lights. Except me. I hang all of them." | **CLICK** (en kontakt / stik) | Vending: "The neighbors can see it from space." · Tre-regel: "I lit the house. I lit the tree. I lit the dog." *(efterlinje: "The dog is festive. The dog is fine.")* | Forstadsgade om aftenen, kæmpe lyskæde-bunke, strømmåler der drejer, blackout-twist | **1.–6/12** |
+| A4 | "Every December, my family has an ugly sweater contest. Everybody buys one. I knit mine." | **CLACK** (strikkepinde) | Vending: "My cousin always wins." · Tre-regel: "I knit a sweater. I knit a scarf. I knit the couch." | Stue med juletræ, fætter-rival med blinkende sweater, en dommer-onkel | **14.–17/12** |
+| A5 | "In my family, everybody sleeps in on Black Friday. Except me. I train for the doors." | **WHOOSH** (automatiske glasdøre) | Vending: "The doors open at five." · Tre-regel: "I sprint to the bus. To the fridge. Into the garage door." *(efterlinje: "The garage door is fine. I am also fine.")* | Generisk butik (ingen navne/logoer) kl. 5 om morgenen; parkeringsplads i mørke. **Twist:** han når først ind og køber … én sok til mor. Ingen skubberi eller mennesker der kommer til skade | **27/11** (Black Friday, kl. 11 ET) |
+
+### 5 klar-til-manus præmisser – Kanal 2 (forslag: *skole, venner og hobbyer*)
+| # | Første linje (engelsk, talt fra 0,0 s) | Omkvæd | Fast vending / tre-regel | Sæt | Post |
+|---|---|---|---|---|---|
+| B1 🔥 | "This week, everybody in my school stayed home to play the new game. Except me. I came to school." | **TAP** (hans blyant mod bordet / læreren der banker på tavlen) | Vending: "while they are gaming, by the way" *(vores egen variant; kommer igen 3 gange)* · Tre-regel: "I got first in class. First at lunch. First in band. I am the band." | Tomt klasseværelse, én elev og en entusiastisk lærer; en lysende generisk spilæske i et vindue. **Twist:** de andre kommer tilbage fredag, og han er den eneste, der har klaret prøven | **24.–25/11** |
+| B2 | "In my town, everybody prays for a snow day. Except me. I make the snow day." | **SCRAPE** (sneskovl) | Vending: "School is still open." · Tre-regel: "I shoveled our driveway. The street. The school roof." | Forstad i sne, skolebus, rektor-figur; POV-skovl på hvert omkvæd | **dagen efter første store sne-varsel (december)** |
+| B3 | "During finals, everybody studies. Except me. I train my handwriting." | **SCRATCH** (blyant på papir) | Vending: "Neat is everything." · Tre-regel: "I wrote my name. My essay. My name on the desk." *(efterlinje: "The desk is mine now.")* | Bibliotek om natten med energidrik-dåser uden mærke, eksamenssal, stort ur | **8.–10/12** |
+| B4 | "In December, every senior waits for one email. Me too. So I trained my finger." | **CLICK** (refresh) | Vending: "Refresh." · Tre-regel: "I refreshed my email. My grades. The microwave." | Soveværelse, laptop uden logo, familien der kigger med. **Slut varm og neutral:** mailen er fra Grandma ("Proud of you anyway"). Intet afslag, ingen rigtige colleges | **10.–15/12** |
+| B5 | "This year, my friends moved Friendsgiving to breakfast. Everybody brings one dish. I bring pancakes. Two hundred." | **FLIP** | Vending: "Nobody asked for two hundred." · Tre-regel: "I flipped pancakes. I flipped bacon. I flipped the table." *(efterlinje: "We ate on the floor. It was nice.")* | Lejlighedskøkken, venner med mac and cheese, et tårn af pandekager | **22/11** eller gem til Thanksgiving 2027 |
+
+*Reserver:* "Everybody in my town watches the big game awards show. Except me. I am writing my acceptance speech." (CLAP, 9.–10/12) · "In my class, everybody hates Secret Santa. Except me. I have trained all year." (SHH, 14.–17/12) · "Tonight everybody looks up at the meteors. Except me. I look down. I'm catching one." (WHOOSH, 12/12).
+
+### Stil-signaler til Animatoren
+- **Formatet virker, fordi det klipper hårdt mellem fortælling og omkvæd** (Yahoo/KYM: "the absurd way that it cuts between the story and the 'hussing'"). Omkvædet skal derfor være et *tydeligt skifte*: POV-hænder, ny farve/lys, stor tekst "SNAP!" og et kort hop i tempo. Fortælledelen må gerne være roligere (1,5–2,5 s pr. skud, som referencen), så kontrasten bliver større. Det passer med Instruktørens note om, at Wishbone klipper meget hurtigt (gns. 0,64 s).
+- **Lip-dubs og remixes er bølge to af memet.** Næste bølge er sandsynligvis "andre versioner af historien" (vores bane), så vi skal være hurtige.
+- **Første frame:** hovedpersonen *stille* midt i et kaos af andre (som Wishbone: familien kaster sig over kalkunen). Det er memets visuelle signatur og virker uden lyd.
+- **Faste hovedpersoner:** giv hver kanal én genkendelig figur (fx rød kasket i kanal 1, grøn hættetrøje i kanal 2), så seerne kan genkende serien. YouTube har lanceret **Shorts Series** (afsnit og sæsoner med sekventiel afspilning, 23/9), som vi kan bruge, når vi har 3+ klip med samme figur.
+- **"Human"-æstetik:** små skæve detaljer (en sok der hænger, katten der kigger) gør klippet mindre "AI-agtigt" og mere delbart.
+- **Varier omgivelserne:** lufthavn, køleskab om natten, sne-gade, bibliotek – ikke spisestuen hver gang.
+
+### Advarsler
+- **"Inauthentic content" er den største risiko for en opskrift-kanal.** YouTube omskrev 16/7 2026 reglen, så "templated storylines" og indhold, der "føles gentaget efter flere videoer fra samme kanal", ikke kan få annonceindtægter, og det vurderes på **kanal-niveau**. Derfor: **varier første-linjens form** (ikke "everybody … except me" hver gang; se A1, B4, B5), skift sæt, figurer, omkvæd og twist, og lav aldrig "samme klip med nyt ord". Instruktøren bør tjekke de 5 seneste klip samlet før hver upload. ([Tubefilter 13/7](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/), [TechCrunch 20/7](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/))
+- **Kopi-risiko:** Vi bruger hverken den originale lyd, ordet "huss" som omkvæd eller sætningen "everybody goes out partying" ordret. Én egen variant af "while they are out partying, by the way" (fx "while they are gaming, by the way") er ok som hilsen til formatet, men ikke i hvert klip.
+- **Mætning:** Memet er kun en uge gammelt, men der kommer hundredvis af kopier i de næste 1–2 uger. Hvis vi først kommer i december, ser vi ud som efternøler. Derfor er Wishbone (22.–23/11) og B1 (24.–25/11) de vigtigste uploads i hele måneden.
+- **Roblox-stil, ikke Roblox:** ingen Roblox-logo, UI, kendte avatarer eller "Roblox" i titel/hashtags (vi må gerne bruge en generisk #animation/#storytime). Spillet i B1 nævnes aldrig ved navn og vises aldrig.
+- **"Huss" ≠ "huzz":** "huzz" er seksualiseret slang. Det må aldrig optræde i undertekster, titler eller kommentarsvar.
+- **YPP-tærsklen stiger 1/2 2027** (20 mio. Shorts-visninger på 90 dage, eller 8.000 timer på 365 dage, for nye ansøgere; Shorts-annoncer kun for kanaler over 10 mio. visninger på 90 dage). Det taler for at komme hurtigt i gang med begge kanaler og nå Tier 1 (fan funding: 500 abonnenter + 3 mio. Shorts-visninger på 90 dage) først. ([Tubefilter 10/8](https://www.tubefilter.com/2026/08/10/youtube-partner-program-ad-eligibility-requirements-shorts/))
+- **Hanukkah og religion:** kan være baggrund (lys, familie), men omkvæd og jokes må aldrig gøre grin med selve højtiden.
+- **College-svar (B4):** mange 17-årige er nervøse. Pointen er ventetiden og familien, aldrig afslag eller navngivne colleges. Datoerne i kalenderen er fra én kilde ([InGenius Prep, opdateret 20/11](https://ingeniusprep.com/blog/early-decision-notification-dates-2026-2027/)) og bruges kun som timing.
+- **Vejret:** prognosen er fra NOAA's Climate Prediction Center via ét medie og kan ændre sig. Manus nævner aldrig en bestemt by eller et "rigtigt" stormnavn.
+- **Ikke bekræftet:** Collins' "word of the year 2026 = mogging" kommer kun fra en bangladeshisk side ([tob.news 9/11](https://tob.news/the-gen-z-slang-that-took-over-2026/)) og bruges ikke, før en anden kilde bekræfter det. "Mallmaxxing" (fra en betalingsmur-artikel fra 2025) er ubekræftet.
+- **Planlagt opgave:** Den planlagte trendrapport-opgave beder stadig om "5 idéer pr. kanal til historie-nu og trend" (det gamle format). Marcus bør opdatere prompten til Idéspejder-formatet og navnene på de to nye kanaler, når de findes.
+
+### ⭐ Bedste idé at lave næste
+- **Kanal 1: Udgiv *Wishbone Grandma* søn. 22/11 kl. 11 ET (17:00 dansk)** – den er færdig, og formatet topper nu. Næste klip at skrive: **A1 "the pie" (WOBBLE)** til tirs. 24/11.
+- **Kanal 2: B1 "I came to school" (TAP)** – post tirs.–ons. 24.–25/11 kl. 15 ET (21:00 dansk). Det er den eneste præmisse, der rammer *både* memet og ugens største samtaleemne (det nye spil) uden at vise et eneste brand.
+
+**Kilder (samlet):** [KYM – In This Town](https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me) · [KYM – Huss (slang)](https://knowyourmeme.com/memes/huss-slang) · [Yahoo/KYM meme roundup 20/11](https://www.yahoo.com/entertainment/articles/weekly-meme-roundup-pterodactyl-mexico-201500462.html) · [GenZ Decoded 17/11](https://genzdecoded.com/blog/huss-huss-huss/) · [NOAA-prognose via Yahoo 18/11](https://www.yahoo.com/news/weather-news/articles/noaas-thanksgiving-forecast-flags-heavy-145105502.html) · [The Manual – Friendsgiving 2026](https://www.themanual.com/food-and-drink/friendsgiving-2026-trend/) · [YPulse – Friendsgiving](https://www.ypulse.com/article/2026/10/08/is-gen-z-having-a-friendsgiving-dinner-this-year/) · [Omni Calculator – Black Friday](https://www.omnicalculator.com/insights/finance/35-percent-of-gen-z-cut-back-takeout-before-black-friday) · [ITV/AP – "human"](https://www.itv.com/news/2026-11-18/cambridge-dictionary-names-human-as-2026-word-of-the-year) · [Slangwise](https://slangwise.com/35-new-slang-words-taking-over-the-internet-right-now-2026-watchlist/) · [Hebcal – Chanukah 2026](https://www.hebcal.com/holidays/chanukah-2026) · [UMaine – første lys 4/12](https://umaine.edu/judaicstudies/events/2026-12-04) · [The Game Awards 10/12](https://thegameawards.com/news/tga-returns-december-10-2026) · [InGenius Prep – ED-datoer](https://ingeniusprep.com/blog/early-decision-notification-dates-2026-2027/) · [Digital Trends – Shorts Series](https://www.digitaltrends.com/home-theater/youtube-is-giving-shorts-a-tv-sized-makeover-complete-with-seasons-episodes-and-sequential-playback/) · [Tubefilter – inauthentic content](https://www.tubefilter.com/2026/07/13/youtube-inauthentic-content-monetization-policy-update/) · [TechCrunch – AI slop](https://techcrunch.com/2026/07/20/youtube-clarifies-policies-around-ai-slop-and-upsetting-videos/) · [Tubefilter – YPP 2027](https://www.tubefilter.com/2026/08/10/youtube-partner-program-ad-eligibility-requirements-shorts/)
+
+---
 ## 20. november 2026 (morgen)
 
 *Kontekst:* GTA 6 kom ud i går, og de første salgstal er **estimater fra Sensor Tower: ca. 24,6 mio. kopier og ca. $2,36 mia. på dag ét** (inkl. forudbestillinger). Take-Two har ikke bekræftet et eneste tal endnu. Samme dag fik Anthropic **den største børsnotering nogensinde** ($81,3 mia.), og USA's tre største skoledistrikter (NYC, LA, Chicago) truer med at droppe Google Søgning, fordi Google ikke vil levere en version uden AI-svar. *Hunger Games: Sunrise on the Reaping* har premiere i dag, og Farm Bureau har lige regnet Thanksgiving-middagen ud (+6 %). Upload-vindue: hverdage 15:00 ET = **21:00 dansk**, weekend 11:00 ET = 17:00 dansk.
@@ -259,85 +350,4 @@
 5. **Ingen konkurrence internt:** Klippet handler om afstand og signaler, ikke om noget man kigger op på, så det overlapper ikke Geminids-klippet.
 - **Post:** Helst **i aften eller torsdag 19/11 kl. 15:00 ET (21:00 dansk)**, senest fredag 20/11. GTA 6 fylder gaming-feedet 19/11, men rum-nysgerrige seere er et andet publikum.
 - **Reserve:** Hera (#2), hvis Voyager-mætningen bliver for stor, og den poster vi helst i december, når de første nærbilleder kommer. Planet-myten (#3) kan bruges som "Space Rocks"-afsnit omkring 28.–29/11.
-
----
-## 18. november 2026
-
-*Kontekst:* GTA 6 udkommer **i morgen**, SpaceX greb for første gang en Starship-overdel med tårnets "spisepinde", og Nvidia fremlagde et rekordregnskab i går – midt i et chef-skifte. Thanksgiving (26/11) og Black Friday (27/11) giver Déjà History stærke "dengang vs. nu"-vinkler. Upload-vindue: hverdage 15:00 ET = **21:00 dansk** (USA er gået af sommertid → 6 timers forskel).
-
-### 🔥 HASTER (Pixel Explains – lav inden for 24–72 t)
-1. **GTA 6 udkommer torsdag 19. nov. (PS5 + Xbox Series X|S, midnat lokal tid) – til $79.99 (Ultimate $99.99).** Største spil-launch i årevis; anmeldelser ventes i dag 18. nov. (*rapporteret* embargo-dato, ikke bekræftet af Rockstar). Vinkel: **mekanismen bag prisen** (inflation – spil i 90'erne kostede reelt mere), ikke "GTA 6 er ude". Post **19.–20. nov.**
-   Kilder: [Rockstar Newswire](https://www.rockstargames.com/newswire/article/ak3ak31a49a221/grand-theft-auto-vi-is-now-set-to-launch-november-19-2026), [TechRadar – officiel pris](https://www.techradar.com/gaming/we-finally-know-the-official-gta-6-price-its-expensive-but-not-too-bad), [Tech Insider – officielt vs. rygter](https://tech-insider.org/gta-6-release-date-november-19-2026-confirmed/), [PC Enthusiast – embargo](https://thepcenthusiast.com/gta-6-reviews-metacritic-score-embargo/)
-2. **SpaceX greb en Starship-*overdel* fra kredsløb for første gang (Flight 15, 14. nov.).** Ship 42 fløj 14 kredsløb (~22,5 t) og blev grebet af tårnets arme kl. ~16:20 EST. Boosteren fejlede og endte i havet. Hidtil er raketters overdel altid blevet smidt væk (også Falcon 9's) – derfor er det den svære halvdel. Post **senest 19.–20. nov.** (nyheden er 4 dage gammel).
-   Kilder: [Space.com live](https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt), [Al Jazeera – hvorfor det betyder noget](https://www.aljazeera.com/news/2026/11/15/almost-magic-as-spacex-craft-caught-mid-air-why-it-matters), [Phys.org](https://phys.org/news/2026-11-spacex-starship-orbit-captured-pad.html)
-3. **Nvidia: $115,8 mia. i omsætning på ét kvartal (+103 %), heraf $107,6 mia. (93 %) fra datacentre** – regnskab 17. nov. Det svarer til ca. **$14.700 i omsætning pr. sekund** (115,8 mia. / 91 dage – egen udregning, skal siges som *revenue*, ikke profit). Vinkel: hvem køber alle de chips (AI-datacentre). **Undgå chef-skandalen** (Jensen Huang trådte tilbage 11.–12. nov.; CFO Colette Kress er interim-CEO) – det er en personsag, ikke vores stof.
-   Kilder: [Nvidia 8-K pressemeddelelse (SEC)](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm), [Yahoo Finance live](https://finance.yahoo.com/technology/live/nvidia-live-updates-interim-ceo-kress-prepares-for-q3-earnings-with-huang-reportedly-planning-comeback-153114076.html)
-
-### Top 3 trends
-1. **GTA 6-ugen.** Alt i gaming-feedet handler om GTA 6 lige nu: pris, filstørrelse (rygter om 200+ GB), anmeldelser, "hvorfor tog det 13 år" (GTA V kom sept. 2013). Det virker fordi *alle* 14–18-årige kender det, også dem der ikke må spille det (rated M). Mætning stiger hurtigt efter launch → vinkel skal være *mekanisme*, ikke nyhed. Pre-order-tal ($630 mio., 6,45 mio. digitale) er **tredjeparts-estimater** (Sensor Tower), ikke officielle.
-   Kilder: [Tech Insider](https://tech-insider.org/gta-6-release-date-november-19-2026-confirmed/), [Variety](https://variety.com/2025/gaming/news/gta-6-release-delayed-november-2026-1236571679/)
-2. **AI-penge og AI-strøm.** Nvidia-rekord, Anthropic-børsnotering denne uge (~$61 mia., næststørste IPO nogensinde efter SpaceX' $75 mia. i juni), Gemini 4-modeller, ChatGPT Wallet (AI-agenter der kan købe ting), og datacentres elforbrug sætter rekorder. Unge spørger: "er AI en boble?" og "hvorfor er alt så dyrt?". Godt stof til begge kanaler (bobler = History Repeats).
-   Kilder: [Renaissance Capital – IPO-vilkår](https://www.renaissancecapital.com/IPO-Center/News/122657/anthropic-sets-terms-for-61-billion-ipo-targeting-a-1-2-trillion-market-cap), [AI Newsflash 9.–15. nov.](https://aiforbusinessowners.substack.com/p/ai-newsflash-nov-9-to-15-2026-ai), [Unrot AI News 16. nov.](https://www.unrot.co/ai-news/2026/11/16)
-3. **Biograf-bølgen: "The Hunger Games: Sunrise on the Reaping" (20. nov.) → "Dunesday" (18. dec.).** Hunger Games-prequelen tracker mod $100 mio.+ i åbningsweekend (forsalg slår "Wicked"). 18. dec. åbner *Avengers: Doomsday* og *Dune: Part Three* samme dag – Dune har IMAX-eneret fordi den delvist er filmet med IMAX-kameraer. Vi må *omtale* filmene, aldrig vise klip, plakater, figurer eller logoer.
-   Kilder: [GamesRadar – tracking](https://www.gamesradar.com/entertainment/action-movies/prequel-movie-sunrise-on-the-reaping-may-end-up-being-one-of-the-highest-grossing-hunger-games-installments-as-early-ticket-sales-track-a-usd100-million-plus-opening/), [AOL/Looper – IMAX](https://www.aol.com/entertainment/avengers-doomsday-losing-imax-dune-174822796.html), [ComicBookMovie – ingen flytning](https://comicbookmovie.com/avengers/avengers-doomsday/avengers-doomsday-and-dune-part-three-wont-move-from-december-18-as-dunesday-showdown-beckons-a226909)
-
-### Kalender – 18. nov. til 18. dec. (begge kanaler)
-| Dato | Begivenhed | Kanal |
-|---|---|---|
-| 18/11 | GTA 6-anmeldelser (rapporteret) · 1883: amerikanske jernbaner indfører tidszoner ("dagen med to middage") | Trend · Historie |
-| **19/11** | **GTA 6 launch** · 1863: Gettysburg-talen (272 ord, ~2 min – kortere end et Short må være) | Trend · Historie |
-| 20/11 | *Hunger Games: Sunrise on the Reaping* i biografen · 1985: Windows 1.0 | Historie (Panem) · Trend |
-| 21/11 | 1783: første bemandede ballonflyvning (Montgolfier, Paris) | Historie |
-| **24/11** | **55 år siden D.B. Cooper-kapringen (1971)** · 1859: *On the Origin of Species* | Historie |
-| 25/11 | Uranus i opposition | Trend |
-| **26/11** | **Thanksgiving** (NFL: 3 kampe) – baggrund: "Franksgiving" 1939 | Historie |
-| **27/11** | **Black Friday** · 30/11 Cyber Monday | Historie/Trend |
-| 1/12 | 1913: Fords samlebånd starter · 1955: Rosa Parks | Historie |
-| 2/12 | 1942: første styrede kernekædereaktion (Chicago Pile-1) | Historie |
-| 3/12 | 1967: første hjertetransplantation | Historie |
-| 7/12 | 85 år siden Pearl Harbor (kun respektfuldt, ingen vold) | Historie |
-| 10/12 | Nobelpris-ceremonien | Trend |
-| **12/12** | **125 år: Marconis første trådløse signal over Atlanten (1901)** | Historie |
-| 13–14/12 | **Geminiderne** – vores klip `geminids-rock-not-comet` er klar; post 10.–12. dec. | Trend |
-| 14/12 | 1911: Amundsen når Sydpolen | Historie |
-| 16/12 | 1773: Boston Tea Party | Historie |
-| 17/12 | 1903: Wright-brødrenes første flyvning (parallel: Starship-grebet) | Historie |
-| **18/12** | **"Dunesday": Avengers: Doomsday + Dune: Part Three** | Trend |
-| *(efter vinduet)* | 21/12 vintersolhverv + 1968 Apollo 8 · **24/12 årets største supermåne** (juleaften) | Begge |
-
-### 5 klar-til-manus idéer – Pixel Explains (trend)
-| # | Hook (engelsk, talt) | Overlay | Vinkel (mekanismen) | Stil | Post |
-|---|---|---|---|---|---|
-| 1 | "GTA Six costs eighty dollars. Games in nineteen ninety six cost more." | "$80 IS CHEAP?!" | Inflation forklaret med spilpriser: N64-moduler kostede $60–70 i 1996 (chips i kassetten var dyre at lave) ≈ ca. det dobbelte i nutidspenge. Payoff: spil er faktisk blevet *billigere* målt i købekraft – derfor tjener de på DLC/online. Tal tjekkes i [BLS CPI-beregner](https://www.bls.gov/data/inflation_calculator.htm) + 1996-annoncer. | pixel80s (VS-skærm: 1996 vs 2026, prisskilte der vokser) | 19.–20/11 |
-| 2 | "SpaceX just caught the top half of a rocket. That's the hard half." | "CAUGHT FROM ORBIT" | Boosteren vender om ved ~kanten af rummet; overdelen kommer fra kredsløb med ~26.000 km/t og skal overleve genindtræden (varmeskjold). Alle raketters overdel er hidtil smidt i havet → genbrug = som fly. | pixel80s (tårn med "spisepinde", fartmåler) | **19/11** |
-| 3 | "Nvidia makes about fifteen thousand dollars every second." | "$14,700 / SECOND" | Hvem betaler? AI-datacentre køber GPU'er = 93 % af omsætningen. Forklar *revenue vs. profit* (8.–9. klasse-niveau). Serie: "How much does it really cost?" Ingen logo, ingen personer. | pixel80s (pengetæller, generisk grafikchip) | 18.–20/11 |
-| 4 | "Mogging is now a dictionary word. Here's how that happens." | "OFFICIALLY A WORD" | Collins' årets ord 2026 (3/11): "mogging" = at overstråle nogen; brugen steg 210 % i 2026. Mekanismen: ordbøger måler brug i enorme tekstsamlinger → ord kommer ind når de bliver ved. Bonus-ord: "ghost jobs", "friendslop". | clay (ler-ordbog der vokser sider) | 19.–22/11 |
-| 5 | "Avengers lost a fight before it even came out. To a camera." | "NO IMAX?!" | Dunesday 18/12: få IMAX-sale, booket måneder frem; Dune: Part Three fik eneret fordi den delvist er filmet med IMAX-kameraer → Doomsday mister de dyreste billetter. Mekanisme: premium-skærme = større indtægt pr. sæde. | pixel80s (to generiske biografkøer, skærme der deles) | 14.–17/12 |
-
-### 5 klar-til-manus idéer – Déjà History (historie → nu)
-| # | Hook (engelsk, talt) | Overlay | Historie → parallel | Stil | Post |
-|---|---|---|---|---|---|
-| 1 | "A president once moved Thanksgiving. For shopping." | "THANKSGIVING… MOVED?" | 1939: Thanksgiving faldt sent (30/11) → kun 24 juledage at handle i; FDR rykkede den en uge frem efter pres fra butikker. Folk blev rasende, staterne var uenige → det år var der *to* Thanksgivings. Kongressen låste 4. torsdag i 1941. **Nu:** Black Friday-tilbud starter i oktober – samme kamp om shoppingdage. Fortælles neutralt (ingen partivinkel). | clay (kalender-blade der rives af, to kalkuner) | 23.–25/11 |
-| 2 | "In nineteen seventy one, you could board a plane with no security check at all." | "NO SECURITY. 1971." | 24/11/1971: "D.B. Cooper" kaprer et fly, får $200.000, springer ud med faldskærm – aldrig fundet. Det var midt i en kapringsbølge (130 kapringer af amerikanske fly 1968–74); fly fik "Cooper vane", og scanning af passagerer blev standard i 1973. **Nu:** derfor skal du igennem scanneren. Ingen vold – mysterie-tone. | clay-noir (regnfuld nat, generisk 70'er-fly) | 22.–24/11 |
-| 3 | "The Hunger Games country is named after a Roman insult." | "PANEM = ?" | Romersk satiriker Juvenal (~100 e.Kr.): "panem et circenses" – brød og cirkus: gratis korn + vognløb holdt folket tilfreds. I bogen *Mockingjay* forklarer figuren Plutarch selv udtrykket (Manuskriptforfatteren tjekker citatet). **Nu:** gratis underholdning der holder os scrollende (feeds/streams) – mønstret, ikke politik. Vis ingen filmfigurer/plakater. | clay (romersk arena i ler, uden blod) → split THEN/NOW | **19.–21/11** |
-| 4 | "Black Friday was named by angry cops." | "WHO NAMED IT?" | Philadelphia, 1950'erne: politiet kaldte dagen efter Thanksgiving "Black Friday" pga. kaos, trafik og butikstyveri. Butikkerne prøvede at omdøbe den til "Big Friday" (1961) – det floppede. Først i slut-80'erne kom den pæne forklaring "butikkerne går i sort". (Slaveri-myten er falsk – nævnes evt. som myte-knuser, forsigtigt.) **Nu:** brands der prøver at omdøbe noget, internettet har navngivet. | clay (trafikbetjent i ler, fløjte) | 25.–27/11 |
-| 5 | "The first wireless message across the ocean was just three dots." | "· · ·  = ?" | 12/12/1901 (125 år): Marconi i Newfoundland hører Morse-"S" (tre prikker) sendt fra Cornwall – trods eksperter der sagde jordens krumning ville stoppe det. **Nu:** din Wi-Fi, Bluetooth og 5G er alle radio. Serie: "Old Tech, New Name". | clay (drage-antenne i blæst over Atlanten) | 10.–12/12 |
-
-*Reserve:* Gettysburg-talen 19/11 ("America's most famous speech was shorter than a YouTube Short") · Fords samlebånd 1/12 ↔ hurtig-levering · Wright-brødrene 17/12 ↔ Starship-grebet.
-
-### Stil-signaler til Animatoren
-- **"Anti-AI-slop" holder stadig:** tydeligt håndlavet look (clay med fingeraftryk, pixel med bevidste ryk) skiller sig ud; generiske AI-slideshow-fortællinger bliver *nedprioriteret*. ([Anijam – Shorts-trends nov. 2026](https://www.anijam.ai/blog/youtube-shorts-trends/))
-- **Faste figurer vinder:** faceless-kanaler med en *genkendelig figur*, klart synspunkt og egen research bryder igennem → overvej en fast pixel-vært for Pixel Explains og en fast ler-"tidsrejsende" for Déjà History.
-- **"2026 is the new 2016"-nostalgi** (reaktion mod AI-tunge feeds) → passer til pixel80s-retro og THEN/NOW-split.
-- **Reveal/transformations-klip** (før → skarpt klip → efter) virker – brug til prisskilte der vokser, ord der "bliver" til ordbogsopslag.
-- **GTA 6:** vis en *generisk* neon-solnedgang-kystby i pixel – ingen palmer-og-pink-logo-kopi, ingen kendte figurer eller bil-designs fra spillet.
-
-### Advarsler
-- **Nvidia-chefsagen:** Huang-sagen (affærer, rygter om spionage, national sikkerhedsundersøgelse) er personlig skandale om en virkelig person → **rør den ikke**. Kun tal fra Nvidias egen pressemeddelelse.
-- **GTA 6-rygter:** filstørrelse (212/230 GB), PC-dato (Q1 2027), budget og pre-order-tal er rygter/estimater → sig "leaks claim…"/"analysts estimate…". Pris og dato er officielle. GTA 6 er rated M – vi forklarer økonomi/teknik, aldrig voldsindhold.
-- **Mætning:** "Nvidia = Cisco 2000"-boble-sammenligningen er tygget igennem af finansmedier → kun med ny vinkel. GTA 6-klip bliver overmættede inden for få dage efter launch – post 19.–20. nov. eller drop.
-- **Varemærker/film:** Hunger Games, Avengers, Dune, IMAX, GTA, SpaceX, Nvidia må *omtales*, aldrig vises (logoer, plakater, figurer, footage, musik).
-- **"Mogging"** stammer fra "looksmaxxing"-/"alpha male"-miljøer → hold vinklen på *hvordan ord kommer i ordbogen*, ingen udseende-ranking eller hån.
-- **Franksgiving 1939** var et partipolitisk stridspunkt dengang → fortæl neutralt, ingen partinavne som pointe.
-- **YouTube-nyt (nov.):** Shorts kan nu organiseres i **sæsoner og episoder** → brug det til vores serier ("Explained in 30", "History Repeats"). YouTube tester udbetalingsgrænse på $20 (fra $100) i USA. Ingen nye AI-mærknings- eller algoritmeændringer fundet i perioden; YPP-kravet om 20 mio. visninger fra 1. feb. 2027 gælder stadig (se playbook). ([SocialBee – YouTube-opdateringer](https://socialbee.com/blog/youtube-updates-news-features/))
 
