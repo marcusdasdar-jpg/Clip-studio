@@ -1,6 +1,97 @@
 # Trendrapport (Agent 4 – Trendspejderen)
 
 ---
+## 22. november 2026 (søndag morgen) – Idéspejder-rapport #2 (Roblox-3D jeg-historier)
+
+*Kontekst:* Samme format som i går (ny brief, `design/ny-retning-roblox.md`): situationer, som amerikanske 14–18-årige oplever nu, lavet til præmisser med lyd-omkvæd. Gårsdagens præmisser A1–A5/B1–B5 og reserverne gælder stadig. Nedenfor er **10 nye (C1–C5, D1–D5)**, så Manuskriptforfatteren har mere at vælge imellem.
+*Nyt siden i går:*
+1. **Memet bliver mættet hurtigere end ventet.** Virlo (opdateret 22/11) har "While they're out partying btw" som **Rising med 1.074+ videoer** (set første gang 11/10), og "In this town everybody goes out partying except me" har sin egen trend-side. Memestands top 10 for 15.–21/11 nævner slet ikke "huss". Det tyder på, at formatet er stort, men allerede på vej ud af "nyhed"-fasen.
+2. **Thanksgiving-vejret er nu konkret** (AccuWeather 20.–21/11): regn og blæst i Nordøst søn.–man., lake-effect-sne ved De Store Søer søn.–tirs., en stærk stillehavsstorm i Nordvest/Nordcalifornien man. aften–ons., og den mest udbredte trafikuro **ons. 25/11 i Sydøst**. **Regn i Nordøst Thanksgiving-morgen kan true paraderne.** AAA: ca. **81,5 mio.** amerikanere rejser 50+ miles.
+3. **Juletrends starter allerede** på TikTok (Postdom, uge 16.–22/11): "The tree goes up", "Christmas music is allowed now", en "Deck the Halls"-dans. Dagen efter Thanksgiving er "julekontakten", hvor alle skifter.
+*Status:* Klip #1 *Wishbone Grandma* er klar, men vi ved ikke, om den nye kanal er oprettet. I dag kl. 11 ET = **17:00 dansk** er det bedste tidspunkt i hele ugen.
+*Frasorteret:* GTA 6-tal som "$4 mia. første dag" (kun en overskrift, ikke læst) · den nye Hunger Games-film (brand/IP, og ikke en situation) · "Super El Niño"-vintervarsel (kun én privat vejrside, og ingen sne-situation vi kan time efter) · memes om rigtige personer (Ethan Klein, Jensen Huang m.fl. i memestands top 10) · "Frutiger Aero yams" (brainrot, uden en historie i) · Black Friday-"stampede" (vold).
+
+### 🔥 HASTER (lav inden for 24–72 t)
+1. **Udgiv *Wishbone Grandma* i dag, søn. 22/11 kl. 11 ET (17:00 dansk), senest man. 23/11 kl. 15 ET (21:00 dansk).** Det er fortsat vigtigst. Formatet er stadig stort, men Virlo-tallene viser, at vinduet lukker. Hvis kanalen ikke findes endnu, så opret den i dag; et Thanksgiving-klip der kommer op fredag, er spildt.
+   Kilder: [Virlo – TikTok-trends november 2026 (22/11)](https://virlo.ai/trends/2026-11), [KYM – In This Town (19/11)](https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me), [Memestand – top 10, 15.–21/11](https://memestand.com/trending-memes-this-week/)
+2. **Klip #2 til kanal 1: C1 "the kids' table" (CREAK)** i stedet for gårsdagens A1 "the pie". Begge passer til ugen, men C1 kan bygges i **Wishbone-spisestuen** (samme sæt, samme familie, plus et klapbord), mens A1 kræver et helt lufthavnssæt. Det er den eneste realistiske måde at nå et klip #2 før torsdag. Post **tirs. 24/11 kl. 15 ET (21:00 dansk)**. *Hvis Animatoren har tid til et nyt sæt, er A1 stadig god: ons. 25/11 er den travleste rejsedag, og der er storme i Sydøst.*
+   Kilde (timing): [AccuWeather – storme på begge kyster i Thanksgiving-ugen (20.–21/11)](https://www.accuweather.com/en/travel/storms-could-slow-us-thanksgiving-travel-on-both-coasts-with-rain-east-rain-and-snow-west/1962057)
+3. **Kanal 2: B1 "I came to school" (TAP) gælder stadig til 24.–25/11.** Det nye spil kom ud **tors. 19/11** og er ugens største samtaleemne: rekord med ca. 7,9 mio. samtidige seere på streams, ca. 19 mio. solgte eksemplarer ifølge Sensor Tower (estimat, ikke officielt tal fra udgiveren), og firmaer i New York gav medarbejderne fri. Vi nævner og viser stadig **intet** spil.
+   Kilder: [FOX 5 NY (19/11)](https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record), [PocketGamer.biz (19/11)](https://www.pocketgamer.biz/the-big-data-behind-gta-6s-blockbuster-launch/), [Sacnilk – streaming-rekord (19/11)](https://www.sacnilk.com/news/gta-6-breaks-global-livestreaming-records-with-nearly-8-million-viewers-as-launch-sends-internet-traffic-to-new-high)
+
+### Top 3 trends (situationer og stemninger lige nu)
+1. **"Everybody … except me" er blevet en hel genre, ikke kun ét klip.** Ud over originalen (36 mio.+ visninger på seks dage) er der remixes, lip-dubs og "While they're out partying btw"-varianter, hvor folk træner et talent. **Hvad det betyder for os:** Seerne forstår formatet med det samme, men vi konkurrerer nu mod mange kopier. Vi vinder på **egen situation + eget omkvæd + en rigtig slutpointe** (det har de fleste lip-dubs ikke). Varier også første linje (se C2, C4, D1, D3).
+   Kilder: [Virlo (22/11)](https://virlo.ai/trends/2026-11), [KYM – "What does huss mean?" (19/11)](https://trending.knowyourmeme.com/editorials/guides/what-does-huss-mean-the-viral-slang-term-and-in-this-town-everybody-goes-out-partying-memes-explained)
+2. **Thanksgiving → jul på 24 timer.** Lige nu: rejsekaos, vejret og familien. Fra fredag: "the tree goes up", "Christmas music is allowed now" og juledanse. To stemninger på én uge giver os to serier af præmisser: Thanksgiving (C1, C5) og "julekontakten" (C2, C3, D5).
+   Kilder: [Postdom – TikTok-trends 16.–22/11](https://postdom.com/blog/tiktok-trends), [AccuWeather (20.–21/11)](https://www.accuweather.com/en/travel/storms-could-slow-us-thanksgiving-travel-on-both-coasts-with-rain-east-rain-and-snow-west/1962057)
+3. **"AI finder tilbuddet" er årets Black Friday-vane.** Ifølge YouGov (8/10) planlægger **34 %** af dem, der vil shoppe Black Friday/Cyber Monday, at bruge AI (16 % sidste år). Ifølge Deloittes 2026-undersøgelse (via FashionUnited 3/11) bruger **49 % af Gen Z** generativ AI til mindst én juleindkøbsopgave. Sammen med gårsdagens "human"-trend giver det en god præmisse: *menneske mod maskine*, og mennesket (Grandma) vinder (C3).
+   Kilder: [YouGov – US Mega Sales Report 2026 (8/10)](https://yougov.com/en-us/articles/55672-us-mega-sales-report-2026), [FashionUnited (3/11)](https://fashionunited.com/news/retail/how-gen-z-and-millennials-are-bringing-ai-into-holiday-shopping/2026110375501)
+
+### Kalender – 22. nov. til 20. dec. (begge nye kanaler)
+| Dato | Øjeblik for amerikanske teenagere | Præmisse / brug | Post senest |
+|---|---|---|---|
+| **søn. 22/11** | Regn/blæst i Nordøst, lake-effect-sne ved De Store Søer; mange holder Friendsgiving | **Wishbone (klar)** | **i dag 11 ET** |
+| man. 23/11–tirs. 24/11 | Kort skoleuge; storm i Nordvest; folk begynder at rejse | **C1 (kids' table)** · B1 | C1 24/11 15 ET · B1 24.–25/11 |
+| **ons. 25/11** | En af årets travleste rejsedage; regn og torden i Sydøst | A1 (pie), hvis der er et lufthavnssæt · C5 (parade) | 25/11 12–15 ET |
+| **tors. 26/11** | **Thanksgiving**: parader om morgenen (regn i Nordøst), fodbold, madkoma | Wishbone + C1 kører; ingen ny upload nødvendig | – |
+| **fre. 27/11** | Black Friday · "julekontakten": træet op, julemusik "tilladt" | C2 (julemusik ved midnat) · C3 (Grandma mod AI) · D4 (kakao-boden) · *A5 kun hvis ikke C3* | 27/11 11 ET |
+| søn. 29/11 | Sidste feriedag: "Sunday-night panic" over lektier og gruppeprojekter | D3 (group chat) | 29/11 11 ET |
+| man. 30/11 | Cyber Monday | (ingen; vi har nok Black Friday) | – |
+| **tirs. 1/12** | Julekalenderen åbner | C4 (24 låger) | 1/12 15 ET |
+| **ca. ons. 2/12** *(ikke bekræftet)* | Musik-appens "dit år i musik" (forventet ifølge Official Charts og Techloy; alle udgaver siden 2021 er kommet på en onsdag) | **D1 (microwave)** | Samme dag, 15 ET |
+| fre. 4/12–lør. 12/12 | Hanukkah (første lys 4/12) | Kun som respektfuld baggrund | – |
+| 4/12–16/12 | Svar på Early Decision/Early Action | B4 (fra 21/11) | – |
+| 7/12–18/12 | Finals · vinterkoncerter · "winter formal" mange steder | B3 · D5 (juledansen) | D5 10.–15/12 |
+| tors. 10/12 | Det store spilprisshow (navnet nævnes ikke) | Reserve "speech" | 9.–10/12 |
+| 13.–14/12 | Meteorsværm (Geminiderne) | Reserve "catching one" | 12/12 |
+| 14/12–18/12 | Ugly sweater, Secret Santa, sidste skoledag | A4 · reserve Secret Santa | 14.–17/12 |
+| **fre. 18/12–søn. 20/12** | Juleferien starter for de fleste | Næste rapporter: juleferie og vintersolhverv (21/12) | – |
+
+### 5 klar-til-manus præmisser – Kanal 1 (*familie og højtider*)
+| # | Første linje (engelsk, talt fra 0,0 s) | Omkvæd | Fast vending / tre-regel | Sæt | Post |
+|---|---|---|---|---|---|
+| C1 🔥 | "I am seventeen. My family still puts me at the kids' table." | **CREAK** (det lille klapbord/klapstolen) | Vending: "Next year. Maybe." · Tre-regel: "I sit next to my cousin. He is four. He has a juice box. He has a better chair." · Bue: han træner til at blive "voksen nok" (slips, dyb stemme, smalltalk om vejret), klapbordet kollapser, og til sidst flytter de voksne over til *hans* bord, fordi det er sjovere. Callback: "I am seventeen. And the grown-ups sit at my table now." | **Wishbone-spisestuen** + et lavt klapbord, skæve plastikstole og børneservice. Kan genbruge familien fra Wishbone (samme univers = serie) | **tirs. 24/11 15 ET** |
+| C2 | "In my house, Christmas music is not allowed until Black Friday. I have been waiting since July." | **TICK** (uret mod midnat), og til sidst ét stort "DING" | Vending: "Not yet." (mor siger det tre gange) · Tre-regel: "I hum in the shower. In the car. In my sleep." *(efterlinje: "Mom heard. Mom said not yet.")* · Twist: kl. 00:00 er alle andre allerede vågne og venter med ham. | Mørk stue, digitalt ur, en højttaler uden logo, familien i pyjamas. **Ingen rigtig julesang i lyden** (kun et neutralt klokke-"DING") | **fre. 27/11 11 ET** |
+| C3 | "This year, everybody asks AI for the best Black Friday deal. Not my family. We ask Grandma." | **SNIP** (Grandmas kuponsaks) | Vending: "Grandma knows." · Tre-regel: "She cut coupons from the paper. From the mail. From my homework." *(efterlinje: "I got a B. The B was on sale.")* · Pointen er menneske mod maskine, og Grandma vinder med ét billigere tilbud. | Køkkenbord med kuponbunker, en generisk telefon med en sød robot-ikon (ingen rigtig AI-app), butik uden navn | **fre. 27/11 11 ET** *(vælg C3 eller A5 til Black Friday, ikke begge)* |
+| C4 | "Every December, my little sister opens one door a day. I open all twenty four. On December first." | **POP** (de små papirlåger) | Vending: "One door a day." · Tre-regel: "I opened the doors. The chocolate. The garage." *(efterlinje: "There was no chocolate in the garage. There was Dad.")* · Twist: han har lavet en *ekstra* kalender til søsteren, så hun får 48 låger. | Køkken med en stor papkalender, søster med fletninger, far i garagen | **tirs. 1/12 15 ET** |
+| C5 | "In my town, everybody watches the parade from the couch. Except me. I hold the balloon." | **FLAP** (ballonen i regn og blæst) | Vending: "Do not let go." · Tre-regel: "I held the rope. I held my hat. I held a pigeon." *(efterlinje: "The pigeon was not in the parade. Now it is.")* · Twist: kæmpe-kalkunballonen trækker ham *lige hjem* til familiens sofa. Callback: "This year, I watched the parade from the couch. From above." | **Generisk** byparade i regn (ingen kendte balloner, figurer eller varemærker; det er "vores bys" parade), kæmpe kalkun-ballon, familiens stue | **ons. 25/11 15 ET** *(kun hvis der er kapacitet efter C1)* |
+
+### 5 klar-til-manus præmisser – Kanal 2 (*skole, venner og hobbyer*)
+| # | Første linje (engelsk, talt fra 0,0 s) | Omkvæd | Fast vending / tre-regel | Sæt | Post |
+|---|---|---|---|---|---|
+| D1 ⭐ | "This week, everybody posts their music year. My top song is the microwave." | **BEEP** (mikrobølgeovnen, tre bip) | Vending: "Four thousand times." · Tre-regel: "My top song: the microwave. My top artist: the microwave. My top genre: popcorn." · Bue: han skammer sig, prøver at "træne" en cool smag (hører jazz med lukkede øjne og falder i søvn), og til sidst er mikrobølge-remixet klassens hit til en fest. | Værelse, en generisk farverig "your year"-skærm (**ingen app-logo, ingen grøn Spotify-UI**), køkken med en mikrobølgeovn i rampelyset | **samme dag som recap-udgivelsen, forventet ons. 2/12 15 ET** |
+| D2 | "After the break, everybody comes back with stories. I come back with rolls. Forty of them." | **WHIRR** (ovnventilatoren) | Vending: "Nobody asked for forty." · Tre-regel: "I baked the pie. I baked the rolls. I baked the rolls again." *(efterlinje: "The oven needs a break. I do not.")* · Twist: hele klassen glemte madpakken efter ferien, og hans rundstykker redder frokosten | Klasseværelse mandag morgen, flashback til et varmt køkken; venner der viser telefoner med skibilleder | **man. 30/11 15 ET** |
+| D3 | "Over the break, my group chat was quiet. Except me. I did the whole group project." | **DING** (kun hans egne beskeder) | Vending: "Seen. Nobody replied." · Tre-regel: "I made the slides. The poster. A little statue of our teacher." *(efterlinje: "The statue is too good. It is scary.")* · Twist: søn. kl. 23 vågner chatten med 200 beskeder ("wait what project"). | Værelse om natten, telefon med generisk chat (opdigtede navne), et kæmpe pap-plakat | **søn. 29/11 11 ET** |
+| D4 | "On Black Friday, everybody in my town buys stuff. Except me. I sell lemonade. In November." | **STIR** (skeen i kanden) | Vending: "Nobody wants lemonade." · Tre-regel: "I sold zero lemonade. Zero cups. Zero to my own mom." · Vending/triumf: han skifter til varm kakao, og køen fra den lukkede butik ender ved *hans* bod. Callback: "In November, nobody wants lemonade. Everybody wants me." | Fortov i kulden foran en generisk butik uden navn, en lille trækasse-bod, sne der falder til sidst | **fre. 27/11 11 ET** |
+| D5 | "Every December, my class learns the new holiday dance. Everybody learns it in one day. I need the whole month." | **STOMP** | Vending: "Left. Right. No, the other left." · Tre-regel: "I practiced in my room. In the hallway. In the school fountain." *(efterlinje: "The fountain is closed now. Not because of me. Mostly.")* · Triumf: vinterkoncerten, hvor han er den eneste, der stadig husker trinene. | Skolegang, gymnastiksal med papirsnefnug, scene ved vinterkoncerten. **Ingen rigtig sang og ingen kopi af en TikTok-koreografi**, kun vores egen beat | **10.–15/12** |
+
+*Reserver:* "Everybody in my family loves the lake-effect snow. Except me. I live on the lake." (SPLASH, næste store sne-varsel) · "In my school, everybody has a phone. Except me. I have a pager. It's vintage." (BUZZ, når som helst; tjek at det ikke føles som at håne nogen der ikke har råd til en telefon).
+
+### Stil-signaler til Animatoren
+- **"POV" er det mest sete format på TikTok lige nu** (Postdom: "peaking", største eksempel 55,5 mio. visninger; memestands nr. 1 er et "POV:"-klip). Vores omkvæd-skud i POV (hænder, saks, ur, skovl) rammer det direkte. Brug POV *mindst* ved hvert omkvæd og gerne i første skud i C3/D1.
+- **Byg en serie, ikke kun enkeltklip:** C1 genbruger Wishbone-familien og spisestuen. Hvis hovedpersonen har det samme kendetegn (rød kasket), kan vi samle *Wishbone → Kids' table* i en Shorts Series senere. Det er også hurtigere at producere.
+- **Vejret giver gratis stemning:** regnfulde ruder, våde paraply-skud og blæst er realistisk for Thanksgiving-ugen (AccuWeather) og varierer looket fra de varme indendørs sæt.
+- **Julelook fra fredag 27/11:** lyskæder, træ og røde/grønne accenter er tilladt fra Black Friday. Før det ser det "for tidligt" ud for et amerikansk publikum, og det er netop pointen i C2.
+- **Ingen musik fra trends:** juledanse og "Christmas music is allowed now" bygger på rigtige sange. Vi bruger kun egne lydeffekter og en neutral beat.
+
+### Advarsler
+- **YouTubes originalitets-opdatering (1/10 2026):** Shorts-anbefalingerne "prioriterer originalt indhold" og giver mindre rækkevidde til kanaler, der genbruger andres videoer eller laver "template-based changes". Det bedømmes **pr. kanal**, og der er ingen advarsel eller statusindikator. Vores klip er originale (eget manus, egen stemme, egen 3D), men sammen med "inauthentic content"-reglen fra juli betyder det: **aldrig samme klip med nyt ord**. Skift sæt, omkvæd, første-linje-form og slutning hver gang. ([Social Media Today 1/10](https://www.socialmediatoday.com/news/youtube-updates-shorts-algorithm-to-put-more-focus-on-original-content/), [PPC Land 2/10](https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/), [Android Headlines 2/10](https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html))
+- **Mætning:** "While they're out partying btw" har 1.000+ kopier (Virlo). Fra december skal vores første linjer være *mindre* som memet (C4, D1, D2 er allerede anderledes), ellers ligner vi efternølere.
+- **Brands:** C5 er *vores bys* parade, ikke New York-paraden, og ingen kendte balloner/figurer. D1 viser ingen musik-app, ingen grøn UI og ordet "Wrapped" bruges ikke (heller ikke i titel/hashtags). C3 nævner ingen AI-app. B1/D-klippene viser intet rigtigt spil.
+- **Spillet er "M"-mærket (17+):** Vi viser det aldrig og gør aldrig "pjække for at spille" til noget smart. I B1 er pointen omvendt: han er den eneste, der møder op.
+- **Datoen for musik-recappen (ca. 2/12) er ikke bekræftet af Spotify** ([Official Charts 20/11](https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/), [Techloy 10/11](https://www.techloy.com/brief/spotify-wrapped-2026-launch-date-revealed-12njgtp/)). Hav D1 færdig 1/12, og post samme eftermiddag som den kommer.
+- **Spiltal er estimater:** Sensor Tower/Newzoo-tal er ikke officielle salgstal fra Take-Two. "$4 mia. første dag" og "1,5 mio. pjækkede fra arbejde" har vi kun set som overskrifter. Ingen af delene skal stå i manus (vi laver fiktion), men brug dem ikke i titler eller beskrivelser.
+- **Vejret ændrer sig:** prognoserne er fra 20.–21/11. Nævn aldrig en bestemt by eller et stormnavn i manus.
+- **Kids' table (C1):** jokes på hovedpersonens egen bekostning, aldrig på den lille fætter eller familien. Slutningen skal være varm.
+- **Planlagt opgave:** Prompten beder stadig om "historie-nu"/"trend" i det gamle format. Rapporten følger den nye brief. Marcus bør opdatere prompten med de to nye kanalers navne, når de findes.
+
+### ⭐ Bedste idé at lave næste
+- **Kanal 1: C1 "the kids' table" (CREAK), post tirs. 24/11 kl. 15 ET (21:00 dansk).** Alle amerikanske teenagere kender det (17 år og stadig ved børnebordet). Det er Thanksgiving-specifikt, og det kan bygges i Wishbone-sættet med samme familie, så det er den hurtigeste vej til klip #2 og starten på en serie.
+- **Kanal 2: B1 "I came to school" (TAP), hvis den kan nå op 24.–25/11. Ellers D1 "the microwave" (BEEP) til ca. ons. 2/12.** D1 er den stærkeste nye idé: hele feedet poster musik-recaps den dag, første linje er absurd og klar på 2 sekunder, og præmissen viser intet brand.
+
+**Kilder (samlet):** [AccuWeather – Thanksgiving-storme (20.–21/11)](https://www.accuweather.com/en/travel/storms-could-slow-us-thanksgiving-travel-on-both-coasts-with-rain-east-rain-and-snow-west/1962057) · [Virlo – TikTok-trends nov. 2026 (22/11)](https://virlo.ai/trends/2026-11) · [Memestand – top 10, 15.–21/11](https://memestand.com/trending-memes-this-week/) · [Postdom – TikTok-trends 16.–22/11](https://postdom.com/blog/tiktok-trends) · [KYM – In This Town (19/11)](https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me) · [KYM – "What does huss mean?" (19/11)](https://trending.knowyourmeme.com/editorials/guides/what-does-huss-mean-the-viral-slang-term-and-in-this-town-everybody-goes-out-partying-memes-explained) · [KYM – Weekly Meme Roundup (20/11)](https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-pterodactyl-in-mexico-huss-town-robert-pattinson-and-more) · [FOX 5 NY – spil-launch (19/11)](https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record) · [PocketGamer.biz (19/11)](https://www.pocketgamer.biz/the-big-data-behind-gta-6s-blockbuster-launch/) · [Sacnilk – streaming-rekord (19/11)](https://www.sacnilk.com/news/gta-6-breaks-global-livestreaming-records-with-nearly-8-million-viewers-as-launch-sends-internet-traffic-to-new-high) · [YouGov – Mega Sales 2026 (8/10)](https://yougov.com/en-us/articles/55672-us-mega-sales-report-2026) · [FashionUnited – Gen Z og AI-shopping (3/11)](https://fashionunited.com/news/retail/how-gen-z-and-millennials-are-bringing-ai-into-holiday-shopping/2026110375501) · [Official Charts – Wrapped-dato (20/11)](https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/) · [Techloy (10/11)](https://www.techloy.com/brief/spotify-wrapped-2026-launch-date-revealed-12njgtp/) · [Social Media Today – originalitet (1/10)](https://www.socialmediatoday.com/news/youtube-updates-shorts-algorithm-to-put-more-focus-on-original-content/) · [PPC Land (2/10)](https://ppc.land/re-uploaded-shorts-lose-reach-as-youtube-favours-original-clips/) · [Android Headlines (2/10)](https://www.androidheadlines.com/2026/10/youtube-cuts-reach-reuploaded-shorts-originality-push.html)
+
+---
 ## 21. november 2026 (lørdag) – første rapport som *Idéspejder* (Roblox-3D jeg-historier)
 
 *Kontekst:* Fra 20/11 laver vi **opdigtede jeg-historier i Roblox-3D-stil på to nye kanaler** (`design/ny-retning-roblox.md`). Rapporten følger derfor den **nye** brief: situationer og øjeblikke som amerikanske 14–18-årige oplever nu, lavet til præmisser med lyd-omkvæd. Overskrifterne er de samme som før, så holdet kan finde rundt. De gamle idé-tabeller (Pixel Explains / History Did It First) nedenfor ligger på hylden og laves ikke.
@@ -280,74 +371,4 @@
 ### ⭐ Bedste idé at lave næste
 - **Pixel Explains: T1 "99 vs 99"** (post fre. 20/11 kl. 15 ET hvis Voyager går i dag, ellers lør. 21/11 kl. 11 ET).
 - **History Did It First: H1 "Same game. 1934."** (post tirs. 24/11 eller ons. 25/11 kl. 15 ET, op til Thanksgiving).
-
----
-## 18. nov. 2026 (eftermiddag) – Rum, teknologi og videnskab til Pixel Explains
-
-*Opgave fra Marcus:* ét klip mere til Pixel Explains (30–40 s, pixel80s) om rum/teknologi/videnskab, der er varmt **nu** (sidste ~7 dage eller de næste 1–3 uger). Geminiderne er allerede lavet (poster 10/12), og Starship-grebet (14/11) står i morgenens rapport. Derfor er de ikke med her.
-*Frasorteret efter tjek:* Leoniderne (toppede 17.–18/11, og vi har allerede et meteorklip) · Perseverances "komplekse kulstof på Mars" (ScienceDaily bragte den 12/11, men studiet kom ud **24. juni 2026**, så det er ikke nyt) · supersoniske Mars-helikopterblade (JPL-nyhed fra **7. maj 2026**) · Starship Flight 16 (ingen officiel dato) · NASA's Terra-satellit (slutter først feb. 2027, lav talk-value) · uge-nyt om AI-modeller (mest for udviklere, intet som teenagere selv bruger).
-
-### 🔥 HASTER
-**Voyager 1 er ét lysdøgn fra Jorden – i dag, onsdag 18. nov. 2026 kl. 10:16 UTC (05:16 ET).** Post **18.–20. nov.** Se kandidat 1.
-
-### De 5 kandidater
-
-**1. Voyager 1 når ét lysdøgn fra Jorden** 🔥 HASTER
-- **Hvad/hvornår:** Rumsonden blev opsendt 5. sep. 1977 og er nu ca. 25,9 mia. km (16,1 mia. miles, 173 AU) væk. Ingen menneskeskabt genstand har været så langt ude før. Et radiosignal er **24 timer** om at nå frem, så et svar tager to døgn tur-retur. Den flyver ca. 61.000 km/t (38.000 mph). De fleste instrumenter er slukket for at spare strøm (LECP blev slukket i april 2026). Kontakten forsvandt kortvarigt i oktober, og årsagen kendes ikke. Næste milepæl er ét lysår, om ca. 18.000 år. Events: "VGR"-morse med lommelygter (17/11) og Planetary Society-livestream 18/11 kl. 20–21 ET.
-  Kilder: [EarthSky – tidspunkt og tal](https://earthsky.org/space/voyager-1-1-light-day-from-earth-november-17-18-2026/), [ITV/AP – fart, instrumenter, kontakttab](https://www.itv.com/news/2026-11-14/nasas-voyager-1-is-nearly-a-light-day-from-earth-a-first-for-humanity), [NASA SVS – officiel forklaring](https://svs.gsfc.nasa.gov/15120)
-- **Hvorfor en teenager gider:** Den er "historisk første gang", sker i dag og er nem at dele. Teenagere kender **ping/lag** fra gaming, og her er historiens værste ping. Det er også en 49 år gammel computer, der stadig virker, og den har Golden Record med om bord.
-- **Hook-idé:** *"This spacecraft has the worst ping in history. Eighty six million milliseconds."* (24 t = 86.400.000 ms én vej). Overlay: **"PING: 24 HOURS"**.
-- **Kerneforklaring:** Radiosignaler bevæger sig med lysets fart, ca. 300.000 km i sekundet, og Voyager er så langt væk, at selv lys skal bruge et helt døgn. Derfor tager hver kommando et døgn frem og svaret et døgn tilbage.
-- **Visuel idé (pixel80s):** En generisk 8-bit sonde med stor parabol (ingen NASA-logo) på en stjernebaggrund. En "message"-sprite forlader Jorden og passerer **Månen (1,3 s)** og **Solen (8 min 20 s)**, mens et ping-meter tæller op til **24:00:00**. Payoff: en loading-bar "1 LIGHT-YEAR: 18,000 YEARS". Loop: den næste besked bliver sendt.
-- **Risici:** Alt er bekræftet af NASA/AP. Der er ingen varemærker, og den er reklamevenlig. Folk vil spørge, "hvorfor ikke Voyager 2?" (den er nærmere, fordi den fløj i en anden retning og lidt langsommere). Lys-tiderne for Månen og Solen er almen viden, som Manuskriptforfatteren skal tjekke. Medierne er mætte i dag, så vores vinkel skal være *ping-mekanismen*, ikke bare "milepæl nået".
-- **Score:** Talk-value 4 · Hast 5 · Forklarbarhed 5 · Visuelt 5 = **19/20**
-
-**2. Hera ankommer til asteroiden, som NASA ramte med vilje (DART, 2022)**
-- **Hvad/hvornår:** ESA meddelte 11. nov., at Hera er fremme ved Didymos/Dimorphos og nu studerer dem fra 25–30 km afstand. I **december** rykker den ind til ca. 20 km og sender to CubeSats (Juventas og Milani) ud. DART ramte i 2022 med 580 kg og 6,1 km/s og gjorde Dimorphos' bane **33 minutter kortere**, hvilket var mere end simuleringerne forudsagde. Det er en "crash site investigation".
-  Kilder: [ScienceDaily/ESA 17/11](https://sciencedaily.com/releases/2026/11/261115085545.htm), [ClickOrlando/AP 11/11](https://www.clickorlando.com/tech/2026/11/11/europes-hera-spacecraft-begins-close-inspections-of-an-asteroid-rammed-by-nasa-in-a-2022-test/)
-- **Hvorfor:** Klippet giver svar på "kan vi stoppe en dræber-asteroide som i filmene?". Det har drama, men ingen vold.
-- **Hook-idé:** *"NASA crashed into an asteroid on purpose. Europe just showed up to inspect the damage."* Overlay: **"CRIME SCENE: SPACE"**.
-- **Kerneforklaring:** Et lille, hurtigt stød ændrer en asteroides fart en anelse, og over mange år vokser den lille ændring til tusindvis af kilometer, så asteroiden misser Jorden.
-- **Visuel idé:** Generisk pixel-sonde med gult "CRIME SCENE"-tape, en ballistisk bue der flytter sig, og en "-33 MIN"-tæller. Sonden flyver i "rektangler" om asteroiden som en Snake-bane.
-- **Risici:** Bekræftet. Hvorfor effekten blev større end ventet er *endnu ikke afklaret*, så det skal siges som "scientists think…". Der er ingen bekræftet fare for Jorden, og vi må ikke skræmme seerne.
-- **Score:** 4 · 3 · 4 · 5 = **16/20** (bedst postet, når de første nærbilleder kommer i december)
-
-**3. Planeter "på række" + Måne-Mars-Jupiter-møde 22. og 30. nov.**
-- **Hvad/hvornår:** Merkur, Venus, Mars og Jupiter står på en diagonal linje før solopgang. Den 22/11 danner Mars, Jupiter og stjernen Regulus en tæt trekant, 25/11 står Uranus i opposition, og natten til 30/11 samles Månen, Jupiter, Mars og Regulus inden for 5,2° (fra New York er det bedst ca. kl. 05:26 ET).
-  Kilder: [BBC Sky at Night](https://www.skyatnightmagazine.com/news/planet-alignment-november-december-2026), [Star Walk – 30/11](https://starwalk.space/en/news/moon-jupiter-mars-regulus-november-30-2026)
-- **Hvorfor:** "Planet alignment"-opslag går viralt hvert år. Klippet passer til serien "Myth or fact?" + "Space Rocks".
-- **Hook-idé:** *"Planets 'lining up' isn't rare. They're always in a line."* Overlay: **"ALIGNMENT = MYTH?"**
-- **Kerneforklaring:** Solsystemet blev dannet af en flad, roterende skive, så alle planeter kredser i næsten samme plan, og set fra Jorden ligger de derfor altid langs den samme linje på himlen (ekliptika).
-- **Visuel idé:** En pixel-pizza/skive der flader ud, derefter et "side view" hvor planeterne ligger på et bræt, og så POV fra Jorden med en lysende linje på himlen.
-- **Risici:** Bekræftet. Formatet minder for meget om Geminids-klippet (endnu en "kig op"-video), og der er hård konkurrence fra hype-klip. Merkur er svær at se, så det skal vi sige ærligt.
-- **Score:** 3 · 4 · 4 · 4 = **15/20**
-
-**4. AI-datacentre i rummet: "rummet er iskoldt, så hvorfor er det svært at køle en computer der?"**
-- **Hvad/hvornår:** Googles Project Suncatcher-prototype (opsendt 1/10) kørte 30/10 som den første en AI-model på en datacenter-chip i kredsløb og sendte et haiku retur. Kapløbet er i gang (SpaceX, Starcloud, kinesiske ADA Space), og næste skridt er i 2027. Det store problem er køling: i vakuum kan varme kun forsvinde som stråling. En enkelt 700 W-chip kræver ca. 1,4 m² radiator, og 1 MW kræver ca. 2.500 m². Prisen er 2,5–10× højere end på Jorden, men raketgenbrug (jf. Starship-grebet 14/11) kan ændre det regnestykke.
-  Kilder: [Google-bloggen 30/10](https://blog.google/innovation-and-ai/models-and-research/google-research/project-suncatcher-satellite-response/), [Interesting Engineering](https://interestingengineering.com/ai-robotics/google-space-data-center-orbital-poem), [NewSpace Economy – markedsoverblik 4/11](https://newspaceeconomy.ca/2026/11/04/orbital-data-center-market-landscape-2026/)
-- **Hvorfor:** Emnet kobler AI og rummet, og det er en "myte-knuser" om noget, alle tror de ved (at rummet er koldt).
-- **Hook-idé:** *"Space is freezing. It's still a terrible place to cool a computer."* Overlay: **"-270°C… TOO HOT?"**
-- **Kerneforklaring:** På Jorden fjerner luft og vand varmen fra chippen, men i et vakuum er der intet at give varmen videre til. Satellitten kan kun skille sig af med varmen ved at gløde den væk som infrarødt lys gennem store radiatorplader.
-- **Visuel idé:** En generisk pixel-chip der bliver rødglødende (ingen Google-/Nvidia-/TPU-design), en ventilator der blæser ud i det tomme rum, og et "HEAT"-bar der kun falder, når der dukker kæmpe radiator-vinger op.
-- **Risici:** Nyheden er 3 uger gammel, så den er *evergreen*. Virksomhederne må kun omtales, ikke vises. Tallene er branche-estimater og skal siges som "about"/"estimates". Mekanismen er en anelse abstrakt (stråling vs. ledning), men kan klares på 8.–9. klasse-niveau.
-- **Score:** 4 · 2 · 4 · 4 = **14/20**
-
-**5. 2026 ED138: måske solsystemets sjette dværgplanet**
-- **Hvad/hvornår:** Vera Rubin-observatoriet fandt objektet 13/10, og det blev offentliggjort 28.–30/10. Det ligger ca. 46 AU ude (Pluto ~40), er anslået **600–1.500 km** i diameter og har været skjult i et tæt stjernefelt nær Mælkevejens plan. Det er **ikke bekræftet** som dværgplanet, for det kræver infrarøde målinger.
-  Kilder: [IFLScience](https://www.iflscience.com/rubin-observatory-may-have-just-found-the-solar-systems-6th-dwarf-planet-hiding-just-beyond-pluto-85048), [BBC Sky at Night](https://www.skyatnightmagazine.com/space-science/news/2026-ed138-discovery)
-- **Hvorfor:** "Pluto blev degraderet"-memet er evigt, og "en ny verden" har talk-value.
-- **Hook-idé:** *"Pluto might finally get a new neighbor. It was hiding behind the Milky Way."* Overlay: **"NEW WORLD?"**
-- **Kerneforklaring:** Et himmellegeme bliver kun kaldt dværgplanet, hvis det er stort nok til, at dets egen tyngdekraft trækker det rundt, men ikke stort nok til at rydde sin bane. Derfor afhænger det hele af størrelsen, som endnu ikke er målt.
-- **Visuel idé:** En pixel-"lineup" af dværgplaneter som et character select-skærmbillede med et "???"-felt, og et stjernemylder hvor ét pixel bevæger sig.
-- **Risici:** Ubekræftet, så klippet *skal* bruge ordene "candidate"/"might". Nyheden er 3 uger gammel. Det officielle antal dværgplaneter (5) skal tjekkes, da kilden ikke selv nævner tallet.
-- **Score:** 3 · 2 · 4 · 4 = **13/20**
-
-### ⭐ Anbefaling: **Voyager 1 – "the worst ping in history"**
-1. **Timing:** Det sker *i dag*. Et trend-klip er mest værd inden for 24–72 timer, og Voyager-milepælen har en fast dato, som medierne skriver om lige nu. Ingen af de andre kandidater er så præcist timede.
-2. **Én simpel idé:** Lyset er hurtigt, men rummet er så stort, at selv lyset skal bruge et døgn. Klippet forklarer et *hvorfor* (signalforsinkelse), passer til 8.–9. klasse og bruger et rigtigt fagord (lysår/lysdøgn), som bliver forklaret undervejs.
-3. **Hooken taler teenage-sprog:** Ping/lag er noget alle gamere har mærket på egen krop, så hooken virker også uden lyd ("PING: 24 HOURS").
-4. **Bedst egnet til pixel80s:** Sonden er fra 1977, altså fra samme tid som 8-bit-æstetikken, og der er ingen varemærker overhovedet. Ping-meter, loading-bar og Golden Record kan vises som spil-UI.
-5. **Ingen konkurrence internt:** Klippet handler om afstand og signaler, ikke om noget man kigger op på, så det overlapper ikke Geminids-klippet.
-- **Post:** Helst **i aften eller torsdag 19/11 kl. 15:00 ET (21:00 dansk)**, senest fredag 20/11. GTA 6 fylder gaming-feedet 19/11, men rum-nysgerrige seere er et andet publikum.
-- **Reserve:** Hera (#2), hvis Voyager-mætningen bliver for stor, og den poster vi helst i december, når de første nærbilleder kommer. Planet-myten (#3) kan bruges som "Space Rocks"-afsnit omkring 28.–29/11.
 
