@@ -6,15 +6,14 @@ HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, "engine3d"))
 import bpy
 from blox import *
+from cast import Toby, Dancer
 
-OUT = os.path.join(ROOT, "branding", "except-me"); os.makedirs(OUT, exist_ok=True)
+OUT = os.path.join(ROOT, "branding", "tryhard-toby"); os.makedirs(OUT, exist_ok=True)
 GREEN, GREEN_D, MUSTARD = "#2F7A47", "#24613A", "#E0A526"
 
 
 def hero(face="neutral"):
-    return Blox("hero", skin="light", shirt=GREEN, pants="#8D8F96", shoes="#F5F5F5", arms=GREEN,
-                hat=("beanie", MUSTARD, MUSTARD), hair=("short", "#5A3A22"),
-                extras=[("stripe", "#FFFFFF"), ("hands",), ("hood", GREEN_D)], face=face)
+    return Toby("hero", face=face)
 
 
 def base(res, samples):
@@ -80,6 +79,7 @@ def banner():
     for i in range(220):                                            # confetti in the air
         box((0.22, 0.05, 0.36), (rs.uniform(-40, 40), rs.uniform(-8, 10), rs.uniform(4, 22)), cols[i % 6], 0.0,
             rot=(rs.uniform(0, 6.3), rs.uniform(0, 6.3), rs.uniform(0, 6.3)))
+    dj = Dancer(); dj.at(7.6, -7.5, -20).dance(0.37, style=0)      # the channel's background dancer
     # ...except me.
     h = hero("neutral")
     h.at(-5.0, -4.5, 4).pose(armL=(80, -38), armR=(72, -42), head=(0, 0, 0))

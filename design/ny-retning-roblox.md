@@ -19,6 +19,7 @@ Referencen (TikTok, @thedrizzleshow-stil): en dreng der træner til en jobsamtal
 | Look | Roblox-agtige klodsfigurer: firkantede hoveder med tegnede ansigter, blanke plastik-farver, bløde skygger, hyggelige farverige sæt | 3D i Blender (se motoren `engine3d/`). Faste hovedpersoner med genkendelige kendetegn (fx rød kasket). |
 
 ## Vores rammer
+- **Kanal: Tryhard Toby** (`branding/tryhard-toby/`). **Samme hovedrolle i alle videoer: Toby** og **altid en dansende NPC i baggrunden** (mørk hud, lilla trøje, solbriller) – begge fra `engine3d/cast.py` (`Toby()`, `Dancer().dance(t)`, evt. vennen `Jay()`). Fortælleren "I" er altid Toby.
 - **Længde: 30–45 sekunder** (Marcus' valg). Ca. 105–150 ord. Én historie, ét omkvæd, én slutreplik.
 - **Tidsrelevant:** Trendspejderen finder ikke længere fakta-trends men **situationer og temaer der er aktuelle nu** (Thanksgiving, Black Friday, første sne, eksamen, et stort spil-launch, vintersolhverv…), som historierne kan foregå i.
 - **Sprog:** engelsk, amerikansk publikum 14–18. Stemme: Kokoro `am_puck` (tør fortællestemme) medmindre Marcus vælger en anden.
