@@ -154,3 +154,9 @@ Svagt: hook-totalen har små ansigter på mobil; to ekstreme nærbilleder af øn
 **Upload:** Thanksgiving-weekenden 27.–29. nov. (efter wishbone).
 **Animation (stills-review, 62 stills): 8/10.** Toby + Jay + Danseren korrekt fra cast.py; Danseren synlig i fest-skud; dommeren kopierer hans dans. POV-foldning på hvert HUSS, GOLDEN TORTILLA-scene læser godt. Klipperytme roligere end wishbone.
 Svagt: midnats-sekvensen med kæmpe-tortillaen (29–31 s) er mørk og kaotisk; vind-streger kan ligne render-fejl. **Godkendt til render.**
+
+---
+## 24. nov. 2026 – "I accidentally shoveled away our snow day" (Tryhard Toby #3, 37,3 s) – manus-review
+**Hook:** "First snow tonight. Everybody bought a sled. I bought a shovel." – Idéspejder-præmis T1 (18/20). Instruktøren 22/25. **Bestået.**
+**Manus: 8/10.** "Snow day?" ×3 (spørgsmål → "I shoveled it" → "Snow day."), regel-om-tre: blade/sand/Jays fest → "It's at my house now"; indkørsel/gade/hele byen → "The snowplow followed me. Taking notes." Twist: al sneen tilbage som ét bjerg foran skoledøren → snefri dag + byens største kælkebakke. Loop: "Next snow tonight. I bought a bigger shovel."
+**Upload:** søn. 29. eller man. 30. nov. kl. 15 ET.
