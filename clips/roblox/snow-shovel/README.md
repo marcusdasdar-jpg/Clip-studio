@@ -1,0 +1,151 @@
+# Snow Shovel – Tryhard Toby #3 (Roblox-3D first-person story)
+
+**Channel:** `roblox` – Tryhard Toby (`branding/tryhard-toby/`) · **Style:** `roblox3d`
+**Premise:** T1 from the idea scout (`crew/trendrapport.md`, 24 Nov 2026), picked by the Director:
+"First snow tonight. Everybody bought a sled. I bought a shovel."
+**Post:** **Sun 29 Nov or Mon 30 Nov 2026, 15:00 ET** (21:00 Danish time). If a concrete first-snow warning hits the
+Northeast/Midwest, move it to the evening before. Not tied to a date, so it also works all winter.
+**Voice:** channel default (Kokoro `am_puck`), deadpan · **Captions:** one word at a time, keywords yellow
+**Refrain:** `SCRAPE` (the shovel blade on asphalt), 3 times as its own beat
+**Length:** 147 words, 18 beats, 41 sentences (avg 3.6 words, max 7) → about **37–40 s** after tighten
+**Fiction:** fully made up. No brands, no real places or people, no weather claims about a real place, no fact check needed.
+
+**Different from #1 and #2 on purpose:** outdoors, in snow, no food, no family dinner, no contest, no judge. The failure is
+new: Toby doesn't lose, he becomes the kid who *ruined* the snow day. The twist comes out of the training (what he can
+shovel away, he can shovel back), not out of luck. No lines from the reference or our earlier clips
+("Party tonight?", "Grandma never loses", "Two hundred before breakfast" are not used).
+
+## 1. Premise (from the scout, used as written)
+Toby trains all November to shovel snow before any snow has fallen → the first snow comes and he clears the whole town
+before sunrise → roads clear, school opens, everybody is (friendly) mad → that night he shovels all the snow back into one
+mountain in front of the school door → snow day **and** the biggest sled hill in town.
+
+## 2. Five hooks (first lines) – Scriptwriter's suggested scores (Director decides)
+Scores: Stop power / Clarity / Curiosity / Mute test (no overlay on this channel: picture + word captions) / Honesty.
+
+| # | Hook | Formula | Stop | Clar. | Cur. | Mute | Hon. | **Total** |
+|---|---|---|---|---|---|---|---|---|
+| 1 | **First snow tonight. Everybody bought a sled. I bought a shovel.** | World + why I'm different (contrast, deadpan) | 4 | 5 | 5 | 5 | 5 | **24** |
+| 2 | Everybody in my town wants a snow day. Except me. | Reference formula, plain | 4 | 5 | 4 | 4 | 5 | **22** |
+| 3 | I shoveled the snow day. | Absurd confession | 4 | 3 | 5 | 3 | 5 | **20** |
+| 4 | My whole school is mad at me. Because I shoveled. | Consequence first | 4 | 3 | 4 | 3 | 4 | **18** |
+| 5 | I trained all November for snow that never came. | Effort with no payoff | 3 | 3 | 4 | 3 | 4 | **17** |
+
+**Pick: #1 (24/25).** First word at 0 s. The world (first snow), what everyone else does (sled) and why Toby is different
+(shovel) in about 3 s, as three tiny sentences with the deadpan anticlimax last. It passes the mute test best: a street of
+kids holding up new sleds, one kid in a mustard beanie holding up a shovel. It sets up the loop ("Next snow tonight. I
+bought a bigger shovel."). Hooks #3 and #4 are not wasted: #3 is the clip's internal title and the punchline of `jay2`
+("Snow day? I shoveled it."), and the YouTube title is a variant of it.
+
+## 3. Script (beat by beat)
+Times are estimates at ~3.8 words/s (the real timings come from the TTS).
+
+| # | Beat id | Text | hl | ~Time (s) |
+|---|---|---|---|---|
+| 1 | `hook` | First snow tonight. Everybody bought a sled. I bought a shovel. | sled · shovel | 0.0–2.9 |
+| 2 | `refrain1` | Scrape, scrape, scrape, scrape, scrape. | scrape | 2.9–4.2 |
+| 3 | `jay1` | Jay checks the sky. Snow day? I check my shovel. | snow · day | 4.2–6.8 |
+| 4 | `train` | No snow yet. I shoveled leaves. I shoveled sand. I shoveled Jay's party. | leaves · sand · party | 6.8–10.3 |
+| 5 | `party` | The party is fine. It's at my house now. | fine · house | 10.3–12.6 |
+| 6 | `snow` | Then it snowed. All night. | snowed | 12.6–13.9 |
+| 7 | `refrain2` | Scrape, scrape, scrape, scrape, scrape. | scrape | 13.9–15.2 |
+| 8 | `town` | I did our driveway. The street. The whole town. | driveway · town | 15.2–17.6 |
+| 9 | `plow` | The snowplow followed me. Taking notes. | snowplow · notes | 17.6–19.2 |
+| 10 | `open` | The roads were clear. School was open. | clear · open | 19.2–21.0 |
+| 11 | `jay2` | Jay looked at me. Snow day? I shoveled it. | day · shoveled | 21.0–23.4 |
+| 12 | `mad` | My class was mad. The teachers were mad. The principal brought a sled. | mad · sled | 23.4–26.8 |
+| 13 | `refrain3` | Scrape, scrape, scrape, scrape, scrape. | scrape | 26.8–28.1 |
+| 14 | `mountain` | I put it all back. Every flake. One pile. Right at the school door. | back · pile · door | 28.1–31.8 |
+| 15 | `jay3` | Jay looked up. Snow day? Snow day. | snow · day | 31.8–33.7 |
+| 16 | `hill` | Plus the biggest sled hill in town. | biggest · hill | 33.7–35.5 |
+| 17 | `principal` | The principal went first. | principal · first | 35.5–36.6 |
+| 18 | `loop` | Next snow tonight. I bought a bigger shovel. | bigger · shovel | 36.6–38.7 |
+
+**How the recipe is used**
+- **Arc:** goal (be ready for the first snow) → obsession (shovels leaves, sand, a whole party) → it snows, he over-delivers
+  (whole town clean before sunrise) → failure (school opens, everybody is mad: "I shoveled it.") → twist (he puts it all
+  back, in one pile, at the school door) → triumph (snow day plus the biggest sled hill in town) → loop line.
+- **Callback ×3, lands differently: "Snow day?"** (1) Jay, hopeful, at the sky; Toby only cares about his shovel →
+  (2) Jay, at an open school: "I shoveled it." (Toby is the villain) → (3) Jay, at the mountain: "Snow day." (the question
+  is answered, by Toby, flat and final).
+- **Rule-of-three chains with a twisted third + dry after-line:**
+  1. leaves / sand / **Jay's party** → "The party is fine. It's at my house now." (bonus: the boy who never goes to parties
+     now has one at his house – fits the channel line "Everyone's out partying. Except me.")
+  2. our driveway / the street / **the whole town** → "The snowplow followed me. Taking notes."
+  3. my class was mad / the teachers were mad / **the principal brought a sled** → paid off at the end: "The principal went first."
+- **Small four-step build** in `mountain`: "I put it all back. Every flake. One pile. Right at the school door."
+- **Refrain** at ~3 s, ~14 s, ~27 s, always its own beat (gaps ~11 s and ~13 s). Meaning shifts: training on bare
+  asphalt → clearing the snow (the mistake) → putting it back (the fix). Same rhythm each time so it can be mimed.
+- **Loop:** "Next snow tonight. I bought a bigger shovel." → "First snow tonight. Everybody bought a sled. I bought a shovel."
+- **Spoken text check:** words only, no digits/symbols/hyphens. Apostrophes only in "Jay's" and "It's". "snowplow" is one word.
+
+## 4. Cast (fixed looks from `engine3d/cast.py` – never change them)
+| Character | Look | Default face |
+|---|---|---|
+| **Toby** (`Toby()`, "I") | Mustard beanie with pompom, brown hair, green hoodie with white stripe, grey pants, white shoes. Prop: a big shovel (plain red blade, wooden handle, no brand). In `loop`: a shovel twice as big. No coat (keep the fixed look). | Deadpan (tiny guilty glance in `jay2`, tiny smile in `hill`) |
+| **Jay** (`Jay()`) | Orange shirt with yellow stripe, red cap, navy pants, darker skin. Prop: a new plain blue sled (no brand). | Hopeful grin → disappointed (`jay2`) → jaw drop → big grin |
+| **Dancer** (`Dancer()` + `.dance(t)`, silent) | Dark skin, purple top, neon-green shoes, headphones, sunglasses. Always dancing. | Happy |
+| **The principal** (this video only) | Grey bob, red glasses, navy blazer, lanyard. Prop: a brand new bright yellow sled with a white price tag still on it. | Sad hugging the sled → overjoyed on it |
+| **Snowplow driver** (this video only) | Orange hi-vis jacket, earmuffs, notebook. Generic orange plow truck, no logo/text. | Impressed, focused |
+| **Classmates / teachers / neighbours** | Generic blocky townspeople in bright winter colours, plain sleds. | Grumpy (friendly, arms crossed, no pointing) → happy |
+
+## 5. Sets (3, reusable)
+- **A – Toby's driveway + garage** (dusk / night / bare November): open garage with a shovel rack, the driveway, a leaf
+  pile, a small sandbox, the front yard, and the neighbour's yard next door (Jay's party: string lights, snack table, no
+  speaker logos). Across the street a house with a lit window (Dancer in it in the hook). Also Toby's bedroom window view
+  onto the street (can be the same street seen from above).
+- **B – Snowy town street** (= Burrito street B with a snow layer and street lamps): deep snow at night, cars as white
+  lumps, then perfectly clean asphalt with snow banks on the sides; high aerial version for `town`.
+- **C – School front (new, reusable for T3/T5/T6):** steps, big double front door, a sign board (blank → "OPEN"), a
+  schoolyard in front (where the sleds land, away from any road), a hallway/office door glimpse for `mad`. For the
+  finale: a snow mountain taller than the school, covering the door. The school is empty at night (nobody is shut in).
+
+## 6. Shot list (new shot at least every 2.5 s; refrain = POV shovel + fast cuts + big "SCRAPE!")
+| Beat | Shot | Camera | Set | Characters | Action | Face |
+|---|---|---|---|---|---|---|
+| hook | 1a (0.0 s, already moving, flakes falling) | Wide, slow push-in toward Toby | A→B (driveway facing the street, dusk) | Jay, neighbours, Toby; **Dancer** in the lit window across the street, dancing with a sled | Jay and neighbours march past, each lifting a new sled on "Everybody bought a sled". | Neighbours/Jay: happy · Toby: deadpan |
+| hook | 1b | Close-up, low angle | A | Toby | On "I bought a shovel": lifts the shovel to camera like a trophy. | Deadpan/determined |
+| refrain1 | 2a–2e | POV hands, 5 cuts (one per word) | A (bare driveway, garage floor) | Hands | Blade scrapes bare asphalt, garage floor, asphalt…; a little dust; big "SCRAPE!" | – |
+| jay1 | 3a | Medium | A | Jay | Jay hugs his sled and stares at the sky: "Snow day?" | Hopeful |
+| jay1 | 3b | Close-up | A | Toby | Runs his thumb along the shovel blade like a sword. | Deadpan |
+| train | 4a | Medium | A (November) | Toby | Shovels a leaf pile, leaves fly over his shoulder. | Determined |
+| train | 4b | Medium | A | Toby | Shovels the sandbox, sand arcs. | Determined |
+| train | 4c | Wide | A (neighbour's yard) | Toby, Jay, party guests | One giant scoop lifts the whole party: string lights, snack table, guests still dancing on the blade. | Guests: happy · Toby: deadpan |
+| party | 5a | Wide | A (Toby's front yard) | Toby, Jay, guests | Party set down in Toby's yard, still going; Toby stands in the middle, shovel planted. Jay waves. | Toby: deadpan · Jay: happy |
+| snow | 6a | Time lapse, locked off | B (from the bedroom window) | – | Street fills with snow, cars become white lumps. | – |
+| snow | 6b | Extreme close-up | Bedroom (dark) | Toby | Eyes open in the dark. | Determined |
+| refrain2 | 7a–7e | POV shovel, 5 cuts, street lamp | B (night) | Hands | Blade bursts through deep snow, snow flies in arcs; big "SCRAPE!" | – |
+| town | 8a / 8b / 8c | Three shots, each wider | A → B → aerial B | Toby (tiny in 8c) | Clean driveway → clean street → whole town with a perfect clean grid of roads, one mustard dot. | Deadpan |
+| plow | 9a | Medium tracking | B (before dawn) | Toby, snowplow driver | Orange plow crawls behind Toby on clean asphalt; driver leans out writing in a notebook. | Driver: impressed |
+| open | 10a | Medium | C (sunrise) | – | Sign board flips to "OPEN"; buses roll up on spotless roads. | – |
+| jay2 | 11a | Medium two-shot | C (steps) | Jay, Toby | Jay, sled under his arm, turns slowly to Toby: "Snow day?" | Jay: disappointed |
+| jay2 | 11b | Close-up | C | Toby | "I shoveled it." Tiny guilty glance down at the shovel. | Deadpan, a bit guilty |
+| mad | 12a | Medium | C (hallway) | Classmates | Row of classmates, arms crossed, same grumpy look. | Grumpy (friendly) |
+| mad | 12b | Medium | C (staff room door) | Teachers | Same look, mugs in hand. | Grumpy |
+| mad | 12c | Medium, slow push-in | C (office door) | Principal | Hugs her brand new sled, price tag dangling. | Sad |
+| refrain3 | 13a–13e | POV shovel, 5 fast cuts | B (night, empty) | Hands | Scooping the snow banks *back* off the road edges; a long wall of scoops grows; big "SCRAPE!" | – |
+| mountain | 14a | Wide, slow tilt up | C (night → dawn) | Toby, **Dancer** | From Toby on the steps up a snow mountain taller than the school, covering the door; on "door" the top: **Dancer already dancing on the summit.** (Main Dancer moment.) | Toby: deadpan · Dancer: happy |
+| jay3 | 15a | Medium two-shot | C (morning) | Jay, Toby | Jay stares up, jaw dropped, sled slides out of his hands; Toby gives one flat nod: "Snow day." | Jay: shocked → happy · Toby: deadpan |
+| hill | 16a | Wide | C | Whole school, Dancer | Everybody sledding down the mountain into the schoolyard (away from any road), cheering; Dancer still dancing on top. | Happy |
+| hill | 16b | Close-up | C | Toby | Tiny smile, leaning on the shovel. | Deadpan → tiny smile |
+| principal | 17a | Medium tracking | C | Principal | Rockets down on her new sled, price tag flapping, arms up. | Overjoyed |
+| loop | 18a | Same framing as 1a | A→B (dusk, flakes) | Neighbours with sleds, Toby | Everyone with sleds again; Toby lifts a shovel twice as big (matches frame 1 so it loops). | Deadpan |
+
+**Safety/wholesome notes for the Animator:** the shovel never touches a person; party guests ride the blade dancing and
+are set down happily. Nobody is mad in a mean way (no pointing, no names). The mountain blocks an empty school at night;
+nobody is shut in. Sleds go into the schoolyard, never onto a road. No brands on sleds, shovels, plow or school.
+
+## 7. YouTube package (in `script.json`)
+- **Title (41 chars, ≠ first line):** I accidentally shoveled away our snow day
+- **Description:** "First snow of the year. Everybody bought a sled. I trained all November with a shovel." /
+  "A made-up story."
+- **Hashtags:** #snowday #storytime #shorts
+- AI label: not needed (clearly animated, voice imitates no real person).
+
+## 8. Open questions for the Director
+- **"Snow day? Snow day."** relies on Puck reading the first as a question and the second flat. If the TTS reads both
+  the same, change `jay3` to "Jay looked up. Snow day? I nodded. Snow day." (+2 words, 149 total).
+- **Optional 4th refrain** (sled runners scraping down the hill) between `principal` and `loop`: +5 words = 152, slightly
+  over the 150 cap, so I left it out. The Animator can add a sled-scrape sound effect under `hill`/`principal` instead.
+- **Logic stretch:** "School was open" after one night of snow – the joke is that Toby cleared every road, so it is
+  deliberate. The principal is "she" only in the shot list; the text never uses a pronoun, so the Animator can choose.

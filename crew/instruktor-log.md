@@ -160,3 +160,5 @@ Svagt: midnats-sekvensen med kæmpe-tortillaen (29–31 s) er mørk og kaotisk; 
 **Hook:** "First snow tonight. Everybody bought a sled. I bought a shovel." – Idéspejder-præmis T1 (18/20). Instruktøren 22/25. **Bestået.**
 **Manus: 8/10.** "Snow day?" ×3 (spørgsmål → "I shoveled it" → "Snow day."), regel-om-tre: blade/sand/Jays fest → "It's at my house now"; indkørsel/gade/hele byen → "The snowplow followed me. Taking notes." Twist: al sneen tilbage som ét bjerg foran skoledøren → snefri dag + byens største kælkebakke. Loop: "Next snow tonight. I bought a bigger shovel."
 **Upload:** søn. 29. eller man. 30. nov. kl. 15 ET.
+**Animation (stills-review, 46 stills): 8/10.** 41 opstillinger, ~1,24 s mellem klip uden for omkvæd. Danseren i alle sæt (vindue, sneplov-taget, snebolden, bjergtoppen). Nattescener læsbare (blå-hvid), loop ender med "bigger shovel".
+Svagt: POV-skuddene i omkvædene ligner hinanden; slædebakke-totalen har små figurer. **Godkendt til render.**
