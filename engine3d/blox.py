@@ -360,6 +360,19 @@ class Blox:
                 cyl(0.26, 0.22, (x, -0.35, 1.95), col2 or col, rot=(0, math.pi / 2, 0), parent=self.hip)
         elif kind == "logo_free_star":   # simple generic shirt badge
             ball(0.22, (0.45, -0.52, 1.5), col, sy=0.3, parent=self.hip)
+        elif kind == "sash":             # diagonal sash (judge, pageant, mayor)
+            box((0.55, 1.08, 2.7), (0, 0, 1.0), col, 0.04, rot=(0, math.radians(-38), 0), parent=self.hip)
+        elif kind == "belly":            # round tummy pushing out of the shirt (colour = shirt)
+            ball(0.9, (0, -0.36, 0.85), col, sx=1.0, sy=0.5, sz=0.85, parent=self.hip)
+        elif kind == "glow":             # glow-stick necklace
+            torus(0.78, 0.07, (0, -0.06, 2.0), mat(col, 0.3, emit=4.0), rot=(0.3, 0, 0), parent=self.hip)
+        elif kind == "whistle":          # whistle on a cord
+            box((0.05, 0.05, 0.75), (0, -0.53, 1.62), "#222222", 0.0, parent=self.hip)
+            cyl(0.13, 0.32, (0, -0.6, 1.22), col, 16, 0.03, rot=(0, math.pi / 2, 0), parent=self.hip)
+        elif kind == "bigmustache":      # big bushy moustache
+            box((1.0, 0.16, 0.26), (0, -0.68, 0.46), col, 0.1, parent=self.headpiv)
+            for sx in (-1, 1):
+                box((0.32, 0.14, 0.2), (sx * 0.58, -0.67, 0.36), col, 0.08, rot=(0, sx * 0.5, 0), parent=self.headpiv)
 
     # -- control --
     def face(self, expr):
@@ -867,3 +880,257 @@ class Dog:
         self.body.scale = (1 / math.sqrt(squash), 1 / math.sqrt(squash), squash)
         self.mouth.scale = (1, 1, 1 + 4 * mouth)
         return self
+
+
+# ----------------------------------------------------------------------------- food + party props (24 Nov 2026, burrito-folder)
+def prism(pts, thick, loc=(0, 0, 0), m="#CCCCCC", parent=None, name="prism", z0=0.0):
+    """Flat extruded polygon: pts = [(x, y), ...] (convex, counter-clockwise) from z0 to z0+thick."""
+    n = len(pts)
+    verts = [(x, y, z0) for x, y in pts] + [(x, y, z0 + thick) for x, y in pts]
+    faces = [tuple(range(n - 1, -1, -1)), tuple(range(n, 2 * n))]
+    faces += [(i, (i + 1) % n, n + (i + 1) % n, n + i) for i in range(n)]
+    me = bpy.data.meshes.new(name); me.from_pydata(verts, [], faces); me.update()
+    o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o)
+    o.location = loc
+    o.data.materials.append(mat(m) if isinstance(m, str) else m)
+    if parent is not None: o.parent = parent
+    return o
+
+
+TORTILLA = "#EFD49B"
+TOAST = "#B98040"
+
+
+def capsule(L, r, loc=(0, 0, 0), m=TORTILLA, axis="x", parent=None, name="capsule", spots=TOAST, seed=0):
+    """Rounded cylinder lying along `axis` (a burrito). Optional toasted spots. Returns one joined object."""
+    parts = [cyl(r, L, (0, 0, 0), m, 24, 0.0, rot=(0, math.pi / 2, 0)),
+             ball(r, (-L / 2, 0, 0), m, sx=0.55), ball(r, (L / 2, 0, 0), m, sx=0.55)]
+    if spots:
+        rs = random.Random(seed)
+        for i in range(7):
+            a = rs.uniform(-0.3, 2.4); x = rs.uniform(-L * 0.42, L * 0.42)
+            parts.append(ball(r * 0.16, (x, -math.cos(a) * r * 0.97, math.sin(a) * r * 0.97), spots, sx=1.4, sy=0.35, sz=0.9,
+                              rot=(a, 0, 0)))
+    parts.append(box((L * 0.95, r * 0.08, r * 0.08), (0, -r * 0.55, r * 0.82), "#D9B576", 0.0, rot=(math.radians(-35), 0, 0)))  # seam
+    o = join(parts, name)
+    for p in o.data.polygons: p.use_smooth = True
+    o.location = loc
+    if axis == "y": o.rotation_euler = (0, 0, math.pi / 2)
+    if parent is not None: o.parent = parent
+    return o
+
+
+class Tortilla:
+    """A flat tortilla (radius r) lying on a surface, that folds into a burrito in 4 moves:
+        tt.fold(b=0..1, l=0..1, r=0..1, t=0..1)   bottom (-y) up, left in, right in, top over (each 0 = flat, 1 = folded)
+        tt.wrap(u)                                 u>0: hide the flaps and pop the finished burrito in (squash & stretch)
+        tt.flap_tip(k)                             world position of a flap's outer edge ('b','l','r','t') – for hands
+    Local frame: lies in x/y, top surface at z = th. Origin = centre, on the surface it lies on."""
+
+    def __init__(self, loc=(0, 0, 0), r=1.0, th=0.06, m=TORTILLA, fill=True, name="tortilla", parent=None, yaw=0.0):
+        self.r = r; self.th = th; self.a = 0.72 * r
+        self.root = empty(loc, parent, name); self.root.rotation_euler = (0, 0, math.radians(yaw))
+        a = self.a; h = math.sqrt(max(1e-6, r * r - a * a))
+        circ = [(r * math.cos(2 * math.pi * i / 96), r * math.sin(2 * math.pi * i / 96)) for i in range(96)]
+        cen = []
+        for x, y in circ:
+            q = (clamp(x, -a, a), clamp(y, -a, a))
+            if not cen or (abs(q[0] - cen[-1][0]) > 1e-4 or abs(q[1] - cen[-1][1]) > 1e-4): cen.append(q)
+        self.center = prism(cen, th, (0, 0, 0), m, self.root, name + "_c")
+        spots = []
+        rs = random.Random(len(name))
+        for i in range(6):
+            spots.append(ball(r * 0.09, (rs.uniform(-a, a) * 0.8, rs.uniform(-a, a) * 0.8, th), TOAST, sz=0.15, parent=self.root))
+        join(spots, name + "_spots")
+        self.piv = {}
+        arc = lambda cond: [(x, y) for x, y in circ if cond(x, y)]
+        specs = {"r": ((a, 0), lambda x, y: x > a, (1, 0)), "l": ((-a, 0), lambda x, y: x < -a, (-1, 0)),
+                 "t": ((0, a), lambda x, y: y > a, (0, 1)), "b": ((0, -a), lambda x, y: y < -a, (0, -1))}
+        for k, ((px, py), cond, (dx, dy)) in specs.items():
+            p = empty((px, py, th), self.root, name + "_p" + k)
+            pts = arc(cond)
+            if k in "rl":
+                pts = [(px, -h)] + sorted(pts, key=lambda q: q[1] * (1 if k == "r" else -1)) + [(px, h)]
+                if k == "l": pts = [(px, h)] + sorted(arc(cond), key=lambda q: -q[1]) + [(px, -h)]
+            else:
+                pts = [(h, py)] + sorted(pts, key=lambda q: -q[0]) + [(-h, py)] if k == "t" else \
+                      [(-h, py)] + sorted(pts, key=lambda q: q[0]) + [(h, py)]
+            prism([(x - px, y - py) for x, y in pts], th, (0, 0, 0), m, p, name + "_f" + k, z0=-th)
+            self.piv[k] = p
+        self.fillobj = None
+        if fill:
+            fl = [ball(a * 0.42, (0, 0.05 * a, th), "#F4EEDC", sx=1.55, sy=0.62, sz=0.42),      # rice
+                  ball(a * 0.3, (0.05 * a, -0.2 * a, th + 0.04 * a), "#7A4126", sx=1.7, sy=0.55, sz=0.5)]   # beans
+            for i, c in enumerate(("#7CC453", "#D9452B", "#7CC453", "#F2C94C")):
+                fl.append(ball(a * 0.09, ((i - 1.5) * 0.32 * a, 0.18 * a * (1 if i % 2 else -1), th + 0.16 * a), c, sz=0.5))
+            self.fillobj = join(fl, name + "_fill"); self.fillobj.parent = self.root
+        self.burrito = capsule(2 * a * 0.95, a * 0.42, (0, 0, a * 0.42), parent=self.root, name=name + "_burrito", seed=len(name))
+        self.u = dict(b=0, l=0, r=0, t=0)
+        self.fold(); self.wrap(0)
+
+    def _ang(self, k, u):
+        return math.radians(178 * clamp(u))
+
+    def fold(self, b=0.0, l=0.0, r=0.0, t=0.0):
+        self.u = dict(b=b, l=l, r=r, t=t)
+        A = self._ang
+        for k, base in (("l", 1.0), ("r", 1.0), ("t", 2.0)):      # folded flaps stack on top of each other
+            self.piv[k].location.z = self.th + base * self.th * clamp(self.u[k] * 3)
+        self.piv["r"].rotation_euler = (0, -A("r", r), 0)
+        self.piv["l"].rotation_euler = (0, A("l", l), 0)
+        self.piv["t"].rotation_euler = (A("t", t), 0, 0)
+        self.piv["b"].rotation_euler = (-A("b", b), 0, 0)
+        return self
+
+    def wrap(self, u):
+        on = u > 0
+        for o in [self.center] + list(self.piv.values()) + [x for x in self.root.children if x.name.endswith("_spots")]:
+            show(o, not on)
+        if self.fillobj: show(self.fillobj, not on)
+        show(self.burrito, on)
+        s = pop(u / 0.6) if on else 1.0
+        self.burrito.scale = (s, 1 / max(0.3, math.sqrt(s)), 1 / max(0.3, math.sqrt(s)))
+        return self
+
+    def flap_tip(self, k, along=1.0):
+        """World position of flap k's outer edge (along = 0 hinge .. 1 edge)."""
+        d = {"r": (1, 0), "l": (-1, 0), "t": (0, 1), "b": (0, -1)}[k]
+        L = (self.r - self.a) * along
+        p = self.piv[k]
+        m = self.root.matrix_basis @ p.matrix_basis
+        if self.root.parent is not None: m = self.root.parent.matrix_world @ m
+        return m @ Vector((d[0] * L, d[1] * L, 0))
+
+    def at(self, x, y, z, yaw=None, s=None):
+        self.root.location = (x, y, z)
+        if yaw is not None: self.root.rotation_euler = (0, 0, math.radians(yaw))
+        if s is not None: self.root.scale = (s, s, s)
+        return self
+
+
+def tortilla_disc(loc=(0, 0, 0), r=0.9, th=0.07, parent=None, name="tdisc"):
+    """A simple single tortilla (one object) – for stacks and flying frisbees."""
+    o = cyl(r, th, loc, TORTILLA, 32, 0.02, parent=parent, name=name)
+    return o
+
+
+def folding_table(loc=(0, 0, 0), w=4.6, d=2.2, h=2.6, top="#DADDE2", legs="#7D838C", name="ftable"):
+    """Generic folding table (one mesh) on a pivot: returns (pivot, top_z). Tumble it by moving/rotating the pivot."""
+    p = empty(loc, name=name)
+    parts = [box((w, d, 0.16), (0, 0, h), top, 0.04)]
+    for sx in (-1, 1):
+        for a in (-1, 1):
+            parts.append(box((0.12, 0.12, h * 1.04), (sx * (w / 2 - 0.5), a * d * 0.18, h / 2), legs, 0.0, rot=(a * 0.22, 0, 0)))
+        parts.append(box((0.1, d * 0.7, 0.1), (sx * (w / 2 - 0.5), 0, h * 0.35), legs, 0.0))
+    o = join(parts, name + "_mesh"); o.parent = p; o.location = (0, 0, 0)
+    return p, h + 0.08
+
+
+def potted_plant(loc, s=1.0, pot="#C8653A", leaf="#4F9A3A", parent=None, name="plant"):
+    """Pot + a leaning bush. Returns (root, lean_pivot): lean_pivot.rotation_euler bends the plant (wind)."""
+    p = empty(loc, parent, name)
+    cyl(0.55 * s, 0.9 * s, (0, 0, 0.45 * s), pot, 20, 0.04, parent=p)
+    cyl(0.62 * s, 0.16 * s, (0, 0, 0.85 * s), pot, 20, 0.03, parent=p)
+    lp = empty((0, 0, 0.9 * s), p, name + "_lean")
+    parts = [cyl(0.07 * s, 1.0 * s, (0, 0, 0.5 * s), "#3F6E2A", 8, 0.0)]
+    for (x, y, z, r) in ((0, 0, 1.25, 0.55), (-0.35, 0.1, 0.95, 0.4), (0.35, -0.1, 1.0, 0.42), (0.05, 0.05, 1.7, 0.38)):
+        parts.append(ball(r * s, (x * s, y * s, z * s), leaf, sz=0.85))
+    o = join(parts, name + "_bush"); o.parent = lp
+    return p, lp
+
+
+def speaker(loc, s=1.0, yaw=0, m="#26262C"):
+    """Generic party speaker (no logo). Returns (pivot, [cones]) – scale the cones for a pump effect."""
+    p = empty(loc, name="speaker"); p.rotation_euler = (0, 0, math.radians(yaw))
+    box((1.8 * s, 1.5 * s, 3.4 * s), (0, 0, 1.7 * s), m, 0.1, parent=p)
+    cones = []
+    for z, r in ((2.55, 0.55), (1.05, 0.7)):
+        c = cyl(r * s, 0.12 * s, (0, -0.76 * s, z * s), "#4A4A55", 24, 0.03, rot=(math.pi / 2, 0, 0), parent=p)
+        torus(r * s, 0.07 * s, (0, -0.8 * s, z * s), mat("#39FF88", 0.3, emit=2.5), rot=(math.pi / 2, 0, 0), parent=p)
+        cones.append(c)
+    return p, cones
+
+
+def light_strand(p0, p1, n=12, sag=0.8, cols=("#FFD34A", "#FF6B6B", "#6BD1FF", "#9BE36B"), r=0.17, emit=3.0, wire="#2A2A2A", name="strand"):
+    """string_lights() + a wire, joined into one object (cheap)."""
+    a, b = Vector(p0), Vector(p1)
+    parts = []
+    pts = []
+    for i in range(n + 1):
+        u = i / n
+        q = a.lerp(b, u); q.z -= sag * math.sin(math.pi * u); pts.append(q)
+        parts.append(ball(r, q - Vector((0, 0, r * 0.9)), mat(cols[i % len(cols)], 0.3, emit=emit)))
+    for q0, q1 in zip(pts, pts[1:]):
+        w = cyl(1, 1, (0, 0, 0), wire, 6, 0.0); place_between(w, q0, q1, 0.03)
+        parts.append(w)
+    return join(parts, name)
+
+
+class ConfettiRain:
+    """Endless falling confetti in a box volume, as ONE mesh that slides down and wraps seamlessly (tiled twice).
+        rain = ConfettiRain(center, size=(w, d, h), n=80);  rain.at(t, speed=1.5)"""
+
+    def __init__(self, center, size=(20, 10, 12), n=80, seed=3, cols=("#FF5A5A", "#FFD34A", "#5AC8FF", "#7CE07C", "#C77DFF"), bit=(0.22, 0.05, 0.3), name="rain"):
+        rs = random.Random(seed)
+        w, d, h = size; self.h = h
+        self.root = empty(center, name=name)
+        parts = []
+        for i in range(n):
+            x, y, z = rs.uniform(-w / 2, w / 2), rs.uniform(-d / 2, d / 2), rs.uniform(0, h)
+            for k in (0, 1):
+                parts.append(box(bit, (x, y, z + k * h), cols[i % len(cols)], 0.0, rot=(rs.uniform(0, 3), rs.uniform(0, 3), rs.uniform(0, 3))))
+        self.mesh = join(parts, name + "_mesh"); self.mesh.parent = self.root
+        self.base = Vector(center)
+
+    def at(self, t, speed=1.5, center=None):
+        if center is not None: self.base = Vector(center)
+        self.root.location = self.base - Vector((0, 0, (t * speed) % self.h))
+        self.root.rotation_euler = (0, 0, 0.15 * math.sin(t * 0.7))
+        return self
+
+
+class WindFX:
+    """Speed lines + flying bits parented to the camera (screen-space wind). wind.at(t, amount, dir=+1 (to the right) / -1)."""
+
+    def __init__(self, camera, n=16, bits=12, seed=5, col="#FFFFFF"):
+        rs = random.Random(seed)
+        self.root = empty((0, 0, 0), camera, "windfx")
+        self.lines = []
+        m = mat(col, 0.3, emit=2.2)
+        for i in range(n):
+            z = -rs.uniform(3.0, 6.0)
+            o = box((1.0, 0.025, 0.025), (0, 0, 0), m, 0.0, parent=self.root, name="wline")
+            self.lines.append((o, rs.uniform(0, 1), rs.uniform(-1.0, 1.0), z, rs.uniform(0.8, 2.2), rs.uniform(0.7, 1.3)))
+        self.bits = []
+        cols = ("#FFFFFF", "#EFD49B", "#7CC453", "#F4F1E6")
+        for i in range(bits):
+            o = box((0.09, 0.09, 0.02), (0, 0, 0), cols[i % 4], 0.0, parent=self.root, name="wbit")
+            self.bits.append((o, rs.uniform(0, 1), rs.uniform(-1.1, 1.1), -rs.uniform(2.5, 5.0), rs.uniform(0.6, 1.4)))
+        show(self.root, False)
+
+    def at(self, t, amount=1.0, d=1, tilt=0.12):
+        on = amount > 0.01
+        show(self.root, on)
+        if not on: return self
+        for o, ph, y, z, L, sp in self.lines:
+            span = -z * 1.3
+            u = (ph + t * 2.2 * sp * (0.5 + amount)) % 1.0
+            o.location = (d * (u - 0.5) * 2 * span, y * -z * 0.9 + tilt * (u - 0.5) * span, z)
+            o.scale = (L * amount * (-z) * 0.35, 1, 1)
+        for o, ph, y, z, sp in self.bits:
+            span = -z * 1.2
+            u = (ph + t * 1.6 * sp) % 1.0
+            o.location = (d * (u - 0.5) * 2 * span, y * -z * 0.8 + 0.3 * math.sin(t * 9 + ph * 6), z)
+            o.rotation_euler = (t * 11 + ph * 5, t * 7, ph * 3)
+        return self
+
+
+def house_lite(loc, w=10, h=8, wall="#F2E3C6", roof="#C0463A", door="#7A4A2A", yaw=0, win="#FFE9A8", win_emit=0.9, name="house"):
+    """house() joined into one mesh (cheap backdrop)."""
+    p = house(loc, w, h, wall, roof, door, yaw)
+    kids = list(p.children)
+    for k in kids:
+        if k.data.materials and k.data.materials[0].name.startswith("m") and k.location.z > h * 0.4 and abs(k.location.y + 4.05) < 0.01:
+            k.data.materials[0] = mat(win, 0.3, emit=win_emit)
+    o = join(kids, name); o.parent = p
+    return p

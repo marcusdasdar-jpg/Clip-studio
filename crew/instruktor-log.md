@@ -144,3 +144,13 @@ Partneren mente, der var noget galt med renderingen. Fund: videoen blev encodet 
 Svagt: hook-totalen har små ansigter på mobil; to ekstreme nærbilleder af ønskebenet er utydelige; meget hurtig klipning (gns. 0,64 s) – referencen klipper ca. hvert 1,5 s. Test om det er for hektisk.
 **Teknik:** første render på GitHub lykkedes (8 parallelle Blender-jobs, ~25 s/billede, ~1 time i alt). Forbrug ca. 230 runner-minutter pr. klip → med privat repo (2.000 gratis min./md.) ca. 8 klip om måneden. Skal optimeres (cache, færre objekter/samples) eller repoet gøres offentligt.
 **Upload:** 22.–26. nov. (før Thanksgiving), når den nye kanal findes.
+
+---
+## 24. nov. 2026 – Kanalen hedder nu **Tryhard Toby** · fast cast (Toby, Jay, Danseren i baggrunden)
+## 24. nov. 2026 – "I folded burritos so fast it made wind" (Tryhard Toby #2, 37,5 s) – manus-review
+**Hook:** "My town has a party every night. I have a tortilla." – Manuskriptforfatteren 23/25, Instruktøren 22/25. **Bestået.**
+**Manus: 8/10.** Egen historie (ingen linjer/beats fra referencen): Golden Tortilla-mesterskab → foldningen bliver til vind → blæser bord og dommer væk → Jay vinder → midnat: kæmpe-tortilla som kun Tobys vind kan folde. "Party tonight?" ×3 (No → No, my arms → Yes). Tre regel-om-tre-kæder. Dommeren lander ved Danseren og kopierer hans dans.
+**Krav til animation:** klip hvert 1,2–2,0 s (wishbone var for hektisk), Danseren synlig i alle sæt.
+**Upload:** Thanksgiving-weekenden 27.–29. nov. (efter wishbone).
+**Animation (stills-review, 62 stills): 8/10.** Toby + Jay + Danseren korrekt fra cast.py; Danseren synlig i fest-skud; dommeren kopierer hans dans. POV-foldning på hvert HUSS, GOLDEN TORTILLA-scene læser godt. Klipperytme roligere end wishbone.
+Svagt: midnats-sekvensen med kæmpe-tortillaen (29–31 s) er mørk og kaotisk; vind-streger kan ligne render-fejl. **Godkendt til render.**
