@@ -12,7 +12,8 @@ jobs:
       - name: Make samples
         env:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
-        run: python tools/voice_samples.py
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: sudo apt-get install -y -qq ffmpeg >/dev/null; python tools/voice_samples.py
       - name: Publish
         env:
           GH_TOKEN: ${{ github.token }}

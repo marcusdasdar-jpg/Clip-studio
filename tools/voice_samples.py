@@ -1,32 +1,37 @@
-"""Google Gemini-TTS voice samples (runs in GitHub Actions with secret GOOGLE_TTS_API_KEY).
-Gemini-TTS is steered by a style prompt; inline tags like [extremely fast] control parts of the text."""
-import os, json, base64, urllib.request
+"""Gemini TTS voice samples via the Gemini API (generativelanguage.googleapis.com), key from secret GOOGLE_TTS_API_KEY
+(or GEMINI_API_KEY). The style is steered by plain-language instructions in the text."""
+import os, json, base64, urllib.request, subprocess
 
-KEY = os.environ["GOOGLE_TTS_API_KEY"]
+KEY = os.environ.get("GEMINI_API_KEY") or os.environ["GOOGLE_TTS_API_KEY"]
 OUT = "out_voices"; os.makedirs(OUT, exist_ok=True)
-PROMPT = ("You are Toby, a fifteen year old American boy telling a funny story to your friends. "
-          "Speak in a natural, relaxed, deadpan way, like a slightly bored teenager who takes something silly "
-          "completely seriously. Casual and human, not like an announcer or a narrator. "
-          "Leave a short natural pause between sentences. "
-          "The 'huss' parts are a sound effect: say them extremely fast and rhythmic, all in one breath.")
+STYLE = ("Read this as Toby, a fifteen year old American boy telling a funny story to his friends: natural, relaxed, "
+         "deadpan, like a slightly bored teenager who takes something silly completely seriously. Casual and human, "
+         "not an announcer. Short natural pauses between sentences. The 'huss' parts are a sound effect: say them "
+         "extremely fast and rhythmic, all five in one quick breath.\n\n")
 TEXT = ("My town has a party every night. I have a tortilla. "
-        "[extremely fast] Huss, huss, huss, huss, huss. "
+        "Huss, huss, huss, huss, huss. "
         "Every night, Jay asks. Party tonight? No. I fold. "
         "I fold fast. Faster. So fast it makes wind. The plants lean away from me. "
-        "[extremely fast] Huss, huss, huss, huss, huss.")
-TRY = [("gemini-2.5-pro-tts", "Puck"), ("gemini-2.5-pro-tts", "Charon"), ("gemini-2.5-pro-tts", "Fenrir"),
-       ("gemini-2.5-pro-tts", "Achird"), ("gemini-2.5-pro-tts", "Algenib"),
-       ("gemini-3.1-flash-tts-preview", "Puck"), ("gemini-2.5-flash-tts", "Puck")]
+        "Huss, huss, huss, huss, huss.")
+TRY = [("gemini-2.5-pro-preview-tts", "Puck"), ("gemini-2.5-pro-preview-tts", "Charon"),
+       ("gemini-2.5-pro-preview-tts", "Fenrir"), ("gemini-2.5-pro-preview-tts", "Orus"),
+       ("gemini-2.5-flash-preview-tts", "Puck"), ("gemini-2.5-flash-preview-tts", "Achird")]
 for model, voice in TRY:
-    body = {"input": {"prompt": PROMPT, "text": TEXT},
-            "voice": {"languageCode": "en-US", "name": voice, "modelName": model},
-            "audioConfig": {"audioEncoding": "MP3"}}
-    req = urllib.request.Request("https://texttospeech.googleapis.com/v1/text:synthesize?key=" + KEY,
-                                 data=json.dumps(body).encode(), headers={"Content-Type": "application/json"})
+    body = {"contents": [{"parts": [{"text": STYLE + TEXT}]}],
+            "generationConfig": {"responseModalities": ["AUDIO"],
+                                 "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
+    req = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+                                 data=json.dumps(body).encode(),
+                                 headers={"Content-Type": "application/json", "x-goog-api-key": KEY})
     try:
-        with urllib.request.urlopen(req, timeout=120) as r:
-            audio = base64.b64decode(json.load(r)["audioContent"])
-        open(os.path.join(OUT, f"Gemini-{voice}-{model.replace('gemini-', '').replace('-tts', '')}.mp3"), "wb").write(audio)
+        with urllib.request.urlopen(req, timeout=180) as r:
+            data = json.load(r)
+        pcm = base64.b64decode(data["candidates"][0]["content"]["parts"][0]["inlineData"]["data"])
+        raw = os.path.join(OUT, "tmp.pcm"); open(raw, "wb").write(pcm)
+        name = f"Gemini-{voice}-{'pro' if 'pro' in model else 'flash'}.mp3"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-f", "s16le", "-ar", "24000", "-ac", "1", "-i", raw,
+                        "-b:a", "128k", os.path.join(OUT, name)], check=True)
+        os.remove(raw)
         print("ok", model, voice)
     except urllib.error.HTTPError as e:
-        print("FAIL", model, voice, e.code, e.read().decode()[:300])
+        print("FAIL", model, voice, e.code, e.read().decode()[:400].replace("\n", " "))
