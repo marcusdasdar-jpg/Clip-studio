@@ -6,6 +6,8 @@
 - **Længde 30–45 s** (Marcus' valg). Jeg-fortæller, fiktive historier.
 - Idéspejderen (Agent 4) finder tidsrelevante historier i stedet for fakta-trends.
 
+**Stemme (Marcus, 25. nov. 2026) – gælder alle Tryhard Toby-klip:** Kokoro `am_puck` (ikke Google/Gemini). Normal fart inde i sætningerne (~3,7 ord/s), men **kort åndedrag mellem sætningerne** (~0,36 s, ~0,46 s mellem beats) som referencen "Everyone Gets a Superpower at 13" (PIIIPWORLD). **Omkvædet siges hurtigt i ét åndedrag og i højere pitch** (+4 halvtoner). Motor: `engine3d/tts_paced.py` (standard; `"pacing": "tight"` = gammel uden pauser). Med pauser koster hver sætning ~0,36 s → ~125–135 ord giver ~43 s. Plottet skal kunne følges ved første visning (burrito v1 var for hurtig og mistede plotlinjen).
+
 ## Platform og kanaler (fra 17. nov. 2026)
 - **Kun YouTube Shorts.** Målgruppe: **USA**, engelsk, 14–18 år. Upload i amerikansk prime time (se `design/youtube-shorts.md`).
 - **To kanaler:** *Historie → nu* (korte historier med parallel til i dag) og *Trend-forklareren* (det unge i USA snakker om lige nu – fx GTA 6, Nvidia – plus "normale" emner). Manualer i `design/kanaler/`.

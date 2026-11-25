@@ -162,3 +162,9 @@ Svagt: midnats-sekvensen med kæmpe-tortillaen (29–31 s) er mørk og kaotisk; 
 **Upload:** søn. 29. eller man. 30. nov. kl. 15 ET.
 **Animation (stills-review, 46 stills): 8/10.** 41 opstillinger, ~1,24 s mellem klip uden for omkvæd. Danseren i alle sæt (vindue, sneplov-taget, snebolden, bjergtoppen). Nattescener læsbare (blå-hvid), loop ender med "bigger shovel".
 Svagt: POV-skuddene i omkvædene ligner hinanden; slædebakke-totalen har små figurer. **Godkendt til render.**
+
+## 25. nov. 2026 – Ny stemme-levering + re-cut af alle tre Tryhard Toby-klip
+**Feedback:** partneren: mere luft mellem replikkerne. Marcus: burrito for hurtig og mister plotlinjen; Puck beholdes; omkvæd hurtigt og i højere pitch. Google Chirp/Neural = for robot; Gemini-TTS kræver egen indbetaling → droppet.
+**Motor:** `engine3d/tts_paced.py` – sætning for sætning, pauser 0,36/0,46 s, omkvæd = ét "Huss!" pitchet +4 halvtoner ×5 (~1,6 s).
+**burrito-folder v2: manus 8/10.** Én rygrad: mål (lørdagens konkurrence) → træning → "Not until I win" → vinden blæser dommeren væk → taber → kæmpetortilla kun hans vind kan folde → første "Yes" → dommeren giver ti. 150 → 113 ord, 43,3 s. Animation (57 stills): 8/10 – dommeren plantet i baggrunden ved `giant`, Jay vinder ikke længere (sidespor væk). Svagt: sidste nærbillede har grønligt lys på Toby.
+**wishbone-grandma / snow-shovel:** skåret til ~43–44 s (150→130 / 147→135 ord), samme beats og skud. Instruktør-rettelse: "two hundred" → "two hundred breadsticks", "Gary" → "Uncle Gary" (ellers uforståeligt). Første render af wishbone fejlede på manglende ord-cue ("before") – rettet og testet lokalt.
