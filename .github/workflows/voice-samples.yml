@@ -1,0 +1,21 @@
+name: Voice samples (Google TTS)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  samples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - name: Make samples
+        env:
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+        run: python tools/voice_samples.py
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view voice-samples >/dev/null 2>&1 || gh release create voice-samples --title "Voice samples (Google TTS)" --notes "Stemmeprøver til valg af ny fortællerstemme."
+          gh release upload voice-samples out_voices/* --clobber
