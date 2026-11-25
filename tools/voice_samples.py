@@ -13,10 +13,12 @@ TEXT = ("My town has a party every night. I have a tortilla. "
         "Every night, Jay asks. Party tonight? No. I fold. "
         "I fold fast. Faster. So fast it makes wind. The plants lean away from me. "
         "Huss, huss, huss, huss, huss.")
-TRY = [("gemini-2.5-pro-preview-tts", "Puck"), ("gemini-2.5-pro-preview-tts", "Charon"),
-       ("gemini-2.5-pro-preview-tts", "Fenrir"), ("gemini-2.5-pro-preview-tts", "Orus"),
-       ("gemini-2.5-flash-preview-tts", "Puck"), ("gemini-2.5-flash-preview-tts", "Achird")]
-for model, voice in TRY:
+# Free tier (project without billing): only flash-TTS, few requests per minute -> wait between calls.
+F = "gemini-2.5-flash-preview-tts"
+TRY = [(F, "Puck"), (F, "Fenrir"), (F, "Charon"), (F, "Orus"), (F, "Achird"), (F, "Zubenelgamubi")]
+import time
+for i, (model, voice) in enumerate(TRY):
+    if i: time.sleep(25)
     body = {"contents": [{"parts": [{"text": STYLE + TEXT}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
                                  "speechConfig": {"voiceConfig": {"prebuiltVoiceConfig": {"voiceName": voice}}}}}
