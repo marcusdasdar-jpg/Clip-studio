@@ -18,4 +18,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release view voice-samples >/dev/null 2>&1 || gh release create voice-samples --title "Voice samples (Google TTS)" --notes "Stemmeprøver til valg af ny fortællerstemme."
-          gh release upload voice-samples out_voices/* --clobber
+          gh release upload voice-samples out_voices/*.mp3 --clobber
