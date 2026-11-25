@@ -7,7 +7,7 @@
 Northeast/Midwest, move it to the evening before. Not tied to a date, so it also works all winter.
 **Voice:** channel default (Kokoro `am_puck`), deadpan · **Captions:** one word at a time, keywords yellow
 **Refrain:** `SCRAPE` (the shovel blade on asphalt), 3 times as its own beat
-**Length:** 147 words, 18 beats, 41 sentences (avg 3.6 words, max 7) → about **37–40 s** after tighten
+**Length:** 135 words, 18 beats, cut 25 Nov 2026 for the paced voice (`engine3d/tts_paced.py`: a breath between sentences) → **42.8 s** measured (was 147 words / 52 s). Fewer sentence breaks (commas instead of full stops) because every sentence costs ~0.36 s pause plus a drawn-out last word.
 **Fiction:** fully made up. No brands, no real places or people, no weather claims about a real place, no fact check needed.
 
 **Different from #1 and #2 on purpose:** outdoors, in snow, no food, no family dinner, no contest, no judge. The failure is
@@ -38,45 +38,45 @@ bought a bigger shovel."). Hooks #3 and #4 are not wasted: #3 is the clip's inte
 ("Snow day? I shoveled it."), and the YouTube title is a variant of it.
 
 ## 3. Script (beat by beat)
-Times are estimates at ~3.8 words/s (the real timings come from the TTS).
+Times are the real paced-voice timings from `--prepare` (25 Nov 2026, total 42.8 s incl. 0.6 s tail).
 
 | # | Beat id | Text | hl | ~Time (s) |
 |---|---|---|---|---|
-| 1 | `hook` | First snow tonight. Everybody bought a sled. I bought a shovel. | sled · shovel | 0.0–2.9 |
-| 2 | `refrain1` | Scrape, scrape, scrape, scrape, scrape. | scrape | 2.9–4.2 |
-| 3 | `jay1` | Jay checks the sky. Snow day? I check my shovel. | snow · day | 4.2–6.8 |
-| 4 | `train` | No snow yet. I shoveled leaves. I shoveled sand. I shoveled Jay's party. | leaves · sand · party | 6.8–10.3 |
-| 5 | `party` | The party is fine. It's at my house now. | fine · house | 10.3–12.6 |
-| 6 | `snow` | Then it snowed. All night. | snowed | 12.6–13.9 |
-| 7 | `refrain2` | Scrape, scrape, scrape, scrape, scrape. | scrape | 13.9–15.2 |
-| 8 | `town` | I did our driveway. The street. The whole town. | driveway · town | 15.2–17.6 |
-| 9 | `plow` | The snowplow followed me. Taking notes. | snowplow · notes | 17.6–19.2 |
-| 10 | `open` | The roads were clear. School was open. | clear · open | 19.2–21.0 |
-| 11 | `jay2` | Jay looked at me. Snow day? I shoveled it. | day · shoveled | 21.0–23.4 |
-| 12 | `mad` | My class was mad. The teachers were mad. The principal brought a sled. | mad · sled | 23.4–26.8 |
-| 13 | `refrain3` | Scrape, scrape, scrape, scrape, scrape. | scrape | 26.8–28.1 |
-| 14 | `mountain` | I put it all back. Every flake. One pile. Right at the school door. | back · pile · door | 28.1–31.8 |
-| 15 | `jay3` | Jay looked up. Snow day? Snow day. | snow · day | 31.8–33.7 |
-| 16 | `hill` | Plus the biggest sled hill in town. | biggest · hill | 33.7–35.5 |
-| 17 | `principal` | The principal went first. | principal · first | 35.5–36.6 |
-| 18 | `loop` | Next snow tonight. I bought a bigger shovel. | bigger · shovel | 36.6–38.7 |
+| 1 | `hook` | First snow tonight. Everybody bought a sled. I bought a shovel. | sled · shovel | 0.0–3.7 |
+| 2 | `refrain1` | Scrape, scrape, scrape, scrape, scrape. | scrape | 3.7–5.7 |
+| 3 | `jay1` | Jay checks the sky, snow day? I check my shovel. | snow · day | 5.7–8.8 |
+| 4 | `train` | I shoveled leaves, I shoveled sand, I shoveled Jay's party. | leaves · sand · party | 8.8–12.5 |
+| 5 | `party` | The party is fine, it's at my house. | fine · house | 12.5–14.5 |
+| 6 | `snow` | Then it snowed all night. | snowed | 14.5–15.8 |
+| 7 | `refrain2` | Scrape, scrape, scrape, scrape, scrape. | scrape | 15.8–17.8 |
+| 8 | `town` | I did our driveway, the street, the whole town. | driveway · town | 17.8–20.2 |
+| 9 | `plow` | The snowplow took notes. | snowplow · notes | 20.2–21.7 |
+| 10 | `open` | Clear roads, so school was open. | clear · open | 21.7–23.6 |
+| 11 | `jay2` | Jay looked at me, snow day? I shoveled it. | day · shoveled | 23.6–26.3 |
+| 12 | `mad` | My class was mad, the teachers too, the principal brought a sled. | mad · sled | 26.3–29.8 |
+| 13 | `refrain3` | Scrape, scrape, scrape, scrape, scrape. | scrape | 29.8–31.7 |
+| 14 | `mountain` | I put it all back, one pile, right at the school door. | back · pile · door | 31.7–34.7 |
+| 15 | `jay3` | Jay looked up, snow day? Snow day. | snow · day | 34.7–37.1 |
+| 16 | `hill` | Best sled hill in town. | best · hill | 37.1–38.6 |
+| 17 | `principal` | The principal went first. | principal · first | 38.6–40.2 |
+| 18 | `loop` | Next snow tonight, I bought a bigger shovel. | bigger · shovel | 40.2–42.8 |
 
 **How the recipe is used**
 - **Arc:** goal (be ready for the first snow) → obsession (shovels leaves, sand, a whole party) → it snows, he over-delivers
   (whole town clean before sunrise) → failure (school opens, everybody is mad: "I shoveled it.") → twist (he puts it all
-  back, in one pile, at the school door) → triumph (snow day plus the biggest sled hill in town) → loop line.
+  back, in one pile, at the school door) → triumph (snow day plus the best sled hill in town) → loop line.
 - **Callback ×3, lands differently: "Snow day?"** (1) Jay, hopeful, at the sky; Toby only cares about his shovel →
   (2) Jay, at an open school: "I shoveled it." (Toby is the villain) → (3) Jay, at the mountain: "Snow day." (the question
   is answered, by Toby, flat and final).
 - **Rule-of-three chains with a twisted third + dry after-line:**
-  1. leaves / sand / **Jay's party** → "The party is fine. It's at my house now." (bonus: the boy who never goes to parties
+  1. leaves / sand / **Jay's party** → "The party is fine, it's at my house." (bonus: the boy who never goes to parties
      now has one at his house – fits the channel line "Everyone's out partying. Except me.")
-  2. our driveway / the street / **the whole town** → "The snowplow followed me. Taking notes."
-  3. my class was mad / the teachers were mad / **the principal brought a sled** → paid off at the end: "The principal went first."
-- **Small four-step build** in `mountain`: "I put it all back. Every flake. One pile. Right at the school door."
+  2. our driveway / the street / **the whole town** → "The snowplow took notes."
+  3. my class was mad / the teachers too / **the principal brought a sled** → paid off at the end: "The principal went first."
+- **Small three-step build** in `mountain`: "I put it all back, one pile, right at the school door."
 - **Refrain** at ~3 s, ~14 s, ~27 s, always its own beat (gaps ~11 s and ~13 s). Meaning shifts: training on bare
   asphalt → clearing the snow (the mistake) → putting it back (the fix). Same rhythm each time so it can be mimed.
-- **Loop:** "Next snow tonight. I bought a bigger shovel." → "First snow tonight. Everybody bought a sled. I bought a shovel."
+- **Loop:** "Next snow tonight, I bought a bigger shovel." → "First snow tonight. Everybody bought a sled. I bought a shovel."
 - **Spoken text check:** words only, no digits/symbols/hyphens. Apostrophes only in "Jay's" and "It's". "snowplow" is one word.
 
 ## 4. Cast (fixed looks from `engine3d/cast.py` – never change them)

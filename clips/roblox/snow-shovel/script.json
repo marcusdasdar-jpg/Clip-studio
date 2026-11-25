@@ -32,7 +32,7 @@
   {
    "id": "jay1",
    "beat": "jay1",
-   "text": "Jay checks the sky. Snow day? I check my shovel.",
+   "text": "Jay checks the sky, snow day? I check my shovel.",
    "hl": [
     "snow",
     "day?"
@@ -42,10 +42,10 @@
   {
    "id": "train",
    "beat": "train",
-   "text": "No snow yet. I shoveled leaves. I shoveled sand. I shoveled Jay's party.",
+   "text": "I shoveled leaves, I shoveled sand, I shoveled Jay's party.",
    "hl": [
-    "leaves.",
-    "sand.",
+    "leaves,",
+    "sand,",
     "party."
    ],
    "see": "Three quick shots: Toby shovels a leaf pile; shovels the sandbox; then scoops up the whole party next door in one go (string lights, snack table, dancing guests riding the blade, still dancing)."
@@ -53,19 +53,19 @@
   {
    "id": "party",
    "beat": "party",
-   "text": "The party is fine. It's at my house now.",
+   "text": "The party is fine, it's at my house.",
    "hl": [
-    "fine.",
-    "house"
+    "fine,",
+    "house."
    ],
    "see": "Toby's front yard: the whole party set back down, still going, guests dancing around him; Toby stands in the middle with his shovel, deadpan. Jay waves happily."
   },
   {
    "id": "snow",
    "beat": "snow",
-   "text": "Then it snowed. All night.",
+   "text": "Then it snowed all night.",
    "hl": [
-    "snowed."
+    "snowed"
    ],
    "see": "Time lapse from Toby's bedroom window: the street fills up with snow, cars become white lumps; Toby's eyes open in the dark."
   },
@@ -81,9 +81,9 @@
   {
    "id": "town",
    "beat": "town",
-   "text": "I did our driveway. The street. The whole town.",
+   "text": "I did our driveway, the street, the whole town.",
    "hl": [
-    "driveway.",
+    "driveway,",
     "town."
    ],
    "see": "Three shots getting wider: the clean driveway; the clean street; high aerial of the whole snowy town with one perfectly clean grid of roads and a tiny mustard dot."
@@ -91,7 +91,7 @@
   {
    "id": "plow",
    "beat": "plow",
-   "text": "The snowplow followed me. Taking notes.",
+   "text": "The snowplow took notes.",
    "hl": [
     "snowplow",
     "notes."
@@ -101,9 +101,9 @@
   {
    "id": "open",
    "beat": "open",
-   "text": "The roads were clear. School was open.",
+   "text": "Clear roads, so school was open.",
    "hl": [
-    "clear.",
+    "clear",
     "open."
    ],
    "see": "Sunrise at the school front: a big sign flips from a hopeful blank to OPEN; buses roll up on perfectly clean roads."
@@ -111,7 +111,7 @@
   {
    "id": "jay2",
    "beat": "jay2",
-   "text": "Jay looked at me. Snow day? I shoveled it.",
+   "text": "Jay looked at me, snow day? I shoveled it.",
    "hl": [
     "day?",
     "shoveled"
@@ -121,9 +121,9 @@
   {
    "id": "mad",
    "beat": "mad",
-   "text": "My class was mad. The teachers were mad. The principal brought a sled.",
+   "text": "My class was mad, the teachers too, the principal brought a sled.",
    "hl": [
-    "mad.",
+    "mad,",
     "sled."
    ],
    "see": "Three shots: classmates in the hallway giving Toby a grumpy look; teachers at the staff room door, same look; the principal at her office door hugging a brand new sled with the price tag still on, sad."
@@ -140,10 +140,10 @@
   {
    "id": "mountain",
    "beat": "mountain",
-   "text": "I put it all back. Every flake. One pile. Right at the school door.",
+   "text": "I put it all back, one pile, right at the school door.",
    "hl": [
-    "back.",
-    "pile.",
+    "back,",
+    "pile,",
     "door."
    ],
    "see": "Slow tilt up from Toby at the school steps: a snow mountain taller than the school covers the front door; on 'door' the camera reaches the top, where the Dancer is already dancing."
@@ -151,7 +151,7 @@
   {
    "id": "jay3",
    "beat": "jay3",
-   "text": "Jay looked up. Snow day? Snow day.",
+   "text": "Jay looked up, snow day? Snow day.",
    "hl": [
     "snow",
     "day."
@@ -161,9 +161,9 @@
   {
    "id": "hill",
    "beat": "hill",
-   "text": "Plus the biggest sled hill in town.",
+   "text": "Best sled hill in town.",
    "hl": [
-    "biggest",
+    "best",
     "hill"
    ],
    "see": "Wide: the whole school out on the snow mountain on sleds, sliding down into the empty schoolyard, cheering; Dancer still dancing on the summit."
@@ -181,7 +181,7 @@
   {
    "id": "loop",
    "beat": "loop",
-   "text": "Next snow tonight. I bought a bigger shovel.",
+   "text": "Next snow tonight, I bought a bigger shovel.",
    "hl": [
     "bigger",
     "shovel."
