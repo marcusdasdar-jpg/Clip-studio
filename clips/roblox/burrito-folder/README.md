@@ -5,7 +5,8 @@
 **Post window (suggestion):** Fri 27 to Sun 29 Nov 2026 (Thanksgiving weekend = party nights; goes out after `wishbone-grandma`). Not tied to a date, so it also works later.
 **Voice:** channel default (Kokoro `am_puck`), deadpan · **Captions:** one word at a time, keywords yellow
 **Refrain:** `HUSS` (the whoosh of a tortilla being folded, and later the actual wind his folding makes), 4 times as its own beat
-**Length:** 150 words, 21 beats, 45 sentences (avg 3.3 words, max 7) → about **39–42 s** after tighten
+**Version:** **v2** (approved script, 25 Nov 2026; replaces v1). Paced voice (breaths between sentences, fast pitched-up refrain).
+**Length:** 113 words, 17 beats → **43.3 s** with the paced voice (`build/timeline.json`)
 **Fiction:** fully made up. No brands, no real places or people, no fact check needed.
 
 **Own story, not the reference:** same recipe (deadpan "I", a town that parties, a sound refrain, rule of three, failure, twist, loop),
@@ -16,7 +17,7 @@ his own speed creates, and our triumph is the party needing exactly that wind.
 ## 1. Three premises
 | # | Premise (one line) | Failure → twist → triumph |
 |---|---|---|
-| A | **The Golden Tortilla.** My town parties every night; I train for the town burrito-folding championship. I get so fast my folds make wind. | At the final my wind blows away the tortillas, the table and the judge; Jay wins by default → at midnight the party has a tortilla as big as the street that nobody can fold → only my wind can fold it. |
+| A | **The Golden Tortilla.** My town parties every night; I train for the town burrito-folding championship. I get so fast my folds make wind. | At the final my wind blows away the tortillas, the table and the judge; I lose → at midnight the party has a tortilla as big as the street → only my wind can fold it; the judge (who landed at the party) gives me a ten. |
 | B | **The burrito that won't close.** I fold the tightest burrito in town; it is so tight nobody can open it. | Judge can't take a bite, zero points → it rains at the party, everyone's food is soggy, mine stays dry → I'm the hero. |
 | C | **Rival folder.** A new kid in town folds faster than me; I train to beat him. | We tie → we fold one burrito together. |
 
@@ -39,60 +40,58 @@ Scores: Stop power / Clarity / Curiosity / Mute test (no overlay on this channel
 **Pick: #1 (23/25).** First word at 0 s, the world (party every night) and why I'm different (a tortilla) in 3 s, and the
 punchline is the anticlimax "I have a tortilla", which is the deadpan tone in one line. The picture works muted: the whole
 town dancing outside the window, one kid inside holding up a flat tortilla. It also sets up the loop: the last line
-"Tonight they party again. I have a tortilla." runs straight back into it. Hook #4 is not wasted: it is the YouTube title.
+"Now I party too. With a tortilla." runs straight back into it. Hook #4 is not wasted: it is the YouTube title.
 
-## 3. Script (beat by beat)
-Times are estimates (~3.6 words/s, refrain ~4 words/s); the real timings come from the TTS.
+## 3. Script v2 (beat by beat)
+Times are the real TTS timings (paced voice, `build/timeline.json`).
 
-| # | Beat id | Text | hl | ~Time (s) |
+| # | Beat id | Text | hl | Time (s) |
 |---|---|---|---|---|
-| 1 | `hook` | My town has a party every night. I have a tortilla. | party · tortilla | 0.0–3.1 |
-| 2 | `refrain1` | Huss, huss, huss, huss, huss. | huss | 3.1–4.3 |
-| 3 | `jay1` | Every night, Jay asks. Party tonight? No. I fold. | Jay · fold | 4.3–6.8 |
-| 4 | `goal` | Saturday is the Golden Tortilla. Best folder wins. | golden · wins | 6.8–9.0 |
-| 5 | `train` | I fold at dawn. At noon. In my sleep. | dawn · sleep | 9.0–11.5 |
-| 6 | `blanket` | I woke up as a burrito. | burrito | 11.5–13.2 |
-| 7 | `refrain2` | Huss, huss, huss, huss, huss. | huss | 13.2–14.4 |
-| 8 | `three` | I fold fast. Faster. So fast it makes wind. | faster · wind | 14.4–16.9 |
-| 9 | `plants` | The plants lean away from me. | plants | 16.9–18.6 |
-| 10 | `contest` | Ready. Set. Fold. | fold | 18.6–19.4 |
-| 11 | `refrain3` | Huss, huss, huss, huss, huss. | huss | 19.4–20.7 |
-| 12 | `blew` | My wind took the tortillas. The table. The judge. | tortillas · judge | 20.7–23.2 |
-| 13 | `judge` | The judge landed at the party. He stayed. | party · stayed | 23.2–25.4 |
-| 14 | `lost` | Jay won. His was the only burrito left. | won · only | 25.4–27.6 |
-| 15 | `arms` | Party tonight? No. I folded. My arms. | folded · arms | 27.6–29.6 |
-| 16 | `giant` | Midnight. The party made a giant tortilla. Nobody could fold it. | giant · nobody | 29.6–32.6 |
-| 17 | `yes` | Jay knocked. Party tonight? Yes. | yes | 32.6–34.0 |
-| 18 | `refrain4` | Huss, huss, huss, huss, huss. | huss | 34.0–35.3 |
-| 19 | `win` | One fold. The biggest burrito in history. | biggest · history | 35.3–37.2 |
-| 20 | `ten` | The judge gave me a ten. | ten | 37.2–38.9 |
-| 21 | `loop` | Tonight they party again. I have a tortilla. | tortilla | 38.9–41.1 |
+| 1 | `hook` | My town has a party every night. I have a tortilla. | party · tortilla | 0.00–2.98 |
+| 2 | `refrain1` | Huss, huss, huss, huss, huss. | huss | 2.98–4.61 |
+| 3 | `goal` | Saturday is the burrito contest. | saturday · contest | 4.61–6.80 |
+| 4 | `train` | I train at dawn. At noon. In my sleep. | dawn · sleep | 6.80–9.68 |
+| 5 | `refrain2` | Huss, huss, huss, huss, huss. | huss | 9.68–11.35 |
+| 6 | `jay1` | Jay asks. Party tonight? Not until I win. | jay · win | 11.35–14.52 |
+| 7 | `three` | Faster. Faster. So fast it makes wind. | faster · wind | 14.52–17.70 |
+| 8 | `contest` | Saturday. Ready. Set. Fold. | saturday · fold | 17.70–20.56 |
+| 9 | `refrain3` | Huss, huss, huss, huss, huss. | huss | 20.56–22.22 |
+| 10 | `blew` | My wind blew away the tortillas. The table. The judge. | tortillas · judge | 22.22–26.00 |
+| 11 | `lost` | I lost. | lost | 26.00–27.00 |
+| 12 | `giant` | Midnight. The party made a giant tortilla. Only my wind could fold it. | giant · wind | 27.00–31.41 |
+| 13 | `yes` | Jay ran in. Party tonight? Yes. | yes | 31.41–34.19 |
+| 14 | `refrain4` | Huss, huss, huss, huss, huss. | huss | 34.19–35.86 |
+| 15 | `win` | One fold. Biggest burrito ever. | biggest | 35.86–38.22 |
+| 16 | `ten` | And the judge? A perfect ten. | judge · ten | 38.22–40.48 |
+| 17 | `loop` | Now I party too. With a tortilla. | party · tortilla | 40.48–43.34 |
+
+**Changes from v1:** cut `blanket`, `plants`, `judge`, `arms`; `jay1` moved after `refrain2`; the wind beat now carries the
+plants gag in the picture; Jay is no longer a contestant (he cheers in the crowd) and nobody "wins by default": I simply lose;
+the judge's landing at the party is shown, not said (he dances in the background at `giant`), so "A perfect ten" is the twist;
+the loop line is now "Now I party too. With a tortilla."
 
 **How the recipe is used**
-- **Arc:** goal (Golden Tortilla) → obsession (dawn, noon, sleep; folds so fast they make wind) → failure (my wind blows
-  away everything, Jay wins by default) → twist (midnight: the party has a tortilla as big as the street, nobody can fold it)
-  → triumph (one fold, biggest burrito in history, judge gives a ten) → loop line.
-- **Callback ×3, lands differently: "Party tonight?"** (1) Jay's nightly question, "No. I fold." (obsession) → (2) after the
-  loss, "No. I folded. My arms." (sulking, wordplay on fold) → (3) at midnight, "Yes." (first time ever, and the party needs him).
-  Second bookend callback: "I have a tortilla." (first line = outsider; last line = same words, but now we know he's a legend who
-  still chooses folding).
-- **Rule-of-three chains with a twisted third + dry after-line:**
-  1. at dawn / at noon / **in my sleep** → "I woke up as a burrito."
-  2. fast / faster / **so fast it makes wind** → "The plants lean away from me."
-  3. the tortillas / the table / **the judge** → "The judge landed at the party. He stayed."
-- **Payoff chain:** the judge who blew away "stayed" at the party → he is still on the dance floor when I fold → "The judge gave me a ten."
-- **Refrain** at ~3 s, ~13 s, ~19 s, ~34 s, always its own beat. Meaning shifts: folding sound → speed → wind that ruins me → wind that saves the party.
-- **Loop:** "Tonight they party again. I have a tortilla." → "My town has a party every night. I have a tortilla."
-- **Spoken text check:** words only, no digits/symbols/hyphens. No apostrophes at all. "Golden Tortilla" is a made-up event.
+- **Arc:** goal (burrito contest) → obsession (dawn, noon, sleep; folds so fast they make wind) → failure (my wind blows
+  away everything, I lose) → twist (midnight: a tortilla as big as the street; only my wind could fold it)
+  → triumph (one fold, biggest burrito ever, the judge I blew away gives a perfect ten) → loop line.
+- **Callback ×2, lands differently: "Party tonight?"** (1) Jay's nightly question, "Not until I win." (obsession) → (2) at midnight, "Yes."
+  (first time ever, and the party needs him, even though he never won). Bookend callback: "I have a tortilla." → "With a tortilla."
+- **Rule-of-three chains with a twisted third:**
+  1. at dawn / at noon / **in my sleep**
+  2. faster / faster / **so fast it makes wind** (picture: the plants bend away from me)
+  3. the tortillas / the table / **the judge** → pays off at "And the judge? A perfect ten."
+- **Refrain** at ~3 s, ~10 s, ~21 s, ~34 s, always its own beat, fast and pitched up. Meaning shifts: folding sound → speed → wind that ruins me → wind that saves the party.
+- **Loop:** "Now I party too. With a tortilla." → "My town has a party every night. I have a tortilla."
+- **Spoken text check:** words only, no digits/symbols/hyphens, no apostrophes. "Golden Tortilla" (poster/banner only) is a made-up event.
 
 ## 4. Cast (fixed looks)
 | Character | Look | Default face |
 |---|---|---|
-| **Me (hero)**, ~15 (fixed in every video) | Mustard-yellow beanie, green hoodie, grey sweatpants, white sneakers. From `train` on (and at the end): white sweatband over the beanie, flour on the hoodie sleeves. | Deadpan (only breaks at `blew` and `yes`) |
-| **Jay** (fixed best friend) | Slightly darker skin, orange shirt, party extras: glow necklace, party hat. Holds the gold tortilla trophy from `lost` on. | Cheerful, big grin (panicked at `yes`) |
-| **Dancing NPC** (fixed, silent) | Animator's look. Always dancing somewhere in the background of every set. | Happy, eyes closed |
-| **The Judge** (this video only) | Round, bald, big grey moustache, red sash, whistle, clipboard, a small flag. | Serious → blissful once he's dancing |
-| **Townspeople** | Crowd of blocky party people in bright colours, confetti, glow sticks. | Happy |
+| **Me (Toby)** (fixed in every video) | Mustard beanie, green hoodie, grey pants, white sneakers. From `train` on: white sweatband over the beanie, flour on the hoodie sleeves. | Deadpan (breaks at `blew`, `lost`, `giant`, `yes`, `win`) |
+| **Jay** (fixed best friend) | Darker skin, orange shirt, red cap, green glow necklace. v2: no trophy; cheers in the contest crowd and at the win. | Cheerful, big grin (panicked at `yes`) |
+| **Dancer** (fixed, silent) | Dark skin, purple top, headphones, sunglasses, neon shoes. Dancing in the background of every shot. | Happy |
+| **The Judge** (this video only) | Round, bald, big grey moustache, navy suit, red sash, whistle, clipboard, start flag, "10" card. | Serious → blissful once he's dancing |
+| **Townspeople** | 8 generic blocky party people (`Townie(i)`) + 1 rival folder. | Happy |
 
 ## 5. Sets (3, reusable)
 - **A – Hero's kitchen at night:** counter with a stack of flat tortillas, bowls of filling, a fridge with a poster, a back door
@@ -103,51 +102,17 @@ Times are estimates (~3.6 words/s, refrain ~4 words/s); the real timings come fr
 - **C – Competition stage on the town square:** small stage, banner "GOLDEN TORTILLA" (made-up event, no brand), a row of
   folding tables, the gold tortilla trophy on a stand, crowd in front. Can share the back wall/lights with set B.
 
-## 6. Shot list (new shot at least every 2.5 s; refrain = POV hands + fast cuts + big "HUSS!")
-| Beat | Shot | Camera | Set | Characters | Action | Expression |
-|---|---|---|---|---|---|---|
-| hook | 1a (0.0 s, already moving) | Medium, slow push-in past the hero to the window | A (night) | Hero; party crowd + dancing NPC outside the window | Party in full swing outside (lights, confetti); hero at the counter, still. | Crowd: happy · hero: neutral |
-| hook | 1b | Close-up | A | Hero | On "I have a tortilla": lifts one flat tortilla to camera like a trophy. | Deadpan/determined |
-| refrain1 | 2a–2e | POV hands, 5 cuts | A | Hands | Fold left, fold right, tuck, roll, done – one per HUSS; flour puffs. | – |
-| jay1 | 3a | Medium from the counter toward the door | A | Jay at the back door | Jay leans in grinning: "Party tonight?" | Jay: happy |
-| jay1 | 3b | Close-up | A | Hero | Doesn't look up, keeps folding: "No. I fold." | Neutral |
-| goal | 4a | Insert, push-in | A (fridge) | – | Poster: gold tortilla trophy, GOLDEN TORTILLA, SATURDAY. | – |
-| train | 5a / 5b / 5c | Same locked-off medium, 3 light changes | A | Hero | Blue dawn folding → bright noon folding → night, asleep standing, hands still folding. | Determined → asleep |
-| blanket | 6a | Top-down | A (floor, morning) | Hero | Rolled up in his blanket like a perfect burrito; only beanie and face out. Blinks once. | Deadpan |
-| refrain2 | 7a–7e | POV hands, 5 cuts, motion blur | A | Hands | Faster folds, burritos stacking up in a tower. | – |
-| three | 8a | Over-shoulder | A | Hero | Hands speed up on "fast", "faster"… | Determined |
-| three | 8b | Wide | A | Hero | On "wind": gust blasts the kitchen, poster flaps, flour cloud. | Neutral |
-| plants | 9a | Wide, locked off | A | Hero | Every potted plant on the sill bent hard away from him. **NPC gag option:** outside the window the dancing NPC leans with the wind too, still dancing. | Deadpan |
-| contest | 10a–10c | 3 cuts: wide stage / judge close-up / hero close-up | C | Judge, hero, Jay, other folders, crowd | Banner, crowd; judge raises flag on "Ready", "Set", drops it on "Fold". | Judge: serious · hero: determined · Jay: happy |
-| refrain3 | 11a–11e | Fast cuts, whip pans | C | Hero, crowd | Full-speed folding; banner whips, hats fly off the crowd. Big HUSS! | Hero: determined · crowd: shocked |
-| blew | 12a | Wide | C | Folders, judge | Tortillas fly like frisbees… | Crowd: shocked |
-| blew | 12b | Medium | C | – | …the whole table tumbles away… | – |
-| blew | 12c | Medium, tilt up | C | Judge | …the judge lifts off, clipboard first, out of frame. | Judge: shocked |
-| judge | 13a | Medium | B | Judge, dancing NPC, party crowd | Judge drifts down onto the dance floor next to the dancing NPC, looks around… | Judge: confused |
-| judge | 13b | Medium | B | Judge, dancing NPC | …on "He stayed": copies the NPC's dance. **Main NPC gag.** | Judge: happy |
-| lost | 14a | Medium | C | Jay | Jay holds up the gold trophy; his lumpy, sad burrito on a plate is the only one on stage. | Jay: happy |
-| lost | 14b | Wide | C | Hero | Hero alone where his table used to be. | Sad (deadpan-sad) |
-| arms | 15a | Medium from the counter | A (night) | Jay at the door | Jay with the trophy: "Party tonight?" | Jay: happy |
-| arms | 15b | Close-up | A | Hero | On "I folded. My arms.": folds his arms, beat of silence. | Deadpan |
-| giant | 16a | High wide | B (midnight) | Crowd | A tortilla as big as the street, filling heaped in the middle. | – |
-| giant | 16b | Medium | B | Townspeople | Ten people pull at the corners and fall over. | Crowd: sad/confused |
-| yes | 17a | Medium | A | Jay at the door | Jay, out of breath, points at the street: "Party tonight?" | Jay: shocked/panicked |
-| yes | 17b | Close-up, low angle | A | Hero | Pulls the sweatband over his beanie: "Yes." | Determined |
-| refrain4 | 18a–18e | Fast cuts: POV arms blur / wide wind / crowd hair blowing back / huge tortilla edge lifting / fold slams down | B | Hero, crowd | The wind lifts the giant edges and folds them over. Big HUSS! | Hero: determined · crowd: shocked |
-| win | 19a | Aerial wide | B | Crowd, hero | One perfect burrito as long as the street; confetti. | Crowd: happy |
-| win | 19b | Medium | B | Hero, Jay, crowd | Crowd lifts the hero on their shoulders; Jay cheers. | Hero: deadpan (tiny smile) · Jay: happy |
-| ten | 20a | Medium | B | Judge, dancing NPC | Judge still dancing next to the NPC, holds up a "10" card without missing a step. | Judge: happy |
-| loop | 21a | Same framing as 1a | A (night) | Hero; party outside the window | Party outside again; hero back at the counter, lifts one flat tortilla (matches frame 1 so it loops). | Deadpan |
+## 6. Shot list
+See `ANIMATOR.md` (v2: 46 camera setups, a shot per beat with times).
 
 ## 7. YouTube package (in `script.json`)
-- **Title (38 chars, ≠ first line):** I folded burritos so fast it made wind
-- **Description:** "My whole town parties every night. I stay home and train to be the best burrito folder alive." /
+- **Title (38 chars, ≠ first line):** I folded so fast I blew away the judge
+- **Description:** "My whole town parties every night. I stay home and fold burritos for the big contest. It did not go to plan." /
   "A made-up story."
 - **Hashtags:** #storytime #burrito #shorts
 - AI label: not needed (clearly animated, voice imitates no real person).
 
 ## 8. Open questions for the Director
-- The gap between refrain 3 (~19 s) and refrain 4 (~34 s) is ~15 s (the reference is ~10–12 s). It is full of jokes, so I kept it,
-  but if it drags the Animator could add a short wind "huss" sound effect under `blew` (no extra words).
 - Time relevance is weak (no holiday in the text). Suggested window: Thanksgiving weekend, when "party every night" fits.
-- 150 words is at the top of the range; if the TTS runs long, cut `ten` (the judge payoff) first.
+- The judge's landing at the party is no longer spoken; it is only planted in the picture (he dances next to the Dancer at
+  `giant`). Check on the stills/render that viewers catch it before "And the judge? A perfect ten."

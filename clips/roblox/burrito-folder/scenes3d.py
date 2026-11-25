@@ -1,11 +1,12 @@
-"""The best burrito folder in town – 3D scenes (Agent 2, Animator). Shot list with times: ANIMATOR.md.
+"""The best burrito folder in town – 3D scenes (Agent 2, Animator). v2 script (17 beats). Shot list with times: ANIMATOR.md.
 
 World layout (studs, +z up). Camera mostly looks +y.
   A  Toby's kitchen   x = 0     back wall y = 8 with a big WINDOW (x -9.5..1) + back DOOR (x 5..9) onto the street.
                                 Island (-3, 2.4), Toby behind it at (-3, 4.8) facing -y. Fridge + poster left, clock between window and door.
   B  Party street     x = 0     right behind the kitchen: road y 12..32 along x, far houses y 36+, string lights, dance floor (22, 24),
                                 speakers, confetti. Seen through the kitchen window/door in every kitchen shot. Giant tortilla at (0, 22).
-  C  Contest stage    x = 200   stage (top z 1.6, front edge y 1), GOLDEN TORTILLA banner, 3 folding tables, trophy pedestal, crowd at y < 0.
+  C  Contest stage    x = 200   stage (top z 1.6, front edge y 1), GOLDEN TORTILLA banner, 2 folding tables, trophy pedestal, crowd at y < 0
+                                (Jay cheers in the front row).
 Fixed cast from cast.py: Toby (hero "I"), Jay, Dancer (ALWAYS dancing somewhere in the background). Judge + townies are this clip's extras.
 POV hands: world-space arms placed from the camera's shoulders to a target (fold the tortilla flaps).
 """
@@ -238,12 +239,6 @@ def build_kitchen():
     ball(0.35, (ISL[0], ISL[1], 12.05), mat("#FFE7A0", 0.3, emit=6.0))
     # the folding tortilla (POV + Toby)
     D["tt"] = Tortilla((TT_K[0], TT_K[1], ITOP), r=1.5, name="tt")
-    # blanket burrito (morning floor)
-    bl = empty((-2.6, -1.4, 0), name="blanket")
-    capsule(4.4, 1.35, (0, 0, 1.35), "#4A7BD0", spots=None, parent=bl, name="blanket_mesh")
-    for x in (-1.2, 0.0, 1.2):
-        cyl(1.37, 0.28, (x, 0, 1.35), "#F2F2F2", 32, 0.02, rot=(0, math.pi / 2, 0), parent=bl)
-    D["blanket"] = bl
     # lights
     addlight("A", area_light((-11, -10, 14), (-3, 4, 4), 2600, 12, "#FFE2C0"))
     addlight("A", area_light((9, -7, 9), (-3, 4, 4), 900, 8, "#FFD9B0"))
@@ -274,9 +269,9 @@ def build_stage():
     D["stage_strands"] = [light_strand((X - 12, 11.0, 12.6), (X - 30, -18, 9), n=18, sag=2.0, name="sstr1"),
                           light_strand((X + 12, 11.0, 12.6), (X + 30, -18, 9), n=18, sag=2.0, name="sstr2"),
                           light_strand((X - 30, -18, 9), (X + 30, -18, 9), n=30, sag=2.0, name="sstr3")]
-    # tables: Toby (left), townie (centre), Jay (right)
+    # tables: Toby (left), townie folder (centre). (v2: Jay is not a contestant, he cheers in the front row)
     D["tables"] = {}
-    for k, x in (("toby", X - 6), ("mid", X), ("jay", X + 6)):
+    for k, x in (("toby", X - 6), ("mid", X)):
         p, top = folding_table((x, 6.4, STZ), 4.6, 2.2, 2.9)
         D["tables"][k] = p
     D["ttop"] = STZ + 2.9 + 0.08
@@ -286,7 +281,6 @@ def build_stage():
         tx = X - 6 if i < 4 else X
         rest = Vector((tx - 1.3 + 0.5 * (i % 2), 6.3, D["ttop"] + 0.04 + (i % 4) * 0.08))
         D["discs"].append((tortilla_disc(rest, 1.1, 0.08, name=f"disc{i}"), rest))
-    D["stage_tt"] = tortilla_disc((X + 6, 6.2, D["ttop"] + 0.04), 0.9, 0.07, name="jay_disc")
     # pedestal (trophy rests here during the contest)
     box((1.8, 1.8, 2.6), (X + 3.5, 2.3, STZ + 1.3), "#FFFFFF", 0.06)
     box((2.1, 2.1, 0.25), (X + 3.5, 2.3, STZ + 2.65), "#C62F2F", 0.04)
@@ -353,13 +347,6 @@ def build_cast():
         a = k * 1.25
         ball(0.09, (math.cos(a) * 0.4, -0.06, 1.75 + math.sin(a) * 0.4), mat("#C99A20", 0.3, metal=0.8), sz=0.4, sy=0.3, parent=tr)
     D["trophy"] = tr
-    # Jay's lumpy burrito on a plate
-    lb = empty((0, 0, 0), name="lumpy")
-    plate((0, 0, 0.04), 0.9, parent=lb)
-    parts = [ball(r, (x, 0, 0.42 + z), TORTILLA, sx=1.2, sz=0.8) for x, r, z in ((-0.5, 0.38, 0), (0.05, 0.46, 0.08), (0.55, 0.33, -0.04))]
-    parts += [ball(0.14, (0.9, -0.1, 0.3), "#8A4B2A"), ball(0.1, (0.95, 0.12, 0.25), "#7CC453"), ball(0.09, (-0.9, 0.05, 0.28), "#D9452B")]
-    o = join(parts, "lumpy_mesh"); o.parent = lb
-    D["lumpy"] = lb
     # held tortilla (hook / loop)
     D["held"] = tortilla_disc((0, 0, -50), 1.05, 0.08, name="held")
 
@@ -389,7 +376,7 @@ def reset(S, t):
     for i, c in enumerate(D["cast"]):
         c.at(1000 + i * 30, 1000, 0); c.pose(); c.face(D["defface"].get(c.name, "neutral")); show(c.root, True)
     D["held"].rotation_mode = 'XYZ'
-    for k in ("sweatband", "jayglow", "clipboard", "flag", "card", "trophy", "lumpy", "held", "blanket", "gb"):
+    for k in ("sweatband", "jayglow", "clipboard", "flag", "card", "trophy", "held", "gb"):
         show(D[k], False)
     for o in D["flour"]: show(o, False)
     show(D["jayglow"], True)
@@ -415,11 +402,10 @@ def reset(S, t):
     for sp, cones in D["speakers"]:
         for c in cones: c.scale = (1 + 0.08 * abs(math.sin(t * 6.28)), 1 + 0.08 * abs(math.sin(t * 6.28)), 1)
     # stage defaults
-    for p in D["tables"].values(): p.rotation_euler = (0, 0, 0)
+    for p in D["tables"].values(): p.rotation_euler = (0, 0, 0); show(p, True)
     D["tables"]["toby"].location = (SX - 6, 6.4, STZ)
     for o, rest in D["discs"]: o.location = rest; o.rotation_euler = (0, 0, 0); show(o, True)
     D["banner"].rotation_euler = (0, 0, 0)
-    show(D["stage_tt"], True)
 
 
 def mood(S):
@@ -431,19 +417,20 @@ def mood(S):
     if key == "A_morning": scale = {"A": 1.0, "B": 0.0}
     if key == "B_mid": scale = {"B": 0.8}
     if key == "B_win": scale = {"A": 0.8, "B": 1.0, "W": 1.0}
+    if key == "B_midK": scale = {"A": 0.75, "B": 0.8, "W": 1.0}
     for k, lst in D["lights"].items():
         for (l, e) in lst:
             l.data.energy = e * scale.get(k, 0.0)
     sun = D["sun"]
     e, c, bgc, bgs = {"A_night": (0.5, "#9DB4FF", "#1E2A66", 0.35), "A_dawn": (1.6, "#FF9F7A", "#E8A0A8", 0.45),
                       "A_noon": (3.2, "#FFF4E2", "#9CCBF2", 0.7), "A_morning": (2.2, "#FFE6B0", "#BFD8F2", 0.6),
-                      "B_night": (0.5, "#9DB4FF", "#1E2A66", 0.35), "B_win": (0.5, "#9DB4FF", "#1E2A66", 0.35), "B_mid": (0.35, "#8CA0FF", "#141C4A", 0.3),
+                      "B_night": (0.5, "#9DB4FF", "#1E2A66", 0.35), "B_win": (0.5, "#9DB4FF", "#1E2A66", 0.35), "B_mid": (0.35, "#8CA0FF", "#141C4A", 0.3), "B_midK": (0.35, "#8CA0FF", "#141C4A", 0.3),
                       "C_eve": (0.6, "#FFB089", "#3B2E7A", 0.35)}[key]
     sun.data.energy = e; sun.data.color = srgb(c)
     sun.rotation_euler = tuple(math.radians(a) for a in ((50, 10, 25) if key != "A_dawn" else (75, 0, -60)))
     D["bg"].inputs[0].default_value = (*srgb(bgc), 1); D["bg"].inputs[1].default_value = bgs
     sm = D["skymats"]
-    top, low, ms = {"A_night": ("#1E2A66", "#5B3F8F", 1.0), "B_night": ("#1E2A66", "#5B3F8F", 1.0), "B_win": ("#1E2A66", "#5B3F8F", 1.0), "B_mid": ("#121A4A", "#33286A", 1.0),
+    top, low, ms = {"A_night": ("#1E2A66", "#5B3F8F", 1.0), "B_night": ("#1E2A66", "#5B3F8F", 1.0), "B_win": ("#1E2A66", "#5B3F8F", 1.0), "B_mid": ("#121A4A", "#33286A", 1.0), "B_midK": ("#121A4A", "#33286A", 1.0),
                     "A_dawn": ("#6F7FD0", "#FF9A70", 1.4), "A_noon": ("#7DC0F5", "#CFE9FF", 1.4), "A_morning": ("#A8D4F5", "#FFE7B0", 1.4),
                     "C_eve": ("#1E2A66", "#5B3F8F", 1.0)}[key]
     set_mat_col(sm["B_top"], top, ms); set_mat_col(sm["B_low"], low, ms)
@@ -598,19 +585,20 @@ def pov_kitchen(S, t, times, k_cut, fast=False):
 
 # =============================================================================== stage helpers
 def stage(S, t, folding=True, blur=False, jay_face="grin", toby_face="determined", crowd=True, judge=True, crowd_face=None,
-          crowd_lean=0.0, dancer=True, wind=0.0):
+          crowd_lean=0.0, dancer=True, wind=0.0, dancer_pos=None, jay_cheer=True):
+    """Contest stage. v2: two contestants (Toby left, townie folder centre); Jay cheers in the FRONT ROW of the crowd."""
     setmood("C_eve")
     D["rain_c"].at(t, 1.6, (SX, -2, 0))
     tz = STZ
     tb, jy, fo = D["toby"], D["jay"], D["folder"]
-    tb.at(SX - 6, 8.4, 0, tz); jy.at(SX + 6, 8.4, 0, tz); fo.at(SX, 8.4, 0, tz)
+    tb.at(SX - 6, 8.4, 0, tz); fo.at(SX, 8.4, 0, tz)
     show(D["sweatband"], True)
-    for i, c in enumerate((tb, fo, jy)):
+    for i, c in enumerate((tb, fo)):
         f = (16 if blur and c is tb else 5) + i
         a = (26 if blur and c is tb else 12) if folding else 0
         s1 = math.sin(t * f * 6.283 + i); s2 = math.sin(t * f * 6.283 + 1.9 + i)
         c.idle(t, i + 1, 0.4, armL=(55 + a * s1, 8 + 6 * s2), armR=(55 + a * s2, 8 - 6 * s1), head=(0, 10, 0), bob=0.03 * abs(s1))
-    tb.face(toby_face); jy.face(jay_face); fo.face("determined")
+    tb.face(toby_face); fo.face("determined")
     if crowd:
         for i, c in enumerate(D["crowd"]):
             x = SX - 10.5 + (i % 4) * 7 + (1.6 if i >= 4 else 0)
@@ -621,8 +609,17 @@ def stage(S, t, folding=True, blur=False, jay_face="grin", toby_face="determined
                 c.face(crowd_face)
             else:
                 c.idle(t, i, 0.8, armL=(30 + 40 * abs(math.sin(t * 4 + i)), 10), armR=(30 + 40 * abs(math.sin(t * 4 + i + 1)), 10), head=(0, -8, 0))
+        # Jay: front row centre, facing the stage
+        jy.at(SX + 0.2, -2.4, 180 + 8)
+        if crowd_face:
+            jy.idle(t, 3, 1.0, armL=(150, 30), armR=(150, 30), head=(0, -12, 0), lean=-crowd_lean); jy.face(crowd_face)
+        elif jay_cheer:
+            s1 = math.sin(t * 9)
+            jy.idle(t, 3, 0.8, armL=(150 + 20 * s1, 25), armR=(150 - 20 * s1, 25), head=(0, -14, 0), bob=0.12 * abs(s1)); jy.face(jay_face)
+        else:
+            jy.idle(t, 3, 0.6, armL=(20, 6), armR=(20, 6), head=(0, -8, 0)); jy.face(jay_face)
     if dancer:
-        dancer_at(t, SX + 3.0, 10.3, -8, z=STZ, lean=-crowd_lean * 0.5)
+        dancer_at(t, *(dancer_pos or (SX + 3.0, 10.3, -8)), z=STZ if dancer_pos is None else 0.0, lean=-crowd_lean * 0.5)
     if judge:
         jd = D["judge"]; jd.at(JX, JY, -12, tz + 0.0)
         jd.face("determined")
@@ -702,7 +699,9 @@ def make_shots(S):
 
     def w(word, n=1, beat=None): return W(word, n, beat)
 
-    # ---------------- HOOK 0.00-2.38 (kitchen at night, party through the window)
+    def words(beat): return [x["s"] for x in next(sc for sc in S.scenes if sc["beat"] == beat)["words"]]
+
+    # ---------------- HOOK (kitchen at night, party through the window)
     def hook_wide(S, t, tau):
         kitchen(S, t, dancer=(-7.6, 11.4, 15))
         toby_counter(t, "stand", "neutral", 0.3)
@@ -735,85 +734,98 @@ def make_shots(S):
     shot(w("I"), h2)
 
     # ---------------- REFRAIN 1 (POV: one fold per HUSS)
-    r1 = [x["s"] for x in S.scenes[1]["words"]]
+    r1 = words("refrain1")
     for k, c0 in enumerate([sp("refrain1")[0]] + r1[1:]):
         shot(c0, lambda S, t, k=k: pov_kitchen(S, t, r1, k))
 
-    # ---------------- JAY1 3.42-5.55
-    def j1(S, t):
-        kitchen(S, t, dancer=(8.9, 14.2, -15))
-        for o in D["tower"]: show(o, False)
-        jay_door(S, t, "grin")
-        toby_counter(t, "fold", "neutral", f=3.0, head=(0, 10, 0))
-        cam(S, t, sp("jay1")[0], w("no"), (3.4, -1.2, 6.0), (3.9, 0.2, 5.9), (6.2, 9.0, 4.8), lens=28, shake=0.02)
-    shot(sp("jay1")[0], j1)
+    # ---------------- GOAL "Saturday is the burrito contest." (Toby glances at the fridge -> poster push-in, holds on the trophy)
+    pp = Vector((-13.6, 4.45, 6.4))
 
-    def j2(S, t):
-        kitchen(S, t, dancer=(-6.4, 11.6, 15))
-        jay_door(S, t, "grin")
-        c = toby_counter(t, "fold", "neutral", f=3.0, head=(14 * math.sin((t - w("no")) * 18) * (1 - clamp((t - w("no")) / 0.35)), 12, 0))
-        cam_face(S, t, c, 6.0, 40, w("no"), w("golden"), push=0.6, up=0.4, dz=-0.55, side=0.6)
-    shot(w("no") - 0.03, j2)
-
-    # ---------------- GOAL: poster push-in 5.55-7.34
     def g1(S, t):
+        kitchen(S, t, dancer=(-8.0, 13.4, 30))
+        toby_counter(t, "fold", "determined", f=3.0, head=(-30, 8, 0))
+        cam(S, t, sp("goal")[0], w("burrito", 1, "goal"), pp + Vector((7.4, -10.0, 1.2)), pp + Vector((5.6, -8.5, 0.6)),
+            pp + Vector((3.6, 0, -0.4)), pp + Vector((2.2, 0, -0.2)), lens=26, lens1=30, shake=0.015)
+    shot(sp("goal")[0], g1)
+
+    def g2(S, t):
         kitchen(S, t, dancer=(-7.6, 12.0, 15))
         toby_counter(t, "fold", "determined", f=3.0, head=(-30, 8, 0))
-        pp = Vector((-13.6, 4.45, 6.4))
-        cam(S, t, w("saturday") + 0.0, sp("goal")[1], pp + Vector((5.6, -8.5, 0.6)), pp + Vector((0.6, -4.6, -0.6)),
-            pp + Vector((2.2, 0, -0.2)), pp + Vector((0.0, 0, -1.6)), lens=30, lens1=38, shake=0.015)
-    shot(w("golden") - 0.1, g1)
+        tp = pp + Vector((0, -0.1, -2.5))
+        cam(S, t, w("burrito", 1, "goal") - 0.05, sp("goal")[1], tp + Vector((1.5, -6.6, 1.9)), tp + Vector((0.8, -5.4, 1.7)),
+            pp + Vector((0.4, 0, -1.2)), pp + Vector((0.1, 0, -1.45)), lens=34, lens1=37, shake=0.012)
+    shot(w("burrito", 1, "goal") - 0.05, g2)
 
-    # ---------------- TRAIN 7.34-8.79: locked-off, three lights (dawn / noon / asleep at night)
+    # ---------------- TRAIN: locked-off, three lights (dawn / noon / asleep at night), one state per sentence
     def tr(S, t):
-        tn, ts = w("noon"), w("in", 1, "train")
+        tn, ts = w("at", 2, "train"), w("in", 1, "train")
         key = "A_dawn" if t < tn - 0.05 else "A_noon" if t < ts - 0.05 else "A_night"
         kitchen(S, t, key, crowd=(key == "A_night"), dancer=(-5.0, 12.0, 10), sweat=True, flour=True)
         D["clock"].set({"A_dawn": 6.0, "A_noon": 12.0, "A_night": 3.0}[key])
         if key == "A_night":
-            c = toby_counter(t, "fold", "sleepy", f=2.4, head=(0, 8, 28))
+            toby_counter(t, "fold", "sleepy", f=2.4, head=(0, 8, 28))
         else:
             toby_counter(t, "fold", "determined", f=4.0, head=(0, 14, 0))
         for kk, o in enumerate(D["tower"]): show(o, kk < (3 if key == "A_dawn" else 5))
         cam(S, t, sp("train")[0], sp("train")[1], (2.2, -6.8, 6.6), (1.9, -6.0, 6.5), (-3.4, 6.0, 4.6), lens=30, shake=0.01)
     shot(sp("train")[0], tr)
 
-    # ---------------- BLANKET 8.79-9.65: morning, rolled up on the floor
-    def bk(S, t):
-        kitchen(S, t, "A_morning", crowd=False, dancer=(-3.0, 12.2, 0), sweat=True)
-        c = D["toby"]; bl = D["blanket"]; show(bl, True)
-        bl.location = (-2.6, -1.4, 0)
-        for o in c.root.children_recursive: o.hide_render = True
-        for o in [c.headpiv] + list(c.headpiv.children_recursive): o.hide_render = False
-        D["sweatband"].hide_render = False
-        c.pose(head=(0, 0, 0))
-        c.orient((-1, 0, 0.12), (0.05, -0.55, 0.85), head_at=(-2.6 - 2.2 - 0.62, -1.4, 1.45))
-        blink = w("burrito") + 0.05
-        c.face("sleepy" if blink < t < blink + 0.12 else "neutral")
-        cam(S, t, sp("blanket")[0], sp("blanket")[1], (-3.4, -10.6, 9.6), (-3.4, -9.8, 9.0), (-3.6, 0.6, 1.6), lens=30, shake=0.012)
-    shot(sp("blanket")[0], bk)
-
     # ---------------- REFRAIN 2 (POV, a burrito per HUSS, tower grows)
-    r2 = [x["s"] for x in S.scenes[6]["words"]]
+    r2 = words("refrain2")
     for k, c0 in enumerate([sp("refrain2")[0]] + r2[1:]):
         shot(c0, lambda S, t, k=k: pov_kitchen(S, t, r2, k + 1, fast=True))
 
-    # ---------------- THREE 10.67-12.50: hands speed up on fast / faster / so fast
+    # ---------------- JAY1 "Jay asks. Party tonight? Not until I win."
+    def j1(S, t):
+        kitchen(S, t, dancer=(8.9, 14.2, -15), sweat=True, flour=True)
+        for o in D["tower"]: show(o, False)
+        jay_door(S, t, "grin")
+        toby_counter(t, "fold", "neutral", f=3.0, head=(0, 10, 0))
+        cam(S, t, sp("jay1")[0], w("not", 1, "jay1"), (3.4, -1.2, 6.0), (3.9, 0.2, 5.9), (6.2, 9.0, 4.8), lens=28, shake=0.02)
+    shot(sp("jay1")[0], j1)
+
+    def j2(S, t):
+        kitchen(S, t, dancer=(-6.4, 11.6, 15), sweat=True, flour=True)
+        jay_door(S, t, "grin")
+        tn, tw = w("not", 1, "jay1"), w("win", 1, "jay1")
+        shake_h = 14 * math.sin((t - tn) * 18) * (1 - clamp((t - tn) / 0.35))
+        look = -34 * ramp(t, tw - 0.05, tw + 0.15)                  # eyes/head flick to the fridge poster on "win"
+        c = toby_counter(t, "fold", "neutral", f=3.0, head=(shake_h, 12, 0))
+        for kk, o in enumerate(D["tower"]): show(o, True)
+        cam_face(S, t, c, 6.0, 40, tn, sp("jay1")[1], push=0.6, up=0.4, dz=-0.55, side=0.6)
+        toby_counter(t, "fold", "determined" if t >= tw - 0.05 else "neutral", f=3.0, head=(shake_h + look, 12, 0))
+    shot(w("not", 1, "jay1") - 0.03, j2)
+
+    # ---------------- THREE "Faster. Faster. So fast it makes wind." (3 -> 7 -> 14 Hz, then the gust)
+    def th_f(t):
+        return 3.0 if t < w("faster", 2, "three") else 7.0 if t < w("so", 1, "three") else 14.0
+
     def th(S, t):
         kitchen(S, t, dancer=(-7.2, 12.0, 15), sweat=True, flour=True)
-        f = 3.0 if t < w("faster") else 7.0 if t < w("so") else 14.0
-        c = toby_counter(t, "blur" if t >= w("so") else "fold", "determined", f=f, head=(0, 12, 0))
+        f = th_f(t)
+        c = toby_counter(t, "fold", "determined", f=f, head=(0, 12, 0))
         for kk, o in enumerate(D["tower"]): show(o, True)
-        if t >= w("so"): D["wind"].at(t, 0.6 * ramp(t, w("so"), w("wind")), 1)
         hp = c.head_pos()
-        cam(S, t, sp("three")[0], w("wind"), hp + Vector((-4.6, -6.4, 0.6)), hp + Vector((-3.2, -4.6, 0.3)), hp + Vector((0.6, 0.6, -1.5)),
-            lens=32, lens1=36, shake=0.02 + 0.04 * (t > w("so")))
+        cam(S, t, sp("three")[0], w("faster", 2, "three"), hp + Vector((-4.6, -6.4, 0.6)), hp + Vector((-3.8, -5.4, 0.4)), hp + Vector((0.6, 0.6, -1.5)),
+            lens=32, lens1=34, shake=0.02)
     shot(sp("three")[0], th)
 
-    # ---------------- WIND (12.50) + PLANTS (to 14.02): wide, gust, everything leans away
+    def th2(S, t):
+        kitchen(S, t, dancer=(-3.7, 11.2, -20), sweat=True, flour=True)
+        f = th_f(t)
+        c = toby_counter(t, "blur" if t >= w("so", 1, "three") else "fold", "determined", f=f, head=(0, 14, 0))
+        for kk, o in enumerate(D["tower"]): show(o, True)
+        if t >= w("so", 1, "three"): D["wind"].at(t, 0.6 * ramp(t, w("so", 1, "three"), w("wind", 1, "three")), 1)
+        hp = c.head_pos()
+        cam(S, t, w("faster", 2, "three") - 0.03, w("wind", 1, "three"), hp + Vector((3.6, -6.6, 0.2)), hp + Vector((2.8, -5.4, 0.0)),
+            hp + Vector((-0.4, 0.4, -2.3)), lens=32, lens1=35, shake=0.02 + 0.04 * (t > w("so", 1, "three")), roll=3)
+    shot(w("faster", 2, "three") - 0.03, th2)
+
+    # wide on "wind": gust, flour cloud, poster flaps, the plants bend AWAY from Toby, Dancer + crowd outside lean back
     def wd(S, t):
+        tw = w("wind", 1, "three")
         kitchen(S, t, dancer=(-5.6, 12.4, 15), sweat=True, flour=True)
-        g = eout((t - w("wind")) / 0.25)
+        g = eout((t - tw) / 0.2)
         toby_counter(t, "blur", "neutral", f=12.0, head=(0, 6, 0))
         for kk, o in enumerate(D["tower"]): show(o, True)
         D["dj"].c.hip.rotation_euler.x += math.radians(-16 * g)
@@ -824,36 +836,45 @@ def make_shots(S):
         for c in D["crowd"]:
             c.hip.rotation_euler.x += math.radians(-10 * g)
         D["wind"].at(t, 0.9 * g, 1)
-        u = (t - w("wind")) / 0.9
+        u = (t - tw) / 0.8
         if 0 < u < 1: confetti_at(D["puff"], (TT_K[0], TT_K[1] + 1.0, ITOP + 0.6), u, gravity=-1.0, down=(0, 1, 0))
-        cam(S, t, w("wind"), sp("plants")[1], (-3.4, -4.8, 6.4), (-3.5, -3.8, 6.3), (-3.6, 6.0, 5.2), lens=24, shake=0.05 * (1 - 0.6 * ramp(t, w("plants"), sp("plants")[1])))
-    shot(w("wind"), wd)
+        cam(S, t, tw, sp("three")[1], (-3.4, -4.8, 6.4), (-3.5, -4.0, 6.3), (-3.6, 6.0, 5.2), lens=24, shake=0.05)
+    shot(w("wind", 1, "three") - 0.04, wd)
 
-    # ---------------- CONTEST 14.02-14.80
+    # ---------------- CONTEST "Saturday. Ready. Set. Fold." (Jay cheers in the front row)
+    tR, tS, tF = w("ready"), w("set"), w("fold", 1, "contest")
+
     def c1(S, t):
-        stage(S, t, folding=t > w("fold", 1, "contest"))
-        judge_flag(t, w("ready"), w("set"), w("fold", 1, "contest"))
-        cam(S, t, sp("contest")[0], sp("contest")[1], (SX - 1.0, -9.6, 9.6), (SX - 0.8, -8.4, 9.2), (SX - 0.4, 6.0, 4.0), lens=21, shake=0.02)
+        stage(S, t, folding=False)
+        judge_flag(t, tR, tS, tF)
+        cam(S, t, sp("contest")[0], tR, (SX - 1.0, -10.6, 11.4), (SX - 0.8, -9.2, 10.8), (SX - 0.4, 6.0, 4.4), lens=21, shake=0.02)
     shot(sp("contest")[0], c1)
 
     def c2(S, t):
-        stage(S, t, folding=True)
-        judge_flag(t, w("ready"), w("set"), w("fold", 1, "contest"))
+        stage(S, t, folding=False)
+        judge_flag(t, tR, tS, tF)
         jd = D["judge"]
-        cam_face(S, t, jd, 7.2, 40, w("fold", 1, "contest"), sp("contest")[1], push=0.8, up=0.6, dz=0.1, side=-1.0, shake=0.03)
-    # (c2 judge close-up dropped: the wide now holds through "Fold." – slower cutting outside the refrains)
+        cam_face(S, t, jd, 10.5, 30, tR, tF, push=1.0, up=0.6, dz=1.4, side=-2.4, shake=0.02)
+    shot(tR - 0.05, c2)
+
+    def c3(S, t):
+        # reverse from the stage on "Fold": flag drops in the foreground, Jay cheering front row, Dancer at the crowd's edge
+        stage(S, t, folding=True, dancer_pos=(SX + 3.0, -5.4, 195))
+        judge_flag(t, tR, tS, tF)
+        cam(S, t, tF - 0.05, sp("contest")[1], (SX - 1.4, 5.0, 6.2), (SX - 1.0, 4.4, 6.0), (SX + 1.2, -6.0, 3.4), lens=24, shake=0.03, roll=-3)
+    shot(tF - 0.05, c3)
 
     # ---------------- REFRAIN 3: full speed on stage, the wind grows (5 cuts)
-    r3 = [x["s"] for x in S.scenes[10]["words"]]
+    r3 = words("refrain3")
     cuts3 = [sp("refrain3")[0]] + r3[1:]
 
     def rf3(S, t, k):
         g = 0.5 + 0.12 * k
-        stage(S, t, folding=True, blur=True, toby_face="determined", crowd_face="shocked" if k >= 2 else None, crowd_lean=10 * k, wind=g)
+        stage(S, t, folding=True, blur=True, toby_face="determined", crowd_face="shocked" if k >= 2 else None, crowd_lean=10 * k, wind=g,
+              dancer_pos=(SX + 2.4, -5.2, 190) if k == 2 else None)
         judge_flag(t, -5, -4, -3)
         jd = D["judge"]; jd.face("shocked" if k >= 3 else "determined")
         jd.idle(t, 5, 0.6, armR=(30, 10), armL=(70, 10), lean=-8 * k * 0.5, head=(0, -6, 0))
-        show(D["lumpy"], True); D["lumpy"].location = (SX + 6, 6.2, D["ttop"]); show(D["stage_tt"], False)
         D["wind"].at(t, g, 1)
         for i, (o, rest) in enumerate(D["discs"]):
             o.location = rest + Vector((0, 0, 0.12 * k * abs(math.sin(t * 30 + i))))
@@ -877,21 +898,19 @@ def make_shots(S):
     for k in range(5):
         shot(cuts3[k], lambda S, t, k=k: rf3(S, t, k))
 
-    # ---------------- BLEW 15.82-18.13
+    # ---------------- BLEW "My wind blew away the tortillas. The table. The judge."
     def b1(S, t):
         stage(S, t, folding=True, blur=True, toby_face="shocked", crowd_face="shocked", crowd_lean=25, wind=1.0)
         judge_flag(t, -5, -4, -3)
         jd = D["judge"]; jd.face("shocked"); jd.idle(t, 5, 0.8, armR=(40, 30), armL=(80, 10), lean=-14, head=(0, -6, 0))
-        show(D["lumpy"], True); D["lumpy"].location = (SX + 6, 6.2, D["ttop"]); show(D["stage_tt"], False)
         frisbees(t, w("tortillas", 1, "blew") - 0.12)
         D["wind"].at(t, 1.0, 1)
-        cam(S, t, sp("blew")[0], w("the", 1, "blew") + 0.6, (SX - 9.6, -4.6, 7.6), (SX - 9.0, -3.8, 7.4), (SX - 5.2, 6.0, 4.6), lens=24, shake=0.07)
+        cam(S, t, sp("blew")[0], w("the", 2, "blew") - 0.1, (SX - 9.6, -4.6, 7.6), (SX - 8.8, -3.6, 7.3), (SX - 5.2, 6.0, 4.6), lens=24, shake=0.07)
     shot(sp("blew")[0], b1)
 
     def b2(S, t):
         stage(S, t, folding=True, blur=True, toby_face="shocked", crowd=True, crowd_face="shocked", crowd_lean=25, wind=1.0)
         for o, rest in D["discs"]: show(o, False)
-        show(D["lumpy"], True); D["lumpy"].location = (SX + 6, 6.2, D["ttop"]); show(D["stage_tt"], False)
         tt0 = w("table", 1, "blew"); tj = w("judge", 1, "blew")
         tp = D["tables"]["toby"]
         if t >= tt0 - 0.05:
@@ -913,110 +932,44 @@ def make_shots(S):
         tg0 = Vector((SX - 4.0, 5.0, 5.2)); tg1 = Vector((JX + 2.5, JY - 1.0, 9.5))
         tg = tg0.lerp(tg1, ease((t - tj) / 0.45))
         S.cam(Vector((SX - 4.0, -5.0, 7.6)) + Vector((0, 0.6, 0.4)) * ramp(t, sp("blew")[0], sp("blew")[1]), tg, 26, shake=0.07, t=t)
-    shot(w("the", 1, "blew") + 0.6, b2)
+    shot(w("the", 2, "blew") - 0.1, b2)
 
-    # ---------------- JUDGE lands at the party 18.13-20.42
-    def jd1(S, t):
-        street(S, t)
-        crowd_dancefloor(t, skip=(1,))
-        dancer_at(t, DF[0] + 0.6, DF[1] - 1.2, -8)
-        jd = D["judge"]
-        land = w("party", 1, "judge") + 0.15
-        if t < land:
-            u = clamp((t - sp("judge")[0]) / (land - sp("judge")[0]))
-            jd.at(DF[0] - 2.6 + 1.5 * (1 - u), DF[1] - 1.6, 20 * math.sin(t * 3), 12 * (1 - eout(u)) ** 1.2, tilt=(-15 * (1 - u), 10 * math.sin(t * 4)))
-            jd.pose(armL=(150, 50), armR=(150, 50), legL=20 * math.sin(t * 9), legR=-20 * math.sin(t * 9), head=(0, 12, 0))
-            jd.face("shocked")
-        else:
-            sq = 1 - 0.18 * math.exp(-(t - land) * 12) * math.cos((t - land) * 30)
-            jd.at(DF[0] - 2.6, DF[1] - 1.6, 15)
-            look = 40 * math.sin((t - land) * 4)
-            jd.idle(t, 5, 0.6, armL=(20, 10), armR=(20, 10), head=(look, 0, 0), squash=sq)
-            jd.face("worried" if t < land + 0.4 else "neutral")
-        cam(S, t, sp("judge")[0], w("he", 1, "judge") - 0.3, (DF[0] - 2.0, DF[1] - 11.5, 4.2), (DF[0] - 1.6, DF[1] - 10.0, 4.6),
-            (DF[0] - 1.6, DF[1], 7.5), (DF[0] - 1.2, DF[1], 3.8), lens=26, shake=0.02)
-    shot(sp("judge")[0], jd1)
-
-    def jd2(S, t):
-        street(S, t)
-        crowd_dancefloor(t, skip=(1,))
-        dancer_at(t, DF[0] + 0.6, DF[1] - 1.2, -8)
-        jd = D["judge"]; jd.at(DF[0] - 2.6, DF[1] - 1.6, 15)
-        dance(jd, t - 0.08, faces=("happy", "happy"))
-        cam(S, t, w("he", 1, "judge") - 0.3, sp("judge")[1], (DF[0] - 0.8, DF[1] - 11.0, 4.8), (DF[0] - 0.9, DF[1] - 10.0, 4.8),
-            (DF[0] - 1.0, DF[1], 3.9), lens=30, shake=0.02)
-    shot(w("he", 1, "judge") - 0.3, jd2)
-
-    # ---------------- LOST 20.42-22.34
-    def lost_base(S, t, jay_up=True):
-        stage(S, t, folding=False, toby_face="sad", judge=False, jay_face="grin")
+    # ---------------- LOST "I lost." Toby alone where his table was, one tortilla in hand; judge spot empty, trophy still on its stand
+    def l1(S, t):
+        stage(S, t, folding=False, toby_face="sad", judge=False, crowd=False)
         for o, rest in D["discs"]: show(o, False)
         show(D["tables"]["toby"], False)
-        show(D["lumpy"], True); D["lumpy"].location = (SX + 6, 6.0, D["ttop"]); show(D["stage_tt"], False)
-        jy = D["jay"]
-        if jay_up:
-            jy.idle(t, 3, 0.8, armR=(100 + 8 * math.sin(t * 8), 30), armL=(30, 8), head=(0, -6, 0))
-            trophy_at(jy.hand("R", 2.2) + Vector((0, -0.2, 0.1)), 0, 0.85)
-            D["trophy"].location.z -= 0.6
-        tb = D["toby"]; tb.idle(t, 1, 0.3, armL=(5, 4), armR=(5, 4), head=(0, 22, 0)); tb.face("sad")
-        fo = D["folder"]; fo.idle(t, 2, 0.4, armL=(10, 4), armR=(10, 4), head=(0, 14, 0)); fo.face("sad")
-        for c in D["crowd"]:
-            c.face("happy")
-        D["crowd"][1].face("grin")
-
-    def l1(S, t):
-        """One move: Jay with trophy + the only (lumpy) burrito, then drift left to reveal Toby alone where his table was."""
-        lost_base(S, t)
-        jy = D["jay"]; hp = jy.head_pos()
-        tm = w("burrito", 1, "lost") - 0.15
-        u = ease((t - tm) / 0.45)
-        pA = hp + Vector((-0.6, -9.4, 0.2)) + Vector((0.2, 1.0, -0.2)) * ramp(t, sp("lost")[0], tm)
-        gA = hp + Vector((0.9, 0, -1.0))
-        pB, gB = Vector((SX - 10.6, 0.6, 6.4)), Vector((SX - 4.0, 8.0, 4.4))
-        p = pA.lerp(pB, u) + Vector((0.4, 0.3, -0.1)) * ramp(t, tm + 0.45, sp("lost")[1])
-        S.cam(p, gA.lerp(gB, u), lerp(36, 24, u), shake=0.02, t=t)
+        show(D["folder"].root, False)
+        tb = D["toby"]; tb.idle(t, 1, 0.3, armL=(5, 4), armR=(14, 4), head=(0, 22, 0)); tb.face("sad")
+        held_at(tb, "R", along=2.15, off=(0, -0.35, -0.55), rot=(math.pi / 2, 0, math.radians(8)))
+        p0, p1 = Vector((SX - 11.2, 0.0, 6.6)), Vector((SX - 10.4, 0.9, 6.3))
+        cam(S, t, sp("lost")[0], sp("lost")[1], p0, p1, (SX - 4.2, 8.0, 4.4), (SX - 4.6, 8.0, 4.2), lens=24, lens1=26, shake=0.012)
     shot(sp("lost")[0], l1)
 
-    # ---------------- ARMS 22.34-24.52
-    def a1(S, t):
-        kitchen(S, t, dancer=(8.9, 14.2, -15), sweat=True, flour=True)
-        for o in D["tower"]: show(o, False)
-        jay_door(S, t, "grin", trophy=True)
-        toby_counter(t, "fold", "neutral", f=3.0, head=(0, 10, 0))
-        cam(S, t, sp("arms")[0], w("no", 2) - 0.03, (3.4, -1.2, 6.0), (3.9, 0.2, 5.9), (6.2, 9.0, 4.8), lens=28, shake=0.02)
-    shot(sp("arms")[0], a1)
+    # ---------------- GIANT "Midnight. The party made a giant tortilla. Only my wind could fold it."
+    JG = (GT[0] + 8.6, GT[1] - 9.6)                  # the judge dances next to the Dancer at the edge of the party (plants the twist)
 
-    def a2(S, t):
-        kitchen(S, t, dancer=(-6.4, 11.6, 15), sweat=True, flour=True)
-        jay_door(S, t, "grin", trophy=True)
-        tf = w("folded", 1, "arms")
-        if t < tf:
-            c = toby_counter(t, "stand", "neutral", 0.2, head=(0, 2, 0))
-        else:
-            u = eout((t - tf) / 0.3)
-            c = toby_counter(t, "arms", "neutral", 0.2, head=(0, 2 - 4 * u, 0))
-            c.pose(armL=(lerp(62, 78, u), lerp(6, -46, u)), armR=(lerp(62, 70, u), lerp(6, -46, u)), head=(0, -2 * u, 0))
-        for kk, o in enumerate(D["tower"]): show(o, True)
-        cam_face(S, t, c, 7.0, 38, w("no", 2), sp("arms")[1], push=0.9, up=0.2, dz=-1.1, side=0.8)
-    shot(w("no", 2) - 0.03, a2)
+    def judge_party(t, x, y, yaw):
+        jd = D["judge"]; jd.at(x, y, yaw); dance(jd, t - 0.08, faces=("happy", "grin"))
 
-    # ---------------- GIANT 24.52-27.54 (midnight street)
     def gt1(S, t):
         street(S, t, "B_mid")
         g = D["gtt"]; show(g.root, True); g.fold(); g.wrap(0); g.burrito.hide_render = True
         crowd_ring(t, "look")
-        dancer_at(t, GT[0] + 6.5, GT[1] - 10.2, 200)
-        cam(S, t, sp("giant")[0], w("nobody") - 0.05, (GT[0] - 2, 9.4, 25), (GT[0] - 1, 9.6, 18), (GT[0], GT[1] + 1, 0), (GT[0], GT[1] + 2, 1.5),
+        dancer_at(t, GT[0] + 2.6, GT[1] + 10.6, 190)
+        judge_party(t, GT[0] + 5.0, GT[1] + 10.9, 170)
+        cam(S, t, sp("giant")[0], w("giant", 1, "giant") - 0.05, (GT[0] - 2, 9.4, 25), (GT[0] - 1, 9.6, 18), (GT[0], GT[1] + 1, 0), (GT[0], GT[1] + 2, 1.5),
             lens=24, shake=0.015)
     shot(sp("giant")[0], gt1)
 
     def gt2(S, t):
         street(S, t, "B_mid")
         g = D["gtt"]; show(g.root, True); g.wrap(0); g.burrito.hide_render = True
-        tf = w("fold", 1, "giant")
+        tf = w("tortilla", 1, "giant") + 0.45
         g.fold(b=0.2 + 0.06 * (math.sin(t * 9) * 0.5 + 0.5) if t < tf else 0.03)
         crowd_ring(t, "look", skip=(1, 2, 3, 4))
-        dancer_at(t, GT[0] + 7.8, GT[1] - 9.4, 160)
+        dancer_at(t, GT[0] - 2.8, 10.0, 185)
+        judge_party(t, GT[0] + 2.8, 9.9, 175)
         for j, i in enumerate((1, 2, 3, 4)):        # 4 townies pull the near edge (facing the camera), then fall back
             c = D["crowd"][i]
             x = GT[0] - 4.2 + j * 2.8; y = GT[1] - 9.4 + 0.25 * abs(x - GT[0])
@@ -1027,22 +980,44 @@ def make_shots(S):
                 u = eout((t - tf) / 0.35)
                 c.at(x, y - 1.6 * u, 180 + (j - 1.5) * 10, z=0.4 * u, tilt=(-75 * u, 0))
                 c.pose(armL=(130, 30), armR=(130, 30), legL=40 * u, legR=20 * u, head=(0, -10, 0)); c.face("shocked")
-        cam(S, t, w("nobody") - 0.05, sp("giant")[1], (GT[0] + 1.2, GT[1] - 1.0, 8.4), (GT[0] + 1.0, GT[1] - 2.0, 8.0), (GT[0], GT[1] - 10.6, 2.0), lens=24, shake=0.02)
-    shot(w("nobody") - 0.05, gt2)
+        cam(S, t, w("giant", 1, "giant") - 0.05, w("only") - 0.05, (GT[0] + 1.2, GT[1] - 1.0, 8.4), (GT[0] + 1.0, GT[1] - 2.0, 8.0), (GT[0], GT[1] - 10.6, 2.0), lens=24, shake=0.02)
+    shot(w("giant", 1, "giant") - 0.05, gt2)
 
-    # ---------------- YES 27.54-29.17
+    TW = (-2.4, 6.9)                                  # Toby at the kitchen window, looking out at the street
+
+    def gt3(S, t):
+        """On 'Only my wind': outside looking in, Toby at the lit kitchen window, realising."""
+        street(S, t, "B_midK")
+        g = D["gtt"]; show(g.root, True); g.fold(); g.wrap(0); g.burrito.hide_render = True
+        crowd_ring(t, "look")
+        dancer_at(t, 0.6, 4.4, 170)                     # gag: the Dancer is grooving in the lit kitchen behind Toby
+        judge_party(t, *JG, 160)
+        tb = D["toby"]; show(D["sweatband"], True)
+        for o in D["flour"]: show(o, True)
+        tb.at(TW[0], TW[1], 160)
+        tw = w("wind", 1, "giant")
+        r = ramp(t, tw - 0.1, tw + 0.25)
+        tb.idle(t, 1, 0.3, armL=(lerp(10, 40, r), 6), armR=(lerp(10, 40, r), 6), head=(0, lerp(14, -4, r), 0))
+        tb.face("neutral" if t < w("only") + 0.1 else "shocked" if t < w("fold", 1, "giant") else "determined")
+        hp = tb.head_pos()
+        cam(S, t, w("only") - 0.05, sp("giant")[1], hp + Vector((4.2, 10.6, 1.4)), hp + Vector((3.6, 9.2, 1.2)), hp + Vector((1.0, 0, -1.0)),
+            lens=30, lens1=32, shake=0.015)
+    shot(w("only") - 0.05, gt3)
+
+    # ---------------- YES "Jay ran in. Party tonight? Yes."
     def y1(S, t):
         kitchen(S, t, dancer=(8.9, 14.2, -15), sweat=True, flour=True)
+        g = D["gtt"]; show(g.root, True); g.fold(); g.wrap(0); g.burrito.hide_render = True
         for o in D["tower"]: show(o, False)
         jay_door(S, t, "shocked", point=True, panic=True, lean=18)
         toby_counter(t, "stand", "neutral", 0.3, head=(30, 2, 0))
-        bang = w("knocked")
+        bang = w("ran")
         D["door"].rotation_euler = (0, 0, math.radians(-105 * eout((t - bang + 0.1) / 0.18)))
         cam(S, t, sp("yes")[0], w("yes") - 0.3, (3.4, -1.2, 6.0), (3.9, 0.2, 5.9), (6.2, 9.0, 4.8), lens=28, shake=0.03 + 0.06 * (t < bang + 0.3))
     shot(sp("yes")[0], y1)
 
     def y2(S, t):
-        kitchen(S, t, dancer=(-7.6, 11.4, 15), sweat=True, flour=True)
+        kitchen(S, t, dancer=(-1.0, 11.0, 0), sweat=True, flour=True)
         jay_door(S, t, "shocked", point=True, panic=True, lean=18)
         ty = w("yes")
         u = eout((t - (ty - 0.2)) / 0.3)
@@ -1054,7 +1029,7 @@ def make_shots(S):
     shot(w("yes") - 0.3, y2)
 
     # ---------------- REFRAIN 4: the wind folds the giant tortilla (5 cuts)
-    r4 = [x["s"] for x in S.scenes[17]["words"]]
+    r4 = words("refrain4")
     cuts4 = [sp("refrain4")[0]] + r4[1:]
     TB4 = (GT[0], 11.0)
 
@@ -1099,7 +1074,7 @@ def make_shots(S):
     for k in range(5):
         shot(cuts4[k], lambda S, t, k=k: rf4(S, t, k))
 
-    # ---------------- WIN 30.59-32.71
+    # ---------------- WIN "One fold. Biggest burrito ever." (Jay cheers, no trophy: nobody won the contest)
     TBW = (GT[0] - 1.0, 15.6)
 
     def win_base(S, t):
@@ -1110,8 +1085,8 @@ def make_shots(S):
         crowd_ring(t, "cheer", skip=(0, 1, 6, 7))
         dancer_at(t, GT[0] + 2.5, GT[1] + 0.6, -10, z=5.95)
         jy = D["jay"]; jy.at(TBW[0] + 4.2, TBW[1] - 1.0, -25)
-        jy.idle(t, 3, 1.0, armR=(165 + 10 * math.sin(t * 9), 20), armL=(150, 25), head=(0, -10, 0)); jy.face("grin")
-        trophy_at(jy.hand("R", 2.2) + Vector((0, 0, 0.2)), 0, 0.8)
+        s1 = math.sin(t * 9)
+        jy.idle(t, 3, 1.0, armR=(160 + 15 * s1, 20), armL=(160 - 15 * s1, 25), head=(0, -10, 0), bob=0.1 * abs(s1)); jy.face("grin")
         tb = D["toby"]; show(D["sweatband"], True)
         bob = 0.25 * abs(math.sin(t * 5))
         tb.at(TBW[0], TBW[1], 0, z=5.7 + bob)
@@ -1124,46 +1099,77 @@ def make_shots(S):
     def wn1(S, t):
         """One crane: aerial of the street-long burrito, then down to Toby lifted on the crowd's hands."""
         win_base(S, t)
-        tm = w("biggest") + 0.1
+        tm = w("biggest") + 0.05
         u = ease((t - tm) / 0.55)
         pA = Vector((GT[0] + 5.6, 9.6, 31)).lerp(Vector((GT[0] + 5.0, 10.0, 27)), ramp(t, sp("win")[0], tm))
         gA = Vector((GT[0] + 1, GT[1] + 1, 1.0))
-        pB = Vector((TBW[0] + 1.6, 9.0, 5.2)).lerp(Vector((TBW[0] + 1.4, 9.6, 5.4)), ramp(t, tm + 0.55, sp("win")[1]))
+        pB = Vector((TBW[0] + 1.6, 9.0, 5.2)).lerp(Vector((TBW[0] + 1.4, 9.8, 5.4)), ramp(t, tm + 0.55, sp("win")[1]))
         gB = Vector((TBW[0] + 0.8, TBW[1] + 2, 7.6))
         S.cam(pA.lerp(pB, u), gA.lerp(gB, u), lerp(24, 22, u), shake=0.015, t=t)
     shot(sp("win")[0], wn1)
 
-    # ---------------- TEN 32.71-33.87
-    def tn(S, t):
+    # ---------------- TEN "And the judge? A perfect ten." (twist: the judge I blew away scores me anyway)
+    def ten_base(S, t):
         street(S, t)
         crowd_dancefloor(t, skip=(1,))
         dancer_at(t, DF[0] + 0.9, DF[1] - 1.2, -8)
         jd = D["judge"]; jd.at(DF[0] - 2.8, DF[1] - 1.6, 15)
         dance(jd, t - 0.08, faces=("happy", "grin"))
-        tc = w("ten") - 0.1
+        return jd
+
+    def tn1(S, t):
+        ten_base(S, t)
+        cam(S, t, sp("ten")[0], w("a", 1, "ten"), (DF[0] + 3.4, DF[1] - 11.5, 2.2), (DF[0] + 2.6, DF[1] - 9.6, 2.6), (DF[0] - 1.2, DF[1] - 1.4, 4.6),
+            (DF[0] - 1.4, DF[1] - 1.4, 4.4), lens=24, lens1=28, shake=0.02)
+    shot(sp("ten")[0], tn1)
+
+    def tn2(S, t):
+        jd = ten_base(S, t)
+        tc = w("ten", 1, "ten") - 0.1
         if t >= tc:
             u = pop_u(t, tc, 0.2)
             jd.shR.rotation_euler = (math.radians(-160), math.radians(-8), 0)
             show(D["card"], True); D["card"].scale = (u, u, u)
             D["card"].location = jd.hand("R", 2.0) + Vector((0, -0.4, 1.0)); D["card"].rotation_euler = (0, 0, math.radians(8))
-        cam(S, t, sp("ten")[0], sp("ten")[1], (DF[0] - 1.6, DF[1] - 10.0, 5.6), (DF[0] - 1.6, DF[1] - 8.8, 5.6), (DF[0] - 1.4, DF[1], 5.2), lens=30, shake=0.02)
-    shot(sp("ten")[0], tn)
+        cam(S, t, w("a", 1, "ten") - 0.05, sp("ten")[1], (DF[0] - 2.2, DF[1] - 10.0, 5.6), (DF[0] - 2.2, DF[1] - 8.6, 5.6), (DF[0] - 1.9, DF[1], 5.4), lens=30, shake=0.02)
+    shot(w("a", 1, "ten") - 0.05, tn2)
 
-    # ---------------- LOOP 33.87-37.45
+    # ---------------- LOOP "Now I party too. With a tortilla." Toby ON the dance floor between Jay and the Dancer
+    TL = (DF[0] - 1.2, DF[1] + 1.0)                   # Toby on the dance floor
+    KW = Vector((-4.25, 8.0, 6.0))                    # the lit kitchen window (behind him in the last shot)
+    dk = (KW.xy - Vector(TL)).normalized()            # direction Toby -> kitchen window (ground plane)
+    yaw_cam = math.degrees(math.atan2(-dk.x, dk.y))   # yaw that faces AWAY from the kitchen (toward the camera)
+    side = Vector((-dk.y, dk.x))                      # perpendicular (Jay / Dancer either side of Toby)
+
+    def loop_base(S, t, hold=None):
+        street(S, t, "B_win")
+        crowd_dancefloor(t, amt=0.75, skip=(1, 2, 5, 6, 7))
+        tb = D["toby"]; show(D["sweatband"], True)
+        tb.at(TL[0], TL[1], yaw_cam)
+        if hold is None:
+            dance(tb, t, style=2, amt=0.6, faces=("neutral", "neutral"))       # deadpan shoulder shimmy
+        else:
+            present(S, t, hold, tb); tb.face("neutral")
+        jp = Vector(TL) + side * 3.0 + dk * 1.2; dp = Vector(TL) - side * 3.0 + dk * 1.2
+        jy = D["jay"]; jy.at(jp.x, jp.y, yaw_cam - 20); dance(jy, t + 0.4, style=0, amt=0.9, faces=("grin", "happy"))
+        dancer_at(t, dp.x, dp.y, yaw_cam + 20)
+        jd = D["judge"]; jd.at(DF[0] - 5.4, DF[1] + 4.2, yaw_cam + 10); dance(jd, t - 0.08, faces=("happy", "grin"))
+        return tb
+
     def lp1(S, t):
-        """Tonight they party again: the street party is back on, the judge is still dancing next to the Dancer."""
-        street(S, t)
-        crowd_dancefloor(t, amt=0.75)
-        dancer_at(t, DF[0] + 0.9, DF[1] - 1.2, -8)
-        jd = D["judge"]; jd.at(DF[0] - 2.8, DF[1] - 1.6, 15); dance(jd, t - 0.08, faces=("happy", "grin"))
-        cam(S, t, sp("loop")[0], w("i", 1, "loop") - 0.02, (DF[0] - 1.5, DF[1] - 15.0, 6.6), (DF[0] - 1.2, DF[1] - 12.6, 6.0), (DF[0] - 0.8, DF[1] + 1, 4.2), lens=24, shake=0.02)
+        loop_base(S, t)
+        c0 = Vector((TL[0], TL[1], 0)) - Vector((dk.x, dk.y, 0)) * 12.0
+        cam(S, t, sp("loop")[0], w("with", 1, "loop"), c0 + Vector((0, 0, 7.8)), c0 + Vector((dk.x, dk.y, 0)) * 2.2 + Vector((0, 0, 7.0)),
+            (TL[0], TL[1], 3.6), lens=24, shake=0.02)
     shot(sp("loop")[0], lp1)
 
     def lp2(S, t):
-        h2(S, t, w("i", 1, "loop") - 0.02, w("tortilla", 1, "loop") + 0.85)
-    shot(w("i", 1, "loop") - 0.02, lp2)
-
-    shot(w("tortilla", 1, "loop") + 0.85, lambda S, t: hook_wide(S, t, t - S.total))
+        tb = loop_base(S, t, hold=w("tortilla", 1, "loop") - 0.1)
+        hp = tb.head_pos()
+        back = Vector((-dk.x, -dk.y, 0))
+        p0 = hp + back * 8.4 + Vector((0, 0, 1.0)); p1 = hp + back * 6.8 + Vector((0, 0, 0.8))
+        cam(S, t, w("with", 1, "loop") - 0.03, S.total, p0, p1, hp + Vector((0, 0, -1.1)), hp + Vector(((dk.x) * 3, (dk.y) * 3, -0.6)), lens=34, lens1=38, shake=0.015)
+    shot(w("with", 1, "loop") - 0.03, lp2)
 
     shots.sort(key=lambda x: x[0])
     return shots

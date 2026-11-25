@@ -1,75 +1,77 @@
-# Burrito Folder – Animator notes (Agent 2)
+# Burrito Folder – Animator notes (Agent 2) · v2
 
-3D scenes: `scenes3d.py` (Blender via `engine3d/blox.py` + fixed cast from `engine3d/cast.py`). Timeline: `build/timeline.json` (37.45 s, 21 beats).
-Look: same house look as `wishbone-grandma` (blocky toy figures, soft area lights, colourful night sets, confetti).
-**46 camera setups.** Outside the refrains a cut lands every **1.27 s on average** (26 shots, longest 2.1 s). That follows the Director's note on
-wishbone (0.64 s was too hectic). Fast bursts (0.2–0.3 s, one cut per word) happen only on the 4 HUSS refrains and on "Ready. Set. Fold."
+3D scenes: `scenes3d.py` (Blender via `engine3d/blox.py` + fixed cast from `engine3d/cast.py`). Timeline: `build/timeline.json` (**43.34 s, 17 beats**, paced voice).
+Look: unchanged house look (blocky toy figures, soft area lights, colourful night sets, confetti), same sets and cast as v1.
+**46 camera setups.** Outside the refrains a cut lands every **~1.4 s on average** (26 shots). The longest shots are the train montage
+(2.9 s, but it has 3 light changes, one per sentence) and the win crane (2.4 s, one continuous move). Fast bursts (one cut per word) happen only on the 4 HUSS refrains.
 Captions are drawn at y≈1290/1920. Key faces sit in the upper 25–50 % and the POV tortilla sits above the caption band.
-Scene: **650 objects** (456 meshes). Draft still: **~9.5 s/frame** locally (res 40 %, 4 samples, 2 CPU cores), plus ~55 s one-off scene build.
+Scene: **639 objects** (448 meshes; v2 removed the blanket burrito, Jay's lumpy burrito and Jay's contest table). Draft still: ~18 s/frame locally (res 40 %, 4 samples, 2 CPU cores), plus ~60 s one-off scene build.
+
+## v2 changes (script_v2 → script.json)
+- Removed beats `blanket`, `plants`, `judge`, `arms` and their shots. `jay1` now comes after `refrain2`.
+- Refrain beats are looked up by beat id, not by index (`words("refrain1")`), so reordering the script can't break them.
+- **Plants gag** moved into `three`: the wide on "wind" shows the plants bending away from Toby, the poster flapping, flour and the Dancer leaning back.
+- **Jay is not a contestant.** He cheers in the front row of the contest crowd (glow necklace) and is shocked with the crowd during refrain 3 and `blew`. Only 2 tables on stage.
+- **`lost`**: Toby alone where his table was, one tortilla hanging from his hand, sad. Judge spot empty, crowd gone, Dancer still dancing on the stage.
+- **`giant`** plants the twist: the judge dances next to the Dancer at the edge of the party in both street shots. On "Only my wind" we cut to Toby at the kitchen window, seen from the street (shocked → determined).
+- **Nobody holds the trophy** any more (it stays on its stand at the contest). At `win` Jay just cheers.
+- **`ten`** split into two shots: a low wide that finds the judge ("And the judge?"), then the two-shot where he pops the 10 card on "ten".
+- **`loop`**: Toby ON the dance floor between Jay and the Dancer (deadpan shimmy), then a CU on the same axis: he lifts one flat tortilla exactly like the hook, the lit kitchen window behind him, slow push toward it. The next frame (the hook) is the reverse angle from inside that window.
 
 ## Fixed cast (cast.py, unchanged looks)
-- **Toby** = the hero "I" (`Toby()`). Clip props only: white sweatband over the beanie and flour patches on the sleeves from `train` on. Rolled into a blue blanket at `blanket`.
-- **Jay** (`Jay()`) + a green glow-stick necklace (prop). Holds the Golden Tortilla trophy from `lost` on.
-- **Dancer** (`Dancer().dance(t)` every frame) appears in **every set** and in most shots:
-  outside the kitchen window (hook, POV refrains, train, blanket, wind) · through the back door behind Jay · on the stage behind the contestants ·
-  on the dance floor (judge landing, "He stayed", "ten", loop) · at the edge of the giant tortilla · **dancing on top of the street-long burrito** (win).
-- **Judge** (this clip only): bald, grey side hair and big moustache, navy suit, round belly, red sash, whistle, clipboard, red/white start flag, "10" card.
-  **Main gag:** he lands next to the Dancer and copies his moves with the new `dance(judge, t)`. He is still dancing at "ten" and in the loop.
-- 8 generic `Townie(i)` + 1 folder. The same people get re-placed in every set (cheap, and the crowd stays consistent).
+- **Toby** = the hero "I". Clip props: white sweatband over the beanie and flour patches on the sleeves from `train` on.
+- **Jay** + a green glow-stick necklace (prop). No trophy in v2.
+- **Dancer** (`Dancer().dance(t)` every frame) is in every shot except the poster insert, the low CU at `yes` and some refrain cuts (same as v1): outside the kitchen window (hook, POV refrains, goal, train, three) · through the back door behind Jay ·
+  on the stage behind the contestants · in the back of the crowd on the reverse angles · at the edge of the giant tortilla · grooving in the lit kitchen behind Toby (window shot) ·
+  **dancing on top of the street-long burrito** (win) · on the dance floor (ten, loop).
+- **Judge** (this clip only): bald, grey moustache, navy suit, red sash, whistle, clipboard, start flag, "10" card. Copies the Dancer's moves with `dance(judge, t)` from `giant` on.
+- 8 generic `Townie(i)` + 1 rival folder, re-placed in every set.
 
-## Sets (world layout)
+## Sets (world layout, unchanged)
 | Set | Where | Contents |
 |---|---|---|
-| A Kitchen (night / blue dawn / bright noon / morning) | x 0 | Back wall with a **big window + back door onto the party street**, island with tortilla stack, bowls, **burrito tower (Jenga style, grows)**, foldable tortilla; fridge with GOLDEN TORTILLA / SATURDAY poster (hinged, flaps in the wind); 3 potted plants on the sill (bend in the wind); clock (6:00 / 12:00 / 3:00 in the training montage); hanging lamp; roof (so street aerials don't look into the room) |
-| B Party street | right behind the kitchen (road y 12–32) | Far houses with lit windows, string lights (7 strands), poles, LED dance floor (flashes), 2 speakers (cones pump), endless confetti rain, moon + night-sky backdrop. Midnight: **street-sized tortilla** (r 9) that folds flap by flap, then pops into a **30-stud burrito** |
-| C Contest stage | x 200 | Stage, GOLDEN TORTILLA banner (whips in the wind), 3 folding tables, trophy pedestal, plaza tiles, crowd, dusk backdrops both ways, string lights |
+| A Kitchen (night / blue dawn / bright noon) | x 0 | Back wall with a big window + back door onto the party street, island with tortilla stack, burrito tower (grows), foldable tortilla; fridge with GOLDEN TORTILLA / SATURDAY poster (flaps in the wind); 3 potted plants on the sill (bend in the wind); clock; hanging lamp |
+| B Party street | right behind the kitchen | Far houses, string lights, LED dance floor, speakers, confetti rain, night sky. Midnight: street-sized tortilla → 30-stud burrito |
+| C Contest stage | x 200 | Stage, GOLDEN TORTILLA banner, 2 folding tables, trophy pedestal, plaza, crowd, dusk backdrops |
 
-## Shot list
+## Shot list (v2)
 | Beat | Time (s) | Shot | Action / faces |
 |---|---|---|---|
-| hook | 0.00–1.39 | Medium push-in, kitchen at night | Toby (deadpan) behind the island; big window behind him with the whole street party, **Dancer framed left of Toby**, confetti, lights. Moving at 0.0 |
-| | 1.39–2.38 | CU Toby | On "tortilla" he lifts one flat tortilla to chest height with both hands, facing camera (face stays clear) |
-| refrain1 | 2.38–3.42 | **POV ×5**, one cut per HUSS | Fold bottom, left, right, top, then the burrito pops; flour puff; party + Dancer in the window above |
-| jay1 | 3.42–4.71 | Medium on the back door | Jay leans in grinning ("Party tonight?"), Dancer behind him in the street |
-| | 4.71–5.68 | CU Toby | Head shake on "No", keeps folding |
-| goal | 5.68–7.34 | Push-in to the fridge poster | GOLDEN TORTILLA, trophy picture, SATURDAY |
-| train | 7.34–8.79 | One locked medium, 3 light states | Blue dawn (clock 6) → bright noon (clock 12) → night, asleep standing (sleepy face, head tilted), hands still folding; tower grows |
-| blanket | 8.79–9.65 | High angle, morning | Toby rolled up in a blue blanket burrito on the floor, blinks; Dancer in the window |
-| refrain2 | 9.65–10.67 | **POV ×5** | A whole burrito per HUSS (4 flaps in 0.15 s), speed lines, tower grows |
-| three | 10.67–12.50 | Front-left medium, push | Hands speed up on fast / faster / so fast (3 → 7 → 14 Hz); wind lines start |
-| plants | 12.50–14.02 | Wide | On "wind": gust, flour cloud, poster flaps, **plants bend away to both sides**, crowd and Dancer outside lean back; Toby deadpan |
-| contest | 14.02–14.80 | Stage wide from over the crowd | Judge raises the flag on Ready / Set, drops it on Fold; Toby, folder, Jay at their tables; trophy on the pedestal |
-| refrain3 | 14.80–15.82 | **5 cuts**: Toby low CU / hands blur with tortillas lifting / crowd reverse (hats fly) / judge CU / wide | Banner whips, wind lines, crowd shocked |
-| blew | 15.82–16.89 | Wide from stage-left | Tortillas fly off like frisbees; judge braces |
-| | 16.89–18.13 | Medium, tilt up | Toby's table tumbles away on "table"; on "judge" he lifts off, clipboard first, out of frame top-right |
-| judge | 18.13–19.62 | Street, dance floor | Judge drifts down beside the Dancer, lands with a squash, looks around |
-| | 19.62–20.42 | Two-shot | **"He stayed."** Judge copies the Dancer's dance, happy |
-| lost | 20.42–22.34 | One move | Jay grins with trophy and his lumpy burrito on a plate → drift left to Toby alone where his table was (sad) on "left." |
-| arms | 22.34–23.09 | Door medium | Jay with the trophy: "Party tonight?" |
-| | 23.09–24.52 | CU Toby | "No. I folded. My arms." Arms cross on "folded", deadpan |
-| giant | 24.52–26.59 | High wide, crane down (midnight) | Street-sized tortilla with a heap of filling, crowd around it; Dancer at the edge |
-| | 26.59–27.54 | Medium from over the tortilla | 4 townies pull the edge (angry), fall over backwards on "fold" |
-| yes | 27.54–28.54 | Door medium | Door bangs open; Jay panicked, points at the street |
-| | 28.54–29.17 | Low CU Toby | Pulls the sweatband down: "Yes." (determined) |
-| refrain4 | 29.17–30.59 | **5 cuts**: POV arms blur / high wide / crowd CU (hats fly) / low angle up / wide | Wind folds the giant tortilla flap by flap; on the 5th HUSS it pops into the street-long burrito |
-| win | 30.59–32.71 | One crane | Aerial of the burrito (Dancer dancing on top, confetti) → down to Toby held up on the crowd's hands, tiny smile; Jay cheers with the trophy |
-| ten | 32.71–33.87 | Dance floor two-shot | Judge still dancing next to the Dancer, pops up a **10** card on "ten" |
-| loop | 33.87–35.02 | Street wide push | "Tonight they party again": dance floor packed, judge still there |
-| | 35.02–36.22 | CU Toby | Same move as the hook CU: "I have a tortilla." |
-| | 36.22–37.45 | = hook frame | Same push path as 0.0 (continuous), ends exactly where frame 0 starts → seamless loop |
+| hook | 0.00–1.83 | Medium push-in, kitchen at night | Toby deadpan behind the island; the party + Dancer through the big window. Moving at 0.0 |
+| | 1.83–2.98 | CU Toby | On "I have a tortilla" he lifts one flat tortilla to the camera |
+| refrain1 | 2.98–4.61 | **POV ×5**, one cut per HUSS | Fold bottom, left, right, top, pop; flour puff; party + Dancer in the window |
+| goal | 4.61–5.30 | Wide on the fridge, drifting in | Fridge with the poster, Dancer through the window strip ("Saturday is the…") |
+| | 5.30–6.80 | Insert push-in, holds on the trophy picture | GOLDEN TORTILLA / trophy / SATURDAY ("…burrito contest.") |
+| train | 6.80–9.68 | One locked medium, 3 light states (cut on each sentence) | Blue dawn (clock 6) → bright noon (clock 12) → night, asleep standing, hands still folding; tower grows |
+| refrain2 | 9.68–11.35 | **POV ×5** | A whole burrito per HUSS, speed lines, tower grows |
+| jay1 | 11.35–13.29 | Medium on the back door | Jay leans in grinning ("Party tonight?"), Dancer behind him in the street |
+| | 13.29–14.52 | CU Toby | Head shake on "Not", keeps folding; head and eyes flick to the fridge poster on "win" (determined) |
+| three | 14.52–15.38 | Front-left medium, push | Hands at 3 Hz on the first "Faster" |
+| | 15.38–16.87 | Front-right medium, push + roll | 7 Hz on the second "Faster", 14 Hz blur on "So fast", wind lines start |
+| | 16.87–17.70 | Wide (kitchen + window) | On "wind": gust, flour cloud, **plants bend away**, poster flaps, Dancer + crowd outside lean back; Toby deadpan |
+| contest | 17.70–18.55 | Stage wide over the crowd | "Saturday." Banner, Toby + folder at their tables, judge, trophy on its stand, Jay in the front row |
+| | 18.55–19.84 | Judge medium | Flag up on "Ready", higher on "Set" |
+| | 19.84–20.56 | Reverse from the stage | Flag drops on "Fold" in the foreground; **Jay cheering in the front row**; Dancer behind him |
+| refrain3 | 20.56–22.22 | **5 cuts**: Toby low CU / Toby blur / crowd reverse (hats fly, Jay shocked) / judge CU / wide | Banner whips, wind lines, crowd shocked |
+| blew | 22.22–24.19 | Wide from stage-left | Tortillas fly off like frisbees on "tortillas" |
+| | 24.19–26.00 | Medium, tilt up | Toby's table tumbles away on "table"; on "judge" he lifts off, clipboard first, out of frame top-right |
+| lost | 26.00–27.00 | Wide, slow drift | "I lost." Toby alone on the empty stage, one tortilla hanging from his hand, sad; Dancer still dancing behind |
+| giant | 27.00–28.43 | High wide, crane down (midnight) | Street-sized tortilla, crowd around it; **Dancer + judge dancing at the edge** |
+| | 28.43–29.75 | Medium from over the tortilla | 4 townies pull the edge, fall over backwards; Dancer + judge dancing behind them |
+| | 29.75–31.41 | From the street into the kitchen window | Toby at the window looking out: shocked on "Only my wind", determined on "fold it"; Dancer grooving in the kitchen behind him |
+| yes | 31.41–33.25 | Door medium | Door bangs open on "ran"; Jay panicked, points at the street (giant tortilla visible outside) |
+| | 33.25–34.19 | Low CU Toby | Pulls the sweatband down: "Yes." (determined) |
+| refrain4 | 34.19–35.86 | **5 cuts**: POV arms blur / high wide / crowd CU (hats fly) / low angle up / aerial | The wind folds the giant tortilla flap by flap; on the 5th HUSS it pops into the street-long burrito |
+| win | 35.86–38.22 | One crane | Aerial of the burrito (Dancer dancing on top, confetti) → down to Toby held up on the crowd's hands, tiny smile; Jay cheers (no trophy) |
+| ten | 38.22–39.33 | Low wide push on the dance floor | "And the judge?" The judge dancing next to the Dancer |
+| | 39.33–40.48 | Two-shot | Judge pops up the **10** card on "ten" without missing a step |
+| loop | 40.48–41.88 | Wide from the far side of the dance floor | "Now I party too." Toby deadpan shimmy between Jay and the Dancer; judge in the crowd; lit kitchen window far behind |
+| | 41.88–43.34 | CU Toby, same axis, slow push toward the kitchen window | "With a tortilla." Lifts one flat tortilla exactly like the hook → cuts to the hook (reverse angle from inside the window) |
 
 ## Motion rules used
 - Everyone in shot moves all the time: the Dancer's loop, crowd dancing at amt 0.55–0.75 so the Dancer stands out, `idle()` breathing and drift, folding arms at 3–16 Hz.
 - Every shot has a push or drift plus a small shake. Refrains and wind shots add `WindFX` speed lines and flying bits, extra shake and Dutch roll.
-- Cuts land on words via `S.wt(word, n, beat)` (each HUSS, "No", "Golden", "wind", "table", "judge", "He", "burrito", "nobody", "yes", "biggest", "I").
-
-## Additions to the engine (reusable)
-**blox.py:** `prism()` (extruded polygon), `capsule()` (burrito / rounded cylinder with toasted spots), **`Tortilla`** (a disc that folds in 4 flaps, `fold(b,l,r,t)`,
-`wrap(u)` pops the finished burrito in, `flap_tip()` for hands, works at any scale incl. the street-sized one), `tortilla_disc()`, `folding_table()`,
-`potted_plant()` (with a lean pivot for wind), `speaker()` (generic, pumping cones), `light_strand()` (string lights + wire as ONE object),
-**`ConfettiRain`** (endless falling confetti as one mesh, seamless wrap), **`WindFX`** (camera-space speed lines + flying bits), `house_lite()` (house as one mesh);
-Blox extras `sash`, `belly`, `glow` (glow necklace), `whistle`, `bigmustache`.
-**cast.py:** `dance(figure, t)` (any figure copies the Dancer's moves; `Dancer.dance` now uses it, same moves as before) and `Townie(i)` (generic crowd member, same look for the same i).
+- Cuts land on words via `S.wt(word, n, beat)` (each HUSS, "burrito", "at", "in", "Not", "Faster", "wind", "Ready", "Fold", "The", "Only", "Yes", "A", "With").
 
 ## Preview stills
-`out/stills/t*.png`: 62 stills from 0.0 to 37.4 s, including 0.0/0.5/1.0/2.0 and every refrain cut.
+`out/stills/t*.png` (captioned): 57 stills from 0.0 to 43.2 s, including 0.0/0.5/1.0/2.0 and at least one inside every beat.

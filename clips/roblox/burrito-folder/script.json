@@ -16,9 +16,9 @@
    "text": "My town has a party every night. I have a tortilla.",
    "hl": [
     "party",
-    "tortilla."
+    "tortilla"
    ],
-   "see": "Town street at night seen through the hero's kitchen window: confetti, lights, the whole town dancing outside (dancing NPC front and centre). Inside, hero stands deadpan at the counter holding up one flat tortilla."
+   "see": "UNCHANGED. Kitchen at night, the whole town dancing outside the big window (Dancer framed left of Toby). On 'tortilla' Toby lifts one flat tortilla to camera, deadpan."
   },
   {
    "id": "refrain1",
@@ -27,46 +27,27 @@
    "hl": [
     "huss"
    ],
-   "see": "POV hands fold a burrito, one fast cut per HUSS (fold left, fold right, tuck, roll, done); flour puffs; giant text HUSS!"
-  },
-  {
-   "id": "jay1",
-   "beat": "jay1",
-   "text": "Every night, Jay asks. Party tonight? No. I fold.",
-   "hl": [
-    "jay,",
-    "fold."
-   ],
-   "see": "Kitchen back door: Jay in party mode (orange shirt, glow necklace) leans in grinning. Hero shakes head, keeps folding without looking up."
+   "see": "UNCHANGED. POV hands fold one burrito, one cut per HUSS; flour puff; party in the window above. Spoken fast, one breath."
   },
   {
    "id": "goal",
    "beat": "goal",
-   "text": "Saturday is the Golden Tortilla. Best folder wins.",
+   "text": "Saturday is the burrito contest.",
    "hl": [
-    "golden",
-    "wins."
+    "saturday",
+    "contest"
    ],
-   "see": "Poster taped to the fridge: a shiny gold tortilla trophy, GOLDEN TORTILLA, SATURDAY (no brand). Push-in to the trophy picture."
+   "see": "UNCHANGED. Push-in to the fridge poster: GOLDEN TORTILLA, trophy picture, SATURDAY. Hold the trophy picture a beat longer so the goal reads."
   },
   {
    "id": "train",
    "beat": "train",
-   "text": "I fold at dawn. At noon. In my sleep.",
+   "text": "I train at dawn. At noon. In my sleep.",
    "hl": [
-    "dawn.",
-    "sleep."
+    "dawn",
+    "sleep"
    ],
-   "see": "Three quick shots in the kitchen: blue dawn light folding; bright noon light folding; night, hero asleep standing at the counter, hands still folding."
-  },
-  {
-   "id": "blanket",
-   "beat": "blanket",
-   "text": "I woke up as a burrito.",
-   "hl": [
-    "burrito."
-   ],
-   "see": "Morning, kitchen floor: hero rolled up tight in his blanket, perfect burrito tuck, only the beanie and deadpan face sticking out. Blinks."
+   "see": "UNCHANGED. Locked medium, three light states: blue dawn (clock 6) / bright noon (clock 12) / night, asleep standing, hands still folding. One state per sentence."
   },
   {
    "id": "refrain2",
@@ -75,35 +56,37 @@
    "hl": [
     "huss"
    ],
-   "see": "POV hands folding faster, motion blur, tortillas stacking up; giant text HUSS!"
+   "see": "UNCHANGED. POV hands, a whole burrito per HUSS, speed lines, tower grows. Spoken fast, one breath."
+  },
+  {
+   "id": "jay1",
+   "beat": "jay1",
+   "text": "Jay asks. Party tonight? Not until I win.",
+   "hl": [
+    "jay",
+    "win"
+   ],
+   "see": "MOVED (was before goal). Back door: Jay in party mode leans in grinning on 'Party tonight?'. CU Toby: shakes his head on 'Not', keeps folding, eyes flick to the fridge poster on 'win'."
   },
   {
    "id": "three",
    "beat": "three",
-   "text": "I fold fast. Faster. So fast it makes wind.",
+   "text": "Faster. Faster. So fast it makes wind.",
    "hl": [
-    "faster.",
-    "wind."
+    "faster",
+    "wind"
    ],
-   "see": "Over-shoulder at the counter: hands speed up each word; on 'wind' a gust blasts through the kitchen, papers and the fridge poster flap."
-  },
-  {
-   "id": "plants",
-   "beat": "plants",
-   "text": "The plants lean away from me.",
-   "hl": [
-    "plants"
-   ],
-   "see": "Wide: every potted plant on the kitchen windowsill is bent hard away from the hero. Hero deadpan in the middle."
+   "see": "MERGED with old 'plants' shot. Front-left medium: hands speed up on each 'Faster' (3 then 7 Hz), then 14 Hz on 'So fast'. On 'wind' cut to the wide: gust, flour cloud, poster flaps, plants bend away, Dancer outside leans back. This is the setup for everything after, so the wind must read clearly."
   },
   {
    "id": "contest",
    "beat": "contest",
-   "text": "Ready. Set. Fold.",
+   "text": "Saturday. Ready. Set. Fold.",
    "hl": [
-    "fold."
+    "saturday",
+    "fold"
    ],
-   "see": "Competition stage on the town square, GOLDEN TORTILLA banner, crowd watching. Row of folders at tables incl. hero and Jay. Judge raises a flag: one cut per word."
+   "see": "Stage wide on 'Saturday' (GOLDEN TORTILLA banner, crowd), then judge raises the flag on Ready / Set, drops it on Fold. CHANGE: Jay is NOT a contestant any more; he cheers in the front row of the crowd (party hat, glow necklace)."
   },
   {
    "id": "refrain3",
@@ -112,66 +95,45 @@
    "hl": [
     "huss"
    ],
-   "see": "Hero folds at full speed, fast cuts from every angle; the wind grows, the banner whips; giant text HUSS!"
+   "see": "UNCHANGED. Five fast cuts at full speed: banner whips, hats fly, crowd shocked. Spoken fast, one breath."
   },
   {
    "id": "blew",
    "beat": "blew",
-   "text": "My wind took the tortillas. The table. The judge.",
+   "text": "My wind blew away the tortillas. The table. The judge.",
    "hl": [
-    "tortillas.",
-    "judge."
+    "tortillas",
+    "judge"
    ],
-   "see": "Wind blasts off the stage: tortillas fly like frisbees, then the whole table tumbles away, then the judge lifts off and floats out of frame, clipboard first."
-  },
-  {
-   "id": "judge",
-   "beat": "judge",
-   "text": "The judge landed at the party. He stayed.",
-   "hl": [
-    "party.",
-    "stayed."
-   ],
-   "see": "Town street party: judge drifts down onto the dance floor right next to the dancing NPC, looks around, then copies his dance."
+   "see": "UNCHANGED. Tortillas fly like frisbees / the table tumbles away / the judge lifts off, clipboard first, out of frame top-right toward the town."
   },
   {
    "id": "lost",
    "beat": "lost",
-   "text": "Jay won. His was the only burrito left.",
+   "text": "I lost.",
    "hl": [
-    "won.",
-    "only"
+    "lost"
    ],
-   "see": "Stage: Jay holds the gold tortilla trophy, his sad lumpy burrito on a plate. Hero stands at an empty spot where his table used to be."
-  },
-  {
-   "id": "arms",
-   "beat": "arms",
-   "text": "Party tonight? No. I folded. My arms.",
-   "hl": [
-    "folded.",
-    "arms."
-   ],
-   "see": "Kitchen at night: Jay (trophy under his arm) at the door asking. Hero at the counter folds his arms, deadpan; a beat of silence."
+   "see": "REWRITTEN (Jay no longer wins). Reuse old 14b: wide, Toby alone on the empty stage where his table was, holding one tortilla, sad-deadpan. Empty judge spot, trophy still on its stand. Hold ~1 s of silence feel."
   },
   {
    "id": "giant",
    "beat": "giant",
-   "text": "Midnight. The party made a giant tortilla. Nobody could fold it.",
+   "text": "Midnight. The party made a giant tortilla. Only my wind could fold it.",
    "hl": [
     "giant",
-    "nobody"
+    "wind"
    ],
-   "see": "Town street at midnight: a tortilla as big as the street lies on the road, filling heaped in the middle; ten townspeople pull at the corners and fail."
+   "see": "Street at midnight: tortilla as big as the street, filling heaped in the middle; townies pull the edges and fall over. PLANT THE TWIST: the judge (from 'blew') is on the dance floor in the background, dancing next to the Dancer. On 'Only my wind' cut to Toby at the kitchen window looking out at it, realising."
   },
   {
    "id": "yes",
    "beat": "yes",
-   "text": "Jay knocked. Party tonight? Yes.",
+   "text": "Jay ran in. Party tonight? Yes.",
    "hl": [
-    "yes."
+    "yes"
    ],
-   "see": "Kitchen back door: Jay, panicked, points outside. Hero puts on a sweatband over his beanie: first ever 'yes'."
+   "see": "UNCHANGED shots. Door bangs open, Jay out of breath points at the street. Low CU Toby pulls the sweatband down: 'Yes.' First yes ever."
   },
   {
    "id": "refrain4",
@@ -180,40 +142,41 @@
    "hl": [
     "huss"
    ],
-   "see": "Street: hero in the middle of the giant tortilla, arms a blur; the wind lifts the huge edges and folds them over; crowd's hair blows back; giant text HUSS!"
+   "see": "UNCHANGED. Wind folds the giant tortilla flap by flap; on the fifth HUSS it pops into the street-long burrito. Spoken fast, one breath."
   },
   {
    "id": "win",
    "beat": "win",
-   "text": "One fold. The biggest burrito in history.",
+   "text": "One fold. Biggest burrito ever.",
    "hl": [
-    "biggest",
-    "history."
+    "biggest"
    ],
-   "see": "Wide aerial: one perfect burrito as long as the street; the town cheers and lifts the hero on their shoulders, confetti."
+   "see": "UNCHANGED. Aerial of the street-long burrito (Dancer on top, confetti) then down to Toby on the crowd's hands, tiny smile, Jay cheering."
   },
   {
    "id": "ten",
    "beat": "ten",
-   "text": "The judge gave me a ten.",
+   "text": "And the judge? A perfect ten.",
    "hl": [
-    "ten."
+    "judge",
+    "ten"
    ],
-   "see": "Judge on the dance floor, still dancing next to the dancing NPC, holds up a 10 card without stopping."
+   "see": "UNCHANGED. Dance floor two-shot: the judge still dancing next to the Dancer pops up a 10 card on 'ten'. This is the twist: I lost the contest, but the judge I blew away scored me anyway."
   },
   {
    "id": "loop",
    "beat": "loop",
-   "text": "Tonight they party again. I have a tortilla.",
+   "text": "Now I party too. With a tortilla.",
    "hl": [
-    "tortilla."
+    "party",
+    "tortilla"
    ],
-   "see": "Back in the kitchen, night: the party outside the window (same framing as the hook). Hero, deadpan, holds up one flat tortilla."
+   "see": "CHANGED. Street party, Toby ON the dance floor between Jay and the Dancer, deadpan, holding up one flat tortilla (same pose as the hook). End on a push toward the lit kitchen window so it cuts cleanly back into the hook frame."
   }
  ],
  "youtube": {
-  "title": "I folded burritos so fast it made wind",
-  "description": "My whole town parties every night. I stay home and train to be the best burrito folder alive.\nA made-up story.",
+  "title": "I folded so fast I blew away the judge",
+  "description": "My whole town parties every night. I stay home and fold burritos for the big contest. It did not go to plan.\nA made-up story.",
   "hashtags": [
    "#storytime",
    "#burrito",
