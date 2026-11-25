@@ -17,7 +17,7 @@ permissions:
   contents: write
 
 concurrency:
-  group: render3d-${{ github.ref }}
+  group: render3d-${{ github.ref }}-${{ github.event.inputs.clip || github.sha }}   # one queue per clip -> clips render in parallel
   cancel-in-progress: false
 
 env:
