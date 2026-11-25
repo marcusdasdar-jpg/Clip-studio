@@ -1,0 +1,188 @@
+{
+ "title": "Eleven coats",
+ "slug": "eleven-coats",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "PUFF",
+ "hook_overlay": "I WEAR ELEVEN COATS",
+ "transitions": "cut",
+ "fictional": true,
+ "post_window": "Wed 2026-12-02 or Thu 2026-12-03, 15:00 ET (first cold school mornings after the break; works all winter)",
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "At my school, nobody wears a coat. I wear eleven.",
+   "hl": [
+    "coat.",
+    "eleven."
+   ],
+   "see": "Split frame from 0.0 s: school front steps on a cold blue morning, kids in T-shirts and hoodies (no coats) on the left, Dancer among them; Toby on the right, already a puffy stack of coats, mustard beanie on top. On 'eleven' push in on Toby, deadpan."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Puff, puff, puff, puff, puff.",
+   "hl": [
+    "Puff,"
+   ],
+   "see": "POV hands pull on coats, one coat per PUFF, five quick cuts; the sleeves get fatter each cut. Spoken fast, one breath."
+  },
+  {
+   "id": "jay1",
+   "beat": "jay1",
+   "text": "Jay says, not cool. I say, never cold.",
+   "hl": [
+    "cool.",
+    "cold."
+   ],
+   "see": "Jay (orange shirt, red cap, no coat, arms crossed, shivering a little) shakes his head on 'not cool'. CU Toby, calm, steam breath, on 'never cold'."
+  },
+  {
+   "id": "train",
+   "beat": "train",
+   "text": "I train every morning. A coat, a coat on my coat, a sleeping bag with sleeves.",
+   "hl": [
+    "train",
+    "sleeves."
+   ],
+   "see": "Hallway at home with a full coat rack, dawn light, a stopwatch on the shelf. One coat / a coat over the coat / a quilted sleeping bag with sleeves sliding on. One state per phrase."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Puff, puff, puff, puff, puff.",
+   "hl": [
+    "Puff,"
+   ],
+   "see": "Same POV, faster, five coats; Toby visibly rounder after each PUFF (scale torso/arms per hit)."
+  },
+  {
+   "id": "mom",
+   "beat": "mom",
+   "text": "Mom says I look warm. Mom is right.",
+   "hl": [
+    "warm.",
+    "right."
+   ],
+   "see": "Mom (generic, warm sweater) in the doorway with a mug, nods on 'warm'. Toby, now very round, gives a tiny nod back on 'right'."
+  },
+  {
+   "id": "round",
+   "beat": "round",
+   "text": "I got rounder, and rounder, then I was a ball.",
+   "hl": [
+    "rounder,",
+    "ball."
+   ],
+   "see": "Three steps in the hallway mirror: rounder / rounder / a near-perfect ball with the mustard beanie on top and tiny feet."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Puff, puff, puff, puff, puff.",
+   "hl": [
+    "Puff,"
+   ],
+   "see": "The eleventh coat goes on; on the fifth PUFF Toby pops into a full ball. Spoken fast, one breath."
+  },
+  {
+   "id": "bus",
+   "beat": "bus",
+   "text": "Monday, I did not fit through the bus door.",
+   "hl": [
+    "fit",
+    "door."
+   ],
+   "see": "Bus stop at dawn, frost on the grass (no snow, no brand on the bus). Toby wedged in the bus door, stuck, kids inside staring; Dancer dancing at the stop behind."
+  },
+  {
+   "id": "roll",
+   "beat": "roll",
+   "text": "The bus left. I rolled to school. Not cool.",
+   "hl": [
+    "rolled",
+    "cool."
+   ],
+   "see": "Bus doors close, bus drives off. Toby rolls along the SIDEWALK (never the road) toward school; Jay at the bus window with a facepalm on 'Not cool.'"
+  },
+  {
+   "id": "party",
+   "beat": "party",
+   "text": "Friday, at Jay's backyard party, the heater died.",
+   "hl": [
+    "party,",
+    "died."
+   ],
+   "see": "Friday night, Jay's backyard: string lights, everyone in T-shirts dancing. A generic patio heater flickers and dies on 'died' (no open fire)."
+  },
+  {
+   "id": "froze",
+   "beat": "froze",
+   "text": "Everybody froze. Nobody had a coat, except me.",
+   "hl": [
+    "froze.",
+    "me."
+   ],
+   "see": "Everybody stops and shivers, frost on Jay's cap, the Dancer dances slower. Wide: Toby the round coat ball in the middle, warm and calm, on 'except me'."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Puff, puff, puff, puff, puff.",
+   "hl": [
+    "Puff,"
+   ],
+   "see": "Reverse refrain: Toby unzips, one coat flies off per PUFF to a friend, he gets thinner each hit. Spoken fast, one breath."
+  },
+  {
+   "id": "share",
+   "beat": "share",
+   "text": "I unzipped. Eleven coats, eleven friends.",
+   "hl": [
+    "unzipped.",
+    "friends."
+   ],
+   "see": "Montage: eleven friends catching and zipping coats. Back to normal-size Toby in one coat and the beanie."
+  },
+  {
+   "id": "dancer",
+   "beat": "dancer",
+   "text": "The dancing guy got the puffiest one. He never stopped.",
+   "hl": [
+    "puffiest",
+    "stopped."
+   ],
+   "see": "PAYOFF: the Dancer gets the biggest, puffiest coat (round as Toby was) and keeps dancing in it, sunglasses on."
+  },
+  {
+   "id": "cool",
+   "beat": "cool",
+   "text": "Jay zipped up and said, cool.",
+   "hl": [
+    "cool."
+   ],
+   "see": "Jay zips his coat up to the chin, small grin, says 'cool' to Toby."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Now nobody takes them off.",
+   "hl": [
+    "nobody",
+    "off."
+   ],
+   "see": "Monday at the school steps, every kid in a puffy coat (Dancer still dancing). Push toward Toby in one coat, framed like the hook so it cuts back into frame 0."
+  }
+ ],
+ "youtube": {
+  "title": "I got too puffy for the school bus",
+  "description": "At my school, nobody wears a coat. I wear eleven. It did not go to plan, until Friday night.\nA made-up story. Coat or no coat?",
+  "hashtags": [
+   "#storytime",
+   "#winter",
+   "#shorts"
+  ]
+ }
+}

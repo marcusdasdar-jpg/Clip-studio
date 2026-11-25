@@ -168,3 +168,9 @@ Svagt: POV-skuddene i omkvædene ligner hinanden; slædebakke-totalen har små f
 **Motor:** `engine3d/tts_paced.py` – sætning for sætning, pauser 0,36/0,46 s, omkvæd = ét "Huss!" pitchet +4 halvtoner ×5 (~1,6 s).
 **burrito-folder v2: manus 8/10.** Én rygrad: mål (lørdagens konkurrence) → træning → "Not until I win" → vinden blæser dommeren væk → taber → kæmpetortilla kun hans vind kan folde → første "Yes" → dommeren giver ti. 150 → 113 ord, 43,3 s. Animation (57 stills): 8/10 – dommeren plantet i baggrunden ved `giant`, Jay vinder ikke længere (sidespor væk). Svagt: sidste nærbillede har grønligt lys på Toby.
 **wishbone-grandma / snow-shovel:** skåret til ~43–44 s (150→130 / 147→135 ord), samme beats og skud. Instruktør-rettelse: "two hundred" → "two hundred breadsticks", "Gary" → "Uncle Gary" (ellers uforståeligt). Første render af wishbone fejlede på manglende ord-cue ("before") – rettet og testet lokalt.
+
+## 25. nov. 2026 – Tryhard Toby #4 "Eleven coats" (PUFF)
+**Hook:** "At my school, nobody wears a coat. I wear eleven." – Idéspejder T7 (19/20). Instruktøren 22/25. **Bestået.**
+**Manus: 8/10.** 17 beats, 133 ord, 42,9 s med paced Puck. Rygrad: Jay "not cool" → træning til kugle → passer ikke i bussen, ruller → varmeren dør til Jays fest → 11 frakker til 11 venner → Jay: "cool" → loop. "Not cool → cool" binder den sammen.
+**Animation (76 stills): 8/10.** Toby bliver synligt rundere pr. PUFF (regnbue-krave, beanie øverst), blå kugle ved refrain3, omvendt refrain4 (frakker flyver til venner), Danseren danser videre i den pusteste frakke. Svagt: POV-ærmer i refrain1/2 viser ikke hænder; bus-indefra har meget loft. **Godkendt til render.**
+**Upload:** ons. 2. eller tors. 3. dec. kl. 15 ET.
