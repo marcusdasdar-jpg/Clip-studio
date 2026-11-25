@@ -27,9 +27,25 @@ def _spec(clip):
     return json.load(open(os.path.join(clip, "script.json")))
 
 
+def paced_voice(clip, spec):
+    """Default for Tryhard Toby (25 Nov 2026): Puck with breaths between sentences + fast, pitched-up refrain.
+    Old behaviour (all pauses removed) with "pacing": "tight" in script.json."""
+    b = os.path.join(clip, "build"); os.makedirs(b, exist_ok=True)
+    wav, js, stamp = (os.path.join(b, n) for n in ("voice_p.wav", "voice_p.json", "voice_p.stamp"))
+    keys = ("voice", "speed", "pause", "beat_pause", "refrain", "refrain_semitones", "refrain_speed")
+    key = json.dumps([[spec.get(k) for k in keys], [s["text"] for s in spec["scenes"]],
+                      os.path.getmtime(os.path.join(HERE, "tts_paced.py"))])
+    if os.path.exists(wav) and os.path.exists(stamp) and open(stamp).read() == key:
+        return wav, js
+    kpy = os.environ.get("KOKORO_PYTHON", sys.executable)
+    subprocess.run([kpy, os.path.join(HERE, "tts_paced.py"), os.path.join(clip, "script.json"), wav, js], check=True)
+    open(stamp, "w").write(key)
+    return wav, js
+
+
 def prepare(clip):
     spec = _spec(clip)
-    wav, js = ensure_voice(clip, spec)
+    wav, js = ensure_voice(clip, spec) if spec.get("pacing") == "tight" else paced_voice(clip, spec)
     scenes, voice, total = E.build_timeline(spec, wav, js, gap=0.0, tail=spec.get("tail", 0.6))
     tl = {"total": total, "fps3d": spec.get("fps3d", 12), "res3d": spec.get("res3d", 50),
           "samples3d": spec.get("samples3d", 10), "refrain": spec.get("refrain", "").upper(),
