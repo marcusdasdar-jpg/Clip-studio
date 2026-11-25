@@ -78,7 +78,7 @@ def main(script_path, out_wav, out_json):
             if is_refrain:
                 if hit is None:
                     h, _ = synth(refrain.capitalize() + "!", rspeed)
-                    hit, _ = trim(pitch_up(h, semis), th=0.02)
+                    hit, _ = trim(pitch_up(h, semis), th=0.003)  # low threshold keeps the breathy "H"
                 gap = np.zeros(int(SR * 0.025), np.float32)
                 a = np.concatenate([np.concatenate([hit, gap]) for _ in toks])
                 step = (len(hit) + len(gap)) / SR
