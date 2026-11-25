@@ -4,7 +4,7 @@
 **Post window:** Sun 22 to Thu 26 Nov 2026 (Thanksgiving is Thu 26 Nov, Black Friday 27 Nov)
 **Voice:** channel default (Kokoro `am_puck`, speed 1.08), deadpan · **Captions:** one word at a time, centre, Lilita One, keywords yellow
 **Refrain:** `SNAP` (the sound of a wishbone / breadstick breaking), 3 times as its own beat, plus "snap" ×3 inside the training gag
-**Length:** 150 words, 18 beats, 42 sentences (avg 3.6 words, max 7) → about **39–43 s** after tighten (3.5–3.9 words/s)
+**Length:** 127 words, 18 beats, cut 25 Nov 2026 for the paced voice (`engine3d/tts_paced.py`: a breath between sentences) → **42.9 s** measured (was 150 words / 56 s). Fewer sentence breaks (commas instead of full stops) because every sentence costs ~0.36 s pause plus a drawn-out last word.
 **Fiction:** fully made up. No brands, no real people, no fact check needed (no sources in the description).
 
 ## 1. Three premises
@@ -36,42 +36,42 @@ bone), and it sets up the loop: the last line ("I wished for next year's wishbon
 Hook #2 is not wasted: it is the third line (beat `champ`).
 
 ## 3. Script (beat by beat)
-Times are estimates at 3.6 words/s (the real timings come from the TTS).
+Times are the real paced-voice timings from `--prepare` (25 Nov 2026, total 42.9 s incl. 0.6 s tail).
 
 | # | Beat id | Text | hl | ~Time (s) |
 |---|---|---|---|---|
-| 1 | `hook` | In my family, everybody wants the turkey. Except me. I want the wishbone. | turkey · wishbone | 0.0–3.6 |
-| 2 | `refrain1` | Snap, snap, snap, snap, snap. | snap | 3.6–5.0 |
-| 3 | `champ` | My grandma has won forty years straight. Grandma never loses. | forty · never | 5.0–7.8 |
-| 4 | `train` | So I train. Two hundred breadsticks before breakfast. | train · breakfast | 7.8–10.0 |
-| 5 | `three` | I snap celery. I snap pretzels. I snapped the remote. | celery · pretzels · remote | 10.0–12.8 |
-| 6 | `remote` | The remote is fine. It only shows parades now. | fine · parades | 12.8–15.3 |
-| 7 | `chant` | Grip. Pull. Twist. Again. | grip · again | 15.3–16.4 |
-| 8 | `pull` | Thanksgiving. Grandma took one side. I took the other. | thanksgiving · other | 16.4–18.9 |
-| 9 | `refrain2` | Snap, snap, snap, snap, snap. | snap | 18.9–20.3 |
-| 10 | `flew` | I pulled. I flew. Past the turkey. Past the pie. Into the potatoes. | flew · potatoes | 20.3–23.9 |
-| 11 | `potatoes` | The potatoes have my face now. Grandma never loses. | face · never | 23.9–26.4 |
-| 12 | `secret` | She told me her secret. She never pulls. She holds still. | secret · still | 26.4–29.4 |
-| 13 | `rematch` | Luckily, Uncle Gary brought a backup turkey. | backup · turkey | 29.4–31.4 |
-| 14 | `standoff` | We held still. One hour. Two hours. The dog sneezed. | still · sneezed | 31.4–34.2 |
-| 15 | `refrain3` | Snap, snap, snap, snap, snap. | snap | 34.2–35.6 |
-| 16 | `win` | I got the big piece. Grandma smiled. That was my wish, she said. | big · wish | 35.6–39.2 |
-| 17 | `callback` | Grandma never loses. | never · loses | 39.2–40.0 |
-| 18 | `loop` | I wished for next year's wishbone. | wishbone | 40.0–41.7 |
+| 1 | `hook` | In my family, everybody wants the turkey. Except me. I want the wishbone. | turkey · wishbone | 0.0–4.4 |
+| 2 | `refrain1` | Snap, snap, snap, snap, snap. | snap | 4.4–6.1 |
+| 3 | `champ` | Grandma has forty wins, Grandma never loses. | forty · never | 6.1–9.2 |
+| 4 | `train` | I train, two hundred breadsticks a day. | train · breadsticks | 9.2–11.2 |
+| 5 | `three` | I snap celery, snap pretzels, snapped the remote. | celery · pretzels · remote | 11.2–14.1 |
+| 6 | `remote` | It only shows parades. | parades | 14.1–15.6 |
+| 7 | `chant` | Grip, pull, twist, again. | grip · again | 15.6–17.2 |
+| 8 | `pull` | Today Grandma took one end, I took the other. | today · other | 17.2–19.6 |
+| 9 | `refrain2` | Snap, snap, snap, snap, snap. | snap | 19.6–21.3 |
+| 10 | `flew` | I pulled, I flew past the turkey, past the pie, into the potatoes. | flew · potatoes | 21.3–25.2 |
+| 11 | `potatoes` | Potatoes have my face, Grandma never loses. | face · never | 25.2–27.9 |
+| 12 | `secret` | She said she never pulls, she holds still. | never · still | 27.9–30.2 |
+| 13 | `rematch` | Uncle Gary brought a backup turkey. | backup · turkey | 30.2–32.0 |
+| 14 | `standoff` | We froze one hour, two hours, the dog sneezed. | froze · sneezed | 32.0–34.5 |
+| 15 | `refrain3` | Snap, snap, snap, snap, snap. | snap | 34.5–36.3 |
+| 16 | `win` | I got the big piece, Grandma smiled, that was her wish. | big · wish | 36.3–39.3 |
+| 17 | `callback` | Grandma never loses. | never · loses | 39.3–40.9 |
+| 18 | `loop` | I wished for next year's wishbone. | wishbone | 40.9–42.9 |
 
 **How the recipe is used**
 - **Arc:** goal (the wishbone) → obsession (breadsticks, snapping everything, door-handle drills) → failure (flies into the
   potatoes) → twist (Grandma's secret: she never pulls, she holds still + backup turkey) → triumph (big piece) → loop line.
 - **Callback ×3, lands differently:** "Grandma never loses." (1) brag/threat → (2) after my defeat, painful → (3) she *lost*
-  the bone but got her wish (me winning), so she still never loses. Warm ending.
+  the bone but got her wish ("that was her wish" = me winning), so she still never loses. Warm ending.
 - **Rule-of-three chains with a twisted third + dry after-line:**
-  1. celery / pretzels / **the remote** → "The remote is fine. It only shows parades now."
-  2. past the turkey / past the pie / **into the potatoes** → "The potatoes have my face now."
+  1. celery / pretzels / **the remote** → "It only shows parades."
+  2. past the turkey / past the pie / **into the potatoes** → "Potatoes have my face."
   3. one hour / two hours / **the dog sneezed** → SNAP.
-- **Chant** "Grip. Pull. Twist. Again." (like "Fold, fold, tuck, roll") sets up the twist: her secret is the opposite (never pull).
-- **Refrain** at ~3.6 s, ~19 s, ~34 s, always its own beat; the gap 5–19 s is bridged by "I snap celery. I snap pretzels. I snapped…".
+- **Chant** "Grip, pull, twist, again." (like "Fold, fold, tuck, roll") sets up the twist: her secret is the opposite (never pull).
+- **Refrain** at ~3.6 s, ~19 s, ~34 s, always its own beat; the gap 5–19 s is bridged by "I snap celery, snap pretzels, snapped…".
 - **Loop:** "I wished for next year's wishbone." → "In my family, everybody wants the turkey. Except me. I want the wishbone."
-- **Spoken text check:** words only, no digits/symbols/hyphens ("forty", "Two hundred", "wishbone", "breadsticks" are single words).
+- **Spoken text check:** words only, no digits/symbols/hyphens ("forty", "two hundred", "wishbone" are single words).
   Contraction "year's" is the only apostrophe (same as "Here's"/"That's" in earlier clips).
 
 ## 4. Cast (fixed looks – reuse in every shot)
