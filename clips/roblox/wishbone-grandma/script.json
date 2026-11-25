@@ -42,10 +42,10 @@
     {
       "id": "train",
       "beat": "train",
-      "text": "I train, two hundred breadsticks a day.",
+      "text": "I train, two hundred breadsticks before breakfast.",
       "hl": [
         "train,",
-        "breadsticks"
+        "breakfast."
       ],
       "see": "Kitchen at dawn, hero in a sweatband over his beanie, mountain of breadsticks on the counter, counter display ticking up."
     },

@@ -43,7 +43,7 @@ Times are the real paced-voice timings from `--prepare` (25 Nov 2026, total 42.9
 | 1 | `hook` | In my family, everybody wants the turkey. Except me. I want the wishbone. | turkey · wishbone | 0.0–4.4 |
 | 2 | `refrain1` | Snap, snap, snap, snap, snap. | snap | 4.4–6.1 |
 | 3 | `champ` | Grandma has forty wins, Grandma never loses. | forty · never | 6.1–9.2 |
-| 4 | `train` | I train, two hundred breadsticks a day. | train · breadsticks | 9.2–11.2 |
+| 4 | `train` | I train, two hundred breadsticks before breakfast. | train · breadsticks | 9.2–11.2 |
 | 5 | `three` | I snap celery, snap pretzels, snapped the remote. | celery · pretzels · remote | 11.2–14.1 |
 | 6 | `remote` | It only shows parades. | parades | 14.1–15.6 |
 | 7 | `chant` | Grip, pull, twist, again. | grip · again | 15.6–17.2 |
