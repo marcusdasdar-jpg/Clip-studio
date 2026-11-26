@@ -174,3 +174,9 @@ Svagt: POV-skuddene i omkvædene ligner hinanden; slædebakke-totalen har små f
 **Manus: 8/10.** 17 beats, 133 ord, 42,9 s med paced Puck. Rygrad: Jay "not cool" → træning til kugle → passer ikke i bussen, ruller → varmeren dør til Jays fest → 11 frakker til 11 venner → Jay: "cool" → loop. "Not cool → cool" binder den sammen.
 **Animation (76 stills): 8/10.** Toby bliver synligt rundere pr. PUFF (regnbue-krave, beanie øverst), blå kugle ved refrain3, omvendt refrain4 (frakker flyver til venner), Danseren danser videre i den pusteste frakke. Svagt: POV-ærmer i refrain1/2 viser ikke hænder; bus-indefra har meget loft. **Godkendt til render.**
 **Upload:** ons. 2. eller tors. 3. dec. kl. 15 ET.
+
+## 26. nov. 2026 – TOBY'S CRAZY WORLD #5 "christmas-lights" (BLING)
+**Marcus' premis:** alle i byen fester, Toby øver sig i at sætte julepynt op, fordi mor har forstuvet anklen – ender med at alle pynter op.
+**Hook:** "My whole street is at a party. I'm home, decorating the dog." – Instruktøren 22/25. **Bestået.**
+**Manus: 8/10.** 17 beats, 140 ord, 43,3 s, 5 × BLING (~hvert 8. s, ny hurtig høj-pitch omkvæd). Rygrad: mor skadet → øver på hund/køleskab/Jay → overpynter huset → strømmen går i hele gaden → "too many lights for one house" → deler lyset ud → hele gaden + festen pynter op → loop til hunden.
+**Animation (72 stills + qa3d ren): 8/10.** Hook læses uden lyd (festhus bag, Toby + hund forrest); BLING-pops på hvert ord; mørklægning hus for hus; ét hus tænder pr. BLING. Første klip med qa3d-tjek: fandt og rettede arm-gennem-arm i menneskemængder. Svagt: Toby kun en hånd i refrain1, meget tom himmel i refrain3. **Godkendt – renderes lokalt (GitHub-minutter brugt op til 1. dec.).**

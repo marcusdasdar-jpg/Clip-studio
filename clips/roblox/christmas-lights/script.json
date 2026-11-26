@@ -1,0 +1,187 @@
+{
+ "title": "Christmas lights",
+ "slug": "christmas-lights",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "BLING",
+ "hook_overlay": "MY DOG IS A CHRISTMAS TREE",
+ "transitions": "cut",
+ "fictional": true,
+ "post_window": "Sat 2026-12-05 or Sun 2026-12-06, 11:00 ET (the first big weekend for putting up house lights)",
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "My whole street is at a party. I'm home, decorating the dog.",
+   "hl": [
+    "party.",
+    "dog."
+   ],
+   "see": "From 0.0 s: night, Toby's front yard. Across the street a neighbour's house party glows (string of plain bulbs, crowd, Dancer dancing on the lawn). Foreground: Toby kneeling by a small blocky dog that already wears a loop of unlit lights. On 'dog' push in: the dog looks at camera, calm."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Bling, bling, bling, bling, bling.",
+   "hl": [
+    "Bling,"
+   ],
+   "see": "POV hands, five quick cuts: one bulb/ornament snaps onto the dog's light loop per BLING and lights up (red, green, gold, blue, white). Spoken fast and high, one burst."
+  },
+  {
+   "id": "why",
+   "beat": "why",
+   "text": "Mom sprained her ankle. So the lights are my job.",
+   "hl": [
+    "ankle.",
+    "job."
+   ],
+   "see": "Living room: Mom on the couch, foot up on a pillow with a blue ice pack (no injury shown), TV remote in hand. Cut to Toby beside a big box of tangled lights on 'my job', deadpan."
+  },
+  {
+   "id": "mom1",
+   "beat": "mom1",
+   "text": "Mom says, practice first.",
+   "hl": [
+    "practice"
+   ],
+   "see": "CU Mom on the couch pointing like a coach with the remote. Toby salutes with a coil of lights."
+  },
+  {
+   "id": "train",
+   "beat": "train",
+   "text": "So I practiced. The dog. The fridge. Then Jay.",
+   "hl": [
+    "practiced.",
+    "Jay."
+   ],
+   "see": "One state per phrase: the glowing dog sitting proud (battery lights on a loose harness loop over its back) / the kitchen fridge with a neat zigzag of lights / Jay (orange shirt, red cap) standing in the open front door frame (not walking through it), a string of lights already across his chest like a sash, unimpressed."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Bling, bling, bling, bling, bling.",
+   "hl": [
+    "Bling,"
+   ],
+   "see": "POV hands clip five bulbs onto the loop around Jay, one per BLING; Jay's face lit a new colour on each hit. Fast cuts."
+  },
+  {
+   "id": "jay",
+   "beat": "jay",
+   "text": "Jay came to get me for the party. Now Jay blinks.",
+   "hl": [
+    "party.",
+    "blinks."
+   ],
+   "see": "Jay in the hallway, arms crossed, lights draped as a sash and around his arms (never around the neck, never through the body). On 'blinks' all his lights flash off and on once. Jay's deadpan stare."
+  },
+  {
+   "id": "house",
+   "beat": "house",
+   "text": "Saturday, the house. Every wall, every window, the roof twice.",
+   "hl": [
+    "house.",
+    "twice."
+   ],
+   "see": "Front of Toby's house at dusk. Lights appear: every wall / every window / the roof outline doubled (two lines of lights on the roof). Toby stays on the lawn (no ladder, no climbing) holding the plug end; Mom watches through the window from the couch, foot up."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Bling, bling, bling, bling, bling.",
+   "hl": [
+    "Bling,"
+   ],
+   "see": "Wide on the house, five snaps: each BLING adds one more big section (porch, tree, bushes, mailbox, giant star on the roof). Way too bright, the screen gets warmer each hit."
+  },
+  {
+   "id": "plug",
+   "beat": "plug",
+   "text": "I plugged it in. The whole street went dark.",
+   "hl": [
+    "plugged",
+    "dark."
+   ],
+   "see": "CU Toby's hand pushes the plug into an outdoor socket. No sparks, no smoke: every light on the street just goes out, house by house, ending on the party house. Only moonlight and Toby's eyes remain."
+  },
+  {
+   "id": "party",
+   "beat": "party",
+   "text": "Even the party. Everybody came over, mad.",
+   "hl": [
+    "party.",
+    "mad."
+   ],
+   "see": "Dark street, moonlight. The party crowd stands at the edge of Toby's lawn, arms crossed (they are already there, no long walk). Dancer still dancing in the dark at the back. On 'Mad' CU Toby, small gulp."
+  },
+  {
+   "id": "turn",
+   "beat": "turn",
+   "text": "Mom says, too many lights for one house. So I split them up.",
+   "hl": [
+    "one",
+    "split"
+   ],
+   "see": "Mom on the couch by the window, holding up one finger on 'one house'. Cut to Toby on the lawn handing a coil of lights to the first neighbour."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Bling, bling, bling, bling, bling.",
+   "hl": [
+    "Bling,"
+   ],
+   "see": "Wide on the street: one house lights up per BLING, left to right, five houses. Neighbours stand by their own house with one string each."
+  },
+  {
+   "id": "town",
+   "beat": "town",
+   "text": "Every house lit up. Then the party started decorating.",
+   "hl": [
+    "lit",
+    "decorating."
+   ],
+   "see": "The whole street glows. The party people hang lights on fences, trees and bushes. Toby in the middle showing someone the zigzag he trained on the fridge."
+  },
+  {
+   "id": "dancer",
+   "beat": "dancer",
+   "text": "The dancing guy decorated himself. Best house on the street.",
+   "hl": [
+    "himself.",
+    "Best"
+   ],
+   "see": "PAYOFF: the Dancer, lights across his body like sashes and on his arms, sunglasses on, keeps dancing and glows brighter than any house. Kids clap."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Bling, bling, bling, bling, bling.",
+   "hl": [
+    "Bling,"
+   ],
+   "see": "Finale: five fast cuts, a star snaps on top of each thing: a house, a tree, the dog, Jay's cap, the Dancer. Brightest frame of the clip."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Now my whole street decorates. Mom says, start with the dog.",
+   "hl": [
+    "decorates.",
+    "dog."
+   ],
+   "see": "Mom at the window, foot still up, gives a thumbs up. Last shot mirrors the hook frame: Toby kneeling by the glowing dog in the yard, the decorated street behind, so it cuts back into frame 0."
+  }
+ ],
+ "youtube": {
+  "title": "I blacked out my street for Christmas",
+  "description": "My whole street is at a party. I'm home, decorating the dog. Mom is on the couch with a sprained ankle, so the lights are my job.\nA made-up story. Who does the lights at your house?",
+  "hashtags": [
+   "#storytime",
+   "#christmas",
+   "#shorts"
+  ]
+ }
+}
