@@ -8,6 +8,11 @@
 
 **Stemme (Marcus, 25. nov. 2026) – gælder alle Tryhard Toby-klip:** Kokoro `am_puck` (ikke Google/Gemini). Normal fart inde i sætningerne (~3,7 ord/s), men **kort åndedrag mellem sætningerne** (~0,36 s, ~0,46 s mellem beats) som referencen "Everyone Gets a Superpower at 13" (PIIIPWORLD). **Omkvædet siges hurtigt i ét åndedrag og i højere pitch** (+4 halvtoner). Motor: `engine3d/tts_paced.py` (standard; `"pacing": "tight"` = gammel uden pauser). Med pauser koster hver sætning ~0,36 s → ~125–135 ord giver ~43 s. Plottet skal kunne følges ved første visning (burrito v1 var for hurtig og mistede plotlinjen).
 
+**Marcus 26. nov. 2026 (efter de første uploads):**
+- Kanalen hedder **TOBY'S CRAZY WORLD** (@TOBYSCRAZYWORLD) – ikke "Tryhard Toby".
+- **Mere fokus på omkvædet:** historien i det nuværende tempo og toneleje, men omkvædet (huss/puff …) i **høj pitch og ca. dobbelt tempo** (engine: +9 halvtoner, ~0,9 s for fem ord, lidt højere end tale). Manus: 4–5 omkvæd pr. klip, ca. hvert 7.–9. sekund, og omkvædet ER handlingen.
+- **Animationsfejl er uacceptable:** figurer må aldrig miste en arm, gå igennem hinanden eller igennem vægge. Animatoren kører `engine3d/qa3d.py` (kollisions-/manglende-lem-tjek) og retter alle synlige fund før render; Instruktøren afviser klip med synlige fejl.
+
 ## Platform og kanaler (fra 17. nov. 2026)
 - **Kun YouTube Shorts.** Målgruppe: **USA**, engelsk, 14–18 år. Upload i amerikansk prime time (se `design/youtube-shorts.md`).
 - **To kanaler:** *Historie → nu* (korte historier med parallel til i dag) og *Trend-forklareren* (det unge i USA snakker om lige nu – fx GTA 6, Nvidia – plus "normale" emner). Manualer i `design/kanaler/`.

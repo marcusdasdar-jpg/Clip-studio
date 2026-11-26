@@ -54,3 +54,8 @@ Tip til `pixel80s`: brug `clean_gradient(top, bottom, stars=…)` som baggrund (
 - Vis det, der bliver sagt, *på ordet* (pop, farveskift, tal i scenen).
 - Rigtige personer vises som generiske figurer (ingen portrætligheder). **Ingen logoer, spil-footage, trailere, kendte spilfigurer eller produkter der kan genkendes som et bestemt brand** – heller ikke når emnet er GTA 6, Nvidia osv. Vis generiske versioner (en "open-world city", en "graphics chip").
 - Historie → nu: brug split-screen **THEN | NOW** ved parallellen (se kanal-manualen).
+
+## QA-tjek (Marcus 26. nov. 2026 – obligatorisk)
+Før stills afleveres: `/home/claude/bvenv/bin/python engine3d/qa3d.py clips/roblox/<slug> --step 0.25`.
+Den finder figurer der går igennem hinanden (CLIP-THROUGH), igennem vægge (WALL) og arme/ben der forsvinder (MISSING-LIMB) i det kameraet ser.
+Ret alt der kan ses i billedet (flyt figurer fra hinanden, giv folkemængder plads – mindst én figurbredde, ~2,2 enheder, mellem torsoer –, hold kameraet inde i rummet, skjul aldrig enkelte lemmer). Fund bag andre objekter (fx passagerer bag busvinduer) må stå, men nævn dem. Kør tjekket igen til det er rent, og vedlæg outputtet til Instruktøren.
