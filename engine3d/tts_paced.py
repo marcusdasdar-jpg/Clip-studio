@@ -38,8 +38,8 @@ def main(script_path, out_wav, out_json):
     speed = float(spec.get("speed", 1.03))
     pause = float(spec.get("pause", 0.36))           # between sentences inside a beat
     beat_pause = float(spec.get("beat_pause", 0.46))  # between beats
-    semis = float(spec.get("refrain_semitones", 4))
-    rspeed = float(spec.get("refrain_speed", 1.3))
+    semis = float(spec.get("refrain_semitones", 9))   # Marcus 26 Nov: high pitch
+    rspeed = float(spec.get("refrain_speed", 1.8))   # ... and double tempo vs the old refrain
     refrain = spec.get("refrain", "").strip(",.!?").lower()
     pipe = KPipeline(lang_code=voice[0], repo_id="hexgrad/Kokoro-82M")
 
@@ -79,7 +79,8 @@ def main(script_path, out_wav, out_json):
                 if hit is None:
                     h, _ = synth(refrain.capitalize() + "!", rspeed)
                     hit, _ = trim(pitch_up(h, semis), th=0.003)  # low threshold keeps the breathy "H"
-                gap = np.zeros(int(SR * 0.025), np.float32)
+                    hit = hit * 1.25                              # refrain sits a little on top of the story
+                gap = np.zeros(int(SR * 0.012), np.float32)
                 a = np.concatenate([np.concatenate([hit, gap]) for _ in toks])
                 step = (len(hit) + len(gap)) / SR
                 ws = [[x, i * step, len(hit) / SR] for i, x in enumerate(toks)]
