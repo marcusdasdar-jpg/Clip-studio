@@ -54,6 +54,7 @@ clips/<channel>/<slug>/          # channel = historie-nu | trend   (old clips li
 (Kokoro `am_puck`, default) · `tts.py` old edge-tts voice · `tighten.py` removes TTS pauses.
 
 ## Rules
+- **GitHub Actions budget (26 Nov 2026):** 2,000 free min/month, one 3D render ≈ 230 min. Marcus will not pay for more. All workflows were disabled on 26 Nov (1,812/2,000 used) – re-enable only from **1 Dec 2026** (`gh api -X PUT repos/marcusdasdar-jpg/Clip-studio/actions/workflows/<id>/enable`), and always check remaining minutes before a render (max ~8 renders/month). Scripts/scenes/stills can be made meanwhile; push them with `[skip ci]`.
 - **Never download or save videos to Marcus' Mac** (low disk space). Clips live only on GitHub Releases.
 - **Never store or use passwords.** YouTube upload automation only via official OAuth that Marcus approves himself.
 - Facts checked against ≥ 2 reliable sources (in README.md). Rumours are labelled as rumours.
