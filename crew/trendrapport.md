@@ -1,6 +1,113 @@
 # Trendrapport (Agent 4 – Trendspejderen)
 
 ---
+## 30. nov. 2026 (mandag) – Idéspejder-rapport #10: præmisser til Toby (T37–T42)
+
+*Kontekst:* Køen er uændret siden i går: #3 *Snow Shovel* (SCRAPE), #4 *Eleven Coats* (PUFF, 2.–3/12), #5 *Christmas Lights* (BLING, 5.–6/12, renderet lokalt), og forslagene #6 T19 CLAP (9/12), #7 T26 YANK (11/12) og ⭐ T31 LA (fre. 18/12). Dagens præmisser er til **juleferien, 17.–27/12**. Det er her, de fleste amerikanske teenagere rejser, besøger bedsteforældre og har sidste skoledag. *Kanalnavn:* stilbiblen (Marcus, 26/11) siger **TOBY'S CRAZY WORLD** (@TOBYSCRAZYWORLD). Opgaveteksten og `branding/tryhard-toby/README.md` siger stadig "Tryhard Toby". Jeg følger stilbiblen. Helten er Toby, Jay er bedste ven, og Danseren er altid i baggrunden (`engine3d/cast.py`). Reglerne fra 26/11 gælder: 4–5 omkvæd, omkvædet ER handlingen, ingen animationsfejl.
+
+**Brugte lydord (rapporterne + `clips/roblox/*`):** HUSS, SNAP, SCRAPE, PUFF, BLING, ZIP, DING, CLICK, CLACK, GRIND, BOING, OOMPH, YOINK, PLOP, SKRRT, WHOOSH, CLINK, SNORE, SQUISH, RATTLE, SQUEEZE, POP, SHHH, JINGLE, DRIP, SIZZLE, GOBBLE, SLOSH, SWISH, SQUEAK, HUT, SCRIBBLE, ZOOM, WOBBLE, STACK, WHIRR, BEEP, STIR, STOMP, TAP, SCRATCH, FLIP, CREAK, TICK, SNIP, FLAP, YAWN, SMASH, HO, ZING, BUMP, GLOOP, FWUMP, SNIFF, CLAP, FLASH, RIP, SCREECH, KNOCK, BONK, YANK, BOOP, FWIP, THUNK, WOOF, BRRR, LA, BAM, PAT, CLANG, PLINK, CLATTER. **Nye i dag:** SHOOMP, PONK, HONK, WHIFF, SHUKKA, TA-DA.
+
+**Emner der allerede er brugt (genbruges ikke):** se rapport #8 og #9, plus spoilere/biograf (T31), pakkebud (T32), snemand uden sne (T33), indsamlingsklokke (T34), snedags-ritualer (T35), terninger (T36), skoleorkester (T3), indkøb i én tur (T9), korteste dag (F4) og strømsvigt (G3). Ingen af dagens præmisser handler om sne, lys, træet, gaveåbning eller julemanden. **Mønster-advarsel (fortsat):** "festen går i stykker → Toby redder den" og "hele gaden kommer over". Ingen af dagens hovedvendinger bruger dem. T40 og T42 har en sal fuld af mennesker, og det er noteret ved dem.
+
+### Nyt siden i går (kort)
+1. **Huss-formatet står stille i toppen.** Virlo (opd. 29/11) mærker "In this town everybody goes out partying except me" som **Peaking**: 475 creators denne uge, +18 %, og topeksemplet har 3,7 mio. visninger. Samme side viser dog et fald fra 131 pr. dag (uge 16/11) til 47 pr. dag (uge 23/11, endnu ikke færdigtalt). **Tallene passer ikke sammen.** I går stod der 582 og +67 %, så kurven er ved at flade ud. Varianten med det store spil er nu **Fresh** med 119 creators (i går 199, så tallet er usikkert). "While they're out partying btw" er **Fading** (169 creators, −32 %). Know Your Meme (20/11) skriver, at kommentarerne kalder "huss" for "the new 6-7". **Konklusion:** memet topper nu. Toby skal stå som en *serie med sin egen figur*, ikke som et Huss-ekko. Dagens førstelinjer bruger derfor ikke "In this town".
+2. **Vejret i denne uge:** blæst og kulde, men ingen sne i byerne. Mandag 30/11 giver vindstød på 30–50 mph fra De Store Søer til Nordøst, og regnen bliver til våd sne i det nordlige New England mandag aften (Ryan Hall Y'all, 29/11). Tirsdag bliver koldere, og New York går fra højt i 50'erne til midt i 40'erne °F (ABC News 29/11). Sydcalifornien får tirsdag 1/12 en kraftig storm med evakueringsvarsler ved brandarrene (ABC News). **Det er en rigtig katastrofe-risiko, så vi laver ingen jokes om oversvømmelse, brand eller Californien.** Fox Weathers "first snow to millions"-artikel er fra 8.–10/11 og gælder ikke denne uge. AccuWeathers "arctic blast"-artikel er fra december 2025. **Ignorér begge.** Gårsdagens billede holder: en mild december og ingen arktisk luft i sigte før jul.
+3. **Juleferiens rejser er december-øjeblikket, der ikke handler om sne.** AAA forudsagde **rekordhøje 122 mio. rejsende** over jul og nytår 2025 (AAA, dec. 2025). **2026-prognosen er ikke ude endnu** (den kommer typisk midt i december). Det er derfor sikkert at sige "the biggest travel week of the year", men ingen tal for 2026. Bagage der forsvinder og lange bilture til bedstemor er fælles teenage-erfaring (T37, T39).
+4. **Kalenderen er bekræftet:** spilprisshowet er **tors. 10/12** i Peacock Theater, LA (officielt, 2/2). Klokkeslæt er ikke oplyst, og showet nævnes aldrig i klip. Musik-appens årsoversigt er **stadig ikke annonceret**. Official Charts (27/11) skriver, at 2/12 er *deres gæt*. Techloys "date revealed" (10/11) er AI-skrevet og har ingen kilde, så den er **rygte**.
+5. **Format-signal:** Mellow (24/11) nævner animationer, der sætter **en svag og en ekstrem version side om side** (split-screen), og "Part 2"-serietitler. Begge passer til Toby (se Stil-signaler). Et evigt amerikansk joke er også oppe til jul: **småkagedåsen hos bedstemor, der altid er fuld af sytøj** (NPR 2015, Sporked). Det er grundlaget for T38.
+6. **Det bruger vi IKKE:** "Teacher don't be angry because I am so cute" (Fresh, 230 creators, ikke vores tone), "Who's That? soft launch" (dating), og et Know Your Meme-opslag fra 28/11, som er voksenindhold.
+
+### Kalender – 30. nov. til 27. dec.
+| Dato | Øjeblik for amerikanske teenagere | Brug |
+|---|---|---|
+| man. 30/11 | Cyber Monday, tilbage i skole, blæst 30–50 mph i Nordøst | #3 Snow Shovel (sidste dag i vinduet) |
+| tirs. 1/12 | December begynder, koldere i øst, storm i Sydcalifornien (ingen jokes) | – |
+| ons. 2/12 – tors. 3/12 | Musik-appens årsoversigt *(rygte: 2/12)*, storme i dalene 3.–4/12 | #4 Eleven Coats |
+| fre. 4/12 – lør. 12/12 | Hanukkah (kun respektfuld baggrund) | – |
+| lør. 5/12 – søn. 6/12 | 1. træ- og lys-weekend | #5 Christmas Lights |
+| man. 7/12 – fre. 11/12 | Pakke-bølgen; spilprisshowet tors. 10/12 (nævnes ikke) | #6 T19 CLAP (9/12) · #7 T26 YANK (11/12) |
+| lør. 12/12 – søn. 13/12 | Geminiderne (natten 13.–14/12), 2. træ-weekend, gaverne kommer under træet | T41 SHUKKA (reserve, søn. 13/12) |
+| man. 14/12 – tors. 17/12 | Finals og spirit week; lærere mod elever-kampe før ferien | **T40 WHIFF** (tors. 17/12) |
+| **fre. 18/12** | "Dunesday", sidste skoledag mange steder, Ugly Sweater Day | ⭐ T31 LA (kl. 15 ET) |
+| lør. 19/12 – søn. 20/12 | Juleferien starter, **rejseweekend** (fly og lange bilture) | T39 HONK (19/12) · **⭐ T37 SHOOMP (søn. 20/12)** |
+| man. 21/12 – tirs. 22/12 | Vintersolhverv 21/12, mest travle rejsedage | T27 THUNK (21/12) · planlæg 26/12 senest 22/12 |
+| ons. 23/12 – fre. 25/12 | Familien samlet, juleaften og juledag | ingen upload |
+| lør. 26/12 – søn. 27/12 | Hos bedsteforældre, rester, "mellem jul og nytår" | **T38 PONK** (lør. 26/12, planlæg 22/12) |
+
+### 6 præmisser til Toby (T37–T42)
+| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
+|---|---|---|---|---|---|---|---|
+| **T37 ⭐** | "My family brings eight suitcases to Grandma's. I bring one backpack. It has a suitcase in it." | **SHOOMP** | 4 | 5 | 5 | 5 | **19** |
+| T38 | "At Grandma's, there's a cookie tin. In forty years, nobody has found a cookie in it." | **PONK** | 5 | 4 | 5 | 4 | **18** |
+| T39 | "Ten hours to Grandma's. My whole family sleeps. I'm on truck duty." | **HONK** | 4 | 5 | 4 | 5 | **18** |
+| T40 | "Last day before break, it's teachers versus students. Dodgeball. The teachers have never lost." | **WHIFF** | 4 | 5 | 4 | 4 | **17** |
+| T41 | "My family wraps every present twice. Doesn't matter. I know what's in all of them." | **SHUKKA** | 4 | 4 | 4 | 3 | **15** |
+| T42 | "I have a speech ready for every award on earth. I've never won one." | **TA-DA** | 3 | 4 | 3 | 3 | **13** |
+
+**T37 ⭐ SHOOMP – "One backpack"**
+- *Træner:* at pakke hele juleferien i én rygsæk. Hvert **SHOOMP** er Toby, der sætter sig på rygsækken og presser luften ud. I POV kommer knæene ned, rygsækken bliver flad, og der er et lille støvpust. Fast vending: **"One more thing."** (den betyder til sidst noget andet). Tre-regel: "I packed my sweaters. My pillow. Jay." Efterlinje: "Jay fit. Jay wants a window seat next time."
+- *Fejl → twist → triumf:* Lynlåsen springer hjemme i gangen (SHOOMP baglæns, og tøjet eksploderer ud), så mor tvinger ham til at checke rygsækken ind som bagage. → Ved bagagebåndet kommer familiens otte kufferter aldrig. Kun Tobys rygsæk kommer ud. → Hos bedstemor pakker han julen ud til hele familien: trøjer, tandbørster, gaverne og til sidst et helt sammenfoldet juletræ ("One more thing."). Loop: "My family brings eight suitcases to Grandma's. Next year, they bring me."
+- *Hvorfor tidsrelevant:* juleferiens rejseweekend 19.–20/12 er årets travleste (AAA: rekord sidste år, 2026-tal kommer midt i december). Mistet bagage er en kendt ferie-historie, og "pakke alt i én taske" er noget teenagere selv prøver.
+- *Sæt (3):* Tobys værelse og gang (træning og fejl), generisk bagagebånd i en lufthavn (ingen skilte, intet flyselskab; Danseren danser ved båndet med høretelefoner) og bedstemors stue.
+- *Post:* **søn. 20/12 kl. 11 ET (17:00 dansk)**, midt i rejseweekenden. Den virker frem til 27/12 og igen ved alle ferier.
+- *Ny type vending:* ingen fest, ingen konkurrence og ingen dommer. Fejlen (lynlåsen og den tvungne indcheckning) er netop det, der redder julen, og triumfen er stille og varm.
+
+**T38 PONK – "The tin"**
+- *Træner:* at åbne dåser hurtigere end nogen anden, så han endelig kan finde bedstemors småkager. Hvert **PONK** er et dåselåg, der springer af i POV. Indeni er der altid knapper. Fast vending: **"Buttons."** Tre-regel: "I opened Mom's tin. Jay's tin. The lost-and-found tin at school." Efterlinje: "Jay's had his retainer. Jay had been looking for a year."
+- *Fejl → twist → triumf:* Juleaften hos bedstemor åbner han tredive dåser på et minut (PONK ×5). Der er knapper over hele gulvet, og bedstemor er stille-sur. → Hun viser ham hemmeligheden: småkagerne har ligget i *sykurven* i fyrre år, for der leder bedstefar aldrig. → Toby og bedstemor spiser dem i syrummet, og han får den hemmelige opgave fremover. Loop: "At Grandma's, there's a cookie tin. Since this year, there are cookies in it. I put them there."
+- *Hvorfor tidsrelevant:* julebesøg 19.–27/12. Dåse-jokket er et af de mest kendte fælles-amerikanske jokes (NPR, Sporked), så seerne får "det er MIN bedstemor"-følelsen. *Sæt:* Tobys køkken (træning), bedstemors stue og syrum. *Post:* **lør. 26/12 kl. 11 ET** (planlæg 22/12), eller 19/12.
+- *Advarsel:* dåsen må **ikke** ligne den kendte blå danske smørkagedåse (varemærke-look). Brug en **rød, rund dåse uden tekst og billeder**. Vis ingen nåle tæt på, kun knapper og trådruller.
+
+**T39 HONK – "Truck duty"**
+- *Træner:* armbevægelsen der får lastbiler til at dytte (knyttet hånd, der trækker i en usynlig snor). Hvert **HONK** i træningen er et rigtigt dyt: mors bil, skolebussen og postbilen. Fast vending: **"Pump. Pump. Nothing."** Tre-regel: "I pumped at the school bus. The mail truck. A shopping cart." Efterlinje: "The shopping cart did nothing. Respect."
+- *Fejl → twist → triumf:* Ni timer på motorvejen giver nul dyt (stilhed som anti-omkvæd), og armen giver op. → Lastbilen, der har kørt bag dem hele vejen, drejer ind i bedstemors indkørsel. Chaufføren er bedstemor. → Hun har ventet på, at han gjorde det rigtigt, og giver ham statens største HONK. Loop: "Ten hours to Grandma's. Next year, I ride with Grandma."
+- *Sæt:* bilens bagsæde (POV gennem vinduet), motorvej med en generisk lastbil og bedstemors indkørsel. *Post:* lør. 19/12 kl. 11 ET. *Note:* T37 og T39 er begge rejse-historier, så **kun én af dem** kommer i køen. T39 er reserve.
+- *Sikkerhed:* armen bevæges **inde** i bilen, vinduet er lukket, og alle har sele på. Lastbilen har intet firmanavn og intet logo.
+
+**T40 WHIFF – "Never been hit"**
+- *Træner:* at undvige alt. Hvert **WHIFF** er en bold, der suser forbi en centimeter fra Toby i slowmotion. Fast vending: **"Not even close."** Tre-regel: "I dodged pillows. Socks. Mom's goodnight hug." Efterlinje: "Mom hugged the dog instead. The dog didn't dodge."
+- *Fejl → twist → triumf:* Toby er den sidste elev på banen, men han kan hverken gribe eller kaste, så han kan ikke vinde. → Idrætslæreren kaster i ti minutter, bliver træt, og klokken ringer: uafgjort for første gang. → Læreren giver ham sin fløjte: "Next year, you're on our team." Loop: "Last day before break, it's teachers versus students. And me."
+- *Sæt:* gymnastiksal og Tobys værelse. *Post:* tors. 17/12 kl. 15 ET (18/12 er T31). *Advarsel:* bløde skumbolde, ingen skud mod hovedet og ingen ydmygelse. En fuld sal er tæt på mønsteret "mængden", så hold fokus på duellen.
+
+**T41 SHUKKA – "The shaker"**
+- *Træner:* at gætte gaver ved at ryste dem. Hvert **SHUKKA** er en pakke, der ryster ved øret. Fast vending: **"Socks."** Tre-regel: "Socks. A phone case. Dad's surprise for Mom." Efterlinje: "Dad doesn't talk to me now."
+- *Fejl → twist → triumf:* Han gætter alt, og familien holder op med at give ham gaver ("Toby already knows"). → Lille kusine giver ham en pakke, der lyder som intet, han kender. → Det er en hjemmelavet rasle. Han bliver overrasket for første gang i ti år, og de spiller SHUKKA sammen. Loop: "My family wraps every present twice. This year, I didn't shake mine."
+- *Sæt:* stue med træ og Tobys værelse. *Post:* søn. 13/12. **Reserve**, fordi den ligger tæt på T27 THUNK (gaver).
+
+**T42 TA-DA – "The speech"**
+- *Træner:* takketaler. Hvert **TA-DA** er Toby, der løfter en usynlig pokal foran spejlet. Tre-regel: "I thanked my mom. My coach. The microwave." Efterlinje: "The microwave beeped. I took that as a yes."
+- *Fejl → twist → triumf:* Ved skolens prisoverrækkelse før ferien rejser han sig ved et forkert navn og vælter en stol. → Det er Jay, der vinder, og Jay er for genert til at tale. → Toby holder Jays tale for ham, og den er perfekt. Loop: "I have a speech ready for every award on earth. Now I write Jay's."
+- *Hvorfor tidsrelevant:* priser-sæson (spilprisshowet 10/12 nævnes ikke) og skolernes semester-priser. *Sæt:* Tobys værelse og skolens aula. *Post:* fre. 11/12 eller reserve. **Svagest**, fordi pointen kommer sent.
+
+### ⭐ Valg til næste video fra i dag: **T37 "One backpack" (SHOOMP), søn. 20/12 kl. 11 ET**
+1. **Første linje er en komplet joke på 4 sekunder:** otte kufferter mod én rygsæk, og "it has a suitcase in it" skaber nysgerrighed med det samme. Den har ét tydeligt, skørt objekt, ligesom de "except me"-varianter, der virker nu.
+2. **Omkvædet ER handlingen og kan ses:** hvert SHOOMP gør rygsækken fladere, og SHOOMP baglæns (eksplosionen) er fejlen. Det er et omkvæd med en indbygget tæller (mere og mere i én taske).
+3. **Vendingen kommer fra træningen:** fejlen (tvunget indcheckning) redder julen, og der er ingen fest, der går i stykker, og ingen gade, der kommer over.
+4. **Mest tidsrelevante ikke-sne-emne i juleferien.** Det passer til den milde december og til rejseweekenden 19.–20/12.
+5. **Billig i Blender:** værelse og gang findes, bagagebåndet er et `box()`-bånd med kufferter, og bedstemors stue kan genbruges fra *Wishbone Grandma*.
+
+**Kø-forslag (Instruktøren beslutter):** T37 SHOOMP tager 20/12-pladsen fra T33 PAT, fordi T33 handler om den varme december, som vi allerede har to af. T38 PONK tager 26/12 fra T36 CLATTER. T39 HONK og T40 WHIFF er reserver. **Budget:** højst ca. 8 Actions-renders i december (CLAUDE.md). Køen har allerede over 10 forslag, så tjek minutterne efter 1/12 og vælg hårdt, eller render lokalt som #5. Min prioritet for de sidste december-pladser: **T31 LA (18/12) → T37 SHOOMP (20/12) → T38 PONK (26/12)**.
+
+### Stil-signaler til Animatoren og Manuskriptforfatteren
+- **Split-screen "normal mod Toby"** (Mellow 24/11: svag og ekstrem version side om side). T37: familiens otte kufferter til venstre og Tobys ene rygsæk til højre i de første 2 sekunder. Det virker også uden lyd.
+- **Serie, ikke meme:** Huss-formatet topper. Hold Tobys faste figurer (hue, Jay, Danseren) synlige fra frame 1, og overvej et fast "Toby #N" i titlen ("Part 2"-signalet fra Mellow). Undgå "In this town" som første ord.
+- **Stilhed som anti-omkvæd:** T39's ni timer uden dyt og T37's lange stille ventetid ved bagagebåndet. Lad 0,5–0,8 s helt stille gå før det sidste omkvæd, så det rammer hårdere (samme greb som T31).
+- **Bedstemor som tilbagevendende figur:** T37, T38 og T39 foregår hos hende. Hvis hun genbruges fra *Wishbone Grandma*, bygger vi et persongalleri, som faste seere genkender.
+- **Palet:** blæsende, grå-blå december-dage, varme gule indendørsrum hos bedstemor, ingen sne. Lufthavnen er lys og kold, uden skilte eller tekst.
+- **Danseren:** ved bagagebåndet (T37), i baggrunden i gymnastiksalen (T40) og i bedstemors indkørsel (T39). Han er baggrund, ikke vending.
+
+### Advarsler
+- **Ingen brands, rigtige steder eller personer:** intet flyselskab, ingen lufthavnsnavne, ingen sikkerhedskontrol eller uniformer fra myndigheder (T37). Ingen kendt blå dansk smørkagedåse, kun en rød dåse uden tekst (T38). Ingen lastbilfirmaer (T39). Spilprisshowet og "Dunesday"-filmene nævnes aldrig. Ingen kopi af den berømte film-barnepiges bundløse taske (ingen stålampe eller hattestativ ud af rygsækken i T37).
+- **Advertiser-venligt og sikkert:** sele på og armen inde i bilen (T39), bløde bolde og ingen hovedskud (T40), ingen nåle i nærbillede (T38). Ingen jokes om Sydcaliforniens storm, brandar eller oversvømmelser.
+- **Hanukkah (4.–12/12):** ingen jokes om religiøse traditioner. Jul vises kun som generisk pynt.
+- **Kopiér ikke andres linjer:** intet "huss", "by the way", "ahh almost", "In this town everybody…", "the cat is fine/warm"-mønsteret (derfor ingen "X is fine. X is warm."-efterlinjer), "I got so mad…" eller "Teacher don't be angry…". Ingen "fold, fold, tuck, roll" i pakke-scenerne i T37.
+- **Usikre tal og rygter:** Virlos tal hænger ikke sammen (475 creators og +18 % mod et fald fra 131 til 47 pr. dag). Musik-appens årsoversigt 2/12 er et gæt, ikke bekræftet. AAA's 122 mio. er tallet for **2025**, og 2026-prognosen er ikke ude. Fox Weathers "first snow"-artikel (8.–10/11) og AccuWeathers "arctic blast" (dec. 2025) gælder ikke nu.
+- **Kanalnavn:** stilbiblen siger TOBY'S CRAZY WORLD, men `branding/tryhard-toby/` og opgaveteksten siger Tryhard Toby. Marcus bør bekræfte, hvilket navn der gælder, så branding-mappen kan opdateres.
+- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #6 (26/11) er fjernet. Den ligger i git-historikken.
+
+**Kilder:** [Virlo – TikTok-trends denne uge (opd. 29/11)](https://virlo.ai/trends) · [Postdom – TikTok-trends 23.–29/11 (opd. 27/11)](https://postdom.com/blog/tiktok-trends) · [Know Your Meme – ugentlig roundup med "Huss Town" (20/11)](https://trending.knowyourmeme.com/editorials/meme-review/the-weekly-meme-roundup-pterodactyl-in-mexico-huss-town-robert-pattinson-and-more) · [Know Your Meme – trending newsfeed (til 29/11)](https://knowyourmeme.com/newsfeed/trending) · [Mellow – TikTok- og Shorts-trends denne uge (24/11)](https://www.mellow.world/hub/blog/trends-this-week) · [Volume – det der virker (målt 29/11)](https://tryvolume.app/working) · [Ryan Hall Y'all – blæst 30–50 mph mandag 30/11 (29/11)](https://ryanhallyall.com/news/eastern-storm-rain-tonight-30-to-50-mph-winds-monday-great-lakes-to-northeast) · [ABC News – storme efter ferien, kulde tirsdag, storm i Sydcalifornien (29/11)](https://abcnews.com/US/post-holiday-travelers-face-rough-ride-home-stormy/story?id=138512483) · [USA Today via Yahoo – mild december, ingen arktisk luft før jul (28/11)](https://www.yahoo.com/news/weather-news/articles/el-ni-o-polar-vortex-145528894.html) · [Fox Weather – "first snow to millions" (8.–10/11, GÆLDER IKKE NU)](https://www.foxweather.com/weather-news/late-week-snow-northeast-cold-temperatures-us-november-2026) · [AAA – rekord-rejse jul og nytår 2025 (122 mio.)](https://newsroom.aaa.com/2025/12/aaa-year-end-holiday-travel-forecast/) · [The Game Awards – 10/12/2026, Peacock Theater (2/2)](https://thegameawards.com/news/tga-returns-december-10-2026) · [Official Charts – årsoversigten 2026 er ikke annonceret (27/11)](https://www.officialcharts.com/chart-news/spotify-wrapped-2026-release-date/) · [Techloy – "2. dec." (AI-skrevet, RYGTE, 10/11)](https://www.techloy.com/brief/spotify-wrapped-2026-launch-date-revealed-12njgtp/) · [NPR – "Fess up, grannies": småkagedåsen med sytøj (2015)](https://www.npr.org/sections/codeswitch/2015/10/16/448898412/fess-up-grannies-you-ate-the-butter-cookies) · [Sporked – "Every '90s kid will recognize this cookie tin"](https://sporked.com/article/every-90s-kid-will-recognize-this-cookie-tin-now-a-christmas-ornament/) · [EarthSky – Geminiderne](https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower) · [Star Walk – Geminiderne 2026](https://starwalk.space/en/news/66D7B9E5-6774-F3A1-8478-732832D52E24) · [National Today – Ugly Sweater Day 18/12](https://nationaltoday.com/ugly-sweater-day/) · [Cronista – vinterferie-datoer NYC/LA/Miami/Houston](https://www.cronista.com/en/today/2026-2027-school-calendar-when-winter-break-starts-in-miami-new-york-los-angeles-and-houston/) · Dunesday og decembers film: se kilderne i rapport #7 og #9 nedenfor.
+
+---
 ## 29. nov. 2026 (søndag) – Idéspejder-rapport #9: præmisser til Toby (T31–T36)
 
 *Kontekst:* Køen er #1 *Wishbone Grandma* (SNAP), #2 *Burrito Folder* (HUSS), #3 *Snow Shovel* (SCRAPE, 29.–30/11), #4 *Eleven Coats* (PUFF, 2.–3/12), #5 *Christmas Lights* (BLING, 5.–6/12), #6 T19 CLAP (forslag, ons. 9/12) og #7 T26 YANK (forslag, fre. 11/12). Kanalen er **TOBY'S CRAZY WORLD** (@TOBYSCRAZYWORLD), og helten er Toby. Dagens præmisser er til slots fra ca. 8/12 og frem. Især **fre. 18/12** er ledig, og det er den største dag i december for teenagere. Reglerne fra 26/11 gælder stadig: 4–5 omkvæd, omkvædet ER handlingen, ingen animationsfejl.
@@ -325,104 +432,3 @@
 - **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #4 (24/11 morgen) er fjernet. Den ligger stadig i git-historikken.
 
 **Kilder:** [CBS News/AP – Thanksgiving-stormen: 900.000 uden strøm, paraden udskudt (26/11)](https://www.cbsnews.com/news/thanksgiving-day-storm-northeast-midwest-flooding-power-outages/) · [ABC7 NY – paraden flyttet til lørdag](https://abc7ny.com/story/will-macys-parade-balloons-fly-storm-wind-rain-puts-doubt/20078423/) · [Virlo – TikTok-trends denne uge (opd. 26/11)](https://virlo.ai/trends) · [Virlo – november 2026](https://virlo.ai/trends/2026-11) · [Postdom – TikTok-trends 23.–29/11 (opd. 26/11)](https://postdom.com/blog/tiktok-trends) · [Know Your Meme – Huss (slang), 19/11](https://knowyourmeme.com/memes/huss-slang) · [Know Your Meme – Huss Valley](https://knowyourmeme.com/memes/huss-valley) · [Know Your Meme – Fastest Hussers](https://knowyourmeme.com/memes/fastest-running-cartoon-characters-ever-fastest-hussers) · [Know Your Meme – "Remember November 2026"](https://trending.knowyourmeme.com/editorials/guides/what-is-the-remember-november-2026-meme-the-viral-ai-polar-bear-memes-from-the-future-explained) · [AP via Dakota News Now – vinteren varmere og vådere, mindre sne i nord (16/10)](https://www.dakotanewsnow.com/2026/10/17/us-winter-is-likely-be-wetter-warmer-forecasters-say-if-you-want-more-snow-look-south/) · [AV Club – "Dunesday" 18/12](https://avclub.com/avengers-doomsday-dune-part-three-same-day-release-december-18) · [Slashfilm – Dunesday-guide 18/12](https://www.slashfilm.com/2114110/dunesday-avengers-doomsday-dune-3-december-18-2026-guide) · [Box Office Mojo – december-kalender](https://www.boxofficemojo.com/calendar/2026-12-18/) · [Netflix Junkie – decembers store film (17/11)](https://www.netflixjunkie.com/hollywood-news-december-we-arent-ready-for-ten-biggest-theatrical-movies-releasing-next-month) · [Pion – Black Friday 2026, amerikanske studerende (prognose, juli)](https://www.wearepion.com/resources/reports/black-friday-2026-us) · Geminider, Hanukkah, Ugly Sweater Day og vinterferie: se kilderne i rapport #6 nedenfor.
-
----
-## 26. nov. 2026 (Thanksgiving, torsdag) – Idéspejder-rapport #6: præmisser til Tryhard Toby #5–#7
-
-*Kontekst:* Køen er nu #1 *Wishbone Grandma* (SNAP), #2 *Burrito Folder* (HUSS, post 27.–29/11), #3 *Snow Shovel* (SCRAPE, 29–30/11) og #4 *Eleven Coats* (PUFF, ons. 2/12 eller tors. 3/12). **#5 skal postes ca. fre. 4/12 – søn. 6/12.** Seks nye præmisser følger, T13–T18. De bruger seks **nye lydord**, som jeg har tjekket mod alle lydord i rapporternes git-historik (A1–T12) og i `clips/roblox/*`. Brugte lydord: HUSS, SNAP, SCRAPE, PUFF, ZIP, DING, CLICK, CLACK, GRIND, BOING, OOMPH, YOINK, PLOP, SKRRT, WHOOSH, CLINK, SNORE, SQUISH, RATTLE, SQUEEZE, POP, SHHH, JINGLE, DRIP, SIZZLE, GOBBLE, SLOSH, SWISH, SQUEAK, HUT, SCRIBBLE, ZOOM, WOBBLE, STACK, WHIRR, BEEP, STIR, STOMP, TAP, SCRATCH, FLIP, CREAK, TICK, SNIP, FLAP, YAWN.
-
-**Mønster-advarsel fra mig selv:** #2 og #4 ender begge med at *noget ved Jays fest går i stykker, og Toby redder den*. Det samme gør T2 ZIP, T8 og T11 fra tidligere rapporter. Det er for tidligt at blive forudsigelig. Derfor har de nye præmisser **forskellige slags vendinger**: en lille kusine, en natlig himmel, en parkeringsplads, en familie-tradition.
-
-### Nyt siden i går (kort)
-1. **Den store parade i New York er udskudt til lørdag 28/11 kl. 8:30 ET.** Ifølge Macy's/Yahoo er det **første gang nogensinde, den er udskudt på grund af vejret**. Ballonerne blev tømt onsdag aften og pustes op igen fredag. Lørdagens prognose er vindstød på 19 mph, altså under grænsen på 34 mph. Torsdag er der undtagelsestilstand i NYC, Long Island, Westchester og NJ, med vindstød på 50–70 mph og spredte strømafbrydelser. I Philadelphia går paraden i dag **uden balloner**. *Brug:* ingen ny præmisse, for balloner har vi allerede haft (C5 FLAP og G1 WHOOSH), og der er for kort tid. Men **lørdag 28/11 bliver en "anden Thanksgiving"** med paraden på tv, og Burrito Folder (#2) passer godt til den dag.
-2. **Det store spil fra 19/11 fylder stadig alt.** Rockstar opgiver $3,79 mia. de første 24 timer (Fox Business/Yahoo), og et andet estimat siger $1,84 mia. til og med udgivelsesdagen (FOX 5). De to tal måler forskelligt. Der er også estimater for "fraværsdage" på arbejdspladser (Anadolu). Virlo har en ny "loading screen intro"-skabelon (281 creators, *Fresh*). **Spillet er M-rated og må aldrig nævnes eller vises.** Vi bruger det kun som stemning: "alle er oppe til kl. 3" (se T17). B1 ("alle blev hjemme, jeg gik i skole") er allerede brugt som idé, så T17 har en anden vinkel.
-3. **Huss-lyden lever videre som lip-sync. Historie-formen gør ikke.** Virlo (25/11) har "In this town everybody goes out partying except me" som **#1, Fresh, 477 creators** på 7 dage, men nu som *lip-sync med "Huss!" som punchline*. Til sammenligning er "While they're out partying btw" **Fading** (125). Postdom har "In this town, huss huss huss" på 746,5k eksempel-visninger. **Konklusion:** lyden er blevet en meme-lyd, og der kommer færre nye historier i formatet. Det er godt for os. Toby skal være *historien*, ikke lyden.
-4. **December bliver muligvis en af de varmeste nogensinde.** weather.com (19/11) skriver det på grund af en rekordstærk El Niño, med varmest i Midtvesten, ved De Store Søer og i det indre Nordøst, og under normal snemængde i nord. Det bekræfter linjen fra rapport #5: **byg på jul, lys og hygge, ikke på sne og kulde.** #3 og #4 har allerede taget vinteren.
-5. **Geminiderne 13.–14/12 bliver gode i år.** Månen er kun 20 % oplyst (voksende), og der kommer op til 150 stjerneskud i timen (Star Walk). Det gør T13 mulig.
-
-### Kalender – 26. nov. til 24. dec.
-| Dato | Øjeblik for amerikanske teenagere | Brug |
-|---|---|---|
-| **tors. 26/11** | Thanksgiving; storm og undtagelsestilstand i Nordøst; NYC-paraden udskudt, Philly kører uden balloner | ingen ny upload |
-| fre. 27/11 | Black Friday; stormen klinger af; trend: "the tree goes up" | #2 Burrito (27.–29/11) |
-| **lør. 28/11** | **NYC-paraden kl. 8:30 ET (første udskydelse nogensinde)**; "anden Thanksgiving" | #2 Burrito kl. 11 ET ⭐ |
-| søn. 29/11 – man. 30/11 | Sidste feriedag → tilbage i skole; Cyber Monday; NOAA-opdatering 30/11 | #3 Snow Shovel |
-| ons. 2/12 – tors. 3/12 | Musik-appens årsoversigt *(rygte: 2/12, ikke bekræftet)*; hverdagsrytme | #4 Eleven Coats |
-| fre. 4/12 | Hanukkah begynder ved aftenstid (til 12/12) | kun respektfuld baggrund |
-| **lør. 5/12 – søn. 6/12** | Første rigtige "juleweekend": juletræer købes, foto med julemanden (grædende småbørn på skødet), juletræstændinger | **#5 = T14 HO ⭐** · T18 SNIFF · (T2 ZIP) |
-| 7/12 – 18/12 | Finals, vinterkoncerter, julefester i skolen | T17 FWUMP |
-| tors. 10/12 | Det store spilprisshow (nævnes ikke ved navn) | – |
-| **lør. 12/12 – søn. 13/12** | **Geminiderne topper natten 13.–14/12** (20 % måne, op til 150/t) | **T13 ZING** (lør. 12/12 kl. 11 ET eller søn. 13/12 kl. 11 ET) |
-| 12/12 – 20/12 | Peberkagehuse, julebag og familiefester | T16 GLOOP |
-| fre. 18/12 | Ugly Sweater Day; "Dunesday" (to store film, ingen navne); sidste skoledag mange steder | T5 CLACK (fra 24/11) |
-| lør. 19/12 – tirs. 22/12 | Juleferien starter; fyldte parkeringspladser og sidste indkøb; vintersolhverv 21/12 | **T15 BUMP** · T9 OOMPH (fra 25/11) |
-| tors. 24/12 | Juleaften; NYC-skolernes ferie starter | – |
-
-### 6 præmisser til Tryhard Toby
-| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
-|---|---|---|---|---|---|---|---|
-| **T14 ⭐** | "Grandpa retired as Santa. Nobody wanted the job. Except me. My voice is cracking." | **HO** | 5 | 5 | 5 | 4 | **19** |
-| T18 | "Every year, my family buys the first tree they see. Not me. I smell all of them." | **SNIFF** | 4 | 5 | 4 | 4 | **17** |
-| T15 | "Everybody my age just got their license. They all drive to the party. I'm still parking." | **BUMP** | 5 | 3 | 4 | 4 | **16** |
-| T13 | "Saturday night, my whole town is at a party. Everybody looks at each other. I look up." | **ZING** | 3 | 4 | 4 | 5 | **16** |
-| T16 | "In my family, everybody builds a gingerbread house. I build the whole town." | **GLOOP** | 3 | 4 | 4 | 4 | **15** |
-| T17 | "Since the new game came out, my class sleeps four hours a night. I sleep twelve." | **FWUMP** | 4 | 4 | 3 | 3 | **14** |
-
-**T14 ⭐ HO – "Santa's voice is cracking"**
-- *Træner:* julemandens dybe latter, fordi bedstefar har gået på pension som familiens julemand. Hvert **HO** skal være dybere end det forrige. Fast vending: "Deeper." Tre-regel: "I practiced on the mirror. On Jay. On the neighbor's blow-up snowman." Efterlinje: "He deflated. Too much Santa." Tobys stemme er i overgang og knækker hele tiden. Det er den mest genkendelige pinlighed for drenge på 14–16. Tidsrelevant: weekenden 5.–6/12 er sæsonstart for foto med julemanden, og "barn der græder på julemandens skød" er en årlig amerikansk tradition og et meme.
-- *Nederlag → vending → triumf:* Til familiens julefest knækker hans tredje HO til et pivende "HEE", og skægget falder af. Fætrene griner, og han er knust. → Men lille kusine Mia, som har **grædt på julemandens skød hvert år, siden hun blev født**, fordi bedstefars HO var for dyb, griner for første gang. → Hun vil kun sidde hos Toby. For første gang nogensinde bliver familiens julefoto taget uden tårer, og bedstefar giver ham huen (Toby beholder sin sennepsgule beanie under). Loop: "Grandpa retired as Santa. Santa's voice is still cracking. Mia says don't fix it."
-- *Sæt (3):* (1) Tobys værelse eller garage med spejl og rødt jakkesæt på bøjle, (2) stuen med juletræ, lænestol og familien til fest, (3) haven ved siden af med den oppustelige snemand (Dancer danser i nabovinduet eller rundt om snemanden).
-- *Post:* **lør. 5/12 kl. 11 ET (17:00 dansk)** eller søn. 6/12 kl. 11 ET. Den virker frem til jul.
-
-**T18 SNIFF – "The real tree"**
-- *Træner:* at lugte sig frem til det perfekte juletræ. Hvert **SNIFF** er en ny gren. Fast vending: "Not yet." Tre-regel: "I sniffed the pine. The fir. The tree lot's dog." Efterlinje: "The dog smelled like pine. Good dog." Tidsrelevant: "the tree goes up" (1 mio. eksempel-visninger, Postdom) og den evige debat om ægte eller kunstigt træ, som alle familier har en mening om.
-- *Nederlag → vending → triumf:* Han lugter i så lang tid, at pladsen bliver udsolgt, og far kommer hjem med et plastiktræ ("It smells like a box.") → Toby lugter sig frem til det sidste træ, et lille skævt et bag hegnet, som ingen så → huset dufter af skov, og hele gaden står i døren for at snuse. Loop: "My family buys the first tree. This year, the tree found us."
-- *Sæt:* juletræsplads om aftenen med lyskæder, stuen, hoveddør og veranda. *Post:* lør. 5/12 eller søn. 6/12 kl. 11 ET. Den konkurrerer med T14 og er reserve til søn. 13/12.
-
-**T15 BUMP – "Still parking"**
-- *Træner:* parallelparkering (med øvekørekort og far på passagersædet). Hvert **BUMP** er en blød kegle, der vælter. Fast vending: "Again." Tre-regel: "I parked between two cones. Two trash cans. Dad's lawn chairs." Efterlinje: "Dad was not in them. Dad watched." Tidsrelevant: december er den måned, hvor alle parkeringspladser er fyldt, og hele landet kører i ring (19.–22/12). Kørekort er det største statussymbol for 16–17-årige.
-- *Nederlag → vending → triumf:* Han består ikke prøven, fordi han parkerer *for* perfekt og bruger fire minutter → på den travleste dag før jul kører alle andre (Jay, naboerne og en hel kø) i ring om den eneste ledige plads, et hul på en tomme → Toby glider ind uden et eneste BUMP, køen klapper, og Dancer danser på fortovet. Loop: "Everybody drives to the party. I park it."
-- *Sæt:* tom parkeringsplads med kegler, fyldt juleparkering, bilen indefra. *Post:* lør. 19/12 kl. 11 ET.
-
-**T13 ZING – "Wish fast"**
-- *Træner:* at ønske hurtigere, end et stjerneskud forsvinder. Hvert **ZING** er en streg over himlen. Fast vending: "Wish fast." Tre-regel: "I wished for a dog. A car. A dog that drives the car." Efterlinje: "Still waiting on that one." Tidsrelevant: Geminiderne topper natten 13.–14/12 med svag måne.
-- *Nederlag → vending → triumf:* Lyskæderne og lysene ved byens fest er så stærke, at han ikke kan se en eneste stjerne, så han træner hele året til ingenting → han beder festen om at slukke i ét minut. Ingen vil, indtil Dancer slukker → hele byen ligger på græsplænen, ZING ZING ZING, og alle ønsker på én gang. Loop: "My whole town is at a party. Tonight the party looks up."
-- *Sæt:* nattehimmel/græsplæne (nyt), festgade med lys, Tobys tag-vindue (kun indefra). *Post:* **lør. 12/12 kl. 11 ET** (låst dato). Den er god som #6 eller #7.
-
-**T16 GLOOP – "Gingerbread town"**
-- *Træner:* at sprøjte glasur med en pose. Hvert **GLOOP** er en klat. Fast vending: "Hold still." Tre-regel: "I iced the roof. The windows. Jay's shoe." Efterlinje: "Jay wore it anyway." Tidsrelevant: familiekonkurrencer i peberkagehuse og julebag i midten af december.
-- *Nederlag → vending → triumf:* Hans peberkage-skyskraber styrter sammen, før dommeren (bedstemor) når frem → han bygger alt om til en hel *by* i lav højde → byen bliver familiens dessert, og den lille kusine spiser rådhuset. Loop: "Everybody builds a house. I build a town. Then the town gets eaten."
-- *Sæt:* køkkenbord i nærbillede, stue, POV-hænder. *Post:* weekend 12.–13/12 eller 19.–20/12. **Vi har allerede to madklip (#1 og #2), så den er lav prioritet.**
-
-**T17 FWUMP – "Most rested kid in America"**
-- *Træner:* at sove. Hvert **FWUMP** er en pude, der bliver rystet. Fast vending: "Lights out. Eight o'clock." Tre-regel: "I sleep at eight. I wake at six. I have never seen nine." Efterlinje: "I heard it's nice." Tidsrelevant: hele klassen er oppe til kl. 3 med det nye spil (nævnes ikke).
-- *Nederlag → vending → triumf:* Han sover over sig til vinterballet og når kun de sidste ti minutter → men alle andre er faldet i søvn på stolene → Toby og Dancer danser alene, hele salen vågner og danser med. Loop: "My class sleeps four hours. Tonight they sleep through the party. Not me."
-- *Sæt:* soveværelse, klasselokale, skolens festsal. *Post:* hverdag i finals-ugerne 8.–11/12 kl. 15 ET. **Svagest af de seks.** Den må ikke hylde for lidt søvn og må ikke nævne spillet.
-
-### ⭐ Valg til Tryhard Toby #5: **T14 "Santa's voice is cracking" (HO)**
-1. **Den bedste talk-value i denne runde:** stemmeovergang (alle drenge på 14–16 har prøvet det, og alle andre har grinet af det) plus grædende småbørn på julemandens skød (en årlig tradition, som alle amerikanere kender). Det giver kommentarer som "my voice cracked in choir yesterday 💀".
-2. **En ny vending:** ingen fest går i stykker. Nederlaget (stemmen knækker) *er* triumfen. Det er en mere personlig og varm slutning end #2 og #4, og den passer til Gen Z's "samvær frem for ting" (rapport #5).
-3. **Lyden er perfekt til omkvædet:** "HO, HO, HO, HO, HO" er den mest kendte lyd i december. Med +4 halvtoner (stilbiblen) lyder den *allerede* som en stemme, der knækker. Kokoro Puck kan sige det rent. Omkvædet ændrer betydning: dyb (træning) → dybere (overdrevet) → HEE (knækker) → hele familien siger HO sammen (loop).
-4. **Visuelt stærkt og let i Blender:** rødt jakkesæt og hvidt skæg over Tobys faste figur, men **beanie'en bliver siddende**, så han er genkendelig (joke: "Santa wears a beanie now."). Barnet Mia er en ny generisk Townie i lille størrelse.
-5. **Tidspunktet passer:** fre. 4/12 – søn. 6/12 er sæsonstart for julemandsfotos. Den kolliderer ikke med #4 (vinter/frakker), og den kan fungere helt frem til 24/12.
-
-**Ny kø (Instruktøren beslutter):** #5 = **T14 HO** (5.–6/12) · #6 = **T13 ZING** (12/12, låst dato) · #7 = T15 BUMP (19/12) · reserve: T18 SNIFF, T2 ZIP, T3 DING, T10 YOINK, T9 OOMPH. *T2 ZIP (lyskæden) var i rapport #5 sat til 5.–6/12. Jeg anbefaler T14 foran, fordi ZIP ender som "fest reddet", ligesom #2 og #4.*
-
-### Stil-signaler til Animatoren og Manuskriptforfatteren
-- **Lip-sync er nu der, hvor huss-lyden lever** (Virlo: #1, Fresh). Historierne bliver færre. Vores fordel er en *fast figur, der kommer igen*. Brug samme åbningsbillede-grammatik hver gang (Toby i forgrunden, fest eller familie i baggrunden, Dancer synlig), så seerne genkender Toby på 0,5 s.
-- **"Expectation vs reality" og "Day 1 vs later" topper** (Postdom). T14 er bygget som forventning (dyb julemand) mod virkelighed (HEE). Overvej et split-screen-billede i hooket: bedstefars store HO til venstre, Tobys knækkende HO til højre.
-- **"Boom Clap confetti pop" stiger** (+191 %, 5,4 mio. eksempel-visninger) som visuel punktum. Vi må ikke bruge sangen, men **et konfetti-pust i triumf-beatet** passer til trenden og er gratis i Blender.
-- **"How I've looked throughout the year"-montager kommer nu** (Virlo, ny, 176). Forslag til slutningen af december: en "Toby's year"-montage (14–20 s) med de bedste 2-sekunders klip fra #1–#7, men kun hvis Instruktøren mener, det er originalt nok (YouTube's originalitets-regler).
-- **Varier første linje stadig.** Rapport #6 bruger "Nobody wanted the job. Except me.", "Not me.", "I'm still parking.", "I look up." og "I sleep twelve." Hold alle åbningslinjer under ~4 s.
-- **Palet til december:** varmt indendørs (stue, lyskæder, rødt og guld) mod blå nat (T13). Ingen sne (den varmeste december er mulig).
-
-### Advarsler
-- **Ingen brands og ingen rigtige navne:** intet varehus-navn på julemanden (ingen "mall Santa" fra et bestemt sted), ingen paradeballoner eller -figurer, ingen bil-mærker (T15), intet spil-navn eller spil-billeder (T17), ingen kendt peberkage-figur. Julemanden er en generisk folkefigur, og vi viser ingen film-version af ham.
-- **"HO" som undertekst:** "ho" er også et nedsættende slang-ord. Vis derfor omkvædet som én samlet tekst **"HO HO HO!"** (eller "HO!" med julemandsskæg i billedet) og aldrig "HO" alene i en kontekst uden julemand. Det samme gælder titlen.
-- **Kopiér ikke andres linjer:** intet "huss", "by the way", "ahh almost", "except me" som eneste formel, ingen "He wanna pay full price"-replik (SNL) og ingen lyd fra spillets loading-skabelon.
-- **Sikkerhed og advertiser-venligt:** T15 med sele, øvekørekort, voksen i bilen, kun bløde kegler, ingen telefon i bilen og ingen kollision. T13 ligger kun på græsplænen og går ikke op på taget. T14 gør ikke grin med Mia; hun er sød, ikke bange i lang tid. T17 må ikke opfordre til at sove for lidt eller være vågen hele natten. T16 har ingen ovn i gang og ingen kniv.
-- **Hanukkah (4.–12/12):** ingen jokes om religiøse traditioner. Jul vises kun som generisk pynt og julemand.
-- **Tal der ikke er sikre:** de to salgstal for spillet måler forskelligt ($3,79 mia. på 24 timer fra Rockstar mod et estimat på $1,84 mia.), så brug ingen af dem. Datoen for musik-appens årsoversigt (2/12) er stadig et rygte. Virlo- og Postdom-tallene er delvise og bruger forskellige metoder.
-- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så sektionen fra 23/11 er fjernet. Den ligger stadig i git-historikken.
-
-**Kilder:** [Yahoo News – NYC-paraden udskudt til lør. 28/11, første gang pga. vejr (25/11)](https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html) · [ABC7 NY – balloner tømt, undtagelsestilstand (26/11)](https://abc7ny.com/live-updates/thanksgiving-storm-2026-strong-wind-rain-hit-nyc-tri-state-during-parade/20069977/entry/20082923/) · [AOL – lørdagens prognose (26/11)](https://www.aol.com/articles/forecast-macys-thanksgiving-parade-day-060741000.html) · [Billy Penn – Philly uden balloner (25/11)](https://billypenn.com/2026/11/25/philadelphia-thanksgiving-day-parade-balloons-grounded-weather/) · [Fox Business – spillet $3,79 mia. på 24 timer](https://www.foxbusiness.com/entertainment/grand-theft-auto-vi-shatters-entertainment-records-staggering-3-79b-debut) · [FOX 5 NY – estimat $1,84 mia.](https://www.fox5ny.com/news/gta-vi-pulls-estimated-1-84-billion-release-day-more-than-double-gta-vs-launch-record) · [Al Jazeera – udgivelsen 19/11](https://aljazeera.com/news/2026/11/19/blockbuster-gta-vi-release-shows-cultural-economic-heft-of-video-games) · [Anadolu – fravær og økonomi (estimat)](https://aa.com.tr/en/features/factbox-gta-vi-economy-165b-in-preorders-surging-console-sales-and-workplace-absences/4131531) · [Virlo – trends uge 23.–29/11 (opd. 25/11)](https://virlo.ai/trends) · [Postdom – TikTok-trends 23.–29/11 (opd. 25/11)](https://postdom.com/blog/tiktok-trends) · [weather.com – december-outlook, El Niño (19/11)](https://weather.com/2026/11/19/forecast/national/december-outlook-warm-winter-el-nino) · [The Watchers – NOAA nedbør (22/11)](https://watchers.news/2026/11/22/strong-el-nino-reinforces-above-normal-winter-precipitation-outlook-across-southern-and-eastern-u-s/) · [Star Walk – Geminiderne 2026 (20 % måne, op til 150/t)](https://starwalk.space/en/news/66D7B9E5-6774-F3A1-8478-732832D52E24) · [EarthSky – Geminiderne](https://earthsky.org/astronomy-essentials/everything-you-need-to-know-geminid-meteor-shower) · [Techloy – årsoversigt 2/12? (rygte, 10/11)](https://www.techloy.com/brief/spotify-wrapped-2026-launch-date-revealed-12njgtp/) · [Game Awards 10/12 (GamingBolt)](https://gamingbolt.com/the-game-awards-2026-confirmed-for-december-10th/amp) · [National Today – Ugly Sweater Day 18/12](https://nationaltoday.com/ugly-sweater-day/) · [Cronista – vinterferie-datoer NYC/LA/Miami/Houston](https://www.cronista.com/en/today/2026-2027-school-calendar-when-winter-break-starts-in-miami-new-york-los-angeles-and-houston/) · [meme.com – huss-memets oprindelse](https://meme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me)
