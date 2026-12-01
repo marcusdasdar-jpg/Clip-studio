@@ -1,0 +1,217 @@
+{
+ "title": "Static zap",
+ "slug": "static-zap",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "ZAP",
+ "hook_overlay": "I CHARGE UP ON PURPOSE",
+ "transitions": "cut",
+ "fictional": true,
+ "post_window": "Sat 2026-12-05, 11:00 ET (17:00 dansk tid)",
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "Every winter, the doorknobs bite everybody. Except me. I bite back.",
+   "hl": [
+    "bite",
+    "back."
+   ],
+   "see": "Frame 0.0 s: POV hand (green hoodie sleeve) reaching for the brass doorknob of Toby's front door (a Christmas wreath on the door, warm yellow hallway light, a thick red rug on the floor). On frame 2 a big blue cartoon spark jumps from the fingertip to the knob + 'ZAP!' pop text, tiny camera kick. 0.66 s: cut across the snowy street: a neighbour waves at the street while he grabs his own front doorknob, spark, he jerks back (shocked face, no injury); the Dancer dances on the sidewalk behind him. 1.6 s: Mom at the hallway closet jerks her hand back from the closet knob. On 'Except me' cut to Toby in the hallway, wool socks on the rug, deadpan: his hair rises straight up under the mustard beanie so the beanie lifts a hand's width; on 'I bite back' a small blue spark crackles on his fingertip, face completely dry. Push in."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Zap, zap, zap, zap, zap.",
+   "hl": [
+    "Zap,"
+   ],
+   "see": "Training montage, hallway set. Five fast cuts, one per ZAP: low shot of thick grey wool socks shuffling hard across the red rug (little static streaks) / POV fingertip to the doorknob: blue spark / POV fingertip to the metal stair rail: blue spark / POV fingertip to the brass coat hook: blue spark / CU Toby, hair shoots higher under the beanie each time, face deadpan. Big 'ZAP!' pop text on each hit. Spoken fast and high, one breath. Sparks are small, blue, toy like, never near any plug, cable or machine."
+  },
+  {
+   "id": "charge",
+   "beat": "charge",
+   "text": "Wool socks. Fully charged.",
+   "hl": [
+    "Wool",
+    "charged."
+   ],
+   "see": "Two shots. (1) Insert: Toby's feet in fat grey wool socks with a red stripe, shuffling hard along the long red hallway rug like a speed skater, little static streaks behind them (this shows the rug, it is not said). (2) CU Toby at the end of the rug, hair standing straight up, beanie floating on top, a soft blue glow crackling round him; he gives one deadpan nod. Through the window the Dancer dances in the snow."
+  },
+  {
+   "id": "zapped",
+   "beat": "zapped",
+   "text": "I zapped the doorknob. The mailbox. Jay's ear.",
+   "hl": [
+    "doorknob.",
+    "mailbox.",
+    "ear."
+   ],
+   "see": "One shot per phrase. (1) The front doorknob: spark, the wreath on the door jumps a little. (2) Snowy front yard (reuse the snow-shovel street): Toby touches the metal mailbox, spark, the red flag pops up, snow puffs off the top. (3) Jay (orange shirt, red cap) on the sidewalk, talking; Toby's fingertip comes near Jay's ear, tiny spark; Jay's eyes go wide. Dancer dancing at the end of the street."
+  },
+  {
+   "id": "jayhair",
+   "beat": "jayhair",
+   "text": "Jay's hair still stands up. He calls it style.",
+   "hl": [
+    "still",
+    "style."
+   ],
+   "see": "(1) CU Jay, his black hair standing straight up and his red cap riding on top of it, small happy grin (he is fine). (2) Jay at his locker at school, posing like a model with the tall hair; two townies copy it with their hands on their heads. Dancer dancing at the end of the school hallway."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Zap, zap, zap, zap, zap.",
+   "hl": [
+    "Zap,"
+   ],
+   "see": "Training gets bigger (Director's mapping): five fast cuts, one per ZAP: POV fingertip to the snowy mailbox / Jay's ear again (his hair grows taller) / POV high five with Jay / POV fingertip to the brass coat hook, a sock flies out of the laundry basket onto my sleeve / wide: Toby zaps the front doorknob and nine wool socks plus a red balloon fly onto him and stick. Toby stays deadpan."
+  },
+  {
+   "id": "stuck",
+   "beat": "stuck",
+   "text": "Too charged. Everything stuck to me.",
+   "hl": [
+    "Too",
+    "stuck"
+   ],
+   "see": "Wide in the hallway mirror: Toby covered in stuck socks, the balloon on his head, glowing faintly. On 'stuck' he tries to pull a sock off his arm, lets go, and it snaps right back. Dancer through the window."
+  },
+  {
+   "id": "school",
+   "beat": "school",
+   "text": "Nine socks. A balloon. Dad's tie.",
+   "hl": [
+    "Nine",
+    "balloon.",
+    "tie."
+   ],
+   "see": "Classroom, morning. One shot per phrase as Toby walks in. (1) Toby from the front: nine socks stuck all over his hoodie and pants. (2) Tilt up: the red balloon stuck to the top of his beanie, bobbing. (3) Turn to his back: Dad's red tie stuck flat between his shoulders. Classmates (townies) stare; Jay with tall hair waves."
+  },
+  {
+   "id": "dad",
+   "beat": "dad",
+   "text": "Dad was still wearing it.",
+   "hl": [
+    "still"
+   ],
+   "see": "Wider: Dad (wishbone-grandma look: blue shirt, round glasses, plus a red tie) is attached by his tie to Toby's back, walking backwards behind him into the classroom holding his coffee mug and briefcase, completely deadpan. He gives the teacher a little wave. Dancer dancing in the school hallway behind the door."
+  },
+  {
+   "id": "ban",
+   "beat": "ban",
+   "text": "Mom banned wool socks.",
+   "hl": [
+    "banned"
+   ],
+   "see": "Living room (christmas-lights set, tree up, presents under it). Mom (teal sweater, brown bun) holds the wool socks between two fingers, drops them in a box, wraps the box in green Christmas paper with a big red bow and puts it under the tree (PLANT for the climax). Toby watches, deadpan, hair slowly flattening. Dancer dancing past the window."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Zap, zap, zap, zap, zap.",
+   "hl": [
+    "Zap,"
+   ],
+   "see": "The defeat, one escalating shot. Toby in thin white socks, still covered in the stuck things, zaps the front doorknob while looking deadpan into the camera: the sparks get smaller each ZAP and with each one the stuck things fall off (socks / socks / the balloon floats away / Dad's tie). On the fifth ZAP (CU) the knob zaps HIM instead: a blue spark from the knob to his fingertip, his hair pops straight up under the beanie, face still dry."
+  },
+  {
+   "id": "bite",
+   "beat": "bite",
+   "text": "Now the doorknobs bite me.",
+   "hl": [
+    "me."
+   ],
+   "see": "CU Toby by the front door, hair up, deadpan, staring at the doorknob. The doorknob gets two drawn cartoon eyes for a second and a tiny smug grin, then is a normal knob again. Dancer dancing outside in the snow, seen through the door's little window."
+  },
+  {
+   "id": "glitter",
+   "beat": "glitter",
+   "text": "Christmas Eve, Jay dropped the glitter. Glitter is forever.",
+   "hl": [
+    "glitter.",
+    "forever."
+   ],
+   "see": "Christmas Eve, living room at night, warm light, tree glowing, family and Jay in sweaters, the Dancer as a guest dancing by the tree. (1) Jay carries a huge plastic jar of gold and silver glitter (for the cookies), trips on the rug corner, the lid pops off (plastic, nothing breaks). (2) Slow motion: a big gold glitter wave fans over the whole big green living room rug (the hallway runner is red, keep them apart), Jay frozen mid fall, eyes wide. (3) On 'Glitter is forever': top shot of the rug, completely gold, every fiber glittering; Mom, Dad and Jay stand on the edge in a row looking down, deadpan, like at a funeral for the rug."
+  },
+  {
+   "id": "tries",
+   "beat": "tries",
+   "text": "Broom. Tape. Dad started packing.",
+   "hl": [
+    "Broom.",
+    "Tape.",
+    "packing."
+   ],
+   "see": "One shot per phrase. (1) Mom sweeps; the glitter only spreads and swirls up, the broom now sparkles. (2) Dad presses a strip of tape on the rug, pulls it up: a little glitter on the tape, the rug still fully gold, and now Dad's glasses sparkle. (3) Dad in the hallway calmly zipping a suitcase, coat on, deadpan. No machines are used."
+  },
+  {
+   "id": "socks",
+   "beat": "socks",
+   "text": "Mom unbanned wool socks.",
+   "hl": [
+    "unbanned"
+   ],
+   "see": "PAYOFF of the plant. Mom takes the green present with the red bow from under the tree and hands it to Toby. He opens it: the grey wool socks, glowing softly in the box like treasure. Toby looks up at Mom; she gives one firm nod."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Zap, zap, zap, zap, zap.",
+   "hl": [
+    "Zap,"
+   ],
+   "see": "THE CLIMAX, five fast cuts. ZAP one: wool socks on, Toby zaps the front doorknob, hair shoots up. ZAP two: high five with Jay in the living-room doorway (spark between the hands). ZAP three: high wide, he rolls over the gold covered green rug like a log, the glitter jumps onto him. ZAP four: POV rolling, glitter leaps at the lens. ZAP five: top shot, he rolls to the far end, the last strip jumps onto him."
+  },
+  {
+   "id": "clean",
+   "beat": "clean",
+   "text": "The rug was clean. I was a disco ball.",
+   "hl": [
+    "clean.",
+    "disco"
+   ],
+   "see": "(1) Top shot: the green living room rug, perfectly clean, the last specks of glitter flying up off it; Dad drops his suitcase. (2) Toby stands up in the middle of the room, gold and silver from beanie to socks, deadpan. (3) On 'disco ball' the room lights catch him and hundreds of little light spots spin over the walls and ceiling like a mirror ball."
+  },
+  {
+   "id": "mom",
+   "beat": "mom",
+   "text": "Mom says, fully charged.",
+   "hl": [
+    "fully",
+    "charged."
+   ],
+   "see": "CU Mom, arms crossed, then one approving nod on 'fully charged', a gold light spot sliding over her face. Reverse: Toby, sparkling, a tiny smile for the first time. Behind him Jay and Dad now dance with the Dancer in the light spots."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Zap, zap, zap, zap, zap.",
+   "hl": [
+    "Zap,"
+   ],
+   "see": "Finale in the mirror-ball light spots, POV hand sparkling with glitter: four high fives, one per ZAP, each a small blue spark plus a puff of glitter that makes that person sparkle and their hair pop up: Jay (cap rises on his hair) / Dad (glasses turn gold) / Mom (her bun stands up) / the Dancer (keeps dancing, now shining). The fifth: back in the hallway Toby zaps the front doorknob, looking into the camera, the wreath shimmers."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Every winter, the doorknobs bite everybody. Except me. I sparkle.",
+   "hl": [
+    "everybody.",
+    "sparkle."
+   ],
+   "see": "Mirror of the hook: the hallway, wreath on the front door, Toby in wool socks on the red hallway runner, sparkling, hair up under the beanie, deadpan. Light spots drift over the walls; through the window the Dancer dances in the snow, shining. On 'sparkle' Toby reaches for the doorknob and the shot cuts to POV, which is frame 0 of the video (the hand, the knob, the blue spark)."
+  }
+ ],
+ "youtube": {
+  "title": "I became a disco ball on Christmas Eve",
+  "description": "Every winter, the doorknobs bite everybody. I charge up in wool socks, and Mom banned them. Then the glitter jar fell over on Christmas Eve.\nA made-up story. Do doorknobs bite you too?",
+  "hashtags": [
+   "#storytime",
+   "#christmas",
+   "#shorts"
+  ]
+ }
+}
