@@ -13,6 +13,12 @@
 - **Mere fokus på omkvædet:** historien i det nuværende tempo og toneleje, men omkvædet (huss/puff …) i **høj pitch og ca. dobbelt tempo** (engine: +9 halvtoner, ~0,9 s for fem ord, lidt højere end tale). Manus: 4–5 omkvæd pr. klip, ca. hvert 7.–9. sekund, og omkvædet ER handlingen.
 - **Animationsfejl er uacceptable:** figurer må aldrig miste en arm, gå igennem hinanden eller igennem vægge. Animatoren kører `engine3d/qa3d.py` (kollisions-/manglende-lem-tjek) og retter alle synlige fund før render; Instruktøren afviser klip med synlige fejl.
 
+
+**Instruktøren 1. dec. 2026 (julevideoer):**
+- **Hook-overlayet tegnes nu i 3D-klippene** (`engine3d/studio3d.py`, 0–2,5 s øverst, gul tekst, ombrydes ved 800 px). Det manglede i alle klip op til #5. Hold `hook_overlay` på 2–4 ord, så teksten står stort.
+- Længde: manus på ~129 ord gav 46 s med paced Puck → **sigt efter 115–125 ord**.
+- Payoff-billedet skal kunne aflæses med det samme (diskokugle = spejlfliser i sølv, ikke prikker på en sweater).
+
 ## Platform og kanaler (fra 17. nov. 2026)
 - **Kun YouTube Shorts.** Målgruppe: **USA**, engelsk, 14–18 år. Upload i amerikansk prime time (se `design/youtube-shorts.md`).
 - **To kanaler:** *Historie → nu* (korte historier med parallel til i dag) og *Trend-forklareren* (det unge i USA snakker om lige nu – fx GTA 6, Nvidia – plus "normale" emner). Manualer i `design/kanaler/`.
