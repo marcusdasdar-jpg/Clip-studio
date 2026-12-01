@@ -1,0 +1,199 @@
+{
+ "title": "Christmas talent",
+ "slug": "christmas-talent",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "SPLAT",
+ "hook_overlay": "I HIT EVERYTHING",
+ "transitions": "cut",
+ "fictional": true,
+ "post_window": "Thu 2026-12-03, 15:00 ET (21:00 dansk tid) – tree-lighting season is now; first free slot after render",
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "Everybody in my town has a Christmas talent. Mine is snowballs.",
+   "hl": [
+    "talent.",
+    "snowballs."
+   ],
+   "see": "Frame 0.0 s (Director's spec): town square by day. Toby in the right foreground, deadpan, facing camera, a snowball in his left hand, a pyramid of snowballs by his feet; his right arm is up behind him from a no-look throw over his shoulder: the white trail arcs back to a snowman mid-left, its top hat pops off in a white SPLAT burst. Behind: the stage with Grandma knitting at blur speed, the Dancer dancing in the middle, Jay singing at the mic; the big tree with the bagged star behind. 1.56 s: medium on the stage (Grandma, Dancer, Jay, faces big). 2.34 s: Toby CU, small push; he raises the next snowball."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Splat, splat, splat, splat, splat.",
+   "hl": [
+    "Splat,"
+   ],
+   "see": "POV, both hands (green sleeves) in frame, five fast cuts on Toby's street, one harmless hit per SPLAT with a white trail, a white burst and a white splat mark that stays: mailbox (flag pops up) / street sign blade (wobbles) / birdhouse roof / mitten on a fence post (flies off) / bucket on a fence post (flies off). Nobody is hit."
+  },
+  {
+   "id": "mom1",
+   "beat": "mom1",
+   "text": "Mom says, not a talent.",
+   "hl": [
+    "not"
+   ],
+   "see": "Mom (christmas-lights look) on the porch holding a perfect gingerbread house on a tray; a white splat mark on the porch post; she shakes her head once on 'not'. The Dancer dances on the porch beside her."
+  },
+  {
+   "id": "show",
+   "beat": "show",
+   "text": "Friday is the tree lighting.",
+   "hl": [
+    "Friday",
+    "lighting."
+   ],
+   "see": "Wide square by day: two townies carry chairs to the rows, banner over the stage. Then tilt up the tree to the star on top, still inside a brown-grey paper bag with a dangling tag (PLANT for the climax)."
+  },
+  {
+   "id": "talents",
+   "beat": "talents",
+   "text": "Grandma knits a sweater in one minute. Jay sings. The dancing guy never stops.",
+   "hl": [
+    "minute.",
+    "sings.",
+    "stops."
+   ],
+   "see": "(1) Grandma in her armchair on the stage, needles a blur, a red sweater grows; on 'minute' a finished sweater drops onto the pile; a townie with a stopwatch is shocked. (2) Jay CU at the mic, singing (notes). (3) The Dancer on the stage, snow piling up on his head, still dancing; a townie shovels beside him; push in to the snow tower."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Splat, splat, splat, splat, splat.",
+   "hl": [
+    "Splat,"
+   ],
+   "see": "Rehearsal, Toby in front of the chairs. Five cuts, alternating POV (both hands) and target CU with a white trail: the tin can on the fence post flies off / the stage bell rings (low angle) / the wreath on the stage front spins / the sign wobbles / Jay's red cap pops off mid note (cap only, never the face). White splat marks stay on each target."
+  },
+  {
+   "id": "hits",
+   "beat": "hits",
+   "text": "A can. A bell. Jay, mid song. He finished higher.",
+   "hl": [
+    "bell.",
+    "Jay,",
+    "higher."
+   ],
+   "see": "Slow replays: the can tumbling / the bell swinging / Jay mid note, cap flipping up in slow motion / Jay's very high note, eyes wide, cap landing back in his hand."
+  },
+  {
+   "id": "tries",
+   "beat": "tries",
+   "text": "I knitted myself to the couch. I sang. Every dog howled.",
+   "hl": [
+    "couch.",
+    "howled."
+   ],
+   "see": "(1) Living room: Toby on the couch, wrapped in loose red yarn round body, arms and legs (never the neck), needles in his hands; Grandma in her armchair watching; the Dancer dances in the snow outside the window; push in to Toby. (2) Toby on the porch, mouth open, singing (notes). (3) Three blocky dogs on the sidewalk howling, a townie covers his ears, the Dancer keeps dancing."
+  },
+  {
+   "id": "mom2",
+   "beat": "mom2",
+   "text": "Not a talent.",
+   "hl": [
+    "Not"
+   ],
+   "see": "Mom and Grandma side by side in the wide living-room doorway, arms crossed, shake their heads in sync."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Splat, splat, splat, splat, splat.",
+   "hl": [
+    "Splat,"
+   ],
+   "see": "Dusk, the backyard, alone with a snowman (blue-pink sky, porch lamp, neighbours' lit windows). ONE steady POV shot, both hands alternate throwing; each SPLAT knocks exactly ONE thing off, top to bottom: hat, left stick arm, right stick arm, top button, middle button (never the snowman's face). Perfect aim (planted). Last beat: CU Toby, deadpan, head down. The Dancer dances on the neighbour's porch."
+  },
+  {
+   "id": "tree",
+   "beat": "tree",
+   "text": "Friday, the tree lit up. The star still had its bag on.",
+   "hl": [
+    "lit",
+    "bag"
+   ],
+   "see": "Night square, crowd. The townie in the sash pulls the lever, camera tilts up as the whole tree lights up warm on 'lit up'. Tilt to the star: it glows dimly through its brown-grey bag, tag dangling. Crowd faces: 'oh no'."
+  },
+  {
+   "id": "three",
+   "beat": "three",
+   "text": "Ladder, too short. Fire truck, stuck. Grandma knitted faster.",
+   "hl": [
+    "short.",
+    "stuck.",
+    "faster."
+   ],
+   "see": "(1) The wooden ladder against the tree ends at the middle, the star far above; a townie shrugs (nobody climbs). (2) A plain red fire truck (no text, no logos) stuck in a drift, wheels spinning; the driver shrugs. (3) Grandma in the front row knitting at blur speed. (4) Everyone turns to Toby; he steps forward with a snowball."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Splat, splat, splat, splat, splat.",
+   "hl": [
+    "Splat,"
+   ],
+   "see": "THE CLIMAX. Five throws up at the bag: POV up the tree (both hands) / CU of the bag tipping / wide from behind the crowd with the long arc / POV again / CU: on the fifth SPLAT the bag slides off the star and floats down. The star is not damaged."
+  },
+  {
+   "id": "star",
+   "beat": "star",
+   "text": "The star lit up. Everybody cheered.",
+   "hl": [
+    "star",
+    "cheered."
+   ],
+   "see": "The star blazes gold with a halo, the square gets brighter. Wide: the crowd jumps and cheers behind Toby, hats fly, Jay with both arms up, the Dancer in front; Toby stays deadpan in the middle (push in)."
+  },
+  {
+   "id": "grandma",
+   "beat": "grandma",
+   "text": "Grandma says, that's aim. You've had it since you were two.",
+   "hl": [
+    "aim.",
+    "two."
+   ],
+   "see": "CU Grandma in her folding chair; she lowers her glasses on 'that's aim', deadpan but proud. On 'since you were two' a warm sepia flashback (vignette): toddler Toby (same beanie and hoodie, small) throws a tiny snowball and rings a bell on a post; Grandma knits on the back porch; the Dancer dances on the neighbour's porch."
+  },
+  {
+   "id": "mom3",
+   "beat": "mom3",
+   "text": "Mom says, okay. That's a talent.",
+   "hl": [
+    "okay.",
+    "talent."
+   ],
+   "see": "Night square. Mom, arms crossed, nods on 'okay'; on 'That's a talent' she puts her gingerbread house in Toby's hands like a trophy (over her shoulder). Toby: tiny smile for the first time."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Splat, splat, splat, splat, splat.",
+   "hl": [
+    "Splat,"
+   ],
+   "see": "Finale, Toby's act on the stage under the shining star. Five cuts: wide over the cheering crowd / CU of the gold bells / POV from the stage (both hands) / high crane over the square / CU Jay. Each SPLAT rings one gold bell, it glows and throws snow confetti; the fifth pops Jay's cap off again (cap only) and he grins with both arms up. Dancer front and centre."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Everybody has a talent. Mine is aim.",
+   "hl": [
+    "talent.",
+    "aim."
+   ],
+   "see": "Mirror of the hook frame at night: Toby in the foreground with a snowball and the pyramid, the stage behind (Grandma knitting, the Dancer, Jay singing), the star shining. 'Mine is aim': CU Toby; on 'aim' he tosses the snowball over his shoulder without looking, which cuts into frame 0 (the snowball knocking the snowman's hat off)."
+  }
+ ],
+ "youtube": {
+  "title": "I saved the tree lighting with snowballs",
+  "description": "Everybody in my town has a Christmas talent. Grandma knits, Jay sings, the dancing guy never stops. I just hit things with snowballs.\nA made-up story. What's your useless talent?",
+  "hashtags": [
+   "#storytime",
+   "#christmas",
+   "#shorts"
+  ]
+ }
+}

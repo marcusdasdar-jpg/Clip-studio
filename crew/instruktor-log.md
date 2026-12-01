@@ -180,3 +180,19 @@ Svagt: POV-skuddene i omkvædene ligner hinanden; slædebakke-totalen har små f
 **Hook:** "My whole street is at a party. I'm home, decorating the dog." – Instruktøren 22/25. **Bestået.**
 **Manus: 8/10.** 17 beats, 140 ord, 43,3 s, 5 × BLING (~hvert 8. s, ny hurtig høj-pitch omkvæd). Rygrad: mor skadet → øver på hund/køleskab/Jay → overpynter huset → strømmen går i hele gaden → "too many lights for one house" → deler lyset ud → hele gaden + festen pynter op → loop til hunden.
 **Animation (72 stills + qa3d ren): 8/10.** Hook læses uden lyd (festhus bag, Toby + hund forrest); BLING-pops på hvert ord; mørklægning hus for hus; ét hus tænder pr. BLING. Første klip med qa3d-tjek: fandt og rettede arm-gennem-arm i menneskemængder. Svagt: Toby kun en hånd i refrain1, meget tom himmel i refrain3. **Godkendt – renderes lokalt (GitHub-minutter brugt op til 1. dec.).**
+
+---
+## 1. dec. 2026 – TOBY'S CRAZY WORLD #6 "christmas-talent" (SPLAT) – manus-review
+**Marcus' præmis:** alle i mini-byen har et jule-talent, Toby har intet – til sidst viser det sig, at han altid har haft det. Originalt omkvæd som SNAP.
+**Data (YouTube Studio 1/12, 28 dage):** 4.464 visninger, +10 abonnenter. Thanksgiving 1.558 · Puffy 1.399 · Snow day 1.344 · Burrito 59 · Christmas lights 53 efter 1½ døgn (37 % set i gns.) → hooken "decorating the dog" holder ikke. Vinderne har ét skørt, tydeligt billede + et omkvæd man kan se.
+**Hook:** "Everybody in my town has a Christmas talent. Mine is snowballs." (overlay I HIT EVERYTHING) – Manuskriptforfatteren 23/25, Instruktøren 22/25 (tæt på "In this town"-skabelonen, men Toby + snebold + overlay skiller den ud). **Bestået.**
+**Manus: 8/10.** 18 beats, 135 ord, ~43,5 s, 5 × SPLAT. "Not a talent." ×2 → "Okay. That's a talent." Regel-om-tre: Grandma/Jay/the dancing guy · can/bell/Jay mid song → "He finished higher." · ladder/fire truck/"Grandma knitted faster." Talentet plantet (snemanden, flashback til to-årige Toby). Svagt: refrain2→3 er 10 s fra hinanden.
+**Upload:** tors. 3. dec. kl. 15 ET (21 dansk) – træ-tændings-sæson nu.
+
+## 1. dec. 2026 – TOBY'S CRAZY WORLD #7 "static-zap" (ZAP) – manus-review
+**Præmis:** Idéspejder T45 ⭐ (19/20), gjort til jule-video: glimmer juleaften, Toby ruller tæppet rent og bliver diskokugle.
+**Hook:** "Every winter, the doorknobs bite everybody. Except me. I bite back." (overlay I CHARGE UP ON PURPOSE) – Manuskriptforfatteren 23/25, Instruktøren 22/25. **Bestået.**
+**Manus: 8/10.** 21 beats, 129 ord, ~43 s, 5 × ZAP. "Fully charged." → "Too charged." → "Mom says, fully charged."; "banned" → "unbanned" (sokkerne er julegaven). Regel-om-tre: doorknob/mailbox/Jay's ear → "He calls it style." · socks/balloon/Dad's tie → "Dad was still wearing it." · Broom/Tape/"Dad started packing." Kun tegneserie-gnister mod fingerspids/håndtag – ingen stik, ledninger, apparater.
+**Upload:** lør. 5. dec. kl. 11 ET (17 dansk).
+**Animation (58 stills + qa3d ren): 8/10.** "Snow-globe town": pastel dag, skumrings-snemand, blå-hvid nat ved træ-tændingen (ingen sort himmel), sepia-flashback. 54 opstillinger, gns. 1,16 s. Hvert SPLAT har POV-hænder eller tydeligt spor + hvidt mærke; de fem omkvæd ser forskellige ud (gade · dåse/klokke/Jays kasket · snemanden skilles ad · posen af stjernen · finale). qa3d: 34 fund rettet → ren. 44,2 s.
+Svagt: ansigterne i hook-totalen er små (store ansigter først ved 1,6 s); finalen (40,1/40,7) har rodede tilskuer-hænder i forgrunden; en grøn arm i kanten i sidste skud. **3D-motoren tegner ikke hook_overlay** (gælder alle Toby-klip) – næste motor-forbedring. **Godkendt til render.**
