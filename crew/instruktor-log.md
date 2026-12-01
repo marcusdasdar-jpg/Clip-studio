@@ -201,3 +201,11 @@ Svagt: ansigterne i hook-totalen er små (store ansigter først ved 1,6 s); fina
 **Motor:** hook_overlay tegnes nu i 3D-klip (studio3d.py) med ombrydning ved 800 px, så teksten aldrig skæres.
 
 **Render #6:** GitHub Actions (workflow slået til igen 1/12) → Release `clip-roblox-christmas-talent`, 44,2 s, overlay "I HIT EVERYTHING" tjekket i MP4.
+
+## 1. dec. 2026 – TOBY'S CRAZY WORLD #8 "air-mattress" (HUFF) – manus-review
+**Præmis:** Idéspejder T44 (18/20): fætrene får sengene, Toby får luftmadrassen med hul → træner lungerne → puster i søvne → husets højeste seng.
+**Hook:** Manuskriptforfatteren anbefalede #1 (23/25, men 16 ord/~5 s). Instruktøren valgte #2 "My cousins get the beds. I get a mattress with a hole." (overlay I HUFF ALL NIGHT) – 22/25, hurtigere til første HUFF. **Bestået.**
+**Manus: 8/10.** 18 beats, 120 ord, 5 × HUFF (~hvert 7.–8. s). "Still flat." → "Still flat." → "Still not flat." Regel-om-tre: balloons/pool float/"Jay's bouncy castle" → "That was in May. It's still bouncing." · Ben/Ruby/"the dancing guy" → "He's not our cousin." Kun komiske pust, rolig hyggelig slutning.
+**Upload:** tirs. 22. dec. kl. 15 ET (21 dansk).
+**Animation v1 (58 stills, qa3d ren på hver frame): 7,5/10 → rettelser.** "Blue-hour sleepover". Hook-frame læser perfekt med overlayet, omkvæd 1–3 tydelige (madras vokser, puff-kinder, låst ur-skud), sommer-flashback med hoppeborg. Fejl: "Still not flat." viste HULLET (modsat replikken), Danseren lå med ansigtet nedad på "He's not our cousin.", tårn-totaler med små figurer.
+**Animation v2: 8/10.** Payoff = alle fire sover side om side på det høje tårn, Danseren på ryggen med smil og Ruby/Ben "curious", strammere tårn-skud. 36,05 s, 58 klip (gns. 0,92 s uden for omkvæd). Motor: 6 nye ansigter (puff, sleeppuff, yawn, oneeye, laugh, curious) – kun tilføjelser. Svagt: Danserens hoved i billedkanten ved 31,1–31,5 s; klatringen ligner mere "lægger sig". **Godkendt til render.**

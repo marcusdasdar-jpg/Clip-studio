@@ -1,0 +1,197 @@
+{
+ "title": "Air mattress",
+ "slug": "air-mattress",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "HUFF",
+ "hook_overlay": "I HUFF ALL NIGHT",
+ "transitions": "cut",
+ "fictional": true,
+ "post_window": "Tue 2026-12-22, 15:00 ET (21:00 dansk tid)",
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "My cousins get the beds. I get a mattress with a hole.",
+   "hl": [
+    "beds.",
+    "hole."
+   ],
+   "see": "Frame 0.0 s: the LIVING ROOM turned sleepover room at night, deep blue but clearly readable (big back window with deep blue sky, moon, stars, string lights round it, wall clock with tick marks only, warm star nightlight on the nightstand, Christmas tree glowing in the corner). Low front shot: cousin Ben asleep in a real bed (left, three pillows, thick duvet), cousin Ruby asleep in a real bed (right), and in front of them on the floor Toby sitting deadpan on a flat, wrinkled blue air mattress, cheeks puffed, both hands on the hose, nozzle at his mouth; a white air wisp hisses out of a taped hole. Through the window the Dancer sleep-dances in the snowy yard. 0.69 s: CU Ben snug, smiling asleep. 1.48 s: top shot, Toby lying flat on the raisin-wrinkled mattress, deadpan. 2.05 s: ECU the hole, tape patch flapping in the wisp."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Huff, huff, huff, huff, huff.",
+   "hl": [
+    "Huff,"
+   ],
+   "see": "Same bedroom, night. Five fast cuts, one per HUFF, big 'HUFF!' pop text on each: POV both hands (green hoodie sleeves) holding the valve, mattress edge jumps up one step / low side shot, the mattress grows a clear step / CU Toby, cheeks puffed round like a balloon, face otherwise deadpan / POV valve, another step / wide: the mattress plump and tall. Spoken fast and high, one breath."
+  },
+  {
+   "id": "flat",
+   "beat": "flat",
+   "text": "Still flat. So I trained my lungs.",
+   "hl": [
+    "flat.",
+    "trained"
+   ],
+   "see": "(1) On 'Still flat': the wisp hisses, the mattress sighs back down to flat in one smooth move with Toby sitting on it, deadpan, cousins asleep. (2) On 'So I trained my lungs': morning, Toby at the living-room side window in daylight, determined face, lifting a single party balloon like a dumbbell. Dancer dancing on the sidewalk outside."
+  },
+  {
+   "id": "blew",
+   "beat": "blew",
+   "text": "I blew up balloons. A pool float. Jay's bouncy castle.",
+   "hl": [
+    "balloons.",
+    "float.",
+    "castle."
+   ],
+   "see": "Summer flashback, bright green and sunny. One shot per phrase. (1) Living room: balloons fill the room to the ceiling, Toby's head pops out between them, deadpan. (2) Backyard kiddie pool: a giant yellow ring float, Toby floats in it with his arms crossed. (3) Jay's backyard: a red and yellow bouncy castle rises behind Jay (orange shirt, red cap), Jay grins, thumbs up."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Huff, huff, huff, huff, huff.",
+   "hl": [
+    "Huff,"
+   ],
+   "see": "Training montage in summer, five cuts, one per HUFF, 'HUFF!' pop text: POV hands, a balloon grows a step / POV, the yellow float grows a step / POV at the castle's valve, the first tower pops up / CU Toby, cheeks puffed, Jay beside him impressed / wide: the bouncy castle at full size, towers up, Jay bouncing."
+  },
+  {
+   "id": "may",
+   "beat": "may",
+   "text": "That was in May. It's still bouncing.",
+   "hl": [
+    "May.",
+    "still"
+   ],
+   "see": "(1) On 'That was in May': Jay's backyard NOW, December: snow everywhere, the same bouncy castle still standing, snow caps on its towers. (2) On 'It's still bouncing': the castle wobbles; Jay in a winter hat bounces gently with the Dancer, who dance bounces beside him; snow puffs off the towers."
+  },
+  {
+   "id": "hourly",
+   "beat": "hourly",
+   "text": "The cousins arrived. I huffed every hour.",
+   "hl": [
+    "cousins",
+    "hour."
+   ],
+   "see": "(1) Front door, snowy evening, wreath: Ben and Ruby walk up with backpacks and pillows, Mom waves from the door; behind them the Dancer dances in with his own pillow on his head, nobody asks. (2) Living room, night, blue but readable: Ben and Ruby tucked into the two real beds, Toby on the floor mattress holding the hose; the clock (tick marks only) and the moon in the window. Same locked camera as refrain 3."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Huff, huff, huff, huff, huff.",
+   "hl": [
+    "Huff,"
+   ],
+   "see": "Every HUFF is one hour. Five cuts from the SAME locked camera: each cut the moon has moved across the window and the clock hand has jumped an hour; first frame the mattress is sagged and Toby huffs (cheeks round), next frame it pops back to plump. Cousins sleep on. The Dancer sleep-dances in the snow outside the window."
+  },
+  {
+   "id": "eve",
+   "beat": "eve",
+   "text": "Christmas Eve, I fell asleep.",
+   "hl": [
+    "Christmas",
+    "asleep."
+   ],
+   "see": "(1) Living room, Christmas Eve, warm light: tree, presents, cousins sitting on their beds, Mom by the tree; Toby on the plump mattress with a plate of cookies, a big cozy yawn. (2) Night: Toby lies on the plump mattress under his own yellow blanket, sleepy face, a cookie crumb on his cheek, eyes close peacefully. Cozy, clearly just sleep, the hose far away side by side with the others."
+  },
+  {
+   "id": "floor",
+   "beat": "floor",
+   "text": "I woke up on the floor. Still flat.",
+   "hl": [
+    "floor.",
+    "flat."
+   ],
+   "see": "Christmas morning, soft dawn light. (1) Top shot: the mattress completely flat like a blanket on the floor, Toby lying on it, eyes open, deadpan. (2) Ben and Ruby sit up in their beds and laugh (pointing); Mom by the hallway door takes a picture with a plain camera (flash); the Dancer dances in the hallway behind her. (3) On 'Still flat': high shot over the hole, the last little wisp, the tape patch drops off; Toby flat behind it, deadpan."
+  },
+  {
+   "id": "habit",
+   "beat": "habit",
+   "text": "Next night, I huffed in my sleep.",
+   "hl": [
+    "sleep."
+   ],
+   "see": "Bedroom, night, blue but readable. (1) Toby asleep on the flat mattress, sleepy face; a cartoon 'Z' floats up from him, then his cheeks puff out on their own. (2) Ben peeks over the edge of his bed, curious."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Huff, huff, huff, huff, huff.",
+   "hl": [
+    "Huff,"
+   ],
+   "see": "THE TURN. Toby asleep the whole time (eyes closed, calm), every snore is one HUFF: a soft puff cloud goes into the valve and the mattress grows one big step. Five cuts: knee high / level with Ben's bed / above both beds (Ben and Ruby watch from their beds, wide eyed) / CU sleeping Toby, cheeks round, a tiny 'HUFF!' instead of a 'Z' / wide: the mattress is a huge soft blue cloud, nearly up to the window sill. Dancer sleep-dances in the doorway."
+  },
+  {
+   "id": "tall",
+   "beat": "tall",
+   "text": "Three in the morning. Tallest bed in the house.",
+   "hl": [
+    "Three",
+    "Tallest"
+   ],
+   "see": "(1) The clock with no numbers, hands at three; the moon high in the deep blue window. (2) Low wide: Toby's mattress towers like a quilted blue cloud, Toby snoozing on top; the two real beds look tiny and flat beside it. (3) CU Ruby pokes her own thin mattress, then looks up at the cloud."
+  },
+  {
+   "id": "climb",
+   "beat": "climb",
+   "text": "Ben climbed up. Then Ruby. Then the dancing guy.",
+   "hl": [
+    "Ben",
+    "Ruby.",
+    "dancing"
+   ],
+   "see": "Calm, slow and cozy, one person per shot, never crowded. (1) Ben in pajamas climbs up the soft side with his pillow, like a little hill, and flops down gently next to Toby. (2) Ruby climbs up with her blanket and a plush bear and settles on the other side. (3) The Dancer, sunglasses and headphones on, dance steps up the side in his sleep and lies down side by side with the others, his feet still dancing. Nobody lies on Toby."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Huff, huff, huff, huff, huff.",
+   "hl": [
+    "Huff,"
+   ],
+   "see": "Finale, gentle, right after the climb. Toby asleep, each snore HUFF lifts the mattress one soft step and everyone on it bobs up together: side shot, all four settle under one big blanket / CU Ben snuggles his pillow / CU Ruby smiles asleep with her bear / wide from the door: the blue cloud mattress rises one more step, star nightlight glowing, moon in the window / CU the Dancer asleep side by side with the others, sunglasses on, neon shoes still dancing (holds into the next line)."
+  },
+  {
+   "id": "cousin",
+   "beat": "cousin",
+   "text": "He's not our cousin.",
+   "hl": [
+    "not"
+   ],
+   "see": "Continue the Dancer CU: asleep, sunglasses on, feet still dancing. Cut to Toby on top: he opens one eye, looks down at him, deadpan, and closes it again."
+  },
+  {
+   "id": "notflat",
+   "beat": "notflat",
+   "text": "Still not flat.",
+   "hl": [
+    "not"
+   ],
+   "see": "Morning, dawn light. Mom at the hallway door with her camera raised, slowly lowers it, impressed (she is looking at the giant mattress with everyone asleep on it). Insert: the hole on the tower's front, no wisp, perfectly still."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "This year, they all slept on mine.",
+   "hl": [
+    "all",
+    "mine."
+   ],
+   "see": "High front shot over the giant tower: Ben, Toby and Ruby asleep under one big quilt, the Dancer side by side with the others on his own pillow; then CU Toby awake on top, deadpan, one small nod. On 'mine' cut straight to the frame 0 composition (beds full, Toby on the flat mattress, the hiss) so the video loops."
+  }
+ ],
+ "youtube": {
+  "title": "My leaky air mattress beat every bed",
+  "description": "Every Christmas, my cousins get the beds and I get the air mattress with a hole. So I trained my lungs all year.\nA made-up story. Who gets the air mattress at your house?",
+  "hashtags": [
+   "#storytime",
+   "#christmas",
+   "#shorts"
+  ]
+ }
+}

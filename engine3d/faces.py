@@ -32,6 +32,12 @@ def _eyes(d, kind="dot", y=225, gap=100):
                 d.ellipse([x - 14, y - 34, x + 6, y - 14], fill=WHITE)
             else:
                 d.arc([x - 40, y - 26, x + 40, y + 44], 200, 340, fill=INK, width=20)
+        elif kind == "oneeye":  # viewer's left eye open, right eye shut (flat lid) - one-eye peek
+            if sx < 0:
+                d.rounded_rectangle([x - 30, y - 46, x + 30, y + 46], 28, fill=INK)
+                d.ellipse([x - 14, y - 34, x + 6, y - 14], fill=WHITE)
+            else:
+                d.rounded_rectangle([x - 36, y - 8, x + 36, y + 16], 10, fill=INK)
         elif kind == "heart":
             d.polygon([(x, y + 30), (x - 32, y - 2), (x - 18, y - 26), (x, y - 12), (x + 18, y - 26), (x + 32, y - 2)], fill=RED)
 
@@ -75,6 +81,9 @@ def _mouth(d, kind="line", y=365):
     elif kind == "smirk":
         d.arc([cx - 60, y - 50, cx + 70, y + 20], 20, 100, fill=INK, width=19)
         d.line([(cx - 60, y - 10), (cx + 10, y + 12)], fill=INK, width=19)
+    elif kind == "yawn":     # big tall open mouth
+        d.ellipse([cx - 50, y - 70, cx + 50, y + 60], fill=INK)
+        d.ellipse([cx - 30, y + 0, cx + 30, y + 48], fill=RED)
     elif kind == "wavy":
         pts = [(cx - 60 + i * 15, y + (8 if i % 2 else -8)) for i in range(9)]
         d.line(pts, fill=INK, width=11, joint="curve")
@@ -95,14 +104,27 @@ FACES = {
     "cry": ("happy", "sad", "open"),
     "love": ("heart", "up", "smile"),
     "wink": ("wink", "smug", "smile"),
+    # 1 Dec 2026 (air-mattress): puffed cheeks for blowing, sleep variants, one-eye peek, laugh, curious
+    "puff": ("dot", "flat", "o"),
+    "sleeppuff": ("flat", "none", "o"),
+    "yawn": ("flat", "up", "yawn"),
+    "oneeye": ("oneeye", "flat", "line"),
+    "laugh": ("happy", "up", "open"),
+    "curious": ("dot", "up", "o"),
 }
+CHEEKS = ("puff", "sleeppuff")   # round cheek bulges (soft skin shading + outline arc), never a red face
 
 
 def draw(expr):
     eyes, brows, mouth = FACES[expr]
     im = Image.new("RGBA", (S, S), (0, 0, 0, 0))
     d = ImageDraw.Draw(im)
-    if expr in ("love", "happy", "grin", "wink"):
+    if expr in CHEEKS:
+        for sx in (-1, 1):
+            cx = S / 2 + sx * 150
+            d.ellipse([cx - 92, 262, cx + 92, 446], fill=(255, 196, 170, 120))
+            d.arc([cx - 92, 262, cx + 92, 446], 300 if sx > 0 else 120, 60 if sx > 0 else 240, fill=INK, width=12)
+    if expr in ("love", "happy", "grin", "wink", "laugh"):
         for sx in (-1, 1):
             d.ellipse([S / 2 + sx * 150 - 34, 290, S / 2 + sx * 150 + 34, 330], fill=PINK)
     _eyes(d, eyes); _brows(d, brows); _mouth(d, mouth)
