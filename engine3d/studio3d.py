@@ -67,13 +67,37 @@ class Captions:
         self.size = spec.get("caption_size", 92)
         self.y = spec.get("caption_y", 1290)
         E.FONT = spec.get("caption_font", "Lilita One")
+        self.hook = spec.get("hook_overlay", "").strip()
+        self.hook_end = spec.get("hook_overlay_seconds", 2.5)
+        self.hook_y = spec.get("hook_overlay_y", 300)
         self.words = []
         for s in tl["scenes"]:
             for w in s["words"]:
                 self.words.append((w["s"], w["w"], w["w"].strip(",.?!:;\"'").lower() in s["hl"]))
         self.words.sort()
 
+    def draw_hook(self, ctx, t):
+        """Big yellow hook text at the top, 0-2.5 s (reads on mute). Pops in, fades out."""
+        if not self.hook or t >= self.hook_end:
+            return
+        size = int(self.size * 1.2)
+        ctx.select_font_face(E.FONT); ctx.set_font_size(size)
+        lines, cur = [], ""
+        for w in self.hook.split():
+            trial = (cur + " " + w).strip()
+            if cur and ctx.text_extents(trial).x_advance > 900:
+                lines.append(cur); cur = w
+            else:
+                cur = trial
+        lines.append(cur)
+        k = 1 + 0.25 * (1 - E.ease_out_cubic(min(1, t / 0.18)))
+        a = 1.0 if t < self.hook_end - 0.3 else max(0.0, (self.hook_end - t) / 0.3)
+        for li, ln in enumerate(lines):
+            E.draw_text(ctx, ln, W / 2, self.hook_y + li * size * 1.15, size, fill=E.HILITE,
+                        scale=k, alpha=a, lw=size * 0.22)
+
     def draw(self, ctx, t):
+        self.draw_hook(ctx, t)
         cur = None
         for i, (s, w, hl) in enumerate(self.words):
             if s <= t + 0.02:
