@@ -882,7 +882,10 @@ def build_timelines():
 def mstate(t):
     T = D["T"]; r3 = T["r3"]; sp = T["span"]
     if sp["refrain3"][0] - 0.02 <= t < sp["eve"][0]:
-        k = max(i for i in range(5) if t >= r3[i] - 0.02)
+        ks = [i for i in range(5) if t >= r3[i] - 0.02]
+        if not ks:                      # frames between the refrain3 cut and the first huff
+            return ev_vec(D["mev"], t)
+        k = ks[-1]
         return PLUMP * 1.0 if t - r3[k] >= 0.09 else SAGGED
     return ev_vec(D["mev"], t)
 

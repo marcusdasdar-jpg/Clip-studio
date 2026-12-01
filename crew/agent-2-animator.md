@@ -59,3 +59,5 @@ Tip til `pixel80s`: brug `clean_gradient(top, bottom, stars=…)` som baggrund (
 Før stills afleveres: `/home/claude/bvenv/bin/python engine3d/qa3d.py clips/roblox/<slug> --step 0.25`.
 Den finder figurer der går igennem hinanden (CLIP-THROUGH), igennem vægge (WALL) og arme/ben der forsvinder (MISSING-LIMB) i det kameraet ser.
 Ret alt der kan ses i billedet (flyt figurer fra hinanden, giv folkemængder plads – mindst én figurbredde, ~2,2 enheder, mellem torsoer –, hold kameraet inde i rummet, skjul aldrig enkelte lemmer). Fund bag andre objekter (fx passagerer bag busvinduer) må stå, men nævn dem. Kør tjekket igen til det er rent, og vedlæg outputtet til Instruktøren.
+
+**Fast tjek før aflevering (2. dec. 2026):** kør `/home/claude/bvenv/bin/python engine3d/render3d.py CLIP --dry`. Det kører `frame()` på HVER eneste endelige frame (12 fps) uden at rendere (~30 s). qa3d og stills rammer ikke alle frames – #8 air-mattress fejlede på GitHub på en frame mellem to stills og kostede en hel render. Ingen aflevering uden "dry run OK".

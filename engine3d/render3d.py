@@ -3,6 +3,7 @@
     python engine3d/render3d.py CLIP --part 1/6            # final frames, chunk 1 of 6 -> CLIP/build/frames/f00000.png ...
     python engine3d/render3d.py CLIP --stills 0 0.5 2 10   # quick draft stills -> CLIP/build/stills_raw/t<sec>.png
 Options: --quality final|draft  --res 50  --samples N
+    python engine3d/render3d.py CLIP --dry                 # run frame() on every final frame without rendering (do this before every push)
 CLIP/build/timeline.json must exist (python engine3d/studio3d.py CLIP --prepare).
 """
 import sys, os, json, math, time, importlib.util
@@ -51,6 +52,12 @@ def main():
         todo = [(f / fps, os.path.join(out, f"f{f:05d}.png")) for f in range(lo, hi)]
     sc = bpy.context.scene
     t0 = time.time()
+    if "--dry" in a:                         # pre-push check: run frame() on EVERY final frame, no rendering
+        nf = int(math.ceil(tl["total"] * fps))
+        for f in range(nf):
+            mod.frame(S, f / fps)
+        print(f"[render3d] dry run OK: frame() ran on all {nf} frames", flush=True)
+        return
     for i, (t, path) in enumerate(todo):
         mod.frame(S, t)
         sc.render.filepath = path
