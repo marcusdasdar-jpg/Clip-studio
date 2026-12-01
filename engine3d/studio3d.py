@@ -85,12 +85,15 @@ class Captions:
         lines, cur = [], ""
         for w in self.hook.split():
             trial = (cur + " " + w).strip()
-            if cur and ctx.text_extents(trial).x_advance > 900:
+            if cur and ctx.text_extents(trial).x_advance > 800:
                 lines.append(cur); cur = w
             else:
                 cur = trial
         lines.append(cur)
-        k = 1 + 0.25 * (1 - E.ease_out_cubic(min(1, t / 0.18)))
+        widest = max(ctx.text_extents(ln).x_advance for ln in lines)
+        if widest > 800:                       # one very long word -> shrink to fit
+            size = int(size * 800 / widest)
+        k = 1 + 0.15 * (1 - E.ease_out_cubic(min(1, t / 0.18)))   # pop-in stays inside 1080 px
         a = 1.0 if t < self.hook_end - 0.3 else max(0.0, (self.hook_end - t) / 0.3)
         for li, ln in enumerate(lines):
             E.draw_text(ctx, ln, W / 2, self.hook_y + li * size * 1.15, size, fill=E.HILITE,
