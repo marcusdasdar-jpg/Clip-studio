@@ -52,8 +52,24 @@ def main():
         todo = [(f / fps, os.path.join(out, f"f{f:05d}.png")) for f in range(lo, hi)]
     sc = bpy.context.scene
     t0 = time.time()
+    if "--dry-part" in a:                    # one CI part, fresh process: its first frames must work
+        k, n = (int(x) for x in opt("--dry-part").split("/"))
+        nf = int(math.ceil(tl["total"] * fps)); lo = (k - 1) * nf // n
+        for f in range(lo, min(lo + 3, nf)):
+            mod.frame(S, f / fps)
+        print(f"[render3d] dry part {k}/{n} OK", flush=True)
+        return
     if "--dry" in a:                         # pre-push check: run frame() on EVERY final frame, no rendering
+        import subprocess
         nf = int(math.ceil(tl["total"] * fps))
+        parts = int(opt("--parts", 8))       # CI renders in parts that each start from a FRESH scene
+        for k in range(1, parts + 1):
+            r = subprocess.run([sys.executable, os.path.abspath(__file__), clip, "--dry-part", f"{k}/{parts}"],
+                               capture_output=True, text=True)
+            if r.returncode != 0:
+                print(r.stdout[-1500:], r.stderr[-3000:], flush=True)
+                sys.exit(f"[render3d] dry FAILED at the start of part {k}/{parts}")
+        print(f"[render3d] dry: all {parts} part starts OK on a fresh scene", flush=True)
         for f in range(nf):
             mod.frame(S, f / fps)
         print(f"[render3d] dry run OK: frame() ran on all {nf} frames", flush=True)

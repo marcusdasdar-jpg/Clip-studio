@@ -307,6 +307,7 @@ def door_mat():
 
 class ClosetDoor:
     def __init__(self):
+        self.b = 0.0; self.ang = 0.0          # defaults so a render part can start mid-clip
         nx, nz = 14, 22
         xs = np.linspace(0, DW, nx + 1); zs = np.linspace(0, DH, nz + 1)
         verts, faces = [], []
