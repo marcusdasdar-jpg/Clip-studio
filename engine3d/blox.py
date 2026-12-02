@@ -164,7 +164,7 @@ def show(o, on=True):
 
 # ----------------------------------------------------------------------------- faces
 EXPRESSIONS = ("neutral", "happy", "grin", "sad", "angry", "determined", "shocked", "smug", "worried", "sleepy", "talk", "cry", "love", "wink",
-               "puff", "sleeppuff", "yawn", "oneeye", "laugh", "curious")
+               "puff", "sleeppuff", "yawn", "oneeye", "laugh", "curious", "sideeye")
 
 
 def _ensure_faces():

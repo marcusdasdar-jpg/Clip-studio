@@ -38,6 +38,9 @@ def _eyes(d, kind="dot", y=225, gap=100):
                 d.ellipse([x - 14, y - 34, x + 6, y - 14], fill=WHITE)
             else:
                 d.rounded_rectangle([x - 36, y - 8, x + 36, y + 16], 10, fill=INK)
+        elif kind == "side":    # both pupils slid to the viewer's right (side-eye, deadpan)
+            d.rounded_rectangle([x - 30, y - 40, x + 30, y + 40], 26, fill=WHITE, outline=INK, width=10)
+            d.rounded_rectangle([x + 2, y - 28, x + 26, y + 28], 12, fill=INK)
         elif kind == "heart":
             d.polygon([(x, y + 30), (x - 32, y - 2), (x - 18, y - 26), (x, y - 12), (x + 18, y - 26), (x + 32, y - 2)], fill=RED)
 
@@ -111,6 +114,8 @@ FACES = {
     "oneeye": ("oneeye", "flat", "line"),
     "laugh": ("happy", "up", "open"),
     "curious": ("dot", "up", "o"),
+    # 2 Dec 2026 (closet-shove): deadpan side-eye (eyes slide sideways)
+    "sideeye": ("side", "flat", "line"),
 }
 CHEEKS = ("puff", "sleeppuff")   # round cheek bulges (soft skin shading + outline arc), never a red face
 

@@ -1,0 +1,218 @@
+{
+ "title": "Closet shove",
+ "slug": "closet-shove",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "SHOVE",
+ "hook_overlay": "ONE CLOSET. WHOLE HOUSE.",
+ "transitions": "cut",
+ "tail": 1.5,
+ "fictional": true,
+ "post_window": "Sat 2026-12-19, 11:00 ET (17:00 dansk tid)",
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "My family cleans for Christmas. I don't clean. I shove.",
+   "hl": [
+    "cleans",
+    "shove."
+   ],
+   "see": "Frame 0.0 s: warm, golden Christmas HALLWAY (garland over the white HALL CLOSET door, wreath on the front door, small lit tree in the corner, table lamp). Foreground: Toby, deadpan, face at the middle of the frame, holding a big pile of laundry on his way to the closet; a sock already sticks out of the closet door. Right: Mom (teal sweater) sweeps, happy; sneakers, a plain pizza box and pillows on the floor. On the hall table: Aunt Pam's red present (gold bow, white PAM tag). 0.8 s: CU Mom sweeping, happy. 1.8 s: CU the red present with the PAM tag. 2.4 s: CU Toby deadpan next to the closet, eyes slide to the door on 'shove', the door creaks open."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Shove, shove, shove, shove, shove.",
+   "hl": [
+    "Shove,"
+   ],
+   "see": "Five fast cuts, one per SHOVE, big 'SHOVE!' pop text on each, door slams on every word (the closet door is the repeated picture). POV both hands (green hoodie sleeves): (1) a laundry pile in, SLAM / (2) two sneakers in, SLAM / (3) the plain pizza box in, SLAM / (4) the RED PRESENT with the gold bow and PAM tag in (plant, clearly visible for 3 to 4 frames), SLAM / (5) a pillow in, SLAM. Door clean and flat after the last slam. Spoken fast and high, one breath."
+  },
+  {
+   "id": "sight",
+   "beat": "sight",
+   "text": "Out of sight.",
+   "hl": [
+    "sight."
+   ],
+   "see": "Wide hallway: floor spotless, the hall table now empty except the little gold ribbon curl left behind (subtle). Toby stands beside the closed, flat closet door, dusts his hands, deadpan. Mom walks past with the broom, looks around, impressed (happy face). The Dancer dances on the landing."
+  },
+  {
+   "id": "shoved",
+   "beat": "shoved",
+   "text": "I shoved laundry. Homework. A whole drum set.",
+   "hl": [
+    "laundry.",
+    "Homework.",
+    "drum"
+   ],
+   "see": "One shot per phrase, door slams each time. (1) Toby's bedroom, warm lamp: Toby carries a tall laundry basket toward the hall, deadpan. (2) Toby's desk: a stack of homework sheets, Toby scoops them up in one arm. (3) Hallway: Toby rolls a complete shiny red DRUM SET (bass drum, two toms, a cymbal; no brand) toward the closet, deadpan, the cymbal wobbling."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Shove, shove, shove, shove, shove.",
+   "hl": [
+    "Shove,"
+   ],
+   "see": "Five cuts, 'SHOVE!' pop text, the door slams on every word, and each time it closes a little rounder (it starts to bow). POV hands: (1) laundry basket in / (2) homework sheets flutter in / (3) the bass drum in / (4) the cymbal in, a soft 'tsss' / (5) the drum stool in. After the last slam one drumstick is left sticking out of the door gap."
+  },
+  {
+   "id": "drums",
+   "beat": "drums",
+   "text": "We don't have drums. Now we do.",
+   "hl": [
+    "don't",
+    "do."
+   ],
+   "see": "(1) Hallway in front of the closet: Mom puzzled (curious face) and Toby deadpan look at each other, a drumstick pokes out of the top of the closet door between them. (2) On 'Now we do': the closet door, the drumstick taps the frame once by itself, Toby deadpan beside it."
+  },
+  {
+   "id": "door",
+   "beat": "door",
+   "text": "The door stopped closing. So I used my shoulder.",
+   "hl": [
+    "closing.",
+    "shoulder."
+   ],
+   "see": "(1) The door slowly creaks back open by itself, a pillow bulges out of the gap, then a few inches of chaos (soft things only: coats, pillows, boxes). Toby watches, deadpan. (2) Toby turns sideways, lowers his shoulder against the door, determined face."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Shove, shove, shove, shove, shove.",
+   "hl": [
+    "Shove,"
+   ],
+   "see": "Five cuts, 'SHOVE!' pop text: each SHOVE is one shoulder slam that pushes one soft thing back in, and the door is visibly more bulged each cut (the panel bows outward like a pillow, the hinges creak). Side shot shoulder / CU knob wobbling / POV shoulder / low shot, a coat sleeve gets pulled back in / (5) the Dancer dance-steps INTO the closet on his own, smiling, right before the final slam. SLAM. Under the door a strip of warm light and his neon green shoes glow."
+  },
+  {
+   "id": "inside",
+   "beat": "inside",
+   "text": "The closet had coats. Boxes. The dancing guy.",
+   "hl": [
+    "coats.",
+    "Boxes.",
+    "dancing"
+   ],
+   "see": "(1) Toby's POV through the hand's-width gap: a wall of puffy coats (blue, yellow, green, orange). (2) Camera inside: box stack with the red PAM present on top, the red drum set. (3) The Dancer, sunglasses and headphones, dancing on a tiny rug under a small warm lamp, face clearly lit and smiling."
+  },
+  {
+   "id": "lives",
+   "beat": "lives",
+   "text": "He lives there now.",
+   "hl": [
+    "lives"
+   ],
+   "see": "CU the Dancer's face inside the closet: happy, framed picture on the wall behind, rug, lamp. Then from the hall: Toby deadpan slowly pushes the door almost shut."
+  },
+  {
+   "id": "bags",
+   "beat": "bags",
+   "text": "Then Aunt Pam came. With bags.",
+   "hl": [
+    "Pam",
+    "bags."
+   ],
+   "see": "Front door opens, snowy evening outside, warm light in: Aunt Pam (berry sweater, curly ginger hair, holding a long red coat over one arm, happy face) steps in, cousins Ben and Ruby behind her (same looks as air-mattress). (2) Close: their arms full of bags, a suitcase, a backpack, a sled, a big gift bag."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Shove, shove, shove, shove, shove.",
+   "hl": [
+    "Shove,"
+   ],
+   "see": "Five cuts, 'SHOVE!' pop text, the door slams every word: Toby takes ONE bag from someone's hands per word and shoves it in, gently, nothing hits anybody: (1) Aunt Pam's suitcase / (2) Ben's backpack (Ben's hands stay empty, surprised face) / (3) Ruby's sled (Ruby blinks) / (4) a round fruitcake tin / (5) the big gift bag. After the last slam: the door bulges round, the sled runner pokes out of the gap, the knob jiggles. Aunt Pam still holds her red coat."
+  },
+  {
+   "id": "coat",
+   "beat": "coat",
+   "text": "She wanted the closet. For her coat.",
+   "hl": [
+    "closet.",
+    "coat."
+   ],
+   "see": "(1) CU Aunt Pam, smiling, coat over her arm, walking toward the closet. (2) ECU her hand reaching for the jiggling knob; the bulging door creaks. Toby behind her, eyes slide sideways, deadpan."
+  },
+  {
+   "id": "gone",
+   "beat": "gone",
+   "text": "Then her present was gone.",
+   "hl": [
+    "present",
+    "gone."
+   ],
+   "see": "Hall table: Mom reaches for the red present, finds only the little gold ribbon curl; CU Mom gasps (shocked face), holding up the ribbon curl."
+  },
+  {
+   "id": "looked",
+   "beat": "looked",
+   "text": "Everybody looked at me.",
+   "hl": [
+    "me."
+   ],
+   "see": "Quick turn: Mom, Aunt Pam (hand off the knob), Ben and Ruby all turn and stare at Toby (one group shot, faces clearly visible, shocked/curious). Reverse CU Toby, deadpan."
+  },
+  {
+   "id": "turn",
+   "beat": "turn",
+   "text": "Not gone. Out of sight.",
+   "hl": [
+    "Not",
+    "sight."
+   ],
+   "see": "CU Toby, calm, deadpan, one small nod. He steps to the closet, puts one hand flat on the bulging door, opens it only a hand's width."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Shove, shove, shove, shove, shove.",
+   "hl": [
+    "Shove,"
+   ],
+   "see": "THE TURN. POV: Toby's arm (green sleeve) shoves INTO the narrow gap, deeper on each word, past things he knows by heart; nothing falls, the door stays nearly shut. 'SHOVE!' pop text. (1) past the puffy coats / (2) past the drum set, cymbal 'tsss' / (3) past Ruby's sled / (4) past the Dancer, who dances aside and smiles in the lamp light / (5) the hand closes on the gold bow of the red present. Cut-in from outside: the family leans in, holding their breath."
+  },
+  {
+   "id": "fell",
+   "beat": "fell",
+   "text": "One present. Nothing fell.",
+   "hl": [
+    "present.",
+    "Nothing"
+   ],
+   "see": "(1) Toby slides the red present (gold bow, PAM tag) out of the gap, the door clicks shut behind it. (2) Low wide shot of the floor in front of the closet: perfectly clean, not one thing on it, the Dancer's neon shoes glow under the door. (3) Mom's jaw drops, then she smiles (happy)."
+  },
+  {
+   "id": "hug",
+   "beat": "hug",
+   "text": "Aunt Pam hugged me. She handed me her coat.",
+   "hl": [
+    "hugged",
+    "coat."
+   ],
+   "see": "(1) Aunt Pam hugs Toby with the present between them (love face), Toby deadpan in the hug. (2) She holds out her long red coat to him, trusting, with a wink (wink face). Toby takes it."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Out of sight. That's how we clean now.",
+   "hl": [
+    "sight.",
+    "clean"
+   ],
+   "see": "(1) Toby shoves the red coat in, SLAM, Mom and Toby lean their backs on the door. (2) PAYOFF, held through the word-less 1.5 s tail: the whole family (Mom, Toby, Aunt Pam, Ben, Ruby) stands in front of the shut closet, arms crossed, all deadpan like Toby; red coat sleeve in the top seam, neon shoes glow under the door; last push-in on Toby, one side-eye. (3) Only in the last 0.3 s: a fast whip into the frame 0 composition so the video loops."
+  }
+ ],
+ "youtube": {
+  "title": "I hid our whole house in one closet",
+  "description": "My family cleans for Christmas. I shove everything into the hall closet. Then Aunt Pam showed up with her coat.\nA made-up story. Where does your mess go when relatives come over?",
+  "hashtags": [
+   "#storytime",
+   "#christmas",
+   "#shorts"
+  ]
+ }
+}
