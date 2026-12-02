@@ -17,6 +17,7 @@
 **Instruktøren 1. dec. 2026 (julevideoer):**
 - **Hook-overlayet tegnes nu i 3D-klippene** (`engine3d/studio3d.py`, 0–2,5 s øverst, gul tekst, ombrydes ved 800 px). Det manglede i alle klip op til #5. Hold `hook_overlay` på 2–4 ord, så teksten står stort.
 - Længde: manus på ~129 ord gav 46 s med paced Puck → **sigt efter 115–125 ord**.
+- **Slutningen (Marcus 2. dec., #8 "virker ikke færdig"):** sidste beat viser payoff-billedet – aldrig loop-billedet over sidste replik. ~1 s ordløs hale efter sidste ord, loop-klip først i de sidste ~0,3 s.
 - Payoff-billedet skal kunne aflæses med det samme (diskokugle = spejlfliser i sølv, ikke prikker på en sweater).
 
 ## Platform og kanaler (fra 17. nov. 2026)

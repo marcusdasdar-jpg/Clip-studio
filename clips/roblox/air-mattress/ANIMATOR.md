@@ -1,11 +1,18 @@
 # Air Mattress – Animator notes (Agent 2) · v2 (1 Dec 2026, after the Director's 7.5/10 review)
 
 3D scenes: `scenes3d.py` (Blender via `engine3d/blox.py` + the fixed cast from `engine3d/cast.py`).
-Timeline: `build/timeline.json` (**36.05 s, 18 beats**, paced Puck, hook #2). The spoken words are unchanged; only `see` fields in `script.json` were updated to the sets actually built (living room, the Dancer outside the window).
+Timeline: `build/timeline.json` (**37.10 s incl. a 1.65 s tail, 18 beats**, paced Puck, hook #2). The spoken words are unchanged; only `see` fields in `script.json` were updated to the sets actually built (living room, the Dancer outside the window).
 **58 cuts / 54 camera setups** (refrain 3 is 5 cuts from one locked camera). Avg cut 0.62 s overall, **0.92 s outside the refrains**, longest shot 1.38 s (4.84 s, balloon dumbbell). Refrains = 5 cuts each, one per HUFF (cut 0.02 s before the word, 2 frames per cut at 12 fps).
 Scene: 375 objects (282 meshes, 22 lights). Draft still ≈ 9–11 s (res 40 %, 4 samples).
 
 **Engine changes (additive only):** six new face decals in `engine3d/faces.py` + `EXPRESSIONS` in `engine3d/blox.py`: `puff` (puffed cheeks, small "o" mouth, deadpan eyes), `sleeppuff`, `yawn`, `oneeye`, `laugh`, `curious`. New PNGs in `engine3d/faces/` (the 14 old ones are byte-identical). `studio3d.py` untouched.
+
+## v3 changes (Marcus: "it doesn't feel finished", Director 7/10)
+- **Length 37.10 s:** `"tail": 1.65` in script.json. `studio3d.py --prepare` already passes `tail` on to `build_timeline`, which adds silence after the last word, and the last beat runs to `total`. No engine change.
+- **Ending (loop beat):** "This year, they all" is a high corner total of the tower with all four asleep on top. "slept on mine." is a CU of Toby **awake, eyes open, a dry look into the camera** with a small nod. Wordless tail (~1.2 s): his eyes close, one last snore-HUFF (35.9 s) lifts the whole tower once more, then a hold. Only the last 0.3 s whips (swing + roll) into the frame 0 composition, so the loop works.
+- **"Tallest bed in the house.":** wow shot from the floor between the two real beds. The tower stands as a wall far above both beds, almost to the ceiling, with Toby small and deadpan sitting on top facing the camera. The tower is now taller (top 8.7 instead of 6.7; refrain 5 adds +1.2 % per HUFF).
+- **No faceless vinyl shots:** the climb shots follow the climber's face. They climb at a slight angle toward the camera, carrying pillow/bear at chest height. The Ruby look-up and the high cameras are placed relative to the tower's top, so they never end up inside it.
+- `render3d.py --dry` → "dry run OK: frame() ran on all 446 frames".
 
 ## v2 changes (Director's review)
 1. **"Still not flat." payoff:** after Mom's flash the shot is now the tall, full tower with **all four asleep side by side** (Ben, Toby, Ruby, the Dancer) in a steep, close diagonal medium, faces open. The hole insert is gone.

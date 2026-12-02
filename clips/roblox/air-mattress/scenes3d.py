@@ -315,7 +315,7 @@ def quilt_mat(name, base=MBLUE, line=MLINE, scale=0.42):
 
 
 # =============================================================================== MATTRESS SHAPES
-GIANT = [(20.6, 13.6, -5.6, 2.0), (19.4, 12.0, -5.2, 1.75), (18.4, 10.8, -4.95, 1.65), (17.6, 10.0, -4.6, 1.7)]
+GIANT = [(20.6, 13.6, -5.6, 2.55), (19.4, 12.0, -5.2, 2.25), (18.4, 10.8, -4.95, 2.1), (17.6, 10.0, -4.6, 2.15)]
 XS = {"ben": -6.45, "toby": -2.15, "ruby": 2.15, "dj": 6.45}      # four side by side on top (4.3 apart)
 
 
@@ -338,14 +338,14 @@ MID = shp((7.2, 8.4, -3.25, 1.7), 0.3, 0.3)
 SAGGED = shp((7.0, 8.3, -3.2, 1.25), 0.6, 0.5)
 FLOORFLAT = shp((6.6, 8.0, -3.2, 0.2), 0.25, 1.2)
 R4STEPS = [shp((9.5, 9.6, -3.9, 1.6)), shp((13.5, 11.0, -4.6, 2.5)),
-           shp((20.0, 12.4, -5.2, 2.2), rest=(1.9, 0, 0)), shp((20.4, 13.2, -5.5, 2.1), rest=(1.8, 1.7, 0)),
+           shp((20.0, 12.4, -5.2, 2.6), rest=(2.3, 0, 0)), shp((20.4, 13.2, -5.5, 2.55), rest=(2.25, 2.1, 0)),
            shp(GIANT[0], rest=(GIANT[1][3], GIANT[2][3], GIANT[3][3]))]
 GIANTV = R4STEPS[4]
 
 
 def grown(k):
     v = GIANTV.copy()
-    for i in range(4): v[4 * i + 3] *= (1 + 0.04 * k)
+    for i in range(4): v[4 * i + 3] *= (1 + 0.012 * k)
     for i in range(4): v[4 * i] += 0.08 * k; v[4 * i + 1] += 0.06 * k
     return v
 
@@ -875,8 +875,10 @@ def build_timelines():
     ev += [(T["habit"][3] + 0.1, shp((6.7, 8.1, -3.2, 0.5), 0.3, 0.8), 0.3)]
     ev += [(x + 0.09, R4STEPS[k], 0.1) for k, x in enumerate(r4)]
     ev += [(x + 0.09, grown(k + 1), 0.1) for k, x in enumerate(r5)]
+    T["tailhuff"] = T["loop"][6] + 0.85
+    ev += [(T["tailhuff"] + 0.09, grown(6), 0.12)]
     D["mev"] = sorted(ev, key=lambda e: e[0])
-    D["huffs"] = [x for k in (1, 2, 3, 4, 5) for x in T[f"r{k}"]]
+    D["huffs"] = [x for k in (1, 2, 3, 4, 5) for x in T[f"r{k}"]] + [T["tailhuff"]]
 
 
 def mstate(t):
@@ -1602,9 +1604,12 @@ def make_shots(S):
 
     def t2(S, t):
         lr(t, "night")
-        c = toby_lie(t, 0.0, "sleepy")
-        z_float(S, t, c.head_pos(up=0.3))
-        cam(S, t, tw[4] - 0.5, sp["tall"][1] - 0.6, (-13.0, 5.0, 1.4), (-13.0, 4.0, 1.5), (1.0, -4.0, 4.8), (1.0, -4.0, 5.4), lens=22)
+        c = D["toby"]
+        x, y = 0.0, -0.9
+        c.sit(x, y, 180, seat=mtop(x, y) - 0.125)
+        c.idle(t, 1, 0.2, armL=(10, 6), armR=(10, 6), head=(0, -8, 0), legL=86, legR=86)
+        c.face("neutral")
+        cam(S, t, tw[4] - 0.5, sp["tall"][1] - 0.6, (0.0, 7.5, 0.9), (0.0, 7.2, 0.95), (0.0, -2.0, 8.0), (0.0, -2.0, 8.6), lens=15)
     shot(tw[4] - 0.5, t2)
 
     def t3(S, t):
@@ -1618,7 +1623,7 @@ def make_shots(S):
             aim_arm(ruby, "R", Vector((6.4, 2.4, 3.3 + 0.25 * abs(math.sin(t * 14)))))
         ruby.face("curious" if u < 0.5 else "shocked")
         toby_lie(t, 0.0, "sleepy")
-        cam(S, t, sp["tall"][1] - 0.6, sp["tall"][1], (3.2, -0.8, 8.6), (3.3, -0.6, 8.5), (4.6, 3.0, 4.6), (4.6, 3.0, 4.8), lens=30)
+        cam(S, t, sp["tall"][1] - 0.6, sp["tall"][1], (3.2, -0.8, mtop(3.2, -0.8) + 1.8), (3.3, -0.6, mtop(3.2, -0.8) + 1.7), (4.6, 3.0, 4.6), (4.6, 3.0, 4.8), lens=30)
     shot(sp["tall"][1] - 0.6, t3)
 
     # ================= CLIMB: Ben, then Ruby, then the Dancer – one per shot, calm, nobody on anybody
@@ -1639,12 +1644,13 @@ def make_shots(S):
         yaw = 90 if side == "L" else -90
         y = mback() - 3.0
         if u < 1:
+            yaw = 45 if side == "L" else -45
             f = u * n; i = min(n - 1, int(f)); a = f - i
             (xa, za), (xb, zb) = path[i], path[i + 1]
             x = lerp(xa, xb, ease(a)); z = lerp(za, zb, ease(a)) + 0.6 * math.sin(math.pi * a)
             c.at(x, y, yaw, z=z)
             s = math.sin(a * math.pi * 2)
-            c.pose(armL=(130 + 20 * s, 8), armR=(130 - 20 * s, 8), legL=30 * s, legR=-30 * s, lean=12, head=(0, -10, 0))
+            c.pose(armL=(50 + 22 * s, 12), armR=(50 - 22 * s, 12), legL=30 * s, legR=-30 * s, lean=8, head=(0, -18, 0))
             c.face("happy")
             if extra: extra(c, True)
             return False
@@ -1709,14 +1715,18 @@ def make_shots(S):
         cousin_in_bed(ruby, 4.4, t, "happy", 2)
         toby_lie(t, 0.0, "sleepy")
         climb_ben(t)
-        cam(S, t, sp["climb"][0], cw[3], (4.0, -14.5, 13.0), (3.6, -13.8, 13.2), (-5.4, -2.6, 5.6), (-4.4, -2.0, 6.6), lens=28)
+        hp = ben.head_pos()
+        if t < cw[2] + 0.12: C(S, Vector((hp.x - 3.0, -16.5, hp.z + 1.6)), hp + Vector((1.2, 0, -0.8)), 26, 0, 0.01, t)
+        else: C(S, Vector((hp.x + 6.5, hp.y - 4.0, max(mtop(0, -1) + 3.2, hp.z + 3.0))), hp + Vector((0.4, 0, -0.6)), 24, 0, 0.01, t)
     shot(sp["climb"][0] - 0.005, cl1)
 
     def cl2(S, t):
         lr(t, "night", cousins=None)
         toby_lie(t, 0.0, "sleepy"); lie_on_top(ben, XS["ben"], t, "happy", "ben")
         climb_ruby(t)
-        cam(S, t, cw[3] - 0.04, cw[5], (-4.0, -14.5, 13.0), (-3.6, -13.8, 13.2), (5.4, -2.6, 5.6), (4.4, -2.0, 6.6), lens=28)
+        hp = ruby.head_pos()
+        if t < cw[4] + 0.35: C(S, Vector((hp.x + 3.0, -16.5, hp.z + 1.6)), hp + Vector((-1.2, 0, -0.8)), 26, 0, 0.01, t)
+        else: C(S, Vector((hp.x - 6.5, hp.y - 4.0, max(mtop(0, -1) + 3.2, hp.z + 3.0))), hp + Vector((-0.4, 0, -0.6)), 24, 0, 0.01, t)
     shot(cw[3] - 0.04, cl2)
 
     def cl3(S, t):
@@ -1725,6 +1735,8 @@ def make_shots(S):
         bear_carry(ruby, False)
         climb_dj(t)
         cam(S, t, cw[5] - 0.04, sp["climb"][1], (9.5, -23.0, 5.4), (9.0, -22.0, 6.0), (5.4, -8.0, 5.0), (4.6, -5.0, 7.4), lens=26)
+        hp = D["dj"].c.head_pos()
+        C(S, Vector((hp.x + 2.6, hp.y - 11.0, hp.z + 2.2)), hp + Vector((0, 0, -1.4)), 24, 0, 0.01, t)
     shot(cw[5] - 0.04, cl3)
 
     # ================= REFRAIN 5: everyone asleep on top, each HUFF lifts the whole soft cloud one step
@@ -1748,7 +1760,7 @@ def make_shots(S):
 
     def r5_0(S, t):
         finale(S, t)
-        C(S, (-2.0, -7.4, 14.3), (-1.4, -0.8, 8.2), 20, 0, 0.01, t)
+        C(S, (-2.0, -7.0, 14.4), (-1.4, -0.8, mtop(0, -1) + 0.3), 18, 0, 0.01, t)
     shot(c5[0], r5_0)
 
     def r5_1(S, t):
@@ -1765,7 +1777,7 @@ def make_shots(S):
 
     def r5_3(S, t):
         finale(S, t)
-        C(S, (-8.6, -6.4, 14.3), (1.2, -0.8, 8.4), 22, 0, 0.01, t)
+        C(S, (-5.2, -5.6, 14.4), (1.4, -0.8, mtop(0, -1) + 0.5), 18, 0, 0.01, t)
     shot(c5[3], r5_3)
 
     def r5_4(S, t):                                 # CU the Dancer asleep at the foot end, neon feet dancing (into "He's not our cousin")
@@ -1805,31 +1817,38 @@ def make_shots(S):
     def n2(S, t):                                   # payoff: the tower tall and full, all four asleep side by side
         finale(S, t, mood="dawn")
         D["tape_on"] = False; D["wispa"] = 0.0
-        cam(S, t, nw[1] + 0.12, sp["notflat"][1], (8.6, -6.4, 14.3), (8.2, -6.0, 14.3), (-1.2, -0.8, 8.6), (-1.4, -0.8, 8.7), lens=22)
+        cam(S, t, nw[1] + 0.12, sp["notflat"][1], (5.2, -5.6, 14.4), (4.8, -5.2, 14.4), (-1.4, -0.8, mtop(0, -1) + 0.6), (-1.6, -0.8, mtop(0, -1) + 0.7), lens=18)
     shot(nw[1] + 0.12, n2)
 
     # ================= LOOP: they all slept on mine -> CU Toby nods -> frame 0
     lw = T["loop"]
 
-    def l1(S, t):
+    def l1(S, t):                                   # payoff total: the tower, all four asleep on top, faces up
         finale(S, t, mood="dawn")
-        cam(S, t, sp["loop"][0], lw[4], (8.0, -7.0, 14.3), (7.6, -6.4, 14.3), (-1.6, -0.6, 8.2), lens=22)
+        top = mtop(0, -1.0)
+        cam(S, t, sp["loop"][0], lw[4], (-7.4, -8.6, 14.4), (-7.0, -8.2, 14.4), (0.2, -1.8, top - 0.5), lens=16)
     shot(sp["loop"][0] - 0.005, l1)
 
-    def l2(S, t):
+    def l2(S, t):                                   # "slept on mine.": Toby awake, eyes open, dry look into the camera
         c = finale(S, t, mood="dawn", tob_face="neutral")
-        n = math.sin(math.pi * clamp((t - lw[5]) / 0.3))
-        c.headpiv.rotation_euler = (math.radians(14 * n), 0, 0)
+        n = math.sin(math.pi * clamp((t - lw[6]) / 0.35))
+        c.headpiv.rotation_euler = (math.radians(12 * n), 0, 0)
         hp = c.head_pos()
-        C(S, hp + Vector((0.7, -3.4, 3.0)), hp + Vector((0.0, -0.3, -0.1)), 34, -2, 0.01, t)
+        cam(S, t, lw[4] - 0.04, lw[6] + 0.5, hp + Vector((0.2, -4.4, 3.2)), hp + Vector((0.1, -3.6, 2.7)), hp + Vector((0.0, -0.3, -0.1)), lens=26)
     shot(lw[4] - 0.04, l2)
 
-    def l3(S, t):                                   # = frame 0 (beds full, flat mattress, the hiss): the video loops
+    def l3(S, t):                                   # wordless tail: eyes close, one last snore-HUFF lifts the whole tower, hold
+        c = finale(S, t, mood="dawn")
+        top = mtop(0, -1.0)
+        cam(S, t, lw[6] + 0.5, S.total - 0.3, (6.0, -6.4, 14.4), (5.6, -6.0, 14.4), (-1.6, -0.8, top + 0.4), (-1.6, -0.8, top + 0.6), lens=17)
+    shot(lw[6] + 0.5, l3)
+
+    def l4(S, t):                                   # whip into frame 0 (beds full, flat mattress, the hiss): the video loops
         D["ms"] = FLAT
-        u = clamp((t - S.total) / 0.7 + 1.0)
         frame0(S, t, 0.0)
-        C(S, F0P0 + (F0P0 - F0P1) * (1.0 - u) * 0.5, F0G, 26, 0, 0.0, t)
-    shot(lw[6] - 0.02, l3)
+        u = eout(clamp((t - (S.total - 0.3)) / 0.26))
+        C(S, F0P0 + Vector((2.5, 0, 0.6)) * (1 - u), F0G + Vector((9.0, 0, 3.0)) * (1 - u), 26, 28 * (1 - u), 0.0, t)
+    shot(S.total - 0.3, l4)
 
     shots.sort(key=lambda x: x[0])
     return shots
