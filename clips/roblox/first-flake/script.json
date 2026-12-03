@@ -1,0 +1,221 @@
+{
+ "title": "First flake",
+ "slug": "first-flake",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "BLEH",
+ "hook_overlay": "FIRST FLAKE WINS",
+ "transitions": "cut",
+ "tail": 1.5,
+ "fictional": true,
+ "post_window": "Day the first big snow hits the Midwest/Northeast, 15:00 ET (21:00 dansk tid) – earliest ~14–16 Dec 2026 (forecast), else first week of January 2027",
+ "youtube": {
+  "title": "I trained all year to catch one snowflake",
+  "description": "House rule: the first snowflake on your tongue picks dinner. I've lost six years in a row. So I trained. Then it rained all of December.\nA made-up story. Who wins the first snowflake at your house?",
+  "hashtags": [
+   "#storytime",
+   "#firstsnow",
+   "#shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "House rule. First snowflake on your tongue picks dinner. I've lost six years straight.",
+   "hl": [
+    "snowflake",
+    "dinner.",
+    "six"
+   ],
+   "see": "Frame 0.0 s (must work on mute): EXTREME CLOSE-UP of Toby (red cap, green hoodie) in POURING RAIN on the front lawn, tongue OUT (new face `tongue`), eyes flat and up at a grey sky, drops bouncing off the cap brim, water dripping off his nose. Behind him, smaller but readable: his little sister under a bright YELLOW UMBRELLA, laughing (`laugh`). Grey-blue day, wet driveway, puddles. Overlay FIRST FLAKE WINS on top (0–2.5 s). 1.5 s ('picks dinner'): CU the family's FIRST FLAKE trophy by the front door – a small paper crown over a card with six tally marks, Dad/Mom/sister doodles, none for Toby. 2.8 s ('six years straight'): back to the ECU of Toby in the rain, deadpan, one drop lands on his tongue – he does not react."
+  },
+  {
+   "id": "train",
+   "beat": "train",
+   "text": "So I trained.",
+   "hl": [
+    "trained."
+   ],
+   "see": "Warm KITCHEN (daylight, rain on the window). Toby in a wide stance by the table, tongue out, dead serious. Dad (blue shirt) holds a big bowl of popcorn, ready to toss."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Bleh, bleh, bleh, bleh, bleh.",
+   "hl": [
+    "Bleh,"
+   ],
+   "see": "Five fast cuts, one per BLEH, big 'BLEH!' pop text each; every BLEH is ONE thing landing on Toby's tongue with a tiny 'tink' and a flat face. (1) a popcorn piece tossed by Dad, it WOBBLES on the way down (plant for the wobble), Toby leans, catch / (2) popcorn from further away, catch / (3) one rainbow sprinkle shaken by Mom, catch / (4) two popcorn at once, he takes the left one / (5) toast corner popping from the toaster, catch. Low angle under the falling item each time, so the wobble reads. Spoken fast and high, one breath."
+  },
+  {
+   "id": "caught",
+   "beat": "caught",
+   "text": "I caught popcorn. Sprinkles. Dad's toast.",
+   "hl": [
+    "popcorn.",
+    "Sprinkles.",
+    "toast."
+   ],
+   "see": "One shot per phrase. Popcorn mid-air close to Toby's tongue → sprinkles raining from a shaker, tongue out → Dad at the table lifts a slice of toast to his mouth, it is suddenly gone, Toby next to him chewing, deadpan."
+  },
+  {
+   "id": "done",
+   "beat": "done",
+   "text": "He wasn't done.",
+   "hl": [
+    "done."
+   ],
+   "see": "CU Dad holding the empty bite shape of toast (crust only), mouth open, looking at Toby (`shocked`). The Dancer dances behind the kitchen window outside, in the rain."
+  },
+  {
+   "id": "rain",
+   "beat": "rain",
+   "text": "It rained Monday. Tuesday. All of December.",
+   "hl": [
+    "Monday.",
+    "Tuesday.",
+    "December."
+   ],
+   "see": "Grey rain on the front lawn. One shot per word: Toby on the lawn tongue out, big counter top left 'DAY 1' → same spot 'DAY 2' (wetter, puddle growing) → wide street, rain sheets, wall calendar with every December day crossed out in the kitchen window. On-screen day counter (simple white blocky text, no font logo) is the running device."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Bleh, bleh, bleh, bleh, bleh.",
+   "hl": [
+    "Bleh,"
+   ],
+   "see": "Five cuts, one per BLEH: Toby catches a single RAINDROP on his tongue each time (splash, tiny 'tink'), with the day counter jumping: DAY 5 / DAY 9 (bus stop, tongue out, a rain umbrella person in the background) / DAY 14 (in the backyard, rain boots) / DAY 19 (from the porch step) / DAY 22 (soaked, cap dripping). Same flat face every time."
+  },
+  {
+   "id": "caughtall",
+   "beat": "caughtall",
+   "text": "I caught all of it. Still raining.",
+   "hl": [
+    "all",
+    "raining."
+   ],
+   "see": "Toby by the window inside, soaked, towel on his head, still deadpan; the sister walks past dry with her yellow umbrella (indoors, pleased). On 'Still raining.': wide window shot, grey rain, a puddle the size of the lawn. Counter DAY 22."
+  },
+  {
+   "id": "day",
+   "beat": "day",
+   "text": "Day twenty three. White flakes.",
+   "hl": [
+    "twenty",
+    "White"
+   ],
+   "see": "Counter DAY 23 (big). Morning, Toby's bedroom window: soft WHITE FLAKES drift past the glass in front of grey sky. Toby's eyes go big (`shocked`) for the first time. He sprints out of frame."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Bleh, bleh, bleh, bleh, bleh.",
+   "hl": [
+    "Bleh,"
+   ],
+   "see": "Five cuts, one per BLEH: Toby in socks on the wet front lawn, still in pajama top, catching WHITE FLAKES with his tongue – each a catch, each a flat face, flakes are a bit too big and too slow (honest clue). (5th) low angle: we see a flake land and it is clearly a folded PAPER SNOWFLAKE sticking to his tongue. Upstairs, out of focus: the sister's window."
+  },
+  {
+   "id": "paper",
+   "beat": "paper",
+   "text": "Paper. My sister made them.",
+   "hl": [
+    "Paper.",
+    "sister"
+   ],
+   "see": "ECU Toby's tongue with a white paper snowflake on it (cut-out pattern readable). Tilt up the house: the SISTER at her first-floor window with scissors and a stack of paper snowflakes, tossing more out, laughing (`laugh`)."
+  },
+  {
+   "id": "count",
+   "beat": "count",
+   "text": "Paper doesn't count. Still raining.",
+   "hl": [
+    "doesn't",
+    "raining."
+   ],
+   "see": "The line is MOM's ruling, narrated by Toby: on 'Paper doesn't count.' CU of Mom pointing at the paper on his tongue and shaking her head (no lip-flap, Toby is the only voice). Mom (teal sweater) on the porch under the roof, arms crossed, shaking her head (`smug`), Dad behind her laughing. Then 'Still raining.': the paper flakes on the lawn go soggy, real rain comes back down on Toby, tongue still out, paper on it."
+  },
+  {
+   "id": "night",
+   "beat": "night",
+   "text": "That night, real snow.",
+   "hl": [
+    "night,",
+    "snow."
+   ],
+   "see": "HARD CUT from grey rain to a BLUE-WHITE SNOWY NIGHT (the 'It's Time' grey→white reveal mechanic; never black sky). Porch light warm. Front door flies open: the whole family runs out onto the snowy lawn in PAJAMAS and slippers/boots. The Dancer already on the sidewalk, dancing, tongue out."
+  },
+  {
+   "id": "net",
+   "beat": "net",
+   "text": "Dad. Mom. My sister, with a net.",
+   "hl": [
+    "Dad.",
+    "Mom.",
+    "net."
+   ],
+   "see": "One shot per name, each with tongue out at the sky: Dad (striped pajamas, robe) → Mom (plaid pajamas, beanie) → the sister in pajamas holding up a BUTTERFLY NET, sly grin (`smug`). Toby in the middle, tongue out, flat face. Light snow starting."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Bleh, bleh, bleh, bleh, bleh.",
+   "hl": [
+    "Bleh,"
+   ],
+   "see": "Five cuts, one per BLEH, Toby's tongue snaps out at the first small flakes, but each one lands somewhere else (honest misses, tension): (1) on Dad's nose / (2) on Mom's beanie / (3) on the Dancer's sunglasses (he keeps dancing) / (4) on Toby's own forehead / (5) INTO THE SISTER'S NET – she jumps and cheers (`laugh`). Every BLEH is the same flat tongue snap."
+  },
+  {
+   "id": "nets",
+   "beat": "nets",
+   "text": "Nets don't count.",
+   "hl": [
+    "Nets"
+   ],
+   "see": "CU Toby, deadpan, slow head turn to the sister. Then Mom nods, the sister's net droops (`sad`). Snow stops for a second; quiet."
+  },
+  {
+   "id": "flake",
+   "beat": "flake",
+   "text": "One big flake. It wobbled like popcorn. I stepped left.",
+   "hl": [
+    "big",
+    "popcorn.",
+    "left."
+   ],
+   "see": "Slow, almost silent: ONE BIG, clearly six-pointed flake (hero prop, readable on a phone) drifts down under the porch light, everyone's tongues out below it. It WOBBLES side to side exactly like the popcorn in refrain 1 (quick flashback insert 0.4 s of the popcorn wobble). Wide from above: Dad, Mom, sister lean right; Toby takes ONE calm step LEFT in the snow."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Bleh, bleh, bleh, bleh, bleh.",
+   "hl": [
+    "Bleh,"
+   ],
+   "see": "THE TRIUMPH. (1) slow-motion ECU: the big flake lands on Toby's tongue, tiny 'tink', sparkle; family faces frozen (`shocked`) / then the sky opens and real snow pours: (2)(3)(4)(5) Toby catches four more flakes in fast cuts, deadpan, while Dad, Mom and the sister stand with tongues out and get nothing. The Dancer dances in the snow behind."
+  },
+  {
+   "id": "pick",
+   "beat": "pick",
+   "text": "And I pick... cereal.",
+   "hl": [
+    "pick...",
+    "cereal."
+   ],
+   "see": "CU Toby, snow on his cap, totally flat face. Small pause. On 'cereal.': whip to the family – Dad, Mom and the sister all GROAN together (`sad`/`worried`), shoulders down, the sister drops her net in the snow."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Cereal for a week. For them, still raining.",
+   "hl": [
+    "week.",
+    "raining."
+   ],
+   "see": "PAYOFF IMAGE (style bible 2 Dec): warm KITCHEN TABLE in the morning, big window behind with HEAVY SNOW falling outside (white yard, the Dancer dancing in the snow). Family in pajamas, each with a bowl of plain cereal (no box brand – plain white box with a drawn bowl). Dad and Mom glum (`sad`); the SISTER holds her YELLOW UMBRELLA over her own cereal bowl indoors, glum ('For them, still raining' – callback to frame 0). Toby at the head of the table, deadpan, eating happily, one cereal piece wobbling into his mouth. Hold this image through the ~1.5 s wordless tail (Toby crunches, flakes fall outside); loop whip back to frame 0 (Toby in the rain, sister + yellow umbrella) only in the last ~0.3 s."
+  }
+ ]
+}

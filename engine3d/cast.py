@@ -97,3 +97,13 @@ def Townie(i, name=None, party=True, **kw):
     return Blox(name or f"townie{i}", skin=_SKIN[i % len(_SKIN)], shirt=sh, pants=_PANTS[i % len(_PANTS)],
                 shoes=("#FFFFFF", "#222222", "#E8463A")[i % 3], arms=sh, hair=hair, hat=hat, extras=extras,
                 face=("happy", "grin")[i % 2], **kw)
+
+
+def Sister(name="sister", face="laugh", pajamas=False, scale=0.8, **kw):
+    """Toby's little sister (first-flake, 3 Dec 2026): small, tan skin, brown pigtails.
+    Day: bright yellow raincoat. Night: pink pyjamas. Generic shapes only."""
+    if pajamas:
+        return Blox(name, skin="tan", shirt="#F29BC0", pants="#F29BC0", shoes="#FFFFFF", arms="#F29BC0",
+                    hair=("pigtails", "#5A3A22"), extras=[("hands",), ("stripe", "#FFFFFF")], face=face, scale=scale, **kw)
+    return Blox(name, skin="tan", shirt="#F2C14E", pants="#2F4A7A", shoes="#F2C14E", arms="#F2C14E",
+                hair=("pigtails", "#5A3A22"), extras=[("hands",), ("placket", "#E0A93A")], face=face, scale=scale, **kw)

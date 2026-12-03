@@ -164,7 +164,7 @@ def show(o, on=True):
 
 # ----------------------------------------------------------------------------- faces
 EXPRESSIONS = ("neutral", "happy", "grin", "sad", "angry", "determined", "shocked", "smug", "worried", "sleepy", "talk", "cry", "love", "wink",
-               "puff", "sleeppuff", "yawn", "oneeye", "laugh", "curious", "sideeye")
+               "puff", "sleeppuff", "yawn", "oneeye", "laugh", "curious", "sideeye", "tongue")
 
 
 def _ensure_faces():
@@ -1134,4 +1134,213 @@ def house_lite(loc, w=10, h=8, wall="#F2E3C6", roof="#C0463A", door="#7A4A2A", y
         if k.data.materials and k.data.materials[0].name.startswith("m") and k.location.z > h * 0.4 and abs(k.location.y + 4.05) < 0.01:
             k.data.materials[0] = mat(win, 0.3, emit=win_emit)
     o = join(kids, name); o.parent = p
+    return p
+
+
+# ----------------------------------------------------------------------------- weather + first-flake props (3 Dec 2026)
+def _streaks_mesh(name, items, m):
+    """items: [(x, y, z, length, width, dx)] thin vertical-ish streak prisms -> one mesh."""
+    verts, faces = [], []
+    for (x, y, z, L, w, dx) in items:
+        b = len(verts); h = w / 2
+        for (zz, ox) in ((z, 0.0), (z + L, dx)):
+            verts += [(x - h + ox, y - h, zz), (x + h + ox, y - h, zz), (x + h + ox, y + h, zz), (x - h + ox, y + h, zz)]
+        faces += [(b, b + 1, b + 2, b + 3), (b + 4, b + 7, b + 6, b + 5)]
+        for i in range(4):
+            j = (i + 1) % 4
+            faces.append((b + i, b + j, b + 4 + j, b + 4 + i))
+    me = bpy.data.meshes.new(name); me.from_pydata(verts, [], faces); me.update()
+    o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o)
+    o.data.materials.append(m)
+    return o
+
+
+class RainFX:
+    """Falling rain as thin streaks: two layers (light / heavy), each ONE mesh tiled twice in z that slides down and wraps.
+        rain = RainFX(size=(26, 30, 18));  rain.at(t, center, yaw_deg, amount)   # amount 0 off, <=0.5 light, >0.5 heavy
+    Put `center` ~12-15 units in front of the camera and yaw = the camera's yaw so the volume stays in view."""
+
+    def __init__(self, size=(26, 30, 18), n=(170, 260), seed=11, col="#D6E2F0", speed=26.0, name="rainfx"):
+        rs = random.Random(seed)
+        w, d, h = size; self.h = h; self.speed = speed
+        self.root = empty((0, 0, -200), name=name)
+        m = mat(col, 0.15, emit=0.55, alpha=0.75)
+        self.layers = []
+        for li, cnt in enumerate(n):
+            items = []
+            for i in range(cnt):
+                x, y, z = rs.uniform(-w / 2, w / 2), rs.uniform(-d / 2, d / 2), rs.uniform(0, h)
+                L = rs.uniform(0.7, 1.25); wd = rs.uniform(0.03, 0.05)
+                for k in (0, 1):
+                    items.append((x, y, z + k * h, L, wd, 0.12 * L))
+            o = _streaks_mesh(f"{name}_{li}", items, m); o.parent = self.root
+            self.layers.append(o)
+        self.on(False)
+
+    def on(self, v, amount=1.0):
+        self.layers[0].hide_render = not v
+        self.layers[1].hide_render = not (v and amount > 0.5)
+
+    def at(self, t, center, yaw=0.0, amount=1.0):
+        if amount <= 0.01: self.on(False); return self
+        self.on(True, amount)
+        self.root.location = Vector(center) - Vector((0, 0, (t * self.speed) % self.h))
+        self.root.rotation_euler = (0, 0, math.radians(yaw))
+        return self
+
+
+class SnowFX:
+    """Falling snowflakes (small flat 6-point stars + dots), two layers (light / heavy), one mesh each, tiled twice.
+        snow = SnowFX();  snow.at(t, center, yaw_deg, amount, speed)"""
+
+    def __init__(self, size=(28, 30, 18), n=(110, 260), seed=7, col="#FFFFFF", name="snowfx", flake=(0.07, 0.15)):
+        rs = random.Random(seed)
+        w, d, h = size; self.h = h
+        self.root = empty((0, 0, -200), name=name)
+        m = mat(col, 0.5, emit=0.6)
+        self.layers = []
+        for li, cnt in enumerate(n):
+            verts, faces = [], []
+            for i in range(cnt):
+                x, y, z = rs.uniform(-w / 2, w / 2), rs.uniform(-d / 2, d / 2), rs.uniform(0, h)
+                s = rs.uniform(*flake); a0 = rs.uniform(0, 3.14); tilt = rs.uniform(-0.6, 0.6)
+                for k in (0, 1):
+                    b = len(verts)
+                    verts.append((x, y, z + k * h))
+                    for j in range(12):            # flat 6-point star in a slightly tilted plane
+                        a = a0 + j * math.pi / 6; r = s if j % 2 == 0 else s * 0.45
+                        verts.append((x + r * math.cos(a), y + r * math.sin(a) * tilt, z + k * h + r * math.sin(a)))
+                    for j in range(12):
+                        faces.append((b, b + 1 + j, b + 1 + (j + 1) % 12))
+            me = bpy.data.meshes.new(f"{name}_{li}"); me.from_pydata(verts, [], faces); me.update()
+            o = bpy.data.objects.new(f"{name}_{li}", me); bpy.context.collection.objects.link(o)
+            o.data.materials.append(m); o.parent = self.root
+            self.layers.append(o)
+        self.on(False)
+
+    def on(self, v, amount=1.0):
+        self.layers[0].hide_render = not v
+        self.layers[1].hide_render = not (v and amount > 0.5)
+
+    def at(self, t, center, yaw=0.0, amount=1.0, speed=1.3):
+        if amount <= 0.01: self.on(False); return self
+        self.on(True, amount)
+        self.root.location = Vector(center) - Vector((0.4 * math.sin(t * 0.7), 0, (t * speed) % self.h))
+        self.root.rotation_euler = (0, 0, math.radians(yaw) + 0.05 * math.sin(t * 0.5))
+        return self
+
+
+def _flat_parts(pieces, th, m, name):
+    """pieces: list of convex 2D polygons [(x, z), ...] in the x/z plane -> one flat mesh of thickness th (along y)."""
+    verts, faces = [], []
+    for pts in pieces:
+        n = len(pts); b = len(verts)
+        verts += [(x, -th / 2, z) for x, z in pts] + [(x, th / 2, z) for x, z in pts]
+        faces.append(tuple(b + i for i in range(n)))
+        faces.append(tuple(b + n + i for i in range(n - 1, -1, -1)))
+        for i in range(n):
+            j = (i + 1) % n
+            faces.append((b + i, b + n + i, b + n + j, b + j))
+    me = bpy.data.meshes.new(name); me.from_pydata(verts, [], faces); me.update()
+    o = bpy.data.objects.new(name, me); bpy.context.collection.objects.link(o)
+    o.data.materials.append(mat(m) if isinstance(m, str) else m)
+    return o
+
+
+def _rect(cx, cz, L, w, ang):
+    """Rectangle along direction ang (radians) from its start point (cx, cz), length L, width w."""
+    dx, dz = math.cos(ang), math.sin(ang); nx, nz = -dz * w / 2, dx * w / 2
+    return [(cx + nx, cz + nz), (cx - nx, cz - nz), (cx - nx + dx * L, cz - nz + dz * L), (cx + nx + dx * L, cz + nz + dz * L)]
+
+
+def snowflake_hero(r=1.0, m=None, name="heroflake"):
+    """A big, clearly SIX-POINTED crystal snowflake (flat, faces -y): 6 arms, 2 pairs of side branches each, a hexagon core.
+    Readable on a phone. Origin = centre."""
+    m = m or mat("#EAF6FF", 0.2, emit=1.6)
+    P = [[(0.22 * r * math.cos(a), 0.22 * r * math.sin(a)) for a in [k * math.pi / 3 for k in range(6)]]]
+    for k in range(6):
+        a = k * math.pi / 3 + math.pi / 6
+        P.append(_rect(0, 0, r, 0.11 * r, a))
+        tip = (r * math.cos(a), r * math.sin(a))
+        P.append([(tip[0] + 0.12 * r * math.cos(a), tip[1] + 0.12 * r * math.sin(a)),
+                  (tip[0] + 0.07 * r * math.cos(a + 2.1), tip[1] + 0.07 * r * math.sin(a + 2.1)),
+                  (tip[0] + 0.07 * r * math.cos(a - 2.1), tip[1] + 0.07 * r * math.sin(a - 2.1))])
+        for u, L in ((0.42, 0.34), (0.7, 0.22)):
+            bx_, bz = u * r * math.cos(a), u * r * math.sin(a)
+            for s in (-1, 1):
+                P.append(_rect(bx_, bz, L * r, 0.08 * r, a + s * math.radians(55)))
+    return _flat_parts(P, 0.06 * r, m, name)
+
+
+def paper_flake(r=1.0, m="#FBFBF7", crease="#C9CDD6", name="paperflake"):
+    """A folded-and-cut PAPER snowflake (matte white, lacy hexagon with cut-outs, fold creases) - clearly not a real flake.
+    Flat, faces -y. Origin = centre."""
+    P = []
+    for k in range(6):
+        a0, a1 = k * math.pi / 3, (k + 1) * math.pi / 3
+        am = (a0 + a1) / 2
+        # outer rim piece (trapezoid between two corners), inner ring piece, spoke along the fold line
+        P.append([(r * math.cos(a0), r * math.sin(a0)), (0.8 * r * math.cos(a0), 0.8 * r * math.sin(a0)),
+                  (0.8 * r * math.cos(a1), 0.8 * r * math.sin(a1)), (r * math.cos(a1), r * math.sin(a1))])
+        P.append([(0.5 * r * math.cos(a0), 0.5 * r * math.sin(a0)), (0.36 * r * math.cos(a0), 0.36 * r * math.sin(a0)),
+                  (0.36 * r * math.cos(a1), 0.36 * r * math.sin(a1)), (0.5 * r * math.cos(a1), 0.5 * r * math.sin(a1))])
+        P.append(_rect(0, 0, 0.82 * r, 0.12 * r, a0))
+        P.append(_rect(0.48 * r * math.cos(am), 0.48 * r * math.sin(am), 0.33 * r, 0.1 * r, am))
+    P.append([(0.16 * r * math.cos(k * math.pi / 3), 0.16 * r * math.sin(k * math.pi / 3)) for k in range(6)])
+    o = _flat_parts(P, 0.035 * r, m, name)
+    cr = [box((1.9 * r, 0.01, 0.02 * r), (0, -0.025 * r, 0), crease, 0.0, rot=(0, -k * math.pi / 3, 0)) for k in range(3)]
+    c = join(cr, name + "_crease"); c.parent = o
+    return o
+
+
+def umbrella(col="#FFD21F", r=1.7, pole=2.6, handle="#6B4A2A", name="umbrella"):
+    """Open umbrella. Pivot at the handle bottom, shaft along +z, canopy (8 panels) on top. Returns the pivot."""
+    p = empty((0, 0, 0), name=name)
+    parts = [cyl(0.05, pole, (0, 0, pole / 2), "#3A3A3A", 8, 0.0),
+             cone(r, 0.05, 0.75, (0, 0, pole + 0.1), col, verts=8),
+             ball(0.09, (0, 0, pole + 0.5), "#3A3A3A")]
+    for k in range(8):
+        a = k * math.pi / 4
+        parts.append(ball(0.06, (r * math.cos(a), r * math.sin(a), pole - 0.27), "#3A3A3A"))
+    parts.append(box((0.14, 0.14, 0.45), (0, 0, 0.0), handle, 0.05))
+    parts.append(box((0.14, 0.14, 0.4), (0.18, 0, -0.2), handle, 0.05, rot=(0, 0.9, 0)))
+    o = join(parts, name + "_mesh"); o.parent = p
+    return p
+
+
+def butterfly_net(L=3.2, r=0.55, depth=1.1, pole="#C98A4A", rim="#2E7DD1", bag="#F4F6FA", name="net"):
+    """Butterfly net. Pivot at the handle end, pole along +z, hoop at the top facing +y... returns (pivot, hoop) –
+    rotate hoop (rotation_euler.x) to make the bag droop."""
+    p = empty((0, 0, 0), name=name)
+    cyl(0.06, L, (0, 0, L / 2), pole, 10, 0.01, parent=p)
+    hoop = empty((0, 0, L), p, name + "_hoop")
+    torus(r, 0.05, (0, 0, r), rim, rot=(math.pi / 2, 0, 0), parent=hoop, seg=24, mseg=6)
+    cone(r * 0.96, 0.12, depth, (0, depth / 2 + 0.02, r), mat(bag, 0.6, alpha=0.8), verts=16, rot=(-math.pi / 2, 0, 0), parent=hoop)
+    return p, hoop
+
+
+def cereal_bowl(loc=(0, 0, 0), r=0.8, col="#FFFFFF", parent=None, name="cbowl", seed=1):
+    """Bowl of plain cereal (milk + little rings). Returns the pivot."""
+    p = empty(loc, parent, name)
+    parts = [cyl(r, 0.55, (0, 0, 0.275), col, 28, 0.06), cyl(r * 0.55, 0.1, (0, 0, 0.05), col, 20, 0.02),
+             cyl(r * 0.92, 0.04, (0, 0, 0.5), "#FBF8F0", 28, 0.0)]
+    rs = random.Random(seed)
+    for i in range(14):
+        a = rs.uniform(0, 6.28); d = rs.uniform(0, r * 0.72)
+        parts.append(torus(0.11, 0.045, (d * math.cos(a), d * math.sin(a), 0.55), ("#E8A23A", "#F2C25A", "#D9822B")[i % 3],
+                           rot=(rs.uniform(-0.5, 0.5), rs.uniform(-0.5, 0.5), 0), seg=10, mseg=5))
+    o = join(parts, name + "_mesh"); o.parent = p
+    return p
+
+
+def cereal_box(loc=(0, 0, 0), size=(1.3, 0.55, 1.9), parent=None, name="cbox"):
+    """Plain WHITE cereal box (no brand, no text) with a drawn bowl on the front (-y). Returns the pivot."""
+    w, d, h = size
+    p = empty(loc, parent, name)
+    parts = [box((w, d, h), (0, 0, h / 2), "#F6F6F2", 0.03),
+             box((w * 0.7, 0.02, h * 0.18), (0, -d / 2 - 0.01, h * 0.32), "#3F7FD6", 0.02),
+             box((w * 0.5, 0.02, h * 0.08), (0, -d / 2 - 0.01, h * 0.21), "#3F7FD6", 0.01)]
+    for i, x in enumerate((-0.3, -0.1, 0.1, 0.3)):
+        parts.append(torus(0.07 * w / 1.3, 0.025, (x * w, -d / 2 - 0.03, h * 0.45 + 0.04 * (i % 2)), "#E8A23A", rot=(math.pi / 2, 0, 0), seg=10, mseg=5))
+    o = join(parts, name + "_mesh"); o.parent = p
     return p

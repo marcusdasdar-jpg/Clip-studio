@@ -9,6 +9,8 @@ WHITE = (255, 255, 255, 255)
 RED = (190, 40, 50, 255)
 TEAR = (90, 170, 255, 255)
 PINK = (255, 120, 140, 160)
+TONGUE = (236, 104, 128, 255)
+TONGUE_D = (190, 62, 88, 255)
 
 
 def _eyes(d, kind="dot", y=225, gap=100):
@@ -87,6 +89,10 @@ def _mouth(d, kind="line", y=365):
     elif kind == "yawn":     # big tall open mouth
         d.ellipse([cx - 50, y - 70, cx + 50, y + 60], fill=INK)
         d.ellipse([cx - 30, y + 0, cx + 30, y + 48], fill=RED)
+    elif kind == "tongue":   # 3 Dec 2026 (first-flake): open mouth, tongue hanging out over the lower lip
+        d.rounded_rectangle([cx - 58, y - 30, cx + 58, y + 22], 22, fill=INK)
+        d.rounded_rectangle([cx - 40, y - 6, cx + 40, y + 92], 38, fill=TONGUE)
+        d.line([(cx, y + 8), (cx, y + 62)], fill=TONGUE_D, width=8)
     elif kind == "wavy":
         pts = [(cx - 60 + i * 15, y + (8 if i % 2 else -8)) for i in range(9)]
         d.line(pts, fill=INK, width=11, joint="curve")
@@ -116,6 +122,8 @@ FACES = {
     "curious": ("dot", "up", "o"),
     # 2 Dec 2026 (closet-shove): deadpan side-eye (eyes slide sideways)
     "sideeye": ("side", "flat", "line"),
+    # 3 Dec 2026 (first-flake): deadpan tongue out (flat lids, flat brows, tongue over the lip)
+    "tongue": ("flat", "flat", "tongue"),
 }
 CHEEKS = ("puff", "sleeppuff")   # round cheek bulges (soft skin shading + outline arc), never a red face
 
