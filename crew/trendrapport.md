@@ -1,6 +1,179 @@
 # Trendrapport (Agent 4 – Trendspejderen)
 
 ---
+## 6. dec. 2026 (søndag) – Idéspejder-rapport #16: præmisser til Toby (T73–T78)
+
+*Kontekst:* Ingen nye klip og ingen renders siden i går. Listen over Actions-kørsler viser stadig 2/12 som den seneste, så **budgettet er uændret: ca. 440 min i december = én render, reserveret til #10 *School Christmas* (18/12)**. #7 *Static Zap* var planlagt til i går kl. 11 ET (jeg kan ikke se YouTube herfra). #11 *First Flake* (BLEH) venter stadig på sne og minutter. T67 HYAH og T61 WOW er ikke startet. Helten er Toby, Jay er bedste ven, Danseren er altid i baggrunden, og `Sister()`, `Townie()` og **Aunt Pam** (fra #9 *Closet Shove*) findes allerede. Reglerne gælder stadig: 4–5 omkvæd, omkvædet ER handlingen, 115–125 ord, overlay på 2–4 ord, payoff-billede + ca. 1 s ordløs hale, loop-klip først i de sidste 0,3 s.
+
+**Dagens fokus:** kø-presset. Der ligger allerede tre kandidater til en eventuel session-render (T67, T61, T68), og januar-køen er fuld af "tilbage til skolen" (T69, T64). Derfor søgte jeg efter **stedsegrønne vinterferie-øjeblikke**, der kan postes både sidst i december og i januar, og efter præmisser, der **genbruger figurer, vi allerede har** (Aunt Pam, Sister, Jay).
+
+**Brugte lydord:** alle fra rapport #15 (HUSS … ME, BLEH, SHING, HOP, WOO, CRACK, TWIST, WOW, CHUNK, TOK, NOPE, GLUG, BZZ, HYAH, BAA, GONG, THWAP, VROOM, MWAH). **Nye i dag:** SWERVE, DIBS, SCRUB, TWANG, DAP, FIT. De er tjekket med `grep -w -i` mod hele git-historikken for `crew/`, `clips/` og `design/`: SWERVE, DIBS, SCRUB, TWANG og DAP har 0 træffere. FIT findes kun som almindeligt ord i *Eleven Coats* ("it fits"), aldrig som omkvæd.
+
+**Emner der allerede er brugt (genbruges ikke):** T1–T72, A–H og de 11 klip. Jeg har sorteret fra i dag, fordi de allerede er brugt: vinterkoncert med én tone (T3 DING), gavebytte (T10), julekort-foto/blink (T20), "nonchalant"/pokerfjæs (T49) og søster-spil (T63). Dagens emner har 0 træffere som præmis i historikken: tante-kys, sofa-pladsen, opvasken efter julemiddagen, julestrømpen, afskeds-håndtrykket og "samme hættetrøje efter ferien". **Lån fra egne klip:** stuen med juletræ og sofa, køkkenet, entréen (*Static Zap*), Aunt Pam og hendes røde frakke (*Closet Shove*), skolegangen med skabe, hunden (`blox.py`) og ansigterne `shocked`, `sideeye`, `love`, `cry` og `happy`. **Mønster-tjek:** ingen "festen redder Toby", ingen "hele gaden kommer over" og ingen tur til bedstemor. Ingen første linje starter med "Everybody", "In this town" eller "Every Christmas, my …" to gange. Kun T73 og T76 har "Every Christmas"/"Everybody", og de er formuleret forskelligt.
+
+### Nyt siden i går (kort)
+1. **Genren er nu officielt "Late" på Virlo (opdateret 6/12).**
+   - "Going out partying except me"-lip-sync'en: **Fading −60 %**, 157 skabere på 7 dage. Det daglige snit er faldet fra ca. 136/dag (uge 16/11) til 55 (uge 23/11) og 18 (uge 30/11).
+   - "Working/gaming while they're out partying": **Fading −38 %**, 94 skabere.
+   - Begge mærkes "Late" ("kun værd at lave, hvis det passer til dig"). På månedslisten ligger de stadig som nr. 2 og 3 målt på antal videoer.
+   - Virlo har ændret tællemetode siden i går (i går −72 %/−17 %), så tallene er ikke direkte sammenlignelige. **Retningen er den samme:** kopibølgen ebber ud, publikum kender genren, og Toby skal stå på egne ben.
+2. **En ny afledt variant bruger "In this town"-formlen på en dato:** "In this town everyone gets a sweater on December 3rd" (Fresh, 237 skabere). Den viser, at *sæson-reglen* stadig virker, men linjen må vi ikke kopiere.
+3. **Nye mekanikker (vi låner kun mekanikken, aldrig lyden):**
+   - **Rolig slow-motion midt i kaos** ("I'm With You"-slow-mo, **Fresh, +7.300 %**, Virlo og New Engen): én person går helt rolig, mens alt omkring falder fra hinanden. Det passer perfekt til Tobys deadpan, og vi bruger det i T73 SWERVE og T74 DIBS.
+   - **"Wearing vs styling"** (Rising, +28 %): samme tøj, stylet på nye måder. Det er grundlaget for T78 FIT.
+   - **Animerede serie-historier med cliffhanger** ("zombie outbreak survival stories", New Engen 1/12, opd. 4/12) viser, at animerede fortælle-Shorts med en fast verden virker lige nu. Vi holder fast i loop-slutninger, men en tilbagevendende figur (Aunt Pam) giver serie-følelsen uden cliffhanger.
+4. **Formatguide for "blocky 3D story shorts" (Masonry, 3/12):** sig konflikten på skærmen i de første 2 s, brug én fast helt, og hold ansigter og tekst væk fra bunden af billedet. **Vigtigst for os:** de advarer om, at næsten ens masseproducerede videoer kan miste monetisering. Derfor skal hver video have nye sæt-kombinationer, en ny vending og en ny joke-mekanik. Det understøtter, at vi varierer (Masonry sælger et værktøj, så deres tal om visninger er ikke dokumenteret).
+5. **Vejret: stadig ingen sne i Midtvesten.**
+   - Chicago har ingen sne i prognosen for den kommende uge (CBS Chicago 4/12). Rekorden for seneste første sne er 5/12 1999, så den er **sandsynligvis slået i dag**, men det er ikke bekræftet. WGN 6/12: "regnfuldt, blæsende og mildt".
+   - Cleveland havde ingen sne i november for første gang i 134 år, og Denver ventede stadig på sin første målbare sne i weekenden (FOX Weather 2/12).
+   - Klimaprognose-centret (CPC) ser kun risiko for kraftig sne 11.–15/12 i nordvest og de nordlige Rocky Mountains (Yahoo/Newsweek 4/12). **Alt dette er prognoser.** Vi laver stadig ingen nye "ingen sne"-præmisser, og T55 BLEH venter.
+6. **Himlen:** Geminiderne topper natten mellem **søn. 13. og man. 14/12** med mørk himmel (smal månesegl, der går tidligt ned). Ursiderne topper 21.–22/12, men månen er næsten fuld (FOX 5 NY 1/12). Det står kun i kalenderen, for stjerneskud er allerede brugt (T13).
+7. **Skole og ferie:** i Arizona er der ingen undervisning fra fre. 18/12 til man. 4/1. I Californien lukker skolerne fra man. 21/12 (Cronista). Ugly Sweater Day er fre. 18/12 (National Today). Gavebytter ("white elephant") topper i skolernes sidste uge (NBC/Today-gaveguides 2026), men emnet er brugt (T10).
+
+### Kalender – 6. dec. 2026 til 8. jan. 2027
+| Dato | Øjeblik for amerikanske teenagere | Brug |
+|---|---|---|
+| søn. 6/12 | Den anden lys-weekend. Mildt og regnfuldt i Midtvesten. Hanukkah (4.–12/12, kun respektfuld baggrund) | – |
+| man. 7/12 – fre. 11/12 | Vinterkoncerter og nisse-opstillinger hver nat. Prisshowet for spil 10/12 (nævnes aldrig) | Manus + stills til T74 og T73 (`[skip ci]`) |
+| lør. 12/12 – søn. 13/12 | Hanukkah slutter 12/12. Geminiderne topper natten 13.–14/12 | T67 HYAH (søn. 13/12 kl. 11 ET, *session-render*) |
+| man. 14/12 – fre. 18/12 | Finals, spirit week og sidste skoledag (Arizona 17/12, mange andre 18/12). **Fre. 18/12: Ugly Sweater Day** og de store film | **#10 School Christmas (fre. 18/12 kl. 15 ET)** · T77 DAP (tors. 17/12 kl. 15 ET, *session-render*) |
+| lør. 19/12 – søn. 20/12 | Juleferien begynder, slægten ankommer, trafikken topper | #9 Closet Shove (19/12 kl. 11 ET, Aunt Pam ankommer) → **T73 SWERVE (søn. 20/12 kl. 11 ET, *session-render*)** |
+| man. 21/12 – tirs. 22/12 | Vintersolhverv (årets længste nat). Ursiderne. Ferie i LA, Houston og Miami | #8 Air Mattress (22/12 kl. 15 ET) |
+| ons. 23/12 | "To nætter til." Strømperne hænger | T75 TWANG *eller* T68 BAA (kl. 15 ET, *session-render*) |
+| tors. 24/12 – fre. 25/12 | Juleaften og juledag | ingen upload |
+| lør. 26/12 – søn. 27/12 | Dagen derpå, rester og opvask. Kwanzaa 26/12–1/1 (kun respektfuld baggrund) | T76 SCRUB (søn. 27/12 kl. 11 ET) eller T61 WOW (26/12), *session-render* |
+| man. 28/12 – tors. 31/12 | Ugen hvor ingen ved, hvilken dag det er. Film-aftener hver aften. Nytårsaften er torsdag | – |
+| **fre. 1/1** | **Actions-minutterne nulstilles** | Render **T74 DIBS** + T69 (+ T64) |
+| lør. 2/1 – søn. 3/1 | Sidste ferieweekend og hjemrejse | **⭐ T74 DIBS (lør. 2/1 kl. 15 ET)** · T71 VROOM (2/1 kl. 11 ET) · T69 GONG (3/1 kl. 15 ET) |
+| man. 4/1 – tirs. 5/1 | Første skoledag i NYC, Miami og Arizona (Houston 5/1, LA 11/1). Nyt tøj fra julen | T64 CHUNK (4/1) · T78 FIT (tirs. 5/1 kl. 15 ET) |
+| **fre. 8/1** | Quitter's Day | T70 THWAP (kl. 15 ET) |
+
+### 6 præmisser til Toby (T73–T78)
+| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Budget | Talk | Tid | Komik | Visuelt | **Sum** |
+|---|---|---|---|---|---|---|---|---|
+| T73 | "Every Christmas, Aunt Pam kisses every cheek in the house. Nobody escapes. I'm working on it." | **SWERVE** | session | 5 | 4 | 5 | 5 | **19** |
+| **T74 ⭐** | "Over break, my family watches a movie every night. Four people. One good spot." | **DIBS** | januar | 5 | 4 | 4 | 5 | **18** |
+| T75 | "Everybody in my family has a big stocking. Mine came from the dryer. It's a sock." | **TWANG** | session | 4 | 5 | 4 | 4 | **17** |
+| T76 | "After Christmas dinner, my family vanishes. Nineteen plates. One sink. Me." | **SCRUB** | session | 4 | 5 | 4 | 4 | **17** |
+| T77 | "Last day before break, people say bye. Jay and I don't. Our handshake has two hundred moves." | **DAP** | session | 4 | 4 | 4 | 4 | **16** |
+| T78 | "After break, my whole class comes back with a new fit. I've had this one since second grade." | **FIT** | januar | 4 | 4 | 3 | 3 | **14** |
+
+**T73 SWERVE – "Aunt Pam"** (session-render)
+- *Træner:* at undvige tante-kys. Hvert **SWERVE** er Toby, der læner sig bagover i slow-motion (matrix-stil), mens Aunt Pams store læbestifts-læber svæver forbi hans kind. Ansigtet er helt fladt. Han siger "SWERVE" roligt og tørt.
+- *Fast vending:* **"Not this year."** Først er den kampråb, så praler han med den, og til sidst betyder den det modsatte.
+- *Tre-regel 1 (træningen):* "I dodged Jay's paper ball. The sprinkler. A pigeon." Efterlinje: "The pigeon wasn't aiming. I dodged it anyway."
+- *Tre-regel 2 (fejlen):* "She kissed Dad. Twice. The dog. The tree."
+- *Fejl → twist → triumf:*
+  - **Fejl:** juleaften undviger han så godt, at alle andre har læbestift på kinden, også hunden og juletræets top-stjerne. Kun Toby er ren. Aunt Pam sukker: "Toby's too big for kisses now." Hun ser trist ud. ("I won. It felt weird.")
+  - **Twist:** da hun henter sin røde frakke, ser Toby hendes telefon-baggrund: et billede af baby-Toby med læbestift på begge kinder.
+  - **Triumf:** ved døren kommer sidste SWERVE i slow-motion, men han svinger *ind mod* hende. Et stort, rødt læbestiftsmærke på kinden og et fladt ansigt.
+  - **Payoff + hale:** juledag sidder Toby ved bordet med mærket stadig på, og Sister peger. Danseren står uden for vinduet med et læbestiftsmærke på kinden. Ca. 1 s uden ord.
+  - **Loop:** "Every Christmas, Aunt Pam kisses every cheek in the house. Mine too. I let her."
+- *Hvorfor tidsrelevant:* tante-kysset ved juledøren er universelt og meget "det er bare mig"-agtigt. Slægten ankommer 19.–22/12. Slow-motion-undvigelsen rammer den friske "rolig midt i kaos"-mekanik (+7.300 %).
+- *Hvorfor det er Toby:* han tryharder i at undgå kærlighed, og vendingen er varm uden at blive klæbrig. **Bonus:** Aunt Pam kommer fra #9 *Closet Shove* (19/12). Posten dagen efter giver kanalen sin første genkommende bifigur og en serie-følelse.
+- *Sæt (3, kun genbrug):* entréen med hoveddør (*Static Zap*/*Closet Shove*), stuen med juletræ og en udendørs have/gade til træningen. *Nyt:* kun læbestifts-mærke-decals (rød "kys"-form) til kinder.
+- *Hook 0–2 s:* ECU af Pams læber, der nærmer sig i slow-motion, og et hårdt klip til Tobys matrix-læn. Overlay: **"NOT THIS YEAR"**.
+- *Post:* **søn. 20/12 kl. 11 ET** (dagen efter #9). Den virker til og med 26/12. *Budget:* kræver session-render.
+
+**T74 ⭐ DIBS – "The spot"** (januar-sikker)
+- *Træner:* at sikre sig den gode plads i sofaen (hjørnet med tæppet). Hvert **DIBS** er et slow-motion-dyk hen over stuen. Toby lander perfekt i hjørnet med tæppet allerede over sig og et fladt ansigt. Resten af familien står stivnet i luften midt i deres egne dyk. Overlay "DIBS!" med gul tekst.
+- *Fast vending:* **"You move, you lose."** Det er familiens regel. Først er den Tobys våben, så hans fængsel, og til sidst brydes den.
+- *Tre-regel 1:* "I called dibs on the spot. The blanket. The movie we haven't picked." Efterlinje: "We watched it. It was bad. It was mine."
+- *Tre-regel 2 (fængslet):* "Mom brought me dinner. Jay brought me homework. Dad brought me a pillow." Efterlinje: "Day four. Still the spot."
+- *Fejl → twist → triumf:*
+  - **Fejl:** han vinder hver aften, men går ud efter popcorn i ét sekund. "You move, you lose." Sister sidder i hjørnet. Fra da af tør han ikke rejse sig, og han bor i sofaen i fire dage (tre-regel 2).
+  - **Twist:** sidste ferieaften *må* han rejse sig, for popcornen brænder på. Han kommer tilbage og forventer, at pladsen er taget, men den er tom. Familien har bygget en lille pude-mur om den med et skilt: "TOBY'S".
+  - **Triumf:** det sidste DIBS er Toby, der dykker ind, og hele familien dykker efter ham, i slow-motion. Fire mennesker i ét hjørne.
+  - **Payoff + hale:** totalbillede af en lang, tom sofa med fire klemte mennesker i det ene hjørne. På tv-skærmen danser Danseren (det er ham, der er med i filmen). Ca. 1 s.
+  - **Loop:** "Over break, my family watches a movie every night. Four people. One good spot. We all fit."
+- *Hvorfor tidsrelevant:* film-aftener i juleferien (19/12–3/1) og kampen om sofapladsen er ekstremt genkendelige. Det inviterer til kommentarer ("who has the spot in your house?"). "Dibs" er rigtig amerikansk teen-sprog. Præmissen er **ikke bundet til en dato**, så den virker hele vinteren og kan renderes 1/1 og postes 2/1. Den kan også flyttes senere i januar, hvis køen skrider.
+- *Hvorfor det er Toby:* han behandler et sofa-hjørne som OL. Den varme slutning kommer fra familien, men det er stadig *hans* dyk, der lukker historien (ingen "festen redder Toby").
+- *Sæt (2, næsten kun genbrug):* stuen med sofa og tv (findes) og køkkenet med popcorn (findes). *Nyt:* et stort tæppe, popcorn-skål, pude-mur og skiltet "TOBY'S".
+- *Hook 0–2 s:* tre familiemedlemmer og Toby, der springer i slow-motion mod det samme hjørne, og Toby, der lander først med tæppet. Overlay: **"ONE GOOD SPOT"**.
+- *Post:* **lør. 2/1 kl. 15 ET** (sidste ferieweekend, film-aften). Alternativt søn. 10/1 kl. 11 ET.
+- *Sikkerhed:* dykkene lander kun i bløde puder, og ingen rammer nogen (hunden ligger altid uden for skudlinjen). Ingen "prøv det selv"-tone.
+
+**T75 TWANG – "The stocking"** (session-render)
+- *Træner:* at strække sin julestrømpe, som i virkeligheden er en almindelig sok fra tørretumbleren. Hvert **TWANG** er POV-hænder, der hiver strømpen lang, og den smækker tilbage med et elastik-*twang*. Tobys hue vipper.
+- *Fast vending:* **"It's a sock."**
+- *Tre-regel:* "I stretched it on the doorknob. The stairs. Dad's car." Efterlinje: "Dad's car went to work. So did my sock."
+- *Fejl → twist → triumf:* nat 20 er strømpen kæmpe stor, men den smækker tilbage, og Toby sidder fast inden i den med kun ansigtet fri. Mor tager et billede. → Juleaften har hunden tygget Sisters strømpe i stykker, og hun græder. → Toby hænger sin kæmpe-strømpe op til hende (TWANG ×5 på kaminhylden, den rækker helt ned til gulvet). **Payoff:** julemorgen sover Sister *inde i* kæmpe-strømpen mellem sine gaver. Ved siden af hænger Tobys gamle lille sok, og den er fuld. Ingen ved, hvem der fyldte den (magien bevares). Danseren uden for vinduet har en sok på hånden som dukke. Loop: "Everybody in my family has a big stocking. Mine's still a sock. It's full."
+- *Hvorfor tidsrelevant:* strømperne hænger 20.–24/12, og "min strømpe er den mindste" er klassisk søskende-snak. Strækkes-og-smæk-gaggen er et stærkt omkvæds-billede uden lyd.
+- *Sæt (2–3):* stuen med juletræ (+ en enkel kaminhylde, **nyt**), entréen/trappen (træning) og hoveddøren. *Svaghed:* bundet til julen.
+- *Post:* **ons. 23/12 kl. 15 ET**, som alternativ til T68 BAA (Instruktøren vælger én).
+
+**T76 SCRUB – "Nineteen plates"** (session-render)
+- *Træner:* at vaske op lynhurtigt. Hvert **SCRUB** er en tallerken, der snurrer i et POV og bliver skinnende med en lille stjerne-glimt. Toby har gule opvaskehandsker og skum på huen.
+- *Fast vending:* **"Where does everybody go?"**
+- *Tre-regel:* "I scrubbed plates. Pans. Jay's shoes. He was standing in them." Efterlinje: "Jay squeaks now."
+- *Fejl → twist → triumf:* Toby vasker så hurtigt, at han tager morfars tallerken, mens han stadig spiser. Mor: "Sit. Eat." (Han har aldrig spist en julemiddag færdig.) → Han følger familien og finder ud af, hvor de forsvinder hen: hvert år åbner de "efter-middags-gaven" i stuen. Bag træet ligger **seks uåbnede gaver med hans navn**, én fra hvert år. → Næste juleaften: 19 tallerkener på 19 sekunder (SCRUB ×5-montage), og han sprinter ind i handskerne. **Payoff:** Toby åbner seks gaver på én gang, og den sidste er … et par gule opvaskehandsker. Fladt ansigt. Danseren uden for vinduet tørrer en tallerken. Loop: "After Christmas dinner, my family vanishes. Now I vanish too. Fast."
+- *Hvorfor tidsrelevant:* opvasken efter julemiddagen (24.–26/12) og "hvem forsvinder, når der skal vaskes op?" er en evig familie-joke. Det passer til ugen efter jul.
+- *Sæt (2):* køkkenet med vask (findes) og stuen med juletræ. *Nyt:* gule handsker, skum-partikler og en tallerkenstak.
+- *Post:* **søn. 27/12 kl. 11 ET** (alternativ til T61 WOW, der foreslås 26/12).
+- *Note:* "morfar" er kun et bord-indklip og bliver ikke til grin.
+
+**T77 DAP – "Move two hundred"** (session-render)
+- *Træner:* et håndtryk med Jay på 200 bevægelser. Hvert **DAP** er et skarpt nærbillede af to klodsede hænder i perfekt sync (knyt, glid, snap-pistol, albue), og overlayet tæller "MOVE 116".
+- *Fast vending:* **"Move one hundred seventeen."** Det er den bevægelse, Toby altid glemmer.
+- *Tre-regel:* "I practiced with Jay. The mirror. The mailman." Efterlinje: "The mailman knows ninety. He's slow on the spin."
+- *Fejl → twist → triumf:* sidste skoledag kommer bussen ved bevægelse 116, Jay skal nå sin, og håndtrykket står ufærdigt. → Jays forælder har glemt noget og kører tilbage til skolens afhentningsbane, hvor bilen holder **stille** ved kantstenen. → Jay hopper ud, og de klarer 117–200 på ti sekunder (DAP ×5) lige da bussen dytter. **Payoff:** Jay vinker fra bilen, og Toby står med hånden stadig i sidste positur. Danseren laver håndtrykket med skolens lollipop-mand i baggrunden. Loop: "Last day before break, people say bye. Jay and I never do. We say two hundred."
+- *Hvorfor tidsrelevant:* sidste skoledag før jul er 17.–18/12. Venne-håndtryk ("dap me up") er teen-kultur, og præmissen giver Jay en hovedrolle.
+- *Sæt (2–3):* skolegangen med skabe (findes), bus-/afhentningszonen (**nyt, men simpelt**) og Tobys værelse (spejl-træning).
+- *Post:* **tors. 17/12 kl. 15 ET** (#10 har 18/12). *Sikkerhed:* ingen lænen sig ud af bilvinduer og intet håndtryk i trafikken. Bilen holder parkeret.
+
+**T78 FIT – "Same hoodie"** (januar-sikker)
+- *Træner:* at style den samme grønne hættetrøje på 100 måder. Hvert **FIT** er en slow-motion-positur med blitz og overlay "FIT #37". Hættetrøjen er den samme hver gang, og kun et *ekstra* tilbehør skifter (halstørklæde, butterfly, solbriller, en hættetrøje mere over).
+- *Fast vending:* **"Same hoodie."**
+- *Tre-regel:* "Hoodie with a scarf. Hoodie with a tie. Hoodie with another hoodie." Efterlinje: "That one was hot."
+- *Fejl → twist → triumf:* første skoledag har han *alt* tilbehøret på én gang og sidder fast i klassedøren. → Til frokost kradser alle de nye juletøjs-mærker, og de nye bukser er stive. Jay: "Nobody remembers fits. They remember the guy." → Næste dag går Toby ind med *kun* hættetrøjen, i rolig slow-motion, mens alt omkring ham er kaos (FIT ×2). **Payoff:** dagen efter kommer Jay i en identisk grøn hættetrøje. Danseren uden for vinduet også. Loop: "After break, everybody came back with a new fit. Now they want mine."
+- *Hvorfor tidsrelevant:* tøj fra julen vises frem første skoledag (4.–5/1), og "wearing vs styling" er Rising. Den er meta-sjov, fordi Toby *aldrig* skifter tøj, og det bygger brandet.
+- *Svaghed:* Tobys outfit må ikke ændres. Gaggen fungerer kun, fordi tilbehør lægges *ovenpå* og tages af igen, men det kræver alligevel en del ekstra props. Komikken er svagest i dag.
+- *Post:* **tirs. 5/1 kl. 15 ET.**
+
+### ⭐ Valg til næste video fra i dag: **T74 "The spot" (DIBS)**
+1. **Den kan faktisk blive lavet.** Decembers eneste Actions-render er optaget, og der ligger allerede tre session-render-kandidater (T67, T61, T68). DIBS er januar-sikker og **ikke låst til en dato**: film-aftener og kampen om sofaen holder hele vinteren. Den kan renderes som det første 1/1 og postes 2/1, eller flyttes, hvis køen skrider.
+2. **Omkvædet er stærkt uden lyd:** fire slow-motion-dyk mod det samme hjørne, og Toby lander først med tæppet allerede på. Det er tydeligt på en telefon, sjovt hver gang og rammer den friske "rolig midt i kaos"-mekanik.
+3. **Det er det mest kommentar-venlige emne i dag:** alle familier har "the spot", og "dibs" er rigtig teen-sprog.
+4. **Billig:** stuen med sofa og køkkenet findes allerede. Der skal kun bruges et tæppe, en popcorn-skål og en pude-mur.
+5. **Ærlig note:** T73 SWERVE har den højeste sum (19) og den bedste joke, men den er låst til julen og kræver en session-render. **Hvis Marcus vil have én session-render mere i december, anbefaler jeg T73 frem for T61**, fordi den følger direkte efter #9 *Closet Shove* (Aunt Pam, 19/12 → 20/12). Instruktøren vælger mellem T67 og T73.
+
+**Kø-forslag (Instruktøren beslutter):**
+- **December (Actions):** #10 School Christmas 18/12, uændret.
+- **December (session-render, hvis Marcus vil):** T67 HYAH (13.–15/12) *eller* T73 SWERVE (20/12).
+- **Januar (fra 1/1):** T74 DIBS (2/1), T69 GONG (3/1), T64 CHUNK (4/1), T70 THWAP (8/1), T55 BLEH (når sneen kommer). Derefter T71 VROOM og T78 FIT.
+
+### Stil-signaler
+- **Slow-motion-dykket (T74) og matrix-lænet (T73):** slow-motion *kun* på omkvæds-skuddet og hårdt tilbage til normal fart ved landingen. Toby er den eneste, der bevæger sig glat, mens alle andre hænger stivnet i luften. Det er "rolig midt i kaos"-mekanikken, lånt uden lyden.
+- **Samme hjørne, samme vinkel ved hvert DIBS:** kameraet står fast, og kun dykkerne ændrer sig. Gentagelsen er joken, ligesom i T69/T70.
+- **Genkendelige bifigurer giver serie-følelse:** Aunt Pam (rød frakke) i #9 og T73. Animerede serie-historier med fast verden virker lige nu (New Engen). Vi bruger det uden cliffhangers og beholder loop-slutningen.
+- **Varier for at undgå "masseproduceret"-stemplet:** ny sæt-kombination, ny joke-mekanik og nyt payoff-billede i hver video (Masonry 3/12 og YouTubes regler om "inauthentic content").
+- **Danseren:** på tv-skærmen i filmen (T74), med læbestiftsmærke (T73), med sok-dukke (T75), tørrer tallerken (T76), laver håndtryk med lollipop-manden (T77) og i den samme hættetrøje (T78). Han er baggrund og aldrig løsningen.
+- **Genren er "Late" (Virlo 6/12).** Toby skal være Toby: hue, grøn hættetrøje, fladt ansigt og vores egne lydord. Ingen vejrtræknings-lyd, intet "btw", intet "huss" og ingen "In this town".
+
+### Advarsler
+- **Ingen brands, rigtige steder eller personer:**
+  - Ingen kendte film på tv'et i T74. Filmen er en generisk, farverig flade med Danseren.
+  - Intet tøjmærke eller logo på tilbehøret i T78.
+  - Ingen kendte sange eller trend-lyde: "I'm With You", "My Moon My Man", "It's time"-julelyden, chipmunk-dansen, "Kung Fu Fighting", "Go, Go, Go", "Huss Huss Huss" og vejrtrækningen.
+  - Byerne (Chicago, Cleveland, Denver) står kun her i rapporten, aldrig i et klip.
+- **Advertiser-venligt og respektfuldt:**
+  - **T73:** kun et kærligt kind-kys fra en tante, intet romantisk. Aunt Pam bliver aldrig gjort til grin. Joken er Tobys overdrevne undvigelse, og slutningen er varm.
+  - **T74:** dyk kun ned i bløde puder. Ingen bliver ramt, og ingen "prøv det selv"-tone.
+  - **T77:** ingen kropsdele ud ad bilvinduer og intet i trafikken.
+  - **T75:** julemagien bevares. Ingen replik må sige, at julemanden ikke er ægte, og hvem der fyldte sokken, forbliver åbent.
+  - Hanukkah (til 12/12) og Kwanzaa (26/12–1/1): ingen jokes.
+- **Kopiér ikke andres linjer:** intet "In this town…", "everyone gets a sweater on December 3rd", "by the way/btw", "huss", "Ahh almost", "While you were partying" eller "Wish 1–4". "You move, you lose", "dibs", "dap" og "not this year" er almindelige talemåder, ikke creator-linjer.
+- **Vejr = prognoser:** Chicagos rekord er sandsynligvis slået, men ikke bekræftet. CPC's sne-risiko 11.–15/12 gælder kun nordvest og Rocky Mountains. Ingen titel må love sne.
+- **Usikre tal:**
+  - Budget-tallet (ca. 440 min) er stadig rapport #13's regnestykke. Jeg har kun bekræftet, at der ikke er kørt nye renders siden 2/12. Tjek det under Settings → Billing.
+  - Virlos procenter er ændret i metode fra i går til i dag, så brug kun retningen.
+  - Gavebytte-kilderne er gaveguides, ikke trend-målinger.
+- **Kanalnavn (stadig uafklaret):** klippene siger **TOBY'S CRAZY WORLD**, mens `branding/tryhard-toby/` og opgaven siger **Tryhard Toby**. Marcus bør bekræfte navnet.
+- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #12 (2/12) er fjernet. Den ligger i git-historikken.
+
+**Kilder:** [Virlo – TikTok-trends denne uge: "partying except me" Fading −60 % "Late", "while they're out partying" Fading −38 %, "I'm With You"-slow-mo Fresh +7.300 %, Wearing vs styling Rising (6/12)](https://virlo.ai/trends) · [Virlo – top-trends december 2026, "In this town everyone gets a sweater on December 3rd" (6/12)](https://virlo.ai/trends/2026-12) · [New Engen – TikTok-trends december 2026: slow-mo, zombie-serie-historier, "Tries to act nonchalant" (opd. 4/12)](https://newengen.com/insights/tiktok-trends/) · [Masonry – blocky 3D story shorts: konflikt i 2 s, én fast helt, advarsel om masseproduktion (3/12)](https://masonry.so/blog/roblox-story-shorts-with-claude) · [Anijam – YouTube Shorts-trends (opd. 3/12)](https://www.anijam.ai/blog/youtube-shorts-trends/) · [CBS Chicago – Chicago tæt på rekord for seneste første sne (4/12)](https://www.cbsnews.com/chicago/news/chicago-to-set-record-latest-first-snowfall/) · [WGN – Chicago-vejret søn. 6/12: regn, blæst og mildt](https://wgntv.com/weather/chicago-weather-sunday-12062026/) · [FOX Weather – sne-tørke: Denver, Chicago, Cleveland (2/12)](https://www.foxweather.com/weather-news/el-nino-winter-snowiest-cities-first-measureable-snow-december-2026) · [Yahoo/Newsweek – CPC: risiko for kraftig sne 11.–15/12 i nordvest (4/12)](https://www.yahoo.com/news/weather-news/articles/map-shows-6-u-states-171300561.html) · [FOX 5 NY – Geminider 13.–14/12 og Ursider 21.–22/12 (1/12)](https://www.fox5ny.com/news/december-2026-meteor-showers-when-watch-geminids-ursids-more) · [National Today – Ugly Christmas Sweater Day 18/12 2026](https://nationaltoday.com/national-ugly-sweater-day/) · [Cronista – Arizona: ingen undervisning 18/12–4/1](https://www.cronista.com/en/today/confirmed-by-the-school-calendar-there-will-be-no-classes-from-friday-dec-18-to-monday-jan-4-2027-when-public-schools-reopen-in-arizona/) · [Cronista – Californien lukker fra 21/12](https://www.cronista.com/en/today/when-do-classes-end-in-2026-public-schools-will-close-on-monday-december-21-for-winter-break-and-reopen-in-january-2027-in-california/) · [Cronista – vinterferie i Miami, NYC, LA og Houston](https://www.cronista.com/en/today/2026-2027-school-calendar-when-winter-break-starts-in-miami-new-york-los-angeles-and-houston/) · [NBC Select – white elephant-gaver 2026](https://www.nbcnews.com/select/shopping/best-white-elephant-gifts-2026-rcna607217) · [GitHub Actions-kørsler i repoet (ingen nye siden 2/12)](https://github.com/marcusdasdar-jpg/clip-studio/actions) · Quitter's Day, AAA-rejsemønster, Hanukkah og Kwanzaa: se kilderne i rapport #13–#15 nedenfor.
+
+---
 ## 5. dec. 2026 (lørdag) – Idéspejder-rapport #15: præmisser til Toby (T67–T72)
 
 *Kontekst:* Ingen nye klip eller renders siden i går. Jeg har tjekket listen over Actions-kørsler, og den seneste er stadig fra 2/12. Render-workflowet er aktivt, så **budgettet er uændret: ca. 440 min tilbage i december, altså én render, og den er reserveret til #10 *School Christmas* (18/12)**. I dag kl. 11 ET går #7 *Static Zap* ud. #11 *First Flake* (BLEH) er godkendt, men venter på sne og minutter. T61 WOW fra i går er ikke startet. Helten er Toby, Jay er bedste ven, og Danseren er altid i baggrunden (`engine3d/cast.py`, også `Sister()` og `Townie()`). Reglerne gælder stadig: 4–5 omkvæd, omkvædet ER handlingen, 115–125 ord, overlay på 2–4 ord, payoff-billede + ca. 1 s ordløs hale, loop-klip først i de sidste 0,3 s.
@@ -537,165 +710,3 @@
 - **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #9 (29/11) er fjernet. Den ligger i git-historikken.
 
 **Kilder:** [Virlo – research-agent "Roblox Storytelling" (2.600 videoer, outliers til 1/12, hentet 3/12)](https://virlo.ai/agents/roblox-storytelling-cg2spb) · [KTTC – "Where's the snow?" Rochester uden målbar sne for første gang siden 1941, december-prognose (2/12)](https://kttc.com/2026/12/02/wheres-snow-record-late-start-snow-december-forecast) · [DTN – "December forecast features a lot of warm temperatures and storm systems" (1/12)](https://www.dtnpf.com/agriculture/web/ag/blogs/ag-weather-forum/blog-post/2026/12/01/december-forecast-features-lot-warm) · [Sosial – trending TikTok-memes december 2026, ed. 12 (1/12)](https://sosial.app/resources/trending-tiktok-memes-december-2026) · [On4t – 12 TikTok-trends december 2026 (1/12)](https://on4t.com/blog/tiktok-trends-in-december-2026-12-ideas-creators-are-trying-right-now) · [Virlo – TikTok-trends, "In this town" Fading −42 % (1/12, fra rapport #12)](https://virlo.ai/trends) · [Cronista – californiske skoler holder vinterferie fra man. 21/12](https://www.cronista.com/en/today/when-do-classes-end-in-2026-public-schools-will-close-on-monday-december-21-for-winter-break-and-reopen-in-january-2027-in-california/) · [GitHub Actions-kørsler i repoet (job-tider 1.–2/12)](https://github.com/marcusdasdar-jpg/clip-studio/actions) · Hanukkah, Kwanzaa, Geminider, Ugly Sweater Day, Dunesday og prisshowet: se kilderne i rapport #10–#12 nedenfor.
-
----
-## 2. dec. 2026 (onsdag) – Idéspejder-rapport #12: præmisser til Toby (T49–T54)
-
-*Kontekst:* Status på køen: #6 *Christmas Talent* (SPLAT, 3/12), #7 *Static Zap* (ZAP, 5/12) og #8 *Air Mattress* (HUFF, 22/12) er renderet. #9 *Closet Shove* (SHOVE, 19/12) har fået sit manus godkendt (instruktor-log 2/12), men er endnu ikke pushet til main. Køen har derfor **et hul fra tirs. 8/12 til tors. 17/12** (T19 CLAP og T26 YANK blev aldrig lavet) og **ledige pladser 21/12 og 26.–31/12**. *Budget:* Actions-listen for december viser 3 gennemførte renders og 1, der fejlede. Det giver **ca. 4–5 renders tilbage af de ca. 8** (et skøn, så tjek minutterne). Ifølge static-zap-README'en vil Marcus have julevideoer i december, så dagens præmisser foregår i julen. T49 og T53 kan dog også bruges i januar. Helten er Toby, Jay er bedste ven, og Danseren er altid i baggrunden (`engine3d/cast.py`). Reglerne fra 26/11 og 1/12 gælder: 4–5 omkvæd, omkvædet ER handlingen, 115–125 ord, overlay på 2–4 ord og ingen animationsfejl.
-
-**Brugte lydord (rapporterne + `clips/roblox/*`):** HUSS, SNAP, SCRAPE, PUFF, BLING, SPLAT, ZIP, DING, CLICK, CLACK, GRIND, BOING, OOMPH, YOINK, PLOP, SKRRT, WHOOSH, CLINK, SNORE, SQUISH, RATTLE, SQUEEZE, POP, SHHH, JINGLE, DRIP, SIZZLE, GOBBLE, SLOSH, SWISH, SQUEAK, HUT, SCRIBBLE, ZOOM, WOBBLE, STACK, WHIRR, BEEP, STIR, STOMP, TAP, SCRATCH, FLIP, CREAK, TICK, SNIP, FLAP, YAWN, SMASH, HO, ZING, BUMP, GLOOP, FWUMP, SNIFF, CLAP, FLASH, RIP, SCREECH, KNOCK, BONK, YANK, BOOP, FWIP, THUNK, WOOF, BRRR, LA, BAM, PAT, CLANG, PLINK, CLATTER, SHOOMP, PONK, HONK, WHIFF, SHUKKA, TA-DA, ZAP, TOOT, HUFF, SHOVE, CRUNCH, SWIPE. **Nye i dag:** MEH, HMM, MROW, WHEE, FWEET, CHOP.
-
-**Emner der allerede er brugt (genbruges ikke):** se rapport #9–#11 og git-historikken (T1–T48 og de 9 klip). Dagens emner er tjekket mod git-historikken og er ikke brugt før: at være nonchalant, en gås i skolen, julemandens småkager og en detektiv, en kat mod juletræet, kapløbet til træet juledag, at fløjte og frugtkagen. **Mønster-advarsel (fortsat):** ingen af dagens præmisser har "festen går i stykker → Toby redder den", "hele gaden kommer over" eller "turen til bedstemor". *Ny lille advarsel:* flere af de seneste klip åbner med "Every…" eller "Everybody…", så åbningerne i dag er varieret, hvor det kan lade sig gøre.
-
-### Nyt siden i går (kort)
-1. **"In this town … except me" er nu officielt på vej ned.** Virlo (1/12) kalder den **"Fading"**: 278 creators på 7 dage, **−42 %**. De daglige creators er faldet fra 134 (uge 16/11) til 54 (uge 23/11) og 8 (uge 30/11). Det sidste tal dækker kun 2 af 7 dage. Søster-varianten "While they're out partying btw" er derimod **"Peaking"** (175, +22 %). **Konsekvens:** Toby må ikke ligne skabelonen. Det sekund, hvor seeren tænker "endnu en In this town", er nu et swipe. Vores egne tal siger det samme (instruktor-log 1/12): de tre vindere (Thanksgiving 1.558, Puffy 1.399 og Snow day 1.344 visninger) har **ét skørt billede og et omkvæd, man kan se**. *Christmas Lights* (53 visninger efter 1½ døgn) havde ingen af delene.
-2. **"Tries to Act Nonchalant" er en af ugens TikTok-trends** (NewEngen og On4t, begge 1/12). I dag poserer man kølig, og det klippes sammen med gamle optagelser, hvor man gik all-in. Det er Tobys DNA vendt på hovedet: **en tryhard, der træner i at være ligeglad**. "Nonchalant" (og modsætningen "chalant") er et teenage-ord, forældresiderne forklarer. → ⭐ T49.
-3. **Andre formater i denne uge** (NewEngen, On4t og startups.co.uk, 1/12):
-   - "Go, Go, Go": en hektisk lyd til ting, der haster.
-   - "Paid Me No Mind": samme replik med skiftende tryk, som viser overtænkning.
-   - "A Random Day In…": årsoversigten.
-   - "Dear Santa, I'm a size…": en joke om ønskesedlen.
-   - "Why would I deceive you?": uskyldige undskyldninger.
-   - Zombie survival stories i nummererede dele.
-
-   **Vi låner kun mekanikken** (en vending, der skifter betydning, og tempoet ved hast), aldrig lyden eller replikken.
-4. **Vejret: december starter mildt, og der er ingen sne i øst.** Richmond har "0% chance of snow" med temperaturer i 60'erne og måske 70°F i weekenden (WWBT 1/12). Ifølge Meteored (30/11) bliver det meste af december varmere end normalt. Der kommer ingen arktisk kulde i uge 1–2. Efter 13/12 kan der komme sne i det centrale og nordlige Plains og ved Great Lakes, og juleugen ser varmere ud end normalt i nord. **Det er en prognose.** → I dag er der ingen sne-præmisser. Alt foregår indendørs, så klippene ikke bliver ramt af vejret.
-5. **Den store spil-lancering** var midt i november. Sensor Tower *anslår* 17 mio. solgte eksemplarer, og det tal er ikke officielt (GGRecon). Mange teenagere spiller det hele juleferien. **Vi nævner det aldrig**, fordi det er et brand og har aldersgrænse 17+.
-6. **Musik-appens årsoversigt:** Techloy (AI-skrevet) siger 2/12. Den er **stadig et rygte**, og vi bruger den ikke.
-7. **YouTube:** ikke noget nyt. YPP-ændringen fra 1/2/2027 (10 mio. Shorts-visninger pr. 90 dage for at få Shorts-indtægt) står allerede i `design/youtube-shorts.md`.
-
-### Kalender – 2. dec. til 31. dec.
-| Dato | Øjeblik for amerikanske teenagere | Brug |
-|---|---|---|
-| ons. 2/12 – tors. 3/12 | Musik-appens årsoversigt *(rygte)*, mildt vejr med 60–70°F i øst | #6 Christmas Talent (3/12) |
-| fre. 4/12 | Hanukkah begynder ved solnedgang (til 12/12), kun respektfuld baggrund | – |
-| lør. 5/12 – søn. 6/12 | Første store træ- og lys-weekend, varmt i øst | #7 Static Zap (5/12 kl. 11 ET) |
-| man. 7/12 – fre. 11/12 | Pakke-bølgen og skolernes jule-assemblies og vinterkoncerter. Katte går til angreb på de nye juletræer (en viral genre hvert år). Spilprisshowet er tors. 10/12 (nævnes ikke) | **⭐ T49 MEH (ons. 9/12 kl. 15 ET, alternativt fre. 11/12)** |
-| lør. 12/12 – søn. 13/12 | Geminiderne (13.–14/12), 2. træ-weekend, mulig sne i Plains og ved Great Lakes efter 13/12 (prognose) | **T53 MROW (søn. 13/12 kl. 11 ET)** |
-| man. 14/12 – fre. 18/12 | Finals og spirit week. Fre. 18/12 er Ugly Sweater Day og "Dunesday" (to store film samme dag) | T31 LA (18/12) |
-| lør. 19/12 – søn. 20/12 | Juleferien starter, og slægtningene kommer | #9 Closet Shove (19/12) · T37 SHOOMP (20/12) |
-| man. 21/12 | Vintersolhverv og de travleste rejsedage | **T50 HMM (man. 21/12 kl. 15 ET)** |
-| tirs. 22/12 | Fætre og kusiner ankommer | #8 Air Mattress (22/12) |
-| ons. 23/12 – fre. 25/12 | Juleaften og juledag | ingen upload |
-| lør. 26/12 – søn. 27/12 | Rester og gave-ombytning. Kwanzaa begynder 26/12 (kun respektfuld baggrund). "National Fruitcake Day" 27/12 (uofficiel mærkedag) | T38 PONK *eller* **T51 WHEE (26/12 kl. 11 ET)** · T54 CHOP (reserve, 27/12) |
-| man. 28/12 – tirs. 29/12 | "Hvilken dag er det?"-ugen | T43 TOOT (29/12) |
-| ons. 30/12 – tors. 31/12 | Nytårsforsætter og nytårsaften | T52 FWEET (reserve 30/12, men kun hvis T43 ikke laves, da de begge handler om nytårsaften) |
-
-### 6 præmisser til Toby (T49–T54)
-| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
-|---|---|---|---|---|---|---|---|
-| **T49 ⭐** | "Everybody at my school is nonchalant. I'm not. So I'm training." | **MEH** | 5 | 4 | 5 | 5 | **19** |
-| T50 | "Every Christmas Eve, somebody eats Santa's cookies. This year, I'm on the case." | **HMM** | 4 | 5 | 5 | 4 | **18** |
-| T53 | "Every December, Jay's cat attacks the Christmas tree. Every December, Jay calls me." | **MROW** | 4 | 5 | 4 | 5 | **18** |
-| T51 | "Christmas morning, my little sister always gets to the tree first. Six years straight. I've been training in socks." | **WHEE** | 4 | 4 | 4 | 5 | **17** |
-| T54 | "My uncle brings the same fruitcake every Christmas. It's older than me. Nobody has ever cut it." | **CHOP** | 3 | 3 | 4 | 3 | **13** |
-| T52 | "Everybody in my family can whistle. Except me. I have until midnight." | **FWEET** | 4 | 3 | 3 | 3 | **13** |
-
-**T49 ⭐ MEH – "Trained to not care"**
-- *Træner:* at være ligeglad. Hvert **MEH** er ét trænet skuldertræk: skuldrene ryger helt op til hue-pomponen og ned igen, mens ansigtet er helt fladt. Ved første omkvæd ser vi i POV spejlet og "skuldertræk nummer fem hundrede". Fast vending: **"Didn't even notice."** Den siges hver gang om noget, han tydeligt *har* bemærket, og til sidst betyder den noget nyt. Tre-regel: "I said meh to my report card. To a spelling bee. To my own surprise party." Efterlinje: "Mom cried. Didn't even notice."
-- *Fejl → twist → triumf:*
-  - **Fejl:** han prøver så hårdt, at det ses. Han sveder, det ene øje blinker, og han læner sig køligt op ad et skab, hvor døren står åben, så han falder ind. Hele gangen ser det. Jay: "Bro. You're trying so hard."
-  - **Twist:** til skolens jule-assembly i gymnastiksalen (juletræ, guirlander) vralter en gås ind ad den åbne dør. Alle skriger og løber, og gåsen jagter dem, der løber (tegneserie-logik). Lærerne står oppe på stolene.
-  - **Triumf:** Toby er den eneste, der ikke bevæger sig (MEH). Gåsen stopper og stirrer på ham (MEH). Han holder døren, og gåsen vralter ud. Der er helt stille i salen. Jay: "That was the most nonchalant thing I've ever seen." Toby: "Didn't even notice." Danseren har danset videre med høretelefonerne på hele tiden, for han er den eneste anden, der var ligeglad.
-  - **Loop:** "Everybody at my school is nonchalant. Now they ask me how."
-- *Hvorfor tidsrelevant:* "Tries to Act Nonchalant" er en af ugens trends (1/12), og "nonchalant" er et ord, alle teenagere bruger lige nu. Skolernes jule-assemblies ligger i de næste to uger. **Klippet er ikke bundet til en dato.** Uden juletræet virker det også i januar, og det er en fordel, når budgettet er stramt.
-- *Hvorfor det er Toby:* en tryhard, der tryharder i at være ligeglad. Kanalens kerne bliver selve pointen.
-- *Sæt (3):*
-  - Tobys værelse med spejl (træning).
-  - Skolegangen med skabe (fejlen). Den kan genbruges fra *Static Zap*.
-  - Gymnastiksalen med juletræ og bænke (twist og finale). Den er ny, men simpel.
-- *Hook 0–2 s:* gåsen tæt på i forgrunden med åbent næb. Bag den løber alle i panik, og midt i det hele står Toby helt stille og trækker på skulderne (MEH). Overlay: **"TRAINED TO NOT CARE"**. Billedet virker også uden lyd.
-- *Post:* **ons. 9/12 kl. 15 ET** (21 dansk tid), alternativt fre. 11/12.
-- *Ny type vending:* evnen er både fejlen (han prøver for hårdt på at lade være med at prøve) og løsningen (ro er det eneste, der virker på gåsen). Der er ingen fest, ingen gade og ingen bedstemor.
-
-**T50 HMM – "The cookie case"**
-- *Træner:* at være detektiv hele december. Hvert **HMM** er Toby, der kniber øjnene sammen, mens luppen zoomer ind på et spor. På opslagstavlen i hans værelse kommer der en rød snor mere på. Fast vending: **"Suspicious."** Tre-regel (de mistænkte): "Dad has crumbs in his mustache. My sister has sticky hands. The dog has no alibi." Efterlinje: "The dog has never had an alibi."
-- *Fejl → twist → triumf:*
-  - **Fejl:** han anklager familien én for én. Fars krummer er fra toast, søsterens hænder er klistrede af lim (julekort), og hunden er på slankekur. Mor: "You're off the case."
-  - **Twist:** juleaften holder han vagt bag sofaen og falder i søvn. Om morgenen er tallerkenen tom, og der er krummer på hans egen hættetrøje og chokolade på huen. Han spoler sit eget overvågningskamera tilbage (grønt nattesyn): det er Toby, der går i søvne med armene strakt frem og spiser småkagerne (HMM).
-  - **Triumf:** "Case closed." Han tilstår, og hele familien griner. Næste år står der to tallerkener: én til julemanden og én til Toby.
-  - **Loop:** "Every Christmas Eve, somebody eats Santa's cookies. This year, I confessed."
-- *Hvorfor tidsrelevant:* småkager til julemanden er den mest udbredte juleaftens-tradition i USA. Posten lander lige før upload-pausen 23.–25/12.
-- *Sæt (3):* Tobys værelse med opslagstavlen og den røde snor, stuen med pejs, træ og tallerken (genbrug fra *Static Zap* eller *Wishbone*) og køkkenet, hvor afhøringerne foregår.
-- *Post:* **man. 21/12 kl. 15 ET.**
-- *Note:* søvngængeriet er ren tegneserie (lukkede øjne, armene frem, ingen trapper). Julemanden er generisk, og vi siger aldrig, om han findes eller ej. Ingen kendt detektiv-figur (ingen jagthue, pibe eller kappe).
-- *Ny type vending:* detektiven er selv gerningsmanden.
-
-**T53 MROW – "Tree security"**
-- *Træner:* at reagere hurtigt. Hvert **MROW** er kattens lille kamp-lyd lige før den springer, og Toby er der allerede og griber, hvad der falder (en julekugle, en guirlande, katten). Fast vending: **"Not on my watch."** Tre-regel: "I caught a bauble. A candy cane. Jay's little brother." Efterlinje: "He was also in the tree."
-- *Fejl → twist → triumf:*
-  - **Fejl:** han griber for hårdt. Han dykker efter en kugle og vælter selv hele træet. Jays mor: "Maybe we get a fake tree." Toby får forbud mod at komme.
-  - **Twist:** juleaften klatrer katten helt op i toppen, og hele træet vælter mod vinduet (MROW). Jay ringer.
-  - **Triumf:** Toby spurter ind ad døren og griber hele træet på skrå i luften. Ikke én kugle falder. Katten sidder på toppen, præcis hvor stjernen skulle have været. De lader den sidde.
-  - **Loop:** "Every December, Jay's cat attacks the Christmas tree. Now it's the star."
-- *Hvorfor tidsrelevant:* katte mod juletræer er en viral genre hver december (Parade/AOL), og træerne kommer op nu. Det er det tydeligste "ét skørt billede" i dag: en kat som juletræsstjerne.
-- *Sæt (2):* Jays stue med træet og Jays hoveddør eller vindue. *Ny figur:* en generisk, klodset, orange kat. Animatoren skal bygge den, og det koster tid.
-- *Post:* **søn. 13/12 kl. 11 ET.**
-- *Sikkerhed:* katten lander altid på benene, ingen kugler knuses på den, og den kommer ikke til skade.
-
-**T51 WHEE – "Sock slide"**
-- *Træner:* at glide på strømpesokker hen over trægulvet i gangen. Hvert **WHEE** er Toby i fuldt glid med armene ud, mens kameraet følger lavt ved gulvet. Fast vending: **"Personal best."** Tre-regel: "I slid to dinner. To the bus. Past the bus." Efterlinje: "I walked back."
-- *Fejl → twist → triumf:*
-  - **Fejl:** i prøveløbet juleaften glider han forbi træet og ud ad bagdøren. Far lægger et tæppe i gangen: "No more sliding." Lillesøsteren vinder igen.
-  - **Twist:** juledag kl. 5.59 er tæppet hans nye surfbræt. Han glider *på* tæppet (WHEE), og det er hurtigere end nogensinde.
-  - **Triumf:** han samler lillesøsteren op på tæppet foran sig, og de ankommer sammen. Hun rører træet først, og han lader hende gøre det. Hun siger: "Personal best."
-  - **Loop:** "Christmas morning, my little sister always gets to the tree first. This year, I drove."
-- *Sæt (2):* gangen og stuen med træet. *Post:* **lør. 26/12 kl. 11 ET** som efterspil (i stedet for T38 PONK, eller reserve).
-- *Sikkerhed:* kun et fladt gulv, aldrig trapper, og ingen sammenstød med mennesker.
-
-**T54 CHOP – "The fruitcake"**
-- *Træner:* karate-hug med flad hånd, kun mod mad og ting. Hvert **CHOP** er hånden, der slår ned, og kagen, der hopper, uden at der sker noget. Fast vending: **"Not even a crumb."** Tre-regel: "I chopped a carrot. A pumpkin. Jay's homework." Efterlinje: "He says it was due."
-- *Fejl → twist → triumf:* hånden preller af, kagen flyver ud ad vinduet, og onklen bliver fornærmet. → Naboens hund bærer kagen tilbage. → Femte CHOP flækker den, og indeni ligger en seddel: "Whoever opens this brings it next year." Loop: "Every Christmas, I bring the same fruitcake. Nobody has ever cut it."
-- *Post:* reserve, søn. 27/12 ("National Fruitcake Day"). *Svaghed:* den overlapper T38 (en gammel dåse med en hemmelighed), og frugtkage-joken er lidt "forældre-humor".
-
-**T52 FWEET – "Until midnight"**
-- *Træner:* at fløjte, hele december. Hvert **FWEET** er Toby, der spidser munden. Først kommer der kun luft, og til sidst en lille node, der står i luften. Fast vending: **"Just air."** Tre-regel: "I whistled at the dog. At the kettle. The kettle whistled back." Efterlinje: "Show-off."
-- *Fejl → twist → triumf:* kl. 23.59 presser han for hårdt, og der kommer ingenting, så familien fløjter midnat ind uden ham. → Kl. 00.01 kommer fløjtet, og det er det højeste i huset. → Næste år venter familien på Tobys fløjt. *Post:* reserve 30/12, men kun hvis T43 TOOT ikke laves, fordi begge handler om nytårsaften og om at være "for sent/for tidligt".
-
-### ⭐ Valg til næste video fra i dag: **T49 "Trained to not care" (MEH)**, ons. 9/12 kl. 15 ET
-1. **Det ligger lige på en trend, der stiger nu** ("Tries to Act Nonchalant", 1/12), og den bruger et ord, alle 14–18-årige siger. Samtidig er den *ikke* bygget på "In this town", som nu er "Fading" (−42 %).
-2. **Det er kanalens kerne:** en tryhard, der tryharder i at være ligeglad. Seeren forstår Toby på 3 sekunder, også selvom de aldrig har set ham før.
-3. **Ét skørt billede og et omkvæd, man kan se**, ligesom vores tre vindere: en gås i gymnastiksalen og en dreng, der ikke bevæger sig. Hvert MEH er et stort, synligt skuldertræk, der virker uden lyd.
-4. **Vendingen kommer fra evnen selv,** og der er hverken fest, gade eller bedstemor, så den giver variation i køen.
-5. **Den passer til budgettet:** den udfylder hullet 8.–17/12, kan flyttes til januar uden juletræet, og to af de tre sæt er enkle eller genbrug. Gåsen er én ny, simpel figur.
-
-**Kø-forslag (Instruktøren beslutter):** Der er ca. 4–5 renders tilbage. Min prioritet er: #9 Closet Shove (19/12, allerede i gang) → **T49 MEH (9/12)** → T31 LA (18/12) → **T50 HMM (21/12)**. Hvis der er ét render mere: T53 MROW (13/12) i stedet for T37 SHOOMP, fordi katten giver et stærkere enkeltbillede, og fordi T37 er endnu en tur til bedstemor.
-
-### Stil-signaler til Animatoren og Manuskriptforfatteren
-- **Væk fra skabelonen:** "In this town…" er på vej ned, så den første linje må aldrig minde om den. Brug skole, familie eller Jay som verden, ikke "byen".
-- **Kontrast-klippet fra nonchalant-trenden:** et hurtigt klip på 0,5 s mellem "Toby der tryharder" og "Toby der er cool" er trendens motor. Det kan bruges ved fejlen i T49 (spejl-træning ↔ skabet).
-- **Én replik med tre betydninger** (mekanikken fra "Paid Me No Mind"): "Didn't even notice." / "Suspicious." / "Not on my watch." skal siges tre gange med skiftende tryk og betydning. Lyden og replikken fra trenden bruges aldrig.
-- **Dyr er nye figurer:** gåsen (T49) og katten (T53) skal være klodsede og generiske. **Gåsen må ikke ligne gåsen fra et kendt indie-spil** (ingen helt hvid, minimalistisk pastel-gås, intet "drillende gås stjæler ting"-plot). Gør den grå og brun med sort hals. Katten må ikke ligne en kendt tegneseriekat (ingen lasagne og ingen stribet, grinende kat).
-- **Palet:** gymnastiksalen i kølig dagslys med et varmt juletræ (T49). Stue om natten i dyb blå med et grønt nattesyns-klip, når videoen bliver afsløret (T50). Varm stue med et vindue mod blå skumring (T53).
-- **Danseren:** bagerst i gymnastiksalen med høretelefoner, uberørt af gåsen, og han er den eneste anden, der er "nonchalant" (T49). I vinduet bag sofaen under Tobys vagt (T50). Uden for vinduet i julelyset (T53). Han er baggrund, ikke selve vendingen.
-- **Slang:** "lock in" og "bro" er i brug (EdWeek 7/26), men brug højst ét slang-ord pr. klip, og læg det i Jays mund, ikke Tobys. Toby er tør og "voksen".
-
-### Advarsler
-- **Ingen brands, rigtige steder eller personer:**
-  - Spillet fra november, filmene den 18/12, musik-appen og prisshowet nævnes eller vises aldrig.
-  - Ingen kendte dyrefigurer (se Stil-signaler) og ingen kendt detektiv-figur.
-  - Julemanden er generisk, og vi siger aldrig, om han findes.
-- **Advertiser-venligt og sikkert:**
-  - Gåsen bider ikke, og ingen kommer til skade. Toby rører den ikke, han holder bare døren.
-  - Katten lander altid på benene.
-  - CHOP rammer kun mad og ting, aldrig mennesker eller dyr, og der er ingen knive.
-  - Sok-gliddet foregår kun på fladt gulv, aldrig på trapper.
-  - Søvngængeriet er tegneserie.
-- **Kopiér ikke andres linjer:**
-  - Intet "In this town…", "by the way", "huss" eller "Ahh almost" (derfor "Just air." i T52).
-  - Intet "Why would I deceive you?", "Dear Santa, I'm a size…", "Paid me no mind" eller "Go, go, go".
-  - Ingen trend-lyde og ingen kendte julesange.
-  - Ordet "nonchalant" må gerne bruges, men trendens lyd og sang må ikke.
-- **Hanukkah (4.–12/12) og Kwanzaa (26/12–1/1):** ingen jokes om religiøse eller kulturelle traditioner. Jul vises kun som generisk pynt.
-- **Vejr:** december er mild i øst. Ingen titel eller beskrivelse må love sne på en bestemt dato eller et bestemt sted. Sneen ved Great Lakes efter 13/12 er en prognose.
-- **Usikre tal og rygter:**
-  - Virlos tal for uge 30/11 dækker kun 2 af 7 dage.
-  - Spillets 17 mio. er et skøn fra Sensor Tower.
-  - Musik-appens dato (2/12) er et AI-skrevet rygte.
-  - Nonchalant-trenden er bekræftet af to trend-sider (NewEngen og On4t), men SheKnows' artikel om "teen nonchalance" kunne ikke åbnes.
-  - Kat-videoen fra Parade/AOL er fra **dec. 2025** og bruges kun som tegn på en tilbagevendende genre.
-- **Kanalnavn (stadig uafklaret):** klippene bruger nu **TOBY'S CRAZY WORLD** (stilbiblen, Marcus 26/11), men opgaveteksten, `design/ny-retning-roblox.md` og `branding/tryhard-toby/` siger stadig **Tryhard Toby**. Marcus bør bekræfte navnet, så branding og dokumenter kan rettes. "Tryhard" bruges kun som idé i præmisserne og aldrig som navn i manus.
-- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #8 (28/11) er fjernet. Den ligger i git-historikken.
-
-**Kilder:** [Virlo – TikTok-trends denne uge, "In this town" Fading −42 % (1/12)](https://virlo.ai/trends) · [NewEngen – TikTok-trends december 2026, "Tries to Act Nonchalant" (opd. 1/12)](https://newengen.com/insights/tiktok-trends/) · [On4t – 12 TikTok-trends december 2026 (1/12)](https://on4t.com/blog/tiktok-trends-in-december-2026-12-ideas-creators-are-trying-right-now) · [startups.co.uk – 6 sociale trends december 2026 (1/12)](https://startups.co.uk/news/social-media-trends-december-2026/) · [WWBT 12 On Your Side – "0% chance of snow", Richmond (1/12)](https://www.12onyourside.com/2026/12/01/heres-why-early-december-snow-chances-are-0/) · [Meteored/theweather.com – El Niño mod polarhvirvlen, december-prognose (30/11)](https://www.theweather.com/news/forecasts/will-you-see-a-white-christmas-el-nino-and-the-polar-vortex-square-off-for-the-end-of.html) · [GGRecon – spillets salg, Sensor Tower-skøn (19/11, opd. 1/12)](https://www.ggrecon.com/articles/gta-6-17-million-sales-sensor-tower/) · [Techloy – årsoversigten "2/12" (AI-skrevet, RYGTE, 10/11)](https://www.techloy.com/brief/spotify-wrapped-2026-launch-date-revealed-12njgtp/) · [The Game Awards – 10/12/2026](https://thegameawards.com/news/tga-returns-december-10-2026) · [CinemaBlend – to store film fre. 18/12 (18/8)](https://www.cinemablend.com/movies/i-wasnt-worried-dunesday-sales-numbers-loftier-expected-avengers-doomsday-dune-part-three) · [YouTube – YPP-ændringer fra 1/2/2027 (10/8)](https://blog.youtube/news-and-events/youtube-partner-program-updates-2027-new-opportunities-earn/?hl=en) · [EdWeek – mest brugte slang i klasseværelset (1/7)](https://www.edweek.org/leadership/the-most-popular-kid-slang-in-classrooms-from-the-annoying-to-the-concerning/2026/07) · [Parade via AOL – kat mod juletræ (dec. 2025, kun genre-eksempel)](https://www.aol.com/articles/cat-wrecking-ball-move-christmas-003800782.html) · [PawTracks – kat vælter juletræ (genre)](https://www.pawtracks.com/cats/cat-knocks-over-christmas-tree-video) · [National Day Calendar – National Fruitcake Day 27/12](https://www.nationaldaycalendar.com/national-day/national-fruitcake-day-december-27) · Geminider, Hanukkah, Kwanzaa, Ugly Sweater Day, Dunesday og vinterferie: se kilderne i rapport #9–#11 nedenfor.
-
