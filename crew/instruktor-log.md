@@ -241,3 +241,27 @@ Svagt: "And I pick... cereal." er første ellipse i et manus (fallback "And I pi
 **Animation v1 (73 stills, qa3d ren på hver frame, dry OK): 7,5/10 → rettelser.** 45,35 s (over loftet). Det store snefnug landede på Tobys øje i stedet for tungen (selve sejren!), og fnugget sad allerede på hans hue ved "I stepped left" (replik og billede modsagde hinanden). Tomme hvide sne-flader i natte-totalerne, Danseren skåret af i kanten, ske-hånden lignede en næse i payoff'et, popcornet skjulte tungen, og BLEH-teksten dækkede søsterens ansigt.
 **Animation v1.1: 8/10.** "Everybody ran out." klippet (Instruktørens valg) → 116 ord, **43,96 s** inkl. 1,5 s hale, omkvæd ved 5,6 / 14,5 / 20,3 / 30,3 / 36,8 s. Vinder-skuddet er nu et langsomt ECU, hvor det seks-takkede fnug lægger sig på tungespidsen. Fnugget svæver i luften ved "stepped left", totalerne er strammet, og payoff'et (familien sur over morgenmaden, Toby med krone, kalender med kryds, sne i vinduet) holder gennem halen. 63 opstillinger, gns. 0,70 s. Motor: ansigtet `tongue`, `Sister()`, regn/sne-FX og rekvisitter (kun tilføjelser). Hook-frame: tungen og regnen læser uden lyd.
 Svagt: søsterens ansigt er lille i frame 0, løbet ud i natten er kort, og natte-totalerne har stadig ~25 % sne i bunden. **Godkendt til render – men først når budgettet tillader** (ca. 440 min tilbage i december er reserveret til #10; ellers første render efter 1/1, eller når den første store sne rammer).
+
+---
+## 6. dec. 2026 – Data (YouTube Studio, søn. 6/12 kl. 21 dansk) + repo offentligt
+| Klip | Udgivet | Visninger | Komm. |
+|---|---|---|---|
+| #1 Thanksgiving (SNAP) | 25/11 | 1.561 | 1 |
+| #2 Burrito (HUSS) | 27/11 | 59 | 0 |
+| #4 Eleven coats (PUFF) | 28/11 | 1.398 | 0 |
+| #3 Snow shovel (SCRAPE) | 29/11 | 1.350 | 2 |
+| #5 Christmas lights (BLING) | 30/11 | 63 | 0 |
+| #7 Static zap (ZAP) | 2/12 | 1.174 | 0 |
+| #6 Christmas talent (SPLAT) | 2/12 | 341 | 0 |
+| #8 Air mattress (HUFF) | 4/12 | 1.204 | 0 |
+| #9 Closet shove (SHOVE) | 5/12 | 1.178 | 0 |
+**I alt ca. 8.330 visninger.** Læring: 6 af 9 klip rammer et loft på ca. 1.200–1.550 inden for ca. et døgn og flader så ud (YouTubes første test-gruppe) – ingen er brudt ud endnu. 3 flops (Burrito, Lights, Talent). **To klip samme dag (2/12) → Talent fik kun 341: fremover højst ét klip pr. dag** (Marcus vil have præcis én om dagen). Kommentarer ≈ 0 – spørgsmålet i beskrivelsen virker ikke; næste skridt er et spørgsmål/valg *i selve klippet* eller pinned comment. Mangler: gennemsnitlig visningsprocent og "viste vs. swipede væk" pr. klip (Studio → Indsigt) for at se, hvad der holder folk.
+**Repo offentligt (Marcus, 6/12):** GitHub Actions er nu gratis uden minutgrænse → én render pr. dag er mulig. #11 First Flake renderes nu (til man. 7/12).
+
+## 6. dec. 2026 – TOBY'S CRAZY WORLD #12 "biggest-snowman" (THUMP) – manus-review
+**Marcus' præmis:** alle i byen bygger snemand op til jul, Tobys vælter altid, indtil bedstemor lærer ham hemmeligheden – nu bygger han den største.
+**Hook:** "Snowman Saturday. Every yard has one standing. Mine lies down." (overlay TIMBER. EVERY YEAR.) – Manuskriptforfatteren 23/25, Instruktøren **21/25** (stop 4, klarhed 4 – "Snowman Saturday" er opfundet, men billedet forklarer det, nysgerrighed 4, lydløs 4, ærlighed 5). Ikke "In this town"-skabelonen. **Bestået.**
+**Manus: 8/10.** 19 beats, 119 ord, 5 × THUMP (hvert ord = ét pak-slag; i omkvæd 4–5 er THUMP bedstemor der sætter sig på kuglen = selve hemmeligheden). "Mine lies down." ×3 (snemanden → ydmygelsen → Toby i en sneengel). Plant: bedstemors snemand har en bule i frame 0 → "The dent was Grandma." Regel-om-tre: leaned/rolled/Jay's house → "His mom framed the carrot." · freezer/bathtub/Dad's car → "It fell on the first turn." "Flat bottom." beholdes (mild, sjov, advertiser-ok). **Upload:** tirs. 8/12 kl. 15 ET (21 dansk).
+
+## 6. dec. 2026 – #10 "school-christmas" (ME) – genskabt
+De originale filer fra 2/12 blev aldrig pushet. Manuskriptforfatteren har genskabt manus ud fra loggen (alle citerede linjer ord for ord; `jobs`, `friday`, `mine`, `click`, `nextyear`, `loop` er nye). 18 beats, 124 ord, **Kokoro-målt 39,4 s + 1,2 s hale**, omkvæd ved 3,5 / 11,7 / 18,6 / 27,0 / 36,8 s. "me" kun i omkvæd. **Instruktøren: 8/10, godkendt igen.** ME er det korteste omkvæd (0,84 s) – Animatoren skal gøre hvert hånd-skud tydeligt; hvis det lyder som et pip, `"refrain_speed": 1.4`. **Upload:** ons. 9/12 kl. 15 ET (sæson for skolernes juleshows; 18/12 var idealet, men Marcus vil have én video om dagen).

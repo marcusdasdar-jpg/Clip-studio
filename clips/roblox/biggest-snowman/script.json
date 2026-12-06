@@ -1,0 +1,212 @@
+{
+ "title": "Biggest snowman",
+ "slug": "biggest-snowman",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "THUMP",
+ "hook_overlay": "TIMBER. EVERY YEAR.",
+ "transitions": "cut",
+ "tail": 1.5,
+ "fictional": true,
+ "post_window": "Tue 2026-12-08, 15:00 ET (21:00 dansk tid) – works any day until Christmas",
+ "youtube": {
+  "title": "My snowman fell over every year. Grandma knew why.",
+  "description": "Snowman Saturday: every yard on my street builds one. Mine always lies down. So I trained. Then it rolled into Grandma's yard, and Grandma walked over.\nA made-up story. What's your snowman secret?",
+  "hashtags": [
+   "#storytime",
+   "#snowman",
+   "#shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "Snowman Saturday. Every yard has one standing. Mine lies down.",
+   "hl": [
+    "Snowman",
+    "standing.",
+    "down."
+   ],
+   "see": "Frame 0.0 s (must work on mute): bright, sunny SNOWY STREET on a gentle hill, a row of front yards with generic Christmas wreaths and lights. Foreground: Toby (red cap, green hoodie) deadpan, facing camera, standing next to HIS snowman lying FACE DOWN in the snow (three balls in a toppled row, top hat rolled off, the carrot nose stuck in the snow, stick arms up like it gave up). Behind him, sharp and readable: every other yard has a tall, perfect STANDING snowman with a proud townie next to it. Down the hill (left background, keep it readable): GRANDMA's yard and snowman – short, squat, ugly, with a wide FLAT bottom ball and a seat-shaped DENT in the front of it (plant). The Dancer dances in a yard across the street. Overlay TIMBER. EVERY YEAR. on top (0–2.5 s). ~1.2 s ('Every yard has one standing'): fast pan along the row of standing snowmen (one per yard, all perfect). ~2.6 s ('Mine lies down'): low CU at snow level of Toby's snowman face down, Toby's boots behind it, he looks down at it, flat face."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Thump, thump, thump, thump, thump.",
+   "hl": [
+    "Thump,"
+   ],
+   "see": "Five fast cuts, big 'THUMP!' pop text each; every THUMP is ONE flat-palm pack on Toby's snowman (POV, both green hoodie sleeves + blocky hands, a puff of snow on each hit): (1) pack the bottom ball – it is perfectly ROUND (important: round bottom) / (2) the middle ball goes on, thump / (3) the head goes on, thump / (4) stick arms in, thump on the chest / (5) a proud thump on the belly – the whole snowman slowly tips and lies down in the snow behind the 'THUMP!' text. Fast, high voice, one breath."
+  },
+  {
+   "id": "falls",
+   "beat": "falls",
+   "text": "One leaned. One rolled. One rolled into Jay's house.",
+   "hl": [
+    "leaned.",
+    "rolled.",
+    "Jay's"
+   ],
+   "see": "One shot per phrase, same front-yard angle. (1) A snowman leaning at a sad angle like a tower, Toby next to it deadpan, it keeps leaning. (2) The round bottom ball rolls out from under a snowman, the rest drops on the snow, Toby watches it go. (3) Wide down the street: a big snowball rolls down the hill, across a lawn, through JAY's open front door; Jay (on the porch, holding a mug) turns his head to follow it inside."
+  },
+  {
+   "id": "carrot",
+   "beat": "carrot",
+   "text": "His mom framed the carrot.",
+   "hl": [
+    "framed",
+    "carrot."
+   ],
+   "see": "Jay's living room seen through his front window from the snowy street (no new set): a puddle on the rug, a wet top hat. On 'framed the carrot': Jay's mom (generic Blox, cardigan) proudly hangs a picture frame on the wall with a CARROT mounted in it like a trophy; Jay stands beside it, nods. Toby outside the window, deadpan."
+  },
+  {
+   "id": "dent",
+   "beat": "dent",
+   "text": "Grandma's has a dent. Never falls.",
+   "hl": [
+    "Grandma's",
+    "dent."
+   ],
+   "see": "PLANT, keep it clear. Down the hill, GRANDMA's yard: her short, squat, ugly snowman with a wide FLAT bottom ball and a SEAT-SHAPED DENT in the front of it (CU on the dent on 'dent'). Grandma (wishbone-grandma look: purple cardigan, grey bun, round gold glasses, pearls; add a knitted scarf) stands next to it with a mug, smug-calm. On 'Never falls.': the Dancer bumps into it while dancing past, bounces off – the snowman does not move a millimetre."
+  },
+  {
+   "id": "train",
+   "beat": "train",
+   "text": "So I trained.",
+   "hl": [
+    "trained."
+   ],
+   "see": "Toby's KITCHEN (warm, snowy window): Toby opens the FREEZER door, cold mist rolls out over his deadpan face, he cracks his knuckles."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Thump, thump, thump, thump, thump.",
+   "hl": [
+    "Thump,"
+   ],
+   "see": "Five cuts, one THUMP each, POV hands packing a MINI SNOWMAN in a new place every time, puff of frost on each hit: (1) a tiny snowman on a freezer shelf between ice trays / (2) same freezer snowman, head on / (3) a bathtub filled with snow, a knee-high snowman in it / (4) bathtub snowman, head on / (5) a snowman in the passenger seat of Dad's parked car, Toby buckles its SEATBELT and thumps it once. All snowballs round. Every one has a tiny lean."
+  },
+  {
+   "id": "places",
+   "beat": "places",
+   "text": "Snowmen in the freezer. The bathtub. Dad's car.",
+   "hl": [
+    "freezer.",
+    "bathtub.",
+    "car."
+   ],
+   "see": "One shot per phrase, each with Toby deadpan next to the finished snowman: freezer (Mom opens it, finds a snowman next to the peas – plain bags, no brand, `shocked`) → bathtub (Toby sitting on the edge, arms crossed, the tub snowman standing) → Dad (blue shirt) in the driver's seat, the snowman buckled in next to him, Dad looks at it, then at the camera."
+  },
+  {
+   "id": "turn",
+   "beat": "turn",
+   "text": "It fell on the first turn.",
+   "hl": [
+    "first",
+    "turn."
+   ],
+   "see": "Outside on the snowy street (set 1): Dad's car drives slowly round the first corner at walking pace, through the windshield the buckled snowman slowly tips sideways onto Dad's shoulder, Dad stays calm, keeps both hands on the wheel. Toby on the sidewalk, deadpan, watches it go by. Advertiser-safe: slow, seatbelted, nobody hurt."
+  },
+  {
+   "id": "day",
+   "beat": "day",
+   "text": "Saturday, my best one yet.",
+   "hl": [
+    "Saturday,",
+    "best"
+   ],
+   "see": "SNOWMAN SATURDAY on the street: bunting, a hand-drawn banner with a snowman doodle (no words needed), townies building in every yard, kids, a dog, cocoa mugs. Toby at the TOP of the hill in his yard, rolling a huge ROUND bottom ball into place, dead serious. Grandma at the bottom of the hill next to her dented snowman, knitting."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Thump, thump, thump, thump, thump.",
+   "hl": [
+    "Thump,"
+   ],
+   "see": "Five cuts, THUMP each, in front of the whole street: (1) POV pack the round bottom ball / (2) middle ball on, thump / (3) head on, thump, townies start to watch / (4) carrot nose in, thump / (5) one last proud belly thump – Toby's tallest snowman yet stands, perfect, the townies clap. Then, behind the 'THUMP!' text, the ROUND bottom ball starts to turn very slowly…"
+  },
+  {
+   "id": "rolled",
+   "beat": "rolled",
+   "text": "It rolled down the hill, into Grandma's snowman.",
+   "hl": [
+    "rolled",
+    "hill,",
+    "Grandma's"
+   ],
+   "see": "One shot per phrase: (1) the bottom ball rolls out, middle and head drop and roll after it / (2) wide: three snowballs roll DOWN the hill in a line, past cheering yards, townies hop aside, the Dancer dances out of the way without stopping (nobody is hit) / (3) the big ball bonks into GRANDMA's squat dented snowman with a soft 'poff' – Grandma's snowman does NOT move. Toby's ball stops, lying in her yard."
+  },
+  {
+   "id": "liesdown",
+   "beat": "liesdown",
+   "text": "Mine lies down. Everybody saw.",
+   "hl": [
+    "lies",
+    "Everybody"
+   ],
+   "see": "Low CU at snow level: Toby's three balls lying in Grandma's yard (head face down, carrot in the snow) – same picture as frame 0, now in public. On 'Everybody saw.': reverse wide, the whole street at the top of the hill looking down, mugs frozen halfway to mouths; Toby in the middle of it, deadpan."
+  },
+  {
+   "id": "sat",
+   "beat": "sat",
+   "text": "Grandma walked over. Sat on my snowball.",
+   "hl": [
+    "Grandma",
+    "Sat"
+   ],
+   "see": "Grandma puts down her knitting, walks over calmly (no words, smug-calm face). On 'Sat on my snowball.': she sits down on Toby's big round bottom ball like it's a chair, looking straight at Toby. Toby's face: `shocked` for the first time."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Thump, thump, thump, thump, thump.",
+   "hl": [
+    "Thump,"
+   ],
+   "see": "THE SECRET, shown, five cuts, THUMP each: (1) Grandma bounces once – THUMP – the round ball SQUASHES flat under her with a puff of snow, a seat-shaped dent appears (same dent as hers) / (2) she stands up, pats the flat top, nods at Toby; Toby puts the middle ball on, thump / (3) head on, thump / (4) carrot in, thump / (5) Toby gives it a hard belly thump to test it – it does not move. Grandma smug, Toby's eyes go from the dent to Grandma."
+  },
+  {
+   "id": "flat",
+   "beat": "flat",
+   "text": "Flat bottom. The dent was Grandma.",
+   "hl": [
+    "Flat",
+    "Grandma."
+   ],
+   "see": "ECU of the flat bottom ball with the fresh seat-dent → match cut to the dent in GRANDMA's own snowman (identical shape). On 'The dent was Grandma.': Grandma sits back down into her own snowman's dent like an armchair, picks up her knitting, deadpan. Toby slowly nods."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Thump, thump, thump, thump, thump.",
+   "hl": [
+    "Thump,"
+   ],
+   "see": "THE BIGGEST, five cuts, THUMP each, low heroic angles: (1) Toby rolls a CAR-SIZED round ball into Grandma's yard, then Toby and Grandma sit down on it TOGETHER – THUMP – it squashes into a huge flat base / (2) Toby carves snow STAIRS into the base and rolls the middle ball up a plank onto it, thump / (3) from the stairs, the head goes on, thump / (4) two whole fallen branches as arms, thump / (5) Toby's last belly thump at the base – the giant does not move; a bird lands in its top hat. Grandma holds her mug at the bottom, proud."
+  },
+  {
+   "id": "bigger",
+   "beat": "bigger",
+   "text": "Taller than Grandma's house. A bird moved in.",
+   "hl": [
+    "Taller",
+    "bird"
+   ],
+   "see": "WOW shot: very low angle up the GIANT snowman, taller than Grandma's house (roof line visible at its belly), top hat against blue sky. The street small at the top of the hill, townies looking up (background only, they don't come over). On 'A bird moved in.': CU of the top hat brim, a little bird with a twig building a nest on it, deadpan bird."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Snowman Saturday. Mine stands. Now I lie down.",
+   "hl": [
+    "stands.",
+    "lie"
+   ],
+   "see": "PAYOFF IMAGE (style bible 2 Dec): high top-down shot at the giant's feet – Toby and Grandma lying on their backs in the snow side by side, making SNOW ANGELS, looking up at the giant snowman (its flat base with two seat-dents, one big, one small, at the edge of the frame). Toby deadpan but content, Grandma smiling, her knitting on her belly. The Dancer dances on the giant's flat base above them. Hold this image through the ~1.5 s wordless tail (snow angels slow, the bird drops a twig on Toby's cap, he doesn't react); loop whip to frame 0 (Toby's snowman lying face down) only in the last ~0.3 s."
+  }
+ ]
+}

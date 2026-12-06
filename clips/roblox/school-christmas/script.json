@@ -1,0 +1,204 @@
+{
+ "title": "School Christmas",
+ "slug": "school-christmas",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "ME",
+ "hook_overlay": "NOTHING FOR ME. YET.",
+ "transitions": "cut",
+ "tail": 1.2,
+ "fictional": true,
+ "post_window": "Fri 2026-12-18, 15:00 ET (21:00 dansk tid) – last school day before the break (Ugly Sweater Day). December's only Actions render is reserved for this clip.",
+ "youtube": {
+  "title": "I waited all week for one red button",
+  "description": "My whole school got a job for the Christmas show. Every time I raised my hand, my teacher said not yet. Then came show night.\nA made-up story. What was your job in the Christmas show?",
+  "hashtags": [
+   "#storytime",
+   "#christmas",
+   "#shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "My whole school is getting ready for Christmas. I have no job.",
+   "hl": [
+    "whole",
+    "Christmas.",
+    "job."
+   ],
+   "see": "Frame 0.0 s (must work on mute): BUSY SCHOOL HALLWAY with lockers (reuse the static-zap school corridor), paper chains and paper snowflakes on the lockers. Kids rush past in every direction carrying Christmas jobs: a ladder, a box of light strings, a giant cardboard candy cane, two choir kids in red robes with handbells. In the MIDDLE, Toby (mustard beanie, green hoodie) stands still with ONE HAND SHOT STRAIGHT UP, alone, deadpan – the only kid not carrying anything. Right next to him, Miss Gladys (ugly Christmas sweater, grey bun, round glasses, clipboard) by a rolling cart with the SNOW MACHINE (white box with a nozzle and a snowflake sticker) and the BIG RED BUTTON (red dome on a yellow box, cable to the machine) on top – the hero prop, clearly readable, slightly toward camera. The Dancer dances at the end of the corridor. Overlay NOTHING FOR ME. YET. on top (0–2.5 s). 1.6 s ('ready for Christmas'): quick wide of the hallway chaos (tinsel thrown, ladder swings past, nobody gets hurt). 2.6 s ('I have no job.'): CU Toby, hand still up, flat face; a kid hands a box past his raised hand to someone else."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Me, me, me, me, me.",
+   "hl": [
+    "Me,"
+   ],
+   "see": "Five fast cuts, one per ME, big 'ME!' pop text each; every ME is Toby's PICK-ME HAND SHOOTING UP (whoosh) while Miss Gladys reads jobs off her clipboard: (1) low angle, hand shoots up past the lockers / (2) hand shoots up from behind a kid carrying tinsel / (3) between the two choir kids, their bells ring / (4) Toby on a hallway bench, hand even higher / (5) ECU: his hand shoots up right in front of her clipboard, her eyes over the round glasses. Same flat face every time. Spoken fast and high, one breath."
+  },
+  {
+   "id": "notyet1",
+   "beat": "notyet1",
+   "text": "Miss Gladys said, not yet.",
+   "hl": [
+    "Gladys",
+    "yet."
+   ],
+   "see": "CU Miss Gladys: she raises a FLAT PALM toward Toby (the 'not yet' gesture – the running visual, used every time she says it), small knowing smile (`smug`), and her eyes flick for a split second to the snow machine cart with the big red button (secret plant). Toby lowers his hand, deadpan. No lip-flap needed; Toby is the only voice."
+  },
+  {
+   "id": "jobs",
+   "beat": "jobs",
+   "text": "Jay got a solo. The choir got bells. The dancing guy, the spotlight.",
+   "hl": [
+    "solo.",
+    "bells.",
+    "spotlight."
+   ],
+   "see": "GYM / STAGE set (new, main set): stage with red curtains, choir risers, a big Christmas tree at the side of the stage, folding chairs, a catwalk/balcony above the stage. One shot per phrase: Jay (orange shirt, red cap) at a plain mic stand, singing with a big grin → the choir on the risers in red robes ringing handbells → the Dancer dancing alone in a bright spotlight centre stage (spotlight cone, dust sparkles). The snow machine is already up on the catwalk above the stage (small, readable, the red-button cable hangs down to side stage)."
+  },
+  {
+   "id": "show",
+   "beat": "show",
+   "text": "He's not in the show.",
+   "hl": [
+    "not"
+   ],
+   "see": "Miss Gladys at the edge of the stage runs her pen down her clipboard, shakes her head: his name is not on it. The Dancer keeps dancing in the spotlight, happy, unbothered. Toby watches from the gym floor, deadpan."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Me, me, me, me, me.",
+   "hl": [
+    "Me,"
+   ],
+   "see": "Gym, decorating. Five cuts, one per ME: Miss Gladys points at a decorating task and Toby's hand shoots up each time, but a different kid (Townie) gets it: (1) a box of light strings / (2) a tray of cookies + frosting bags / (3) a roll of red wrapping paper / (4) the star for the tree – Toby's hand shoots up from INSIDE the tree branches / (5) the ladder – hand shoots up behind the ladder. Same flat face, the last one deadpan straight into camera."
+  },
+  {
+   "id": "helped",
+   "beat": "helped",
+   "text": "Not yet. So I helped anyway.",
+   "hl": [
+    "yet.",
+    "anyway."
+   ],
+   "see": "'Not yet.': Miss Gladys' flat palm again, CU (second time). 'So I helped anyway.': Toby picks up a leftover box of light strings, determined nod (`determined`), walks toward the tree."
+  },
+  {
+   "id": "tree",
+   "beat": "tree",
+   "text": "Tangled. Frosted. Wrapped. I ended up under the tree.",
+   "hl": [
+    "Tangled.",
+    "Frosted.",
+    "Wrapped.",
+    "tree."
+   ],
+   "see": "One shot per word: 'Tangled.' Toby wound up in light strings (lit bulbs, arms pinned) → 'Frosted.' a frosting bag squirts, Toby's face and beanie covered in white frosting, cookie stuck on his cheek → 'Wrapped.' a kid wraps red paper round him with a big bow on top. 'I ended up under the tree.': wide of the gym tree, a Toby-shaped present under it, only his deadpan face and one hand sticking out; kids place other presents around him; the Dancer dances past."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Me, me, me, me, me.",
+   "hl": [
+    "Me,"
+   ],
+   "see": "Five cuts through the week, one per ME, the hand shooting up every time Miss Gladys walks past: (1) hallway at the bell, hand up over a crowd of heads / (2) morning, at his locker, hand up / (3) lunch line, tray in one hand, other hand up / (4) CLASSROOM (reuse static-zap classroom), mid spelling test, all heads down, his hand up / (5) by the gym door, hand up, the bow from 'Wrapped' still on his beanie. Same flat face every time."
+  },
+  {
+   "id": "asked",
+   "beat": "asked",
+   "text": "Monday. Tuesday. During the spelling test. Still not yet.",
+   "hl": [
+    "Monday.",
+    "Tuesday.",
+    "spelling",
+    "Still"
+   ],
+   "see": "One shot per phrase, a day label on screen (plain white blocky text top left, our own look: MON / TUE / WED): 'Monday.' Toby's hand up by the lockers, Miss Gladys walks past with the palm → 'Tuesday.' same spot, same hand, same palm → 'During the spelling test.' classroom, everyone writing, Toby's hand straight up; Miss Gladys at the board slowly turns. 'Still not yet.': CU her flat palm (third time), Toby lowers his hand, deadpan."
+  },
+  {
+   "id": "friday",
+   "beat": "friday",
+   "text": "Friday, the show. Miss Gladys held up the best job.",
+   "hl": [
+    "Friday,",
+    "best"
+   ],
+   "see": "'Friday, the show.': SHOW NIGHT in the gym: warm stage lights, the tree lit, folding chairs full of parents (Townies), paper snowflakes on the walls (blue-warm, never dark/black). Everybody is busy with their job; Toby stands alone side stage, no job. 'Miss Gladys held up the best job.': she lifts the BIG RED BUTTON box from frame 0 over her head, cable trailing up to the snow machine on the catwalk (`smug`)."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Me, me, me, me, me.",
+   "hl": [
+    "Me,"
+   ],
+   "see": "Five cuts, one per ME, Toby's hand shoots up and NOBODY ELSE raises theirs (they all have jobs): (1) from the back of the chairs / (2) from behind the curtain / (3) standing on a folding chair / (4) both hands now / (5) ECU right in front of Miss Gladys' face – she smiles (`happy`) for the first time. Same flat face from Toby, maybe one eye a little bigger."
+  },
+  {
+   "id": "mine",
+   "beat": "mine",
+   "text": "The snow machine. Mine.",
+   "hl": [
+    "snow",
+    "Mine."
+   ],
+   "see": "'The snow machine.': tilt up the cable to the snow machine on the catwalk above the stage (the box from the frame 0 cart). 'Mine.': Miss Gladys puts the big red button box into Toby's hands, CU Toby looking down at it, deadpan, thumb hovering, tiny sparkle on the red dome."
+  },
+  {
+   "id": "now",
+   "beat": "now",
+   "text": "She said, now. I said, not yet.",
+   "hl": [
+    "now.",
+    "yet."
+   ],
+   "see": "'She said, now.': open on a quick wide of the stage during the last song (choir on the risers, Jay front and centre; no real song, no lyrics on screen), then Miss Gladys leans in beside Toby at side stage, whispering, pointing up at the machine (`talk`). 'I said, not yet.': ROLE SWAP – Toby raises HER flat palm at her (exactly her 'not yet' gesture), deadpan; she blinks (`curious`)."
+  },
+  {
+   "id": "click",
+   "beat": "click",
+   "text": "Last note. Click. Snow on the whole show.",
+   "hl": [
+    "note.",
+    "Click.",
+    "whole"
+   ],
+   "see": "'Last note.': CU Jay holding the last note, mouth wide, choir behind with bells raised. 'Click.': ECU Toby's thumb presses the big red button (tiny click sound). 'Snow on the whole show.': the WOW shot – the snow machine above the stage puffs and soft white fake snow falls over the choir, Jay, the tree, the Dancer (dancing in it) and all the parents, who look up (`shocked` → `happy`). Wide from the back of the gym so the whole show is under the snow."
+  },
+  {
+   "id": "nextyear",
+   "beat": "nextyear",
+   "text": "She asked, next year?",
+   "hl": [
+    "next"
+   ],
+   "see": "Miss Gladys turns to the whole gym, snow still falling, and holds the red button box up high next to Toby (`smug`)."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Me, me, me, me, me.",
+   "hl": [
+    "Me,"
+   ],
+   "see": "THE FLIP: five cuts, one per ME, now EVERYBODY ELSE'S hand shoots up and Toby's does not: (1) Jay's hand / (2) the whole choir, bells still in the other hand / (3) a row of parents / (4) the Dancer, hand up in his arm-pump move, still dancing / (5) wide: the entire gym, a sea of raised hands in the falling snow, Toby in the middle hugging the button box, hands DOWN, deadpan."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Now the whole school wants my job.",
+   "hl": [
+    "whole",
+    "job."
+   ],
+   "see": "PAYOFF IMAGE (style bible 2 Dec): high wide shot of the gym, fake snow falling on the whole show, every hand raised toward Toby, who stands in the middle holding the big red button box, deadpan; Miss Gladys beside him smiling. Hold this image through the ~1.2 s wordless tail: Toby slowly raises his flat palm at the crowd – Miss Gladys' 'not yet' gesture – snow keeps falling, the Dancer dances. Loop whip back to frame 0 (Toby's hand up alone in the hallway, button on the cart) only in the last ~0.3 s; the raised hand rhymes with frame 0."
+  }
+ ]
+}
