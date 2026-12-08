@@ -265,3 +265,8 @@ Svagt: søsterens ansigt er lille i frame 0, løbet ud i natten er kort, og natt
 
 ## 6. dec. 2026 – #10 "school-christmas" (ME) – genskabt
 De originale filer fra 2/12 blev aldrig pushet. Manuskriptforfatteren har genskabt manus ud fra loggen (alle citerede linjer ord for ord; `jobs`, `friday`, `mine`, `click`, `nextyear`, `loop` er nye). 18 beats, 124 ord, **Kokoro-målt 39,4 s + 1,2 s hale**, omkvæd ved 3,5 / 11,7 / 18,6 / 27,0 / 36,8 s. "me" kun i omkvæd. **Instruktøren: 8/10, godkendt igen.** ME er det korteste omkvæd (0,84 s) – Animatoren skal gøre hvert hånd-skud tydeligt; hvis det lyder som et pip, `"refrain_speed": 1.4`. **Upload:** ons. 9/12 kl. 15 ET (sæson for skolernes juleshows; 18/12 var idealet, men Marcus vil have én video om dagen).
+
+## 8. dec. 2026 – #12 biggest-snowman – animation-review (første klip med partnerens kamera-retning)
+**Ny retning fra partnerens guide (roblox-in-this-town):** få steder genbesøgt, længere skud (median 1,4–2,6 s), spillerkamera (vidvinkel, lidt over hovedhøjde), 2+ personer i mange skud, ansigt stort fra frame 0.
+**v1: 7,5/10.** 3 steder, 78 % klip i samme sted, median 1,65 s, 59 % skud med 2+ personer, 11 % nærbilleder (før: ~64 klip á 0,7–0,9 s). Fejl: væltet snemand i hook læste som en hvid kugle; "The dent was Grandma" i skød-højde; udvasket hvid sne.
+**v1.1: 8/10.** Hook: væltet snemand med gulerod/hat/pindearm ved Toby; dent-skuddet = medium 3/4 ovenfra med bedstemors smug-ansigt i bulen og Toby der nikker; varm lav sol, blå skygger, mættede huse. qa3d ren (hver frame), --dry OK. Svagt: snemanden i frame 0 ligger med ansigtet nedad, Jays vindue lille. **Godkendt til render.**
