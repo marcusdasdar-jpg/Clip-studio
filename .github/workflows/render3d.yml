@@ -52,6 +52,7 @@ jobs:
           pip install -r requirements.txt
           pip install torch --index-url https://download.pytorch.org/whl/cpu
           pip install kokoro soundfile "misaki[ja]" pyopenjtalk-plus fugashi unidic-lite jaconv mojimoji   # anime refrain (jf_alpha), Marcus 9 Dec
+          pip uninstall -y unidic || true   # misaki[ja] pulls full unidic (needs a 500 MB download); fugashi must use unidic-lite
           pip install https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
       - uses: actions/cache@v6
         if: steps.pick.outputs.clip != ''
