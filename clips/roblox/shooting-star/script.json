@@ -1,0 +1,201 @@
+{
+ "title": "Shooting star",
+ "slug": "shooting-star",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "YEET",
+ "refrain_kana": "イート",
+ "hook_overlay": "RECORD: MINUS THREE FEET",
+ "comment_hook": "MAKE A WISH IN THE COMMENTS",
+ "transitions": "cut",
+ "tail": 1.5,
+ "fictional": true,
+ "post_window": "Sun 2026-12-13, 11:00 ET (17:00 dansk tid) – the day of the Geminid peak night (13–14 Dec, shooting-star night); fallback Sat 12/12 15:00 ET. Works until Christmas as a plain winter story. Director decides render budget.",
+ "youtube": {
+  "title": "My snowball never came down",
+  "description": "High Throw Night: whoever throws a snowball highest wins. Mine always went backwards. Then, on shooting star night, Grandma opened my fist.\nWhat would you wish for? A made-up story.",
+  "hashtags": [
+   "#storytime",
+   "#shootingstar",
+   "#shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "High Throw Night. Highest snowball wins. Mine go backwards.",
+   "hl": [
+    "High",
+    "backwards."
+   ],
+   "see": "Frame 0.0 s (must work on mute): EVENING, deep-blue twilight (never black), snowy TOWN PARK/green with a tall WATER TOWER behind it (plain, no text; a fresh snowball splat high up on its tank = Jay's mark). String lights, townies in a row at a chalk-sprayed THROW LINE in the snow, each mid-throw, snowballs flying UP toward the tower. Foreground, big from frame 0: Toby (cast look: mustard beanie, green hoodie) deadpan, arm whipping forward hard, fist squeezed tight around a snowball (PLANT: he squeezes so hard snow crumbs squirt out) – and the snowball is flying BACKWARDS over his shoulder toward camera. Background left, readable: GRANDMA (wishbone-grandma look: purple cardigan, grey bun, round gold glasses, pearls + knitted scarf) on a park bench with a thermos, looking calmly UP at the sky, not at the throwers. Overlay RECORD: MINUS THREE FEET (0–2.5 s). ~1.2 s ('Highest snowball wins'): quick tilt up from the throw line to the water tower, a snowball puffs on it, townies cheer. ~2.6 s ('Mine go backwards'): CU Toby, flat face, his snowball softly puffs into the snow BEHIND him."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Yeet, yeet, yeet, yeet, yeet.",
+   "hl": [
+    "Yeet,"
+   ],
+   "see": "Five fast cuts, big 'YEET!' pop text each, anime shout; every YEET = ONE hard throw by Toby (POV over his shoulder or side angle, the squeezed fist each time, crumbs fly): (1) snowball flies backwards over his head / (2) sideways into a snowbank / (3) straight down, plops at his boots / (4) it hits Jay softly on the BACK of his shoulder (soft puff, Jay turns, grins) / (5) it arcs low into the open mouth of a curbside MAILBOX (plain blue box, no logo), the flap clanks shut. Fast, one breath."
+  },
+  {
+   "id": "fails",
+   "beat": "fails",
+   "text": "Into Jay. Into my hood. Into the mailbox.",
+   "hl": [
+    "Jay.",
+    "hood.",
+    "mailbox."
+   ],
+   "see": "One shot per phrase, same throw line: 'Into Jay.' Jay (orange shirt, red cap, winter scarf) with a white puff mark on his back, shrugs, deadpan Toby / 'Into my hood.' Toby throws, the snowball loops up and drops softly INTO HIS OWN HOOD behind his neck, he doesn't react / 'Into the mailbox.' CU the mailbox flap clanking shut on the snowball."
+  },
+  {
+   "id": "mailman",
+   "beat": "mailman",
+   "text": "The mailman brought it back.",
+   "hl": [
+    "mailman",
+    "back."
+   ],
+   "see": "Next morning, Toby's front porch (daylight, snowy street): the MAILMAN (generic Townie in a plain blue uniform + cap, no logo) holds out the snowball on his open palm like a delivery, a little stamp stuck on it; Toby takes it, deadpan. The mailman nods and walks off."
+  },
+  {
+   "id": "record",
+   "beat": "record",
+   "text": "Jay's record is the water tower. Mine is minus three feet.",
+   "hl": [
+    "tower.",
+    "minus"
+   ],
+   "see": "Park, daylight: 'Jay's record is the water tower.' tilt up the tower to Jay's old splat mark high on the tank; Jay below pointing up proudly. 'Mine is minus three feet.' Low angle at the throw line: a hand-painted wooden RECORD BOARD next to it (no real words needed, just two snowball icons: Jay's at the top next to a tiny tower drawing, Toby's BELOW the ground line); a measuring tape lies in the snow from the throw line BACKWARDS three feet to a little flag behind Toby. Toby stands by the flag, deadpan."
+  },
+  {
+   "id": "train",
+   "beat": "train",
+   "text": "So I trained.",
+   "hl": [
+    "trained."
+   ],
+   "see": "Toby's BACKYARD at dusk: Toby pulls his beanie down, cracks his knuckles, a pyramid of 30 snowballs in front of him. Determined nod (`determined`)."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Yeet, yeet, yeet, yeet, yeet.",
+   "hl": [
+    "Yeet,"
+   ],
+   "see": "Training. Five cuts, one throw per YEET, POV hands squeezing hard every time: (1) backyard, throws at a target painted on the garage – it goes over the fence / (2) throws while doing a lunge / (3) on the trampoline, mid bounce / (4) throws with a milk jug tied to his wrist as a weight / (5) at night under the porch light, throw number one thousand – it finally goes UP… out of frame toward the house."
+  },
+  {
+   "id": "training",
+   "beat": "training",
+   "text": "A thousand throws a day. One landed in Dad's coffee.",
+   "hl": [
+    "thousand",
+    "coffee."
+   ],
+   "see": "'A thousand throws a day.' quick: a tally-mark chart on the garage wall full of lines, a pile of wet mittens drying on the radiator. 'One landed in Dad's coffee.' KITCHEN window from inside: Dad (blue shirt) at the table, holding a plain white mug; a snowball drops softly from above into the mug – plop, coffee splash on the table only. Dad looks at the mug, then out the window at Toby, who stands in the yard with his arm still up, deadpan."
+  },
+  {
+   "id": "night",
+   "beat": "night",
+   "text": "Shooting star night. Jay hit the tower. Again.",
+   "hl": [
+    "Shooting",
+    "Again."
+   ],
+   "see": "HIGH THROW NIGHT in the park (same set as frame 0, now full event): string lights, a hand-drawn banner with a snowball + star doodle (no words), the whole town at the throw line, cocoa mugs, kids on shoulders; above, a deep-blue clear sky with stars and the first SHOOTING STARS streaking (thin white streaks with soft glow, 1–2 visible per shot). 'Shooting star night.': wide, a townie points up at a streak. 'Jay hit the tower.': Jay throws, his snowball puffs on the water tower tank right next to his old mark, crowd cheers. 'Again.': CU Toby, deadpan, holding a snowball in his squeezed fist. Grandma on her bench with the thermos, watching the sky."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Yeet, yeet, yeet, yeet, yeet.",
+   "hl": [
+    "Yeet,"
+   ],
+   "see": "Toby's turn in front of the whole town. Five cuts, one HARD throw per YEET, fist squeezed, crumbs flying: (1) backwards into the crowd (lands softly in a townie's hood) / (2) sideways into the cocoa table (cups wobble, nobody hurt) / (3) into the record board / (4) the crowd starts to look away / (5) his hardest one: it goes STRAIGHT UP – everyone's heads tilt up, hope – a small dot against the stars…"
+  },
+  {
+   "id": "hat",
+   "beat": "hat",
+   "text": "My best throw came down on my hat.",
+   "hl": [
+    "best",
+    "hat."
+   ],
+   "see": "…and it comes straight DOWN: soft 'poff' on top of Toby's mustard BEANIE, snow sliding over the pompom (soft, cartoon, his face is fine). He doesn't move. The crowd, frozen, mugs halfway to mouths."
+  },
+  {
+   "id": "newrecord",
+   "beat": "newrecord",
+   "text": "New record. Minus four feet.",
+   "hl": [
+    "Minus",
+    "four"
+   ],
+   "see": "Jay pulls the measuring tape from the throw line BACKWARDS to the little flag, now even further behind Toby; the judge (generic Townie with a clipboard) writes it down. CU Toby with snow on his beanie, flat face. A shooting star streaks behind him, nobody notices."
+  },
+  {
+   "id": "grandma",
+   "beat": "grandma",
+   "text": "Grandma opened my fist. She said, let the sky catch it.",
+   "hl": [
+    "fist.",
+    "sky"
+   ],
+   "see": "THE TURN. Quiet, slower cut (~0.4 s held breath before her line). Grandma has walked over from her bench. 'Grandma opened my fist.': CU – her hands gently open Toby's squeezed fist, finger by finger; inside, a crushed lump of snow; she shapes a fresh LOOSE round snowball and lays it on his OPEN flat palm. 'She said, let the sky catch it.': two-shot, Grandma calm, knowing smile, she does NOT throw – she just points one finger slowly up at the sky (shooting stars streaking), then steps back. Toby looks from her finger to the sky."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Yeet, yeet, yeet, yeet, yeet.",
+   "hl": [
+    "Yeet,"
+   ],
+   "see": "THE THROW. Five cuts, one easy throw spread over the five YEETs, low heroic angles: (1) Toby's open palm, snowball resting lightly on it, stars above / (2) Toby looks UP at the sky, not at the tower, breathes out, face relaxed for the first time / (3) a slow, loose, open-hand toss upward – no squeeze, no crumbs / (4) the snowball leaves his fingertips with a tiny sparkle / (5) it rises past the string lights, past the rooftops, the crowd's heads tilting up with it."
+  },
+  {
+   "id": "past",
+   "beat": "past",
+   "text": "Past the water tower. Past the clouds. It never came down.",
+   "hl": [
+    "clouds.",
+    "never"
+   ],
+   "see": "One shot per phrase: 'Past the water tower.' the snowball rises past Jay's two splat marks and over the top of the tower; Jay's mouth falls open / 'Past the clouds.' wide from above: it punches through a thin cloud layer, glowing faintly / 'It never came down.' the whole crowd waits, looking up; Jay holds out his mitt to catch it; nothing comes. Grandma sips from her thermos, smiling."
+  },
+  {
+   "id": "star",
+   "beat": "star",
+   "text": "It became a shooting star. The whole town looked up.",
+   "hl": [
+    "star.",
+    "whole"
+   ],
+   "see": "WOW shot. 'It became a shooting star.': high in the sky, the snowball's dot ignites into a big, bright SHOOTING STAR with a long glowing tail, streaking slowly across the whole sky over the water tower (bigger and brighter than the real ones around it). 'The whole town looked up.': reverse wide from above the tower: the entire town at the throw line looking straight up, faces lit by the streak, mugs raised, Toby in the middle, Grandma beside him."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Yeet, yeet, yeet, yeet, yeet.",
+   "hl": [
+    "Yeet,"
+   ],
+   "see": "THE FLIP: five cuts, one throw per YEET, now EVERYBODY throws Toby's way – open palm, loose toss, looking at the sky: (1) Jay / (2) the mailman / (3) Dad with his coffee mug in the other hand / (4) a row of kids / (5) wide: the whole town tossing at once, dozens of snowballs going higher than the water tower for the first time and coming down as a soft gentle snowfall over everyone. Grandma does not throw: she watches the sky, nods. Toby doesn't throw either – he watches his star."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "High Throw Night. Mine is still up there.",
+   "hl": [
+    "still",
+    "up"
+   ],
+   "see": "PAYOFF IMAGE (style bible 2 Dec): low wide angle from behind the throw line: Toby and Grandma side by side on her bench in the foreground (backs half to camera), the whole town behind them looking up, the water tower, and across the deep-blue sky Toby's big shooting star still streaking slowly, with real shooting stars around it. On 'Mine is still up there.': Toby, deadpan, points one finger up (Grandma's gesture). Hold this image through the ~1.5 s wordless tail with the comment hook MAKE A WISH IN THE COMMENTS in the top third (same yellow overlay style as the hook); Grandma pours him cocoa from her thermos, snow drifts down. Loop whip to frame 0 (Toby's snowball flying backwards) only in the last ~0.3 s."
+  }
+ ]
+}

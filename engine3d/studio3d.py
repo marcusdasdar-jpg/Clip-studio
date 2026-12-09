@@ -70,6 +70,14 @@ class Captions:
         self.hook = spec.get("hook_overlay", "").strip()
         self.hook_end = spec.get("hook_overlay_seconds", 2.5)
         self.hook_y = spec.get("hook_overlay_y", 300)
+        # optional on-screen COMMENT HOOK in the word-less tail (same yellow style as the hook overlay, 10 Dec 2026).
+        # Only drawn when script.json has "comment_hook"; "comment_hook_start" (default: last word end + 0.2 s),
+        # "comment_hook_end" (default: clip end, fades out in the last 0.25 s), "comment_hook_y" (default: hook_overlay_y).
+        self.comment = spec.get("comment_hook", "").strip()
+        last_e = max([w["e"] for s in tl["scenes"] for w in s["words"]] or [0.0])
+        self.comment_start = spec.get("comment_hook_start", last_e + 0.2)
+        self.comment_end = spec.get("comment_hook_end", tl["total"])
+        self.comment_y = spec.get("comment_hook_y", self.hook_y)
         self.words = []
         for s in tl["scenes"]:
             for w in s["words"]:
@@ -80,10 +88,21 @@ class Captions:
         """Big yellow hook text at the top, 0-2.5 s (reads on mute). Pops in, fades out."""
         if not self.hook or t >= self.hook_end:
             return
+        a = 1.0 if t < self.hook_end - 0.3 else max(0.0, (self.hook_end - t) / 0.3)
+        self._top_text(ctx, self.hook, t, a, self.hook_y)
+
+    def draw_comment(self, ctx, t):
+        """Comment hook in the tail (e.g. MAKE A WISH IN THE COMMENTS): same style, pops in at comment_start."""
+        if not self.comment or not (self.comment_start <= t < self.comment_end):
+            return
+        a = min(1.0, (t - self.comment_start) / 0.12, max(0.0, (self.comment_end - t) / 0.25))
+        self._top_text(ctx, self.comment, t - self.comment_start, a, self.comment_y)
+
+    def _top_text(self, ctx, text, t, a, y0):
         size = int(self.size * 1.2)
         ctx.select_font_face(E.FONT); ctx.set_font_size(size)
         lines, cur = [], ""
-        for w in self.hook.split():
+        for w in text.split():
             trial = (cur + " " + w).strip()
             if cur and ctx.text_extents(trial).x_advance > 800:
                 lines.append(cur); cur = w
@@ -94,13 +113,13 @@ class Captions:
         if widest > 800:                       # one very long word -> shrink to fit
             size = int(size * 800 / widest)
         k = 1 + 0.15 * (1 - E.ease_out_cubic(min(1, t / 0.18)))   # pop-in stays inside 1080 px
-        a = 1.0 if t < self.hook_end - 0.3 else max(0.0, (self.hook_end - t) / 0.3)
         for li, ln in enumerate(lines):
-            E.draw_text(ctx, ln, W / 2, self.hook_y + li * size * 1.15, size, fill=E.HILITE,
+            E.draw_text(ctx, ln, W / 2, y0 + li * size * 1.15, size, fill=E.HILITE,
                         scale=k, alpha=a, lw=size * 0.22)
 
     def draw(self, ctx, t):
         self.draw_hook(ctx, t)
+        self.draw_comment(ctx, t)
         cur = None
         for i, (s, w, hl) in enumerate(self.words):
             if s <= t + 0.02:
