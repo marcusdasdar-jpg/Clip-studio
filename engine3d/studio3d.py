@@ -32,7 +32,7 @@ def paced_voice(clip, spec):
     Old behaviour (all pauses removed) with "pacing": "tight" in script.json."""
     b = os.path.join(clip, "build"); os.makedirs(b, exist_ok=True)
     wav, js, stamp = (os.path.join(b, n) for n in ("voice_p.wav", "voice_p.json", "voice_p.stamp"))
-    keys = ("voice", "speed", "pause", "beat_pause", "refrain", "refrain_semitones", "refrain_speed")
+    keys = ("voice", "speed", "pause", "beat_pause", "refrain", "refrain_semitones", "refrain_speed", "refrain_mode", "refrain_voice", "refrain_kana")
     key = json.dumps([[spec.get(k) for k in keys], [s["text"] for s in spec["scenes"]],
                       os.path.getmtime(os.path.join(HERE, "tts_paced.py"))])
     if os.path.exists(wav) and os.path.exists(stamp) and open(stamp).read() == key:

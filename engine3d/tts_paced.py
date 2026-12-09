@@ -8,7 +8,7 @@
 Writes 24 kHz mono wav + JSON [{"w","s","d"}] with one entry per script word (same format as tts_kokoro.py).
 Script settings (optional): voice, speed, pause, beat_pause, refrain_semitones, refrain_speed.
 """
-import sys, json, re, warnings
+import sys, os, json, re, warnings
 warnings.filterwarnings("ignore")
 import numpy as np
 import soundfile as sf
@@ -23,6 +23,47 @@ def trim(a, th=0.008, pad=0.012):
         return a, 0.0
     p = int(SR * pad); s = max(0, idx[0] - p)
     return a[s:idx[-1] + p], s / SR
+
+
+KANA = {"huss": "ハス", "snap": "スナップ", "scrape": "スクレイプ", "puff": "パフ", "bling": "ブリング", "splat": "スプラット",
+        "zap": "ザップ", "huff": "ハフ", "shove": "シャヴ", "me": "ミー", "bleh": "ブレー", "thump": "サンプ", "up": "アップ",
+        "blip": "ブリップ", "hup": "ハップ", "yep": "イェップ", "bye": "バイ", "shoop": "シュープ", "zip": "ジップ", "pop": "ポップ"}
+
+
+def stretch(a, factor):
+    """Time-compress by `factor` keeping pitch (ffmpeg rubberband, atempo as fallback)."""
+    import subprocess, tempfile
+    if factor <= 1.0:
+        return a
+    with tempfile.TemporaryDirectory() as d:
+        i, o = os.path.join(d, "i.wav"), os.path.join(d, "o.wav")
+        sf.write(i, a, SR)
+        for af in (f"rubberband=tempo={factor:.3f}", f"atempo={min(2.0, factor):.3f}"):
+            if subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", i, "-af", af, o]).returncode == 0:
+                return sf.read(o, dtype="float32")[0]
+    return a
+
+
+def onsets(a, n):
+    """Start/end (s) of the n shouts in a refrain burst; equal split if detection disagrees."""
+    k = int(SR * 0.008)
+    env = np.convolve(np.abs(a), np.ones(k) / k, mode="same")
+    on = env > env.max() * 0.12
+    segs, st = [], None
+    for i, v in enumerate(on):
+        if v and st is None: st = i
+        if not v and st is not None:
+            if segs and st - segs[-1][1] < SR * 0.025: segs[-1][1] = i      # tiny dip inside one shout
+            elif i - st > SR * 0.03: segs.append([st, i])
+            st = None
+    if st is not None: segs.append([st, len(a)])
+    while len(segs) > n:                       # merge the closest pair
+        g = [segs[i + 1][0] - segs[i][1] for i in range(len(segs) - 1)]
+        j = int(np.argmin(g)); segs[j][1] = segs[j + 1][1]; del segs[j + 1]
+    if len(segs) != n:
+        L = len(a) / SR
+        return [[i * L / n, L / n] for i in range(n)]
+    return [[s0 / SR, (s1 - s0) / SR] for s0, s1 in segs]
 
 
 def pitch_up(a, semis):
@@ -56,6 +97,10 @@ def main(script_path, out_wav, out_json):
         return np.concatenate(audio).astype(np.float32), words
 
     hit = None
+    # Marcus 9 Dec 2026: refrain = anime-style shout (Kokoro Japanese voice jf_alpha, sample "B"); story stays plain Puck.
+    rmode = spec.get("refrain_mode", "anime")          # "anime" | "pitched" (old: Puck resampled up)
+    rvoice = spec.get("refrain_voice", "jf_alpha")
+    burst, jpipe = {}, [None]
     out, words, t = [], [], 0.0
 
     def put(a, ws, after):
@@ -75,6 +120,22 @@ def main(script_path, out_wav, out_json):
             nxt_is_refrain = last_in_beat and bi + 1 < len(scenes) and refrain and \
                 all(x.strip(",.!?").lower() == refrain for x in scenes[bi + 1]["text"].split())
             is_refrain = refrain and all(x.strip(",.!?").lower() == refrain for x in toks)
+            if is_refrain and rmode == "anime":
+                if len(toks) not in burst:
+                    kana = spec.get("refrain_kana") or KANA.get(refrain)
+                    if not kana:
+                        raise SystemExit(f"No katakana for refrain {refrain!r}: add \"refrain_kana\" to script.json")
+                    if jpipe[0] is None:
+                        jpipe[0] = KPipeline(lang_code="j", repo_id="hexgrad/Kokoro-82M")
+                    b = np.concatenate([np.asarray(r.audio) for r in
+                                        jpipe[0]((kana + "！") * len(toks), voice=rvoice, speed=1.5)]).astype(np.float32)
+                    b, _ = trim(b, th=0.004)
+                    b = stretch(b, max(1.0, (len(b) / SR) / (0.19 * len(toks))))   # ~0.95 s for five
+                    b = b / max(1e-6, np.abs(b).max()) * 1.15                       # sits a little on top
+                    burst[len(toks)] = (b, onsets(b, len(toks)))
+                b, ons = burst[len(toks)]
+                put(b, [[x, s0, d] for x, (s0, d) in zip(toks, ons)], 0.30 if last_in_beat else pause)
+                continue
             if is_refrain:
                 if hit is None:
                     h, _ = synth(refrain.capitalize() + "!", rspeed)

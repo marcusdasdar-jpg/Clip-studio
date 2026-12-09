@@ -12,8 +12,8 @@
 - **Længde forbliver 40–45 s** (ingen 60-s-test).
 - **Danseren er kun med, når han har en rolle** i historien – aldrig som dansende statist i baggrunden (guiden: "extras dancing in the background" = low effort).
 - **Grandma er Tobys world's vise mentor – en "Gandalf"-rolle. SUPER VIGTIGT.** Hun kender meningen med Tobys verden, giver ham den afgørende visdom/hemmelighed ved vendepunktet (som i #12 Biggest Snowman), taler kort og roligt, smiler vidende. Hun er fast tilbagevendende: brug hende i de fleste historier, hvor Toby har brug for en vending. Hun gør aldrig arbejdet for ham – hun viser vejen.
-- **Fortællerstemmen lysere og mere livlig** (Puck pitch-løftet med bevaret klang; hits ligger på 170–213 Hz).
-- **Omkvædet må ikke lyde robot-agtigt – det skal være anime/manga-agtigt** (energisk, lyst, udtrykksfuldt "shout"). Valg af omkvæds-stemme afventer Marcus' valg mellem prøverne A–D.
+- ~~Fortællerstemmen lysere~~ – annulleret: Puck forbliver original.
+- **Omkvædet må ikke lyde robot-agtigt – det skal være anime/manga-agtigt** (energisk, lyst, udtrykksfuldt "shout"). **Valgt: prøve B** = Kokoros japanske stemme `jf_alpha`, der råber omkvædsordet på katakana (fx ハス！), ~0,95 s for fem, lidt højere end talen (`refrain_mode: "anime"`, standard). **Fortællerstemmen forbliver original Puck** (ingen pitch-løft – Marcus 9. dec. kl. 01:45). Nye omkvædsord skal have katakana i `KANA` i tts_paced.py eller `"refrain_kana"` i script.json.
 - **Kamera (partnerens guide, indført i #12):** få steder genbesøgt, skud på 1,4–2,6 s, spillerkamera (vidvinkel, lidt over hovedhøjde), 2+ personer i mange skud, helten stort i billedet fra frame 0, ingen udvasket hvid.
 
 **Marcus 26. nov. 2026 (efter de første uploads):**
