@@ -270,3 +270,7 @@ De originale filer fra 2/12 blev aldrig pushet. Manuskriptforfatteren har genska
 **Ny retning fra partnerens guide (roblox-in-this-town):** få steder genbesøgt, længere skud (median 1,4–2,6 s), spillerkamera (vidvinkel, lidt over hovedhøjde), 2+ personer i mange skud, ansigt stort fra frame 0.
 **v1: 7,5/10.** 3 steder, 78 % klip i samme sted, median 1,65 s, 59 % skud med 2+ personer, 11 % nærbilleder (før: ~64 klip á 0,7–0,9 s). Fejl: væltet snemand i hook læste som en hvid kugle; "The dent was Grandma" i skød-højde; udvasket hvid sne.
 **v1.1: 8/10.** Hook: væltet snemand med gulerod/hat/pindearm ved Toby; dent-skuddet = medium 3/4 ovenfra med bedstemors smug-ansigt i bulen og Toby der nikker; varm lav sol, blå skygger, mættede huse. qa3d ren (hver frame), --dry OK. Svagt: snemanden i frame 0 ligger med ansigtet nedad, Jays vindue lille. **Godkendt til render.**
+
+## 9. dec. 2026 – #10 school-christmas – animation-review
+Første klip med **anime-omkvæd (stemme B, jf_alpha)** og **Danseren kun med rolle** (Marcus 9/12). 3 steder (gang · gymnastiksal/scene · klasse), 82 % klip i samme sted, median 1,57 s, 10 % nærbilleder, 40,84 s. Varme juleskole-farver, ingen udvasket hvid. Hver ME = en hånd der skyder op (alle 25 ME'er har hånden helt oppe i eget skud). Payoff: hav af hænder i sneen, Toby med hænderne nede + "not yet"-håndflade gennem halen. qa3d ren (hver frame), --dry OK.
+Svagt: Toby set 3/4 bagfra ved "not yet"; R1/R4-nærbilleder fylder venstre kant; finalen er travl i forgrunden. **8/10 – godkendt til render.** Upload tors. 10/12 kl. 21 dansk.
