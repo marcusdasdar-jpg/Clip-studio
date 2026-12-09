@@ -8,6 +8,14 @@
 
 **Stemme (Marcus, 25. nov. 2026) – gælder alle Tryhard Toby-klip:** Kokoro `am_puck` (ikke Google/Gemini). Normal fart inde i sætningerne (~3,7 ord/s), men **kort åndedrag mellem sætningerne** (~0,36 s, ~0,46 s mellem beats) som referencen "Everyone Gets a Superpower at 13" (PIIIPWORLD). **Omkvædet siges hurtigt i ét åndedrag og i højere pitch** (+4 halvtoner). Motor: `engine3d/tts_paced.py` (standard; `"pacing": "tight"` = gammel uden pauser). Med pauser koster hver sætning ~0,36 s → ~125–135 ord giver ~43 s. Plottet skal kunne følges ved første visning (burrito v1 var for hurtig og mistede plotlinjen).
 
+**Marcus 9. dec. 2026 (efter partnerens guide "roblox-in-this-town"):**
+- **Længde forbliver 40–45 s** (ingen 60-s-test).
+- **Danseren er kun med, når han har en rolle** i historien – aldrig som dansende statist i baggrunden (guiden: "extras dancing in the background" = low effort).
+- **Grandma er Tobys world's vise mentor – en "Gandalf"-rolle. SUPER VIGTIGT.** Hun kender meningen med Tobys verden, giver ham den afgørende visdom/hemmelighed ved vendepunktet (som i #12 Biggest Snowman), taler kort og roligt, smiler vidende. Hun er fast tilbagevendende: brug hende i de fleste historier, hvor Toby har brug for en vending. Hun gør aldrig arbejdet for ham – hun viser vejen.
+- **Fortællerstemmen lysere og mere livlig** (Puck pitch-løftet med bevaret klang; hits ligger på 170–213 Hz).
+- **Omkvædet må ikke lyde robot-agtigt – det skal være anime/manga-agtigt** (energisk, lyst, udtrykksfuldt "shout"). Valg af omkvæds-stemme afventer Marcus' valg mellem prøverne A–D.
+- **Kamera (partnerens guide, indført i #12):** få steder genbesøgt, skud på 1,4–2,6 s, spillerkamera (vidvinkel, lidt over hovedhøjde), 2+ personer i mange skud, helten stort i billedet fra frame 0, ingen udvasket hvid.
+
 **Marcus 26. nov. 2026 (efter de første uploads):**
 - Kanalen hedder **TOBY'S CRAZY WORLD** (@TOBYSCRAZYWORLD) – ikke "Tryhard Toby".
 - **Mere fokus på omkvædet:** historien i det nuværende tempo og toneleje, men omkvædet (huss/puff …) i **høj pitch og ca. dobbelt tempo** (engine: +9 halvtoner, ~0,9 s for fem ord, lidt højere end tale). Manus: 4–5 omkvæd pr. klip, ca. hvert 7.–9. sekund, og omkvædet ER handlingen.
