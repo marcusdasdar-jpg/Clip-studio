@@ -1,0 +1,200 @@
+{
+ "title": "Penguin walk",
+ "slug": "penguin-walk",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "WHOA",
+ "refrain_kana": "ウォー",
+ "hook_overlay": "ZERO FALLS. SO FAR.",
+ "comment_hook": "WHO FALLS FIRST IN YOUR HOUSE?",
+ "transitions": "cut",
+ "tail": 1.5,
+ "fictional": true,
+ "post_window": "Thu 2026-12-17, 15:00 ET (21:00 dansk tid) – ice mornings after the season's coldest air (forecast, AccuWeather 8/12; never promise ice in the title). Fallback: the first cold school week of January.",
+ "youtube": {
+  "title": "I trained on butter for ice week",
+  "description": "Ice week on my street: the mailman fell, the neighbor fell, Jay fell four times. So I locked my knees and trained. Then Grandma crossed the ice with a full cup of cocoa.\nWho falls first in your house? A made-up story.",
+  "hashtags": [
+   "#storytime",
+   "#winter",
+   "#shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "Ice week. Everybody on my street falls. I refuse.",
+   "hl": [
+    "falls.",
+    "refuse."
+   ],
+   "see": "Frame 0.0 s (must work on mute): early-morning ICY STREET, blue dawn light with a gold rim on the rooftops, the whole road one shiny glazed sheet of ice (strong specular streaks so it reads as ICE, not wet asphalt). NO cars anywhere. Toby (red cap, green hoodie) BIG in the centre, standing on the ice, arms straight out, knees LOCKED stiff, deadpan face. All around him the street is DOWN, every fall a soft cartoon sit: the MAILMAN (generic Blox, plain blue uniform + mailbag, no logo) sitting on his bottom with letters floating in the air above him, the NEIGHBOR lying on his back on the ice still holding a snow shovel, Jay sitting on the ice with his legs out. Background (plant): GRANDMA calmly crossing the icy street with a mug, small steps. Overlay ZERO FALLS. SO FAR. on top (0–2.5 s). ~1.2 s ('Everybody on my street falls'): slow pan along the row of sitting/lying neighbours, letters still drifting down. ~2.6 s ('I refuse.'): low CU on Toby's stiff locked knees and sneakers on the ice, tilt up to his flat face."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Whoa, whoa, whoa, whoa, whoa.",
+   "hl": [
+    "Whoa,"
+   ],
+   "see": "Five fast cuts, big 'WHOA!' pop each; every WHOA = the same move: Toby on the ice in SLOW MOTION, one foot slips, arms windmill, he balances on one leg… then FREEZES upright, flat face, hard cut back to normal speed. Vary the angle each time: (1) front wide with the fallen street behind / (2) low side angle, one sneaker in the air / (3) top-down, arms like a propeller / (4) behind him, the mailman's letters still floating / (5) CU face, frozen upright, one eyebrow down. Fast, one breath (anime shout)."
+  },
+  {
+   "id": "street",
+   "beat": "street",
+   "text": "The mailman fell. The neighbor fell. Jay fell four times. Once on ice.",
+   "hl": [
+    "four",
+    "ice."
+   ],
+   "see": "One shot per phrase, same street, soft cartoon sits only (no heads hit anything). (1) The mailman walks out of a yard, slides gently onto his bottom, letters fly up like confetti. (2) The neighbor shovelling his path slides slowly backwards onto his back, still holding the shovel up. (3) 'Jay fell four times': four 0.3 s micro-cuts of Jay sitting down abruptly – on the ice / on the grass / on his living-room rug (seen through his front window) / on a DRY, clear patch of sidewalk. (4) 'Once on ice.': hold on Jay sitting on the dry sidewalk, looking at the dry ground, confused; Toby next to him, deadpan."
+  },
+  {
+   "id": "grandma",
+   "beat": "grandma",
+   "text": "Grandma never falls.",
+   "hl": [
+    "Grandma",
+    "never"
+   ],
+   "see": "PLANT, keep it clear. Grandma (wishbone-grandma look: purple cardigan, grey bun, round gold glasses, pearls + knitted scarf and snow boots) crosses the whole icy street from her front door with a FULL mug of cocoa (steam), knees softly bent, tiny penguin steps, perfectly calm, smug-calm smile. Behind her the neighbor slowly slides past on his back. She doesn't look down. Toby on the sidewalk follows her with his eyes, deadpan."
+  },
+  {
+   "id": "train",
+   "beat": "train",
+   "text": "So I trained. Knees locked.",
+   "hl": [
+    "Knees",
+    "locked."
+   ],
+   "see": "Toby's KITCHEN (warm light, frosty window): Toby takes off his sneakers, stands in white SOCKS, slaps his knees once and locks them straight like two planks (CU on the knees on 'Knees locked.'), deadpan."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Whoa, whoa, whoa, whoa, whoa.",
+   "hl": [
+    "Whoa,"
+   ],
+   "see": "Five cuts, one WHOA each, all in the kitchen in slow motion, each ends frozen upright: (1) Toby in socks slides across the shiny kitchen floor, windmills, freezes / (2) same, POV of his sock feet sliding on a buttery shine / (3) he spins half a turn by the fridge, arms out, freezes / (4) one-leg freeze in front of the oven like a statue / (5) freeze, flat face – and in the background, DAD (blue shirt) appears in the kitchen doorway holding an empty butter dish."
+  },
+  {
+   "id": "kitchen",
+   "beat": "kitchen",
+   "text": "Kitchen floor. Socks. Butter.",
+   "hl": [
+    "Socks.",
+    "Butter."
+   ],
+   "see": "One shot per word: (1) wide of the kitchen floor, gleaming / (2) CU of Toby's white socks, toes wiggling / (3) CU of a butter knife spreading a thick yellow stripe of butter across the floor tiles (generic butter block, plain paper, no brand), Toby kneeling, dead serious."
+  },
+  {
+   "id": "dad",
+   "beat": "dad",
+   "text": "Dad found the butter. Dad said whoa.",
+   "hl": [
+    "Dad",
+    "butter."
+   ],
+   "see": "(1) 'Dad found the butter.': Dad steps into the kitchen holding the empty butter dish, looks down at the shiny yellow floor. (2) 'Dad said whoa.': Dad's foot slides, slow-mo windmill (same move as Toby's refrain, a quick echo), he freezes upright with the butter dish held high, mouth in an 'O'. The caption engine pops 'WHOA!' on this word (wanted: the refrain escapes from the wrong mouth). Dad does NOT fall. Toby in socks next to him, deadpan, gives one slow nod of approval."
+  },
+  {
+   "id": "busstop",
+   "beat": "busstop",
+   "text": "Bus stop. Knees locked.",
+   "hl": [
+    "Bus",
+    "locked."
+   ],
+   "see": "Next morning, BUS STOP at the end of the icy street (plain bus-stop sign with no text or logo, a bench, no bus, no cars). The whole street is waiting there: Jay, the mailman, the neighbor, townies with backpacks. Toby walks out onto the ice towards them, stiff as a robot. 'Knees locked.': CU on his locked knees again (same framing as in the kitchen)."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Whoa, whoa, whoa, whoa, whoa.",
+   "hl": [
+    "Whoa,"
+   ],
+   "see": "Five cuts, WHOA each, in front of the whole bus stop: (1) slip, slow-mo windmill, freeze upright – the crowd leans in / (2) bigger windmill, freeze – Jay grips the bench / (3) one leg, freeze – the mailman covers his eyes with a letter / (4) both arms spinning, freeze – flat face / (5) freeze perfectly upright for a full beat, everyone exhales… then, right on the cut, both his stiff legs shoot forward."
+  },
+  {
+   "id": "slide",
+   "beat": "slide",
+   "text": "Belly slide. Past everybody. To Grandma's boots.",
+   "hl": [
+    "Belly",
+    "boots."
+   ],
+   "see": "SOFT CARTOON SLIDE, no impact: (1) 'Belly slide.': Toby flat on his belly on the shiny ice, arms forward like a penguin, gliding in slow motion, deadpan, cap still on. (2) 'Past everybody.': tracking shot alongside him as he glides past the whole bus-stop line, every head turning to follow him (worried faces, nobody laughs). (3) 'To Grandma's boots.': low CU at ice level – he glides to a gentle stop with his nose an inch from a pair of fuzzy SNOW BOOTS. Tilt up the boots to Grandma."
+  },
+  {
+   "id": "cocoa",
+   "beat": "cocoa",
+   "text": "She crossed the ice with full cocoa. Not one drop.",
+   "hl": [
+    "cocoa.",
+    "drop."
+   ],
+   "see": "(1) Wide reverse: behind Grandma, her calm footprints/track across the whole glazed street from her front door to Toby – she just crossed it with tiny penguin steps (show it in a quick 1 s slow pan of her last few steps). (2) 'Not one drop.': ECU of her mug, cocoa filled to the very brim, steaming, perfectly still, not a drop on the rim. Toby (still lying on his belly) looks up at the mug, then at her."
+  },
+  {
+   "id": "said",
+   "beat": "said",
+   "text": "Knees soft. Small steps. Be the penguin.",
+   "hl": [
+    "soft.",
+    "penguin."
+   ],
+   "see": "THE WISDOM (land it: hold ~0.4 s on Grandma's face before she speaks, calm knowing smile). She does NOT pull him up. (1) 'Knees soft.': she gently bends her own knees a little, CU on her soft knees (match cut to Toby's locked knees from earlier). (2) 'Small steps.': her boots take two tiny shuffling steps on the ice. (3) 'Be the penguin.': she tucks her elbows, turns her toes out a bit, gives one tiny penguin waddle, sips her cocoa. Toby's eyes widen."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Whoa, whoa, whoa, whoa, whoa.",
+   "hl": [
+    "Whoa,"
+   ],
+   "see": "Five cuts, WHOA each – the same slow-mo windmill wobble, but now it WORKS: Toby gets up by himself, knees soft, toes out, elbows tucked. (1) first tiny step, wobble, he bends his knees, freezes upright / (2) second step, wobble, softer, freeze / (3) arms windmill only a little, freeze / (4) the wobble is now a small sway, freeze / (5) he freezes upright in a perfect penguin pose, still deadpan, and Grandma behind him nods once."
+  },
+  {
+   "id": "waddle",
+   "beat": "waddle",
+   "text": "I waddled. Then the whole street did.",
+   "hl": [
+    "waddled.",
+    "whole"
+   ],
+   "see": "(1) 'I waddled.': Toby penguin-waddles across the ice towards the bus stop, tiny steps, arms out a little, dead serious. (2) 'Then the whole street did.': wide – one by one they line up behind him and copy the waddle: Jay, the mailman (mailbag bouncing), the neighbor, townies with backpacks. A neat single-file PENGUIN LINE on the shiny street."
+  },
+  {
+   "id": "dancer",
+   "beat": "dancer",
+   "text": "The dancing guy made it a dance.",
+   "hl": [
+    "dance."
+   ],
+   "see": "THE DANCER'S ROLE (only appearance): the Dancer (dark skin, purple sweater, sunglasses) is LAST in the line; he turns the waddle into a dance – waddle, waddle, little hop, side shuffle on the ice. Two holdouts still standing on a porch (a teen and a dad) see it, grin, and step off the porch to join the end of the line doing his version."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Whoa, whoa, whoa, whoa, whoa.",
+   "hl": [
+    "Whoa,"
+   ],
+   "see": "Five cuts, WHOA each, the whole penguin line at once in SLOW MOTION on the ice: (1) everybody slips at the same time, all arms windmill / (2) side angle down the line, a row of windmilling arms / (3) top-down, the line like a row of propellers / (4) the Dancer at the back spins, still in the beat / (5) EVERYBODY freezes upright together. Nobody falls. Toby at the front, deadpan, knees soft."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Ice week. My whole street waddles. I started it.",
+   "hl": [
+    "waddles.",
+    "started"
+   ],
+   "see": "PAYOFF IMAGE (style bible 2 Dec): SUNRISE WIDE – the sun breaks over the rooftops, warm orange/pink light on the glazed street. The penguin line waddles in single file across the shiny ice towards the plain bus-stop sign, Toby small but clear at the front, the Dancer at the back. In the foreground right, Grandma stands at her front door with her cocoa and NODS once, knowing smile. On 'I started it.': quick insert of Toby's flat face, knees soft, the tiniest smirk. Hold the wide through the ~1.5 s wordless tail with the comment hook WHO FALLS FIRST IN YOUR HOUSE? in the top third (same yellow overlay style as the hook); the line keeps waddling, Grandma sips. Loop whip to frame 0 (Toby stiff on the ice among the fallen street) only in the last ~0.3 s."
+  }
+ ]
+}
