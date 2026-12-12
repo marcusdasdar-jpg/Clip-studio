@@ -1,0 +1,199 @@
+{
+ "title": "Backyard rink",
+ "slug": "backyard-rink",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "GLIDE",
+ "refrain_kana": "グライド",
+ "hook_overlay": "SEVEN WINTERS. STILL CLOSED.",
+ "comment_hook": "CAN YOU SKATE? YES OR NO",
+ "transitions": "cut",
+ "tail": 1.5,
+ "fictional": true,
+ "post_window": "Sat 2026-12-19, 11:00 ET (17:00 dansk tid) – first weekend of winter break, right after the season's coldest air (forecast ~16–18 Dec, AccuWeather 8/12; a forecast only, the title never promises cold or ice). Keep a day or more away from Penguin Walk (Thu 17/12, also ice). Fallback: Mon 21/12 15:00 ET. Director decides.",
+ "youtube": {
+  "title": "Our rink melted seven winters in a row",
+  "description": "Seven winters, seven pairs of skates, and the town rink never opened once. This December it was a puddle again. Then Grandma pointed at the garden hose.\nCan you skate? A made-up story.",
+  "hashtags": [
+   "#storytime",
+   "#iceskating",
+   "#shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "I own seven pairs of skates. The rink never opens.",
+   "hl": [
+    "seven",
+    "never"
+   ],
+   "see": "Frame 0.0 s (must work on mute): the TOWN ICE RINK in daylight, but it is a big shallow PUDDLE: grey-blue water inside the white rink boards, reflections of the boards, a few floating leaves, NO ice. On the gate a big plain hand-painted sign CLOSED (only that one word). Toby (cast look) BIG in the foreground, standing ankle-deep in the puddle in bright new WHITE SKATES, arms out in a ready skating pose, deadpan, determined. PLANT: hanging round his neck by the laces, a second pair of skates; behind him on the boards SIX more pairs hang in a row, each a bit smaller and a different colour (seven pairs total, smallest one tiny). Background right: GRANDMA (wishbone-grandma look: purple cardigan, grey bun, round gold glasses, pearls + knitted scarf) on a bench by the gate holding a small porch THERMOMETER on a stick, watching it, not the rink. Overlay SEVEN WINTERS. STILL CLOSED. on top (0–2.5 s). ~1.0 s ('seven pairs of skates'): quick pan along the row of seven skates on the boards, smallest to biggest. ~2.4 s ('The rink never opens.'): CU of the CLOSED sign, a drip falls off it, then back to Toby's flat face."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Glide, glide, glide, glide, glide.",
+   "hl": [
+    "Glide,"
+   ],
+   "see": "Five fast cuts, big 'GLIDE!' pop each, anime shout. Every GLIDE = the SAME move: Toby pushes off hard with one skate, arms out… and goes nowhere: SPLASH, the blade just slaps the puddle and he stays put. Each cut is a different winter, Toby a little SMALLER each time going back (and a different colour skate from the row): (1) this year, big white skates, splash / (2) last year, blue skates, splash, rain / (3) green skates, splash, leaves floating / (4) small red skates, splash, a frog on the boards / (5) tiny yellow skates, little Toby, splash – same flat face every time. The CLOSED sign is in every shot."
+  },
+  {
+   "id": "rink",
+   "beat": "rink",
+   "text": "Year one, it melted. Year two, it broke.",
+   "hl": [
+    "melted.",
+    "broke."
+   ],
+   "see": "Same rink, quick title-card feel with no text: (1) 'Year one, it melted.': the rink with a thin sheet of ice turning to water under a bright sun, little Toby in tiny yellow skates at the gate, sign flips to CLOSED. (2) 'Year two, it broke.': the rink's ICE MACHINE (a generic boxy blue resurfacer on four wheels, NO brand, NO text) sits in the middle of the rink with its hood up, a little puff of steam, a townie mechanic scratching his head; slightly bigger Toby at the gate in red skates."
+  },
+  {
+   "id": "fishing",
+   "beat": "fishing",
+   "text": "Year three, a man went fishing in it. He caught my skate.",
+   "hl": [
+    "fishing",
+    "skate."
+   ],
+   "see": "(1) 'Year three, a man went fishing in it.': the rink is a puddle again; a calm FISHERMAN townie (bucket hat, vest) sits on a folding chair INSIDE the rink with a fishing rod, line in the water; Toby (green skates) at the gate, deadpan. (2) 'He caught my skate.': the rod bends, he reels up – dangling from the hook by its laces is one small green SKATE, dripping. He looks at it, shrugs, hands it over the boards to Toby. Toby takes it, flat face."
+  },
+  {
+   "id": "train",
+   "beat": "train",
+   "text": "So I trained.",
+   "hl": [
+    "trained."
+   ],
+   "see": "Toby's BACKYARD (grey winter lawn, no snow, a wooden fence, the back porch with Grandma's thermometer on the post, a coiled GREEN GARDEN HOSE on a reel by the wall – PLANT, keep it readable). Toby laces up his white skates on the porch step, tightens the laces with one hard pull, determined nod."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Glide, glide, glide, glide, glide.",
+   "hl": [
+    "Glide,"
+   ],
+   "see": "Training. Five cuts, one tiny 'glide' per GLIDE, each a few centimetres at most, low camera: (1) Toby standing on ONE skate blade inside a frozen stone BIRDBATH (the only ice in town, a dinner-plate of ice), turning one slow tiny circle, a little bird on the rim watching / (2) same birdbath, the circle a bit faster, the bird turning its head with him / (3) Toby standing in sneakers on a big bag of FROZEN PEAS on the kitchen tiles, scooting forward a few inches / (4) Toby in sneakers with two FROZEN WAFFLES taped under his soles, sliding two inches down the wet driveway, arms out / (5) same, he slides a whole foot and freezes, proud – flat face."
+  },
+  {
+   "id": "training",
+   "beat": "training",
+   "text": "The birdbath. Frozen peas. Frozen waffles.",
+   "hl": [
+    "birdbath.",
+    "waffles."
+   ],
+   "see": "One shot per item, held still like trophies: (1) CU the frozen birdbath, the bird now standing on the ice where Toby was, doing one little spin of its own / (2) CU of the bag of frozen peas on the floor (plain green bag, no brand, no text) with two sneaker dents in it / (3) CU of Toby's sneaker soles with a frozen waffle taped to each (plain golden waffles, grey tape)."
+  },
+  {
+   "id": "mom",
+   "beat": "mom",
+   "text": "Mom toasted my skates.",
+   "hl": [
+    "toasted"
+   ],
+   "see": "KITCHEN, morning: MOM (generic Blox mom look, warm sweater) peels the two waffles off the sneakers lying by the back door, pops them in a plain silver toaster. Cut: they pop up golden. She eats one. Toby in the doorway in his socks, holding the empty sneakers, deadpan."
+  },
+  {
+   "id": "warm",
+   "beat": "warm",
+   "text": "Warmest December ever. The rink was a puddle. Again.",
+   "hl": [
+    "Warmest",
+    "Again."
+   ],
+   "see": "THIS YEAR. (1) 'Warmest December ever.': the street in December with Christmas lights on the houses but GREEN LAWNS, no snow, a bright warm sun; townies in T-shirts and shorts carrying wrapped presents; a porch thermometer with the red line HIGH. (2) 'The rink was a puddle.': wide of the rink, a full big puddle inside the boards, sun sparkles, the CLOSED sign. (3) 'Again.': CU Toby at the gate in his big white skates, flat face, a drip falls off the sign onto his cap."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Glide, glide, glide, glide, glide.",
+   "hl": [
+    "Glide,"
+   ],
+   "see": "THE DEFEAT. Toby steps into the puddle anyway. Five cuts, one push per GLIDE, in front of the rink: (1) push, splash, nowhere / (2) push harder, splash, water drops on his cap / (3) push, splash, a few townies on the sidewalk stop to watch / (4) push, splash, the fisherman from year three is back on his folding chair / (5) his biggest push – his foot slides forward in SLOW MOTION and he sits down softly on his bottom in the ankle-deep water (soft cartoon sit, splash rings, no impact, head nowhere near anything). He sits in the puddle, flat face, water around his waist."
+  },
+  {
+   "id": "jay",
+   "beat": "jay",
+   "text": "Jay floated by on a pool float.",
+   "hl": [
+    "Jay",
+    "float."
+   ],
+   "see": "Toby still sitting in the puddle-rink (from refrain3), flat face, water round his waist. (1) 'Jay floated by': Jay (Jay() look) in sunglasses and shorts drifts slowly past behind him across the rink-puddle, lying back. (2) 'on a pool float.': reveal – he is on a big inflatable POOL FLOAT (plain pink ring, no brand), sipping a juice box, gives Toby a small friendly wave. Jay is happy and kind, not mocking. Toby does not move."
+  },
+  {
+   "id": "grandma",
+   "beat": "grandma",
+   "text": "Grandma pointed at the hose. Stop waiting for ice. Make it.",
+   "hl": [
+    "hose.",
+    "Make"
+   ],
+   "see": "THE TURN (keep it quiet; ~0.4 s held on Grandma's face before her line). Toby's BACKYARD at dusk, Toby sits on the porch step in wet jeans (cut from the puddle), skates beside him. Grandma steps out next to him with her thermometer. She does NOT touch the hose. (1) 'Grandma pointed at the hose.': she taps the porch thermometer once – the red line starts DROPPING fast – then slowly points one finger at the coiled green garden hose on its reel (the plant from 'train'). (2) 'Stop waiting for ice.': CU, calm knowing smile. (3) 'Make it.': she points from the hose to the empty dark lawn, then goes back inside and closes the door. Toby looks from the hose to the lawn."
+  },
+  {
+   "id": "hose",
+   "beat": "hose",
+   "text": "Coldest night of the year. I flooded the yard. All night.",
+   "hl": [
+    "Coldest",
+    "flooded"
+   ],
+   "see": "NIGHT, deep blue (never black), clear sky with stars, breath clouds, frost forming on the fence. (1) 'Coldest night of the year.': CU the porch thermometer, red line at the very bottom, a tiny frost crystal on the glass. (2) 'I flooded the yard.': Toby in a winter coat and his red cap, alone, holding the GARDEN HOSE, spraying a gentle fan of water over the flat lawn inside a simple frame of wooden boards he laid out; the porch light on. (3) 'All night.': time-lapse feel in 3 quick cuts: the moon moves across the sky / Toby still spraying, a layer of ice shining / dawn glow on the edge of the sky, Toby still standing there with the hose, frost on his cap. Grandma's kitchen window light on, her silhouette with a mug, she does not come out."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Glide, glide, glide, glide, glide.",
+   "hl": [
+    "Glide,"
+   ],
+   "see": "THE FIRST REAL GLIDE. Sunrise, the backyard is now a smooth shiny RINK inside the wooden boards (strong specular streaks so it reads as ICE). Toby steps on in his white skates. Five cuts, one GLIDE each, and now they WORK, low heroic angles: (1) one push, and he actually glides – a long smooth line across the ice, deadpan / (2) side tracking shot, he glides on one leg, arms out / (3) top-down, he carves a big smooth curve, a white line scratched behind him / (4) crossover step around the corner, faster / (5) he plants and starts to SPIN (see next beat). Grandma at the kitchen window, mug, nods once."
+  },
+  {
+   "id": "spin",
+   "beat": "spin",
+   "text": "Birdbath training. Perfect spin.",
+   "hl": [
+    "Birdbath",
+    "spin."
+   ],
+   "see": "(1) 'Birdbath training.': quick match cut – the tiny one-foot circle in the birdbath from refrain2, the bird on the rim. (2) 'Perfect spin.': back on the backyard rink, Toby spins on one skate in a tight fast circle, arms pulled in, ice spray sparkling in the sunrise, face still totally flat. Ends stopped dead still, one arm up. The bird lands on the fence and watches."
+  },
+  {
+   "id": "street",
+   "beat": "street",
+   "text": "My old skates fit the whole street.",
+   "hl": [
+    "old",
+    "whole"
+   ],
+   "see": "THE STREET ARRIVES. Wide over the fence: neighbours and kids peek over the fence gate. Toby takes his SIX outgrown pairs off the porch hooks and hands them out one by one: the tiny yellow pair to a little kid, the red pair to Jay (still in sunglasses), the green one to the fisherman (he still has his rod), blue to Mom, others to townie kids. Everybody sitting on the porch step lacing up, smiling."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Glide, glide, glide, glide, glide.",
+   "hl": [
+    "Glide,"
+   ],
+   "see": "THE FLIP. Five cuts, one GLIDE each, EVERYBODY skating on Toby's backyard rink in the morning sun: (1) a row of kids gliding in a line, holding hands / (2) Jay gliding, pushing his pink pool float in front of him like a skating helper / (3) Mom and the fisherman gliding side by side, the fisherman holding his rod up / (4) a little kid in the tiny yellow skates gliding between Toby's legs / (5) wide from above: the whole street gliding in one big circle on the backyard rink, Toby in the middle doing a slow spin. Soft wobbles only, nobody falls hard."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "I own seven pairs of skates. And one rink.",
+   "hl": [
+    "seven",
+    "rink."
+   ],
+   "see": "PAYOFF IMAGE (style bible 2 Dec): sunrise WIDE, warm orange/pink light, the shiny backyard rink with the whole street skating in a circle, every one of Toby's old skate colours visible on different feet (yellow, red, green, blue…), the garden hose coiled neatly on its reel, and a little hand-painted wooden sign on the fence that says OPEN (only that word – the flip of the CLOSED sign). Toby in the centre, white skates, arms crossed, deadpan; the bird on his cap. Grandma on the porch with her mug and thermometer, knowing smile, nods once. On 'And one rink.': quick insert of Toby's flat face, the tiniest smirk. Hold the wide through the ~1.5 s wordless tail with the comment hook CAN YOU SKATE? YES OR NO in the top third (same yellow overlay style as the hook); the circle keeps gliding. Loop whip to frame 0 (Toby ankle-deep in the puddle-rink, CLOSED sign) only in the last ~0.3 s."
+  }
+ ]
+}
