@@ -1,0 +1,201 @@
+{
+ "title": "Christmas pickle",
+ "slug": "christmas-pickle",
+ "style": "roblox3d",
+ "channel": "roblox",
+ "caption_mode": "word",
+ "refrain": "PICKLE",
+ "refrain_kana": "ピクル",
+ "hook_overlay": "SEVEN YEARS. NO PICKLE.",
+ "comment_hook": "DOES YOUR FAMILY DO THE PICKLE?",
+ "transitions": "cut",
+ "tail": 1.5,
+ "fictional": true,
+ "post_window": "Thu 2026-12-24, 11:00 ET (17:00 dansk tid) – Christmas Eve, the morning before the hunt (trend report T89). Fallback: Fri 25/12 11:00 ET. Director decides render budget.",
+ "youtube": {
+  "title": "I trained all year for the pickle hunt",
+  "description": "Christmas morning, one pickle hides in our tree and whoever finds it gets an extra present. I lost seven years straight, so I hid pickles all over the house to train. Then Grandma told me her secret.\nDoes your family do the pickle? A made-up story.",
+  "hashtags": [
+   "#storytime",
+   "#christmas",
+   "#shorts"
+  ]
+ },
+ "scenes": [
+  {
+   "id": "hook",
+   "beat": "hook",
+   "text": "Christmas morning, my family hides one pickle in the tree. I never find it.",
+   "hl": [
+    "Christmas",
+    "never"
+   ],
+   "see": "Frame 0.0 s (must work on mute): LIVING ROOM, Christmas morning, warm tree lights, presents under the tree, snow at the window. Toby (cast look, red cap) in pajamas BIG in the foreground with his face pushed INTO the tree, eyes scanning, deadpan. Overlay SEVEN YEARS. NO PICKLE. on top (0–2.5 s). 0.0–1.4 s: POV whip-zooms around the branches – a green bulb, tinsel, a candy cane – nothing. ~1.9 s (spoken 'pickle' pops as PICKLE! – engine): hard cut CU of the PICKLE ORNAMENT (glossy plastic, bright LIME-GREEN, bumpy, a little gold cap + hook; strong white RIM LIGHT and a star-shaped GLINT so it pops off the dark-green tree – never green on green) hanging on a branch, glint. ~3.2 s ('I never find it.'): pull back – the pickle hangs RIGHT BEHIND Toby's head, inches away, while he stares the other way. PLANT: Grandma (wishbone-grandma look: purple cardigan, grey bun, round gold glasses, pearls) in the armchair by the tree with a mug, calm knowing smile, her eyes flick once toward the pickle."
+  },
+  {
+   "id": "refrain1",
+   "beat": "refrain1",
+   "text": "Pickle, pickle, pickle, pickle, pickle.",
+   "hl": [
+    "Pickle,"
+   ],
+   "see": "Five past Christmases, one whip-zoom per PICKLE, anime shout. Each = a whip-zoom into the tree landing on the lime-green pickle with a glint – and someone else's hand grabs it a split second before Toby's: (1) Dad's hand / (2) a cousin's hand / (3) the family DOG gently picks it up in his mouth, tail wagging / (4) a tiny toddler hand (Sister, younger) / (5) Dad again. Toby's hand arrives late every time; Toby a little SMALLER each cut going back, same flat face. Grandma in the same armchair in every shot."
+  },
+  {
+   "id": "lost",
+   "beat": "lost",
+   "text": "Finder gets an extra present. I lost to Dad. My cousin. The dog.",
+   "hl": [
+    "extra",
+    "dog."
+   ],
+   "see": "Same living room. (1) 'Finder gets an extra present.': CU a small wrapped EXTRA PRESENT with a big gold bow, placed next to the pickle on a cushion like a trophy. (2) 'I lost to Dad.': Dad (generic Blox dad, sweater) holds up the pickle and the present, proud. (3) 'My cousin.': a cousin (Townie kid) does the same pose. (4) 'The dog.': the DOG sits proudly with a little gold bow on his head and the present between his paws; Toby beside him in pajamas, flat face."
+  },
+  {
+   "id": "train",
+   "beat": "train",
+   "text": "So I hid pickles everywhere.",
+   "hl": [
+    "hid",
+    "everywhere."
+   ],
+   "see": "KITCHEN (December, before Christmas). Toby at the counter with a big plain glass JAR of real dill pickles (no label, no brand – PLANT for the payoff jar). He pulls pickles out with a fork one by one, determined nod. Quick cut: he sneaks across the living room with a fistful of pickles."
+  },
+  {
+   "id": "refrain2",
+   "beat": "refrain2",
+   "text": "Pickle, pickle, pickle, pickle, pickle.",
+   "hl": [
+    "Pickle,"
+   ],
+   "see": "TRAINING. Five whip-zoom search hits, one per PICKLE, each ends on a lime-green pickle with a glint + rim light and Toby's hand grabbing it, deadpan: (1) behind a book on the living-room shelf / (2) inside the lampshade / (3) under the rug / (4) in the fridge's egg tray / (5) in the cookie jar. Low POV camera, fast cuts, two sets only (living room, kitchen)."
+  },
+  {
+   "id": "found",
+   "beat": "found",
+   "text": "I found one in the couch. In my shoe. In the cereal.",
+   "hl": [
+    "couch.",
+    "cereal."
+   ],
+   "see": "One quick shot per place: (1) Toby's hand pulls a pickle out from between two couch cushions / (2) Toby by the front door holding one sneaker upside down, a pickle drops out / (3) KITCHEN table: a bowl of cereal with milk, a pickle sticking up out of it like a periscope."
+  },
+  {
+   "id": "dad",
+   "beat": "dad",
+   "text": "Dad found that one first.",
+   "hl": [
+    "Dad",
+    "first."
+   ],
+   "see": "KITCHEN, morning. Dad at the table in his robe, mid-bite with a full spoon of cereal; he stops chewing, slowly pulls a soggy dripping pickle out of his mouth by the end and stares at it. Toby in the doorway, flat face."
+  },
+  {
+   "id": "morning",
+   "beat": "morning",
+   "text": "Year seven.",
+   "hl": [
+    "Year",
+    "seven."
+   ],
+   "see": "CHRISTMAS MORNING (this year). Wide living room, whole family in pajamas around the tree: Mom, Dad, the dog, little SISTER (6, Sister() look, pajamas), Grandma in her armchair with mug. Toby steps up to the tree, cracks his knuckles, stares at it like a final exam."
+  },
+  {
+   "id": "refrain3",
+   "beat": "refrain3",
+   "text": "Pickle, pickle, pickle, pickle, pickle.",
+   "hl": [
+    "Pickle,"
+   ],
+   "see": "THE DEFEAT. Five whip-zooms of Toby's search across the tree, one per PICKLE, each lands on something green that is NOT it: (1) a green bulb / (2) green tinsel / (3) a green bow / (4) his own reflection in a green bauble – then (5) the real lime-green pickle with a big glint, already in SISTER's little raised hand. Honest clue: in cut 4, behind Toby, Sister is looking at GRANDMA, not the tree."
+  },
+  {
+   "id": "sister",
+   "beat": "sister",
+   "text": "My sister found it in two seconds. She is six.",
+   "hl": [
+    "two",
+    "six."
+   ],
+   "see": "(1) 'My sister found it in two seconds.': Sister holds the pickle up high, cheering, jumping; Mom and Dad clap; the dog barks happily. Quick insert: a kitchen timer-style wall clock barely moved. (2) 'She is six.': Sister gets the extra present with the gold bow and sits down to open it. Toby still at the tree, one hand on a branch, flat face."
+  },
+  {
+   "id": "grandma",
+   "beat": "grandma",
+   "text": "Grandma hides it.",
+   "hl": [
+    "Grandma",
+    "hides"
+   ],
+   "see": "THE TURN (keep it quiet). Toby slumps into the couch next to Grandma's armchair. Grandma sets down her mug. Hold ~0.4 s on her calm, knowing smile before her line in 'said'."
+  },
+  {
+   "id": "said",
+   "beat": "said",
+   "text": "You look at the tree. She looks at me.",
+   "hl": [
+    "tree.",
+    "me."
+   ],
+   "see": "CU Grandma, calm, short, knowing smile. (1) 'You look at the tree.': she nods toward the tree (Toby's POV: a wall of green). (2) 'She looks at me.': her eyes slide toward Sister, who is happily unwrapping her present; a quick insert flashback from refrain3 – Sister's eyes on Grandma, Grandma's eyes flick to one branch, Sister grabs it. Grandma never points at the pickle and never touches the tree."
+  },
+  {
+   "id": "eyes",
+   "beat": "eyes",
+   "text": "Round two. I watched her eyes.",
+   "hl": [
+    "Round",
+    "eyes."
+   ],
+   "see": "(1) 'Round two.': Grandma takes the pickle from Sister, Toby turns to face the wall and covers his eyes; Grandma hides it in the tree (we do NOT see where). Sister is busy with her present. (2) 'I watched her eyes.': Toby turns around and stares at GRANDMA, not the tree – a deadpan stare-off, his back to the tree. Grandma sips her mug, calm."
+  },
+  {
+   "id": "refrain4",
+   "beat": "refrain4",
+   "text": "Pickle, pickle, pickle, pickle, pickle.",
+   "hl": [
+    "Pickle,"
+   ],
+   "see": "THE FIND. Five whip-zooms along Grandma's eye-line, one per PICKLE: (1) ECU Grandma's eyes slide down and left / (2) whip across the room to the tree / (3) a low branch at the back / (4) Toby's hand parts the needles – a glint / (5) Toby's hand closes on the lime-green pickle, held up into the light, rim light + big glint, slight slow-mo, hard cut back to normal speed."
+  },
+  {
+   "id": "finally",
+   "beat": "finally",
+   "text": "I found it. Finally.",
+   "hl": [
+    "found",
+    "Finally."
+   ],
+   "see": "(1) 'I found it.': Toby holds the pickle up high, flat face; the family freezes, Sister's jaw drops, the dog sits up. (2) 'Finally.': Mom and Dad cheer, a little confetti (picture only, no sound), Grandma nods once."
+  },
+  {
+   "id": "present",
+   "beat": "present",
+   "text": "My extra present was pickles. I love pickles.",
+   "hl": [
+    "present",
+    "love"
+   ],
+   "see": "(1) 'My extra present was pickles.': Grandma hands Toby a wrapped box with the gold bow; he tears it open: a BIG plain glass JAR of pickles with a red bow (no label, no brand) – same jar as in 'train', but huge. (2) 'I love pickles.': Toby hugs the jar to his chest, eyes closed, deadpan; the pickle ornament still in his other hand."
+  },
+  {
+   "id": "refrain5",
+   "beat": "refrain5",
+   "text": "Pickle, pickle, pickle, pickle, pickle.",
+   "hl": [
+    "Pickle,"
+   ],
+   "see": "CELEBRATION. Five cuts, one per PICKLE, each a pickle lifted into the light with a glint: (1) Toby opens the jar, holds one up / (2) hands one to Dad (he checks it first, then crunches) / (3) one to Sister / (4) one to the cousin / (5) Toby crunches his own in slow-mo, glint, hard cut back. The dog wags; nobody feeds the dog pickles."
+  },
+  {
+   "id": "loop",
+   "beat": "loop",
+   "text": "Christmas morning, my family hides one pickle. I found it. I'm keeping it.",
+   "hl": [
+    "found",
+    "keeping"
+   ],
+   "see": "PAYOFF IMAGE (style bible 2 Dec): warm wide of the living room by the tree – Toby on the couch hugging the giant pickle jar, the lime-green pickle ornament now hanging from his red cap brim (rim light + glint), whole family around him in pajamas, the dog asleep at his feet, Grandma in her armchair with her mug and a calm knowing smile. Spoken 'pickle' pops as PICKLE! (engine). On 'I'm keeping it.': quick insert of Toby's flat face, the tiniest smirk. Hold the wide through the ~1.5 s wordless tail with the comment hook DOES YOUR FAMILY DO THE PICKLE? in the top third (same yellow overlay style as the hook). Loop whip to frame 0 (Toby's face in the tree) only in the last ~0.3 s."
+  }
+ ]
+}

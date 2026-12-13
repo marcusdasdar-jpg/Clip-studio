@@ -43,6 +43,9 @@ def _eyes(d, kind="dot", y=225, gap=100):
         elif kind == "side":    # both pupils slid to the viewer's right (side-eye, deadpan)
             d.rounded_rectangle([x - 30, y - 40, x + 30, y + 40], 26, fill=WHITE, outline=INK, width=10)
             d.rounded_rectangle([x + 2, y - 28, x + 26, y + 28], 12, fill=INK)
+        elif kind == "sideL":   # mirror of "side": both pupils slid to the viewer's LEFT (christmas-pickle, 13 Dec 2026)
+            d.rounded_rectangle([x - 30, y - 40, x + 30, y + 40], 26, fill=WHITE, outline=INK, width=10)
+            d.rounded_rectangle([x - 26, y - 28, x - 2, y + 28], 12, fill=INK)
         elif kind == "heart":
             d.polygon([(x, y + 30), (x - 32, y - 2), (x - 18, y - 26), (x, y - 12), (x + 18, y - 26), (x + 32, y - 2)], fill=RED)
 
@@ -124,6 +127,9 @@ FACES = {
     "sideeye": ("side", "flat", "line"),
     # 3 Dec 2026 (first-flake): deadpan tongue out (flat lids, flat brows, tongue over the lip)
     "tongue": ("flat", "flat", "tongue"),
+    # 13 Dec 2026 (christmas-pickle): Grandma's knowing eye-line - side-eye + knowing smirk (pupils to viewer's right / left)
+    "knowing": ("side", "smug", "smirk"),
+    "knowingL": ("sideL", "smug", "smirk"),
 }
 CHEEKS = ("puff", "sleeppuff")   # round cheek bulges (soft skin shading + outline arc), never a red face
 
