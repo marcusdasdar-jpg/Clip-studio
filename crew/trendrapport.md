@@ -27,7 +27,7 @@
 - **isbadning nytårsdag** er fravalgt af hensyn til sikkerheden (koldt vand og efterligning)
 - **"Dear Santa, I'm a size …"** og **"feeling the mog"** bruges ikke (se Advarsler)
 
-Dagens seks emner har 0 træffere som præmis: oppustelige havefigurer i blæst, bedstemors tog om juletræet, hundestøvler, fugletælling, lillesøster og midnat, og dyk-trinnet til winter formal.
+Dagens seks emner har 0 træffere som præmis. **Én undtagelse skal nævnes:** rapport #18 (9/12) sorterede "oppustelige havefigurer" fra som for tæt på *Air Mattress*. Jeg tager dem op igen, fordi vinklen er en anden: i *Air Mattress* puster Toby en madras op med åndedrag (HUFF), og den har et hul. I T109 er der ingen pust, intet hul og ingen madras. Konflikten er blæst mod vægt, og omkvædet er naboernes figurer, der lægger sig. Instruktøren afgør, om afstanden er stor nok. De seks emner er: oppustelige havefigurer i blæst, bedstemors tog om juletræet, hundestøvler, fugletælling, lillesøster og midnat, og dyk-trinnet til winter formal.
 
 **Mønster-tjek:**
 - Første linjer: ingen starter med "Every", ingen bruger "In this town", "while they're out partying" eller "I've trained since July".
@@ -123,7 +123,7 @@ Dagens seks emner har 0 træffere som præmis: oppustelige havefigurer i blæst,
 - *Hook 0–2 s:* daggry i vidvinkel over gaden: en række figurer ligger fladt på maven på plænerne. I midten står Tobys snemand oprejst med Toby klamret om foden, åbne øjne, fladt ansigt og rim på huen. Overlay: **"39 DOWN. 1 UP."**
 - *Post:* **ons. 16/12 kl. 15 ET** (dagen efter stormen), hvis T103 WHAP ikke gik ud 15/12. Ellers **tirs. 22/12 kl. 15 ET**.
 - *Sikkerhed:* ingen på tage, ingen fiflen med ledninger eller strøm (bøgerne er kun vægt), ingen figur flyver væk, og ingen væltede træer eller ledninger. Snemanden, der folder sig over Toby, er blød og komisk.
-- *Pas på:* ingen kendt figur. Snemanden må ikke have den kendte sang-snemands kendetegn (piberør, knapnæse og magisk hat sammen), og der er ingen film- eller tegneseriefigurer. *Christmas Lights* handlede om at pynte huset. Her handler det om at holde én figur oprejst mod vinden, og finalen er en sovende Toby, ikke "hele gaden pynter". T109 og T103 WHAP er begge blæst, så de må ikke ligge to dage i træk.
+- *Pas på:* ingen kendt figur. Snemanden må ikke have den kendte sang-snemands kendetegn (piberør, knapnæse og magisk hat sammen), og der er ingen film- eller tegneseriefigurer. *Christmas Lights* handlede om at pynte huset. Her handler det om at holde én figur oprejst mod vinden, og finalen er en sovende Toby, ikke "hele gaden pynter". *Air Mattress* handlede om at puste op: derfor må Toby aldrig puste, pumpe eller lappe noget i T109, og ingen figur må have et hul. T109 og T103 WHAP er begge blæst, så de må ikke ligge to dage i træk.
 
 **T110 CHUG – "Half speed"**
 - *Træner:* at få bedstemors gamle tog én hel omgang rundt om juletræet. Hvert **CHUG** er toget, der drøner afsted og flyver af i det samme sving ved gaverne.
@@ -144,7 +144,7 @@ Dagens seks emner har 0 træffere som præmis: oppustelige havefigurer i blæst,
 - *Fejl → twist → triumf:* på gåturen lægger hunden sig fladt på fortovet og nægter at rejse sig, og Toby bærer ham hele vejen rundt om blokken. "One walk. Zero steps. All me." → **Sister** sætter sig på hug med én støvle og en godbid (0,4 s pause): **"One boot. One treat."** → én støvle om dagen, og om lørdagen traver hunden i alle fire. Sidste CLOP: Toby og hunden går i takt forbi naboerne, og naboernes hunde følger efter.
 - *Payoff + hale:* en parade af hunde i farvede støvler på fortovet. Toby går forrest med fladt ansigt, og Sister giver godbidder. Ca. 1 s uden ord. Kommentar-krog: **"DOES YOUR DOG WEAR BOOTS?"**
 - *Hvorfor tidsrelevant:* januars kulde og salt på fortovene. Støvlerne er ægte potebeskyttelse, og Sisters råd er rigtigt (Adoptapet: start med én støvle og en godbid).
-- *Sæt (3, findes):* fortovet/gaden, køkkenet/gangen og verandaen. *Nyt:* en generisk klodshund (findes ikke i `engine3d/` endnu) og fire små støvler.
+- *Sæt (3, findes):* fortovet/gaden, køkkenet/gangen og verandaen. Hunden findes allerede (`Dog()` i `engine3d/blox.py`). *Nyt:* fire små støvler og en gå-animation med høje knæ.
 - *Hook 0–2 s:* hunden i fire røde støvler går som en robot med høje knæ hen ad fortovet, med Toby bagved i samme gang. Overlay: **"HE WALKS LIKE THIS NOW."**
 - *Post:* **lør. 9/1 kl. 11 ET** (første weekend efter ferien).
 - *Pas på:* *Penguin Walk* handler også om at gå mærkeligt i kulde, så de skal ligge mindst tre uger fra hinanden (det gør de). Hunden kommer aldrig til skade, slikker ikke salt og bliver aldrig tvunget. Ingen mærker på støvlerne.
@@ -227,6 +227,7 @@ Dagens seks emner har 0 træffere som præmis: oppustelige havefigurer i blæst,
 - **Mønster-risiko:**
   - T109 og T103 er begge blæst, så det er enten-eller i ugen 14.–16/12.
   - T109 og *Christmas Lights* er begge julepynt, så finalen i T109 må ikke blive "hele gaden pynter".
+  - T109 og *Air Mattress* har begge noget oppusteligt (rapport #18 fravalgte havefigurer af den grund), så ingen pust, pumpe eller hul i T109.
   - T110, T104 og T108 har alle en "for meget"-fejl, så de må aldrig ligge i samme uge.
   - T111 og *Penguin Walk* handler begge om at gå mærkeligt i kulde (tre ugers afstand er ok).
   - T112 må ikke blive "stå stille" som T104.
