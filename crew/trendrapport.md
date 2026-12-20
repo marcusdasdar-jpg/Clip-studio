@@ -10,25 +10,26 @@
 - **Vejret i juleugen (AccuWeather 17/12):** et uvejr rammer "more than half of the country". Der kommer sne i de nordlige Plains, Minnesota, Wisconsin og Michigan 22.–24/12, kraftig sne i Michigan 24.–25/12 og søeffekt-sne til og med 26/12. Juleaften kommer der regn og torden fra Golfkysten op langs østkysten, og i Nordvesten falder der kraftig nedbør 24.–26/12 med over 12 tommer sne i bjergene. **Alle 6 præmisser i dag foregår indendørs** og er derfor vejrsikre.
 - Stilbiblen gælder stadig: kanalnavnet er **TOBY'S CRAZY WORLD**, bedstemor er "Gandalf", Danseren er kun med, når han har en rolle, omkvædet råbes som anime-råb (katakana), og længden er 40–45 s (115–125 ord).
 
-**Brugte lydord:** alle fra rapport #27 + GUTTER, WAVE, SMOOTH, CATCH, HERE og SAG. **Nye i dag:** GRAB, HOWL, TIE, ERASE, PRESTO og AROUND. Jeg har tjekket dem alle som hele ord med store bogstaver mod hele `git log -p` for `crew/`, `clips/` og `design/`, og alle har 0 træffere.
-- Fravalgt: **KNOT** (lyder som NO, KNIT og KNOCK), **SQUEAL** (for tæt på SQUELCH og SQUEEZE), **POOF** (for tæt på PUFF), **SCRATCH** og **SCRIBBLE** (står i tidligere lister over brugte lydord), **TUCK** (for tæt på TUG og referencens "tuck"), **HOOP** (for tæt på HUP og HOP), **CLANK** (for tæt på CLANG og CLUNK) og **SPIN** (beat-navn i *Backyard Rink*).
-- Katakana til anime-råbet: GRAB グラブ · HOWL ハウル · TIE タイ · ERASE イレース · PRESTO プレスト · AROUND アラウンド.
+**Brugte lydord:** alle fra rapport #27 + GUTTER, WAVE, SMOOTH, CATCH, HERE og SAG. **Nye i dag:** GRAB, HOWL, YO, ERASE, PRESTO og AROUND. Jeg har tjekket dem alle som hele ord med store bogstaver mod hele `git log -p` for `crew/`, `clips/` og `design/`, og alle har 0 træffere.
+- Fravalgt: **KNOT** (lyder som NO, KNIT og KNOCK), **SQUEAL** (for tæt på SQUELCH og SQUEEZE), **POOF** (for tæt på PUFF), **SCRATCH** og **SCRIBBLE** (står i tidligere lister over brugte lydord), **TUCK** (for tæt på TUG og referencens "tuck"), **HOOP** (for tæt på HUP og HOP), **CLANK** (for tæt på CLANG og CLUNK) og **SPIN** (beat-navn i *Backyard Rink*) og **TIE** (præmissen er droppet, se nedenfor).
+- Katakana til anime-råbet: GRAB グラブ · HOWL ハウル · YO ヨー · ERASE イレース · PRESTO プレスト · AROUND アラウンド.
 
-**Emner der allerede er brugt (genbruges ikke):** T1–T144, A–H og de 16 klip. Jeg har trukket alle 144 tidligere præmis-linjer ud af git-historikken. Dagens seks emner har 0 træffere som præmis: kortspillet spoons, karaoke (kun nævnt én gang i en tre-regel), slipsknude ("necktie"), det forkerte årstal i januar, tryllesæt ("magic kit") og hula hoop.
+**Emner der allerede er brugt (genbruges ikke):** T1–T144, A–H og de 16 klip. Jeg har trukket alle 144 tidligere præmis-linjer ud af git-historikken. Dagens seks emner har 0 træffere som præmis: kortspillet spoons, karaoke (kun nævnt én gang i en tre-regel), yo-yo (kun nævnt én gang i en tre-regel i T2), det forkerte årstal i januar, tryllesæt ("magic kit") og hula hoop.
 - Kortspil med bedstemor findes som H1 (terninger og RATTLE). Spoons er et andet spil med en anden twist (se T145).
-- Fravalgt i dag: **et køleskab fyldt med rester, hvor døren ikke kan lukke** (for tæt på *Closet Shove*), **pickleball** (der var allerede tre sportsklip i går), **kælkning** (sneen er usikker, og emnet ligger tæt på T1), **tamales juleaften** (24/12 er optaget, og der er for kort tid) og **800 ulæste beskeder i gruppechatten** (der er allerede to telefonklip, T138 og T141).
+- Det forkerte årstal blev fravalgt i rapport #26, fordi det bedste lydord (SEVEN) var brugt, og der ikke var nogen ægte Gandalf-vending. Begge dele er løst nu: lydordet er ERASE, og vendingen er "Don't run ahead. Write today." (T148).
+- Fravalgt i dag: **et køleskab fyldt med rester, hvor døren ikke kan lukke** (for tæt på *Closet Shove*), **pickleball** (der var allerede tre sportsklip i går), **kælkning** (sneen er usikker, og emnet ligger tæt på T1), **tamales juleaften** (24/12 er optaget, og der er for kort tid) og **800 ulæste beskeder i gruppechatten** (der er allerede to telefonklip, T138 og T141) og **at binde slips til nytårsmiddagen** (rapport #24 fravalgte slips, fordi knude-billeder kan ligne noget, vi aldrig må vise, så T147 er skiftet til yo-yo).
 
 **Mønster-tjek:**
 - Første linjer: ingen starter med "Every", "Christmas gift:", "Grandma's house.", "New Year's Eve." eller "In this town". Én starter med et tal ("Eighty years old."), og én leger med formatets "regel" uden at kopiere det ("Grandma's rule for New Year's dinner: ties.").
-- **Bedstemor vender 4 af 6** (T145, T147, T148 og T150), og hun gør noget forskelligt med kroppen hver gang: hun viser skeen i ærmet, holder den tynde ende af slipset fast med to fingre, river et blad af kalenderen og lægger det i hans hånd, og hun vipper selv frem og tilbage med ringen. **T146 vendes af Sister** (hun drejer højttaleren og ikke Toby, så det ikke gentager T143), og **T149 af Jay**.
+- **Bedstemor vender 4 af 6** (T145, T147, T148 og T150), og hun gør noget forskelligt med kroppen hver gang: hun viser skeen i ærmet, tager yo-yoen af hans finger og lader den hænge, river et blad af kalenderen og lægger det i hans hånd, og hun vipper selv frem og tilbage med ringen. **T146 vendes af Sister** (hun drejer højttaleren og ikke Toby, så det ikke gentager T143), og **T149 af Jay**.
 - **Kun én "kig"-vending i dag (T149).** T139 (pilene) og T143 (skærmen) fra i går er også kig-vendinger, så der skal helst kun laves én af dem pr. uge.
-- **Tobys fejl varierer:** T145 annoncerer for højt, T146 peger mikrofonen mod højttaleren, T147 bevæger begge ender, T148 løber foran (overtræning), T149 stirrer på sin skjulte hånd, og T150 drejer hofterne i cirkler.
+- **Tobys fejl varierer:** T145 annoncerer for højt, T146 peger mikrofonen mod højttaleren, T147 kaster og hiver hårdere, T148 løber foran (overtræning), T149 stirrer på sin skjulte hånd, og T150 drejer hofterne i cirkler.
 
 ### Nyt siden i går (kort)
 1. **Virlo (data 19/12):** "In this town … except me" er *Peaking* igen (1.590 skabere). "While they're out partying btw" er stadig arkiveret.
    - *Brug:* skabelonen virker stadig. Tobys egne første linjer er den rigtige vej.
 2. **Virlo, "Roblox Storytelling"-agenten (data til 3/12, hentet 20/12):** 2.600 videoer med 2,6 mia. visninger. Det største tema er "In This Town/World"-fortællinger (82 videoer). Rådene er en hook inden for 3–5 s med en "umulig regel", social konflikt inden for 5 s og en kommentar-opfordring til sidst.
-   - *Brug:* vores frame 0 viser allerede én mod mange (12 spillere mod 11 skeer, 6 mænd og 0 knuder). Vi beholder loopet i stedet for cliffhangere, men kommentar-krogen er vigtig.
+   - *Brug:* vores frame 0 viser allerede én mod mange (12 spillere mod 11 skeer, og 9 sange mod 9 hyl). Vi beholder loopet i stedet for cliffhangere, men kommentar-krogen er vigtig.
 3. **NFL juledag (SI):** tre kampe kl. 13, 16.30 og 20.15 ET.
    - *Brug:* kun baggrund. T128 poster kl. 11 ET før første kamp.
 4. **Uvejret i juleugen (AccuWeather 17/12):** se konteksten ovenfor.
@@ -37,8 +38,8 @@
    - *Brug:* T145 GRAB.
 6. **Mikrofon-hyl (Shure og Yamaha):** *"Feedback happens when the sound from the speakers makes it back into the microphone."* Peg aldrig mikrofonen direkte mod en højttaler, og hold højttaleren foran mikrofonen og vendt mod publikum.
    - *Brug:* T146 HOWL.
-7. **Slipsknuden four-in-hand (Wikipedia og The Tie Bar):** den brede ende bevæger sig, og den smalle ende ligger stille.
-   - *Brug:* T147 TIE.
+7. **Yo-yo (Gentry Stein og HowStuffWorks):** en responsiv yo-yo *"return[s] automatically when you tug the string"*. Hvis den ikke gør, er problemet kast, snorstramning eller opsætning, ikke for lidt kraft. Hvis snoren er snoet, så tag løkken af fingeren og lad yo-yoen hænge, så snoren snor sig ud.
+   - *Brug:* T147 YO.
 8. **Hula hoop (Gopher Sport og SheKnows):** *"your hips don't actually move in a circle"*. Hofterne går frem og tilbage i linje med fødderne, og man står med den ene fod foran den anden.
    - *Brug:* T150 AROUND.
 9. **Afledning i tryllekunst (MasterClass og Scientific American):** *"where you look determines where your audience looks"*. Kæmp mod trangen til at tjekke din skjulte hånd.
@@ -56,9 +57,9 @@
 | lør. 26/12 | Kwanzaa begynder (kun respektfuld baggrund). Søeffekt-sne. Store familie-spilleaftener | **⭐ T145 GRAB (11 ET)** (T115 NYA og T135 ZEST går i backlog) |
 | søn. 27/12 | Julegaverne bliver vist frem | T121 PEDAL, T141 SMOOTH *eller* **T149 PRESTO** (11 ET) |
 | man. 28/12 | Byggesættene bliver bygget | **T133 OW (15 ET)** |
-| tirs. 29/12 | Ferie-udflugter indendørs | T139 GUTTER, T119 NOODLE *eller* T129 HOVER (15 ET) |
+| tirs. 29/12 | Ferie-udflugter indendørs. Julegaverne bliver prøvet af | T139 GUTTER, T119 NOODLE, T129 HOVER *eller* **T147 YO** (15 ET) |
 | ons. 30/12 | Første kvartfinale. Skiferie | **T134 PIZZA (15 ET)** |
-| tors. 31/12 | Nytårsaften. Der er pyntet op til middag | **T147 TIE** *eller* T122 DROP, T93 BOOM eller T137 MUMBLE (11 ET) |
+| tors. 31/12 | Nytårsaften | T122 DROP, T93 BOOM *eller* T137 MUMBLE (11 ET) |
 | fre. 1/1 | Nytårsdag med tre kvartfinaler | **⭐ T140 WAVE (11 ET)** |
 | lør. 2/1 | Sidste ferieweekend. Familie-karaoke | **T146 HOWL** *eller* T138 WRONG, T90 DONE eller T144 SAG (11 ET) |
 | søn. 3/1 | Aftenen før skolestart | T116 SNOOZE (11 ET) |
@@ -83,7 +84,7 @@
 | **T145 ⭐** | "Family game night. Twelve players. Eleven spoons. I'm always the twelfth." | **GRAB** | 4 | 4 | 5 | 5 | **18** |
 | T148 | "First day back. My whole class writes last year on everything. Not me. I practiced all break." | **ERASE** | 5 | 5 | 4 | 3 | **17** |
 | T146 | "Our family got a karaoke machine. Everybody gets a song. I get a noise." | **HOWL** | 4 | 4 | 5 | 4 | **17** |
-| T147 | "Grandma's rule for New Year's dinner: ties. Six men in my family. Zero knots." | **TIE** | 3 | 4 | 4 | 4 | **15** |
+| T147 | "Jay's yo-yo comes back every time. Mine goes down and lives there." | **YO** | 4 | 3 | 4 | 4 | **15** |
 | T149 | "My new magic kit has two hundred tricks. My family has seen every one. Before it happens." | **PRESTO** | 4 | 3 | 4 | 4 | **15** |
 | T150 | "Eighty years old. Grandma hula hoops through a whole song. I last one second." | **AROUND** | 3 | 2 | 5 | 5 | **15** |
 
@@ -133,19 +134,20 @@
 - *Post:* **lør. 2/1 kl. 11 ET**. Hvis T137 MUMBLE (også sang) går ud 31/12, så post søn. 27/12 i stedet.
 - *Pas på:* **ingen rigtig sang, melodi eller sangtekst.** Toby synger et ordløst "laa", og skærmen viser kun en generisk bølge. Intet karaoke-mærke. **Selve hylet i lydsporet skal være kort og blødt**, for et rigtigt skingert feedback-hyl får folk til at swipe væk. Anime-råbet bærer joken. Ingen får ondt for alvor (hænderne for ørerne er komik), og vinduerne dirrer, men går ikke i stykker.
 
-**T147 TIE – "The thin end never moves"**
-- *Træner:* at binde et slips til bedstemors nytårsmiddag. Hendes regel er slips ved bordet, men ingen af de seks mænd i familien kan binde et. Toby har øvet i ugevis og vikler begge ender rundt på én gang. Hvert **TIE** er Toby, der trækker til og står med en knude på størrelse med et kålhoved midt på brystet (låst kamera i gangens spejl, og anime-råbet タイ!).
-- *Plant (frame 0):* bedstemors gang med spejlet. Seks mænd (far, onkler og kusiner) står i række med hver deres håbløse knude, og forrest står Toby med en kæmpe kugle-knude og et alvorligt ansigt.
-- *Fast vending:* **"Both ends. Full power."** Til sidst: "One end. No power."
-- *Tre-regel:* "I practiced on Dad's tie. The curtains. A garden hose." Efterlinje: "The hose came to dinner."
-- *Fejl → twist → triumf:* kl. 19 sidder alle seks mænd ved bordet med kæmpe knuder, og Tobys er den største. "Ninety tries. Ninety blobs." → bedstemor, der bandt Grandpas slips hver morgen i fyrre år, holder den tynde ende fast mellem to fingre (0,4 s pause): **"The thin end never moves."** → Toby holder den tynde ende stille og lader kun den brede ende arbejde, og knuden glider pænt op. Sidste TIE: han binder alle seks mænds slips, ét efter ét, i hurtige klip, og til sidst også Jays.
-- *Payoff + hale:* familiebillede ved nytårsbordet med seks pæne slips og bedstemor i midten. Toby har fladt ansigt og en perfekt knude. Ca. 1 s uden ord. Kommentar-krog: **"CAN YOU TIE A TIE?"**
-- *Hvorfor tidsrelevant:* nytårsaftensmiddag med pynt, og mange teenagere skal binde et slips selv for første gang til middage og vinterfester. Rådet er ægte: i four-in-hand-knuden bevæger kun den brede ende sig (Wikipedia og The Tie Bar).
-- *Hvorfor det er Toby:* han bruger kraft på begge ender, men det handler om at holde én ting stille.
-- *Sæt (2, findes):* bedstemors gang med spejl og spisestuen. *Nyt:* slips i klare farver uden mærke.
-- *Hook 0–2 s:* rækken af seks mænd i spejlet med kugle-knuder. Første TIE ved ca. 1,4 s. Overlay: **"6 MEN. 0 KNOTS."**
-- *Post:* **tors. 31/12 kl. 11 ET** (Instruktøren vælger mellem T147, T122, T93 og T137). Ellers backlog til en vinterfest i januar.
-- *Pas på:* **intet slips må sidde stramt om halsen, og der må ikke være kvælnings-gags.** Knuderne er store og sidder løst på brystet. Ingen alkohol på bordet (æblemost og kakao). Ingen mærker på slips eller tøj.
+**T147 YO – "Let it hang"**
+- *Træner:* at få sin nye yo-yo (julegaven) til at komme tilbage. Jays kommer op hver gang. Toby kaster hårdere og hårdere og hiver i snoren, men snoren er snoet stram som en gammel telefonledning, og yo-yoen ligger bare og snurrer på gulvet. Hvert **YO** er Toby, der kaster med fuld kraft og råber, mens yo-yoen lander dødt på gulvet og snoren krøller sig sammen som en fjeder (låst kamera i gulvhøjde ved yo-yoen, og anime-råbet ヨー!).
+- *Plant (frame 0):* verandaen. Jays yo-yo går pænt op og ned i hans hånd, og ved siden af ham står Toby med svedbånd og et ekstremt alvorligt ansigt. Hans yo-yo ligger på gulvet med snoren krøllet sammen.
+- *Fast vending:* **"Harder."** Til sidst: "Hang."
+- *Tre-regel:* "I threw it at breakfast. In the bath. In my sleep." Efterlinje: "In my sleep, it came back."
+- *Fejl → twist → triumf (én linje):* Toby kaster så hårdt, at snoren vikler sig løst om hans arme og ben som en mumie. "Six days. Zero returns." → bedstemor tager løkken af hans finger og lader yo-yoen hænge fra sin hånd. Den drejer langsomt, og snoren snor sig ud og bliver lige (0,4 s pause): **"Let it hang."** → Toby venter, til snoren er helt lige, sætter løkken på igen, kaster blødt og lige og giver et lille ryk, og yo-yoen hopper op i hans hånd. Sidste YO: Toby, Jay og bedstemor går med yo-yoerne i takt på verandaen.
+- *Payoff + hale:* tre yo-yoer går op og ned i takt. Bedstemor smiler vidende, og Toby har fladt ansigt med svedbåndet. Ca. 1 s uden ord. Kommentar-krog: **"CAN YOU DO A YO-YO TRICK?"**
+- *Loop:* "Jay's yo-yo comes back every time. So does mine."
+- *Hvorfor tidsrelevant:* yo-yoen er en klassisk strømpe- og julegave i den skærmfri, nostalgiske gave-bølge (se rapport #24), og ugen efter jul bliver gaverne prøvet. Rådet er ægte: en snoet snor retter man ved at tage løkken af fingeren og lade yo-yoen hænge, og et lille ryk får en responsiv yo-yo tilbage. Mere kraft hjælper ikke (Gentry Stein og HowStuffWorks).
+- *Hvorfor det er Toby:* han bruger mere kraft, men løsningen er at lade den være et øjeblik.
+- *Sæt (2, findes):* verandaen og gaden (*Penguin Walk*/*Christmas Lights*) og Tobys værelse til tre-reglen. *Nyt:* yo-yoer i klare farver med en snor (en kurve, der kan krølle) og et svedbånd.
+- *Hook 0–2 s:* Jays yo-yo går op og ned, og Tobys ligger død på gulvet. Første YO ved ca. 1,3 s. Overlay: **"6 DAYS. 0 RETURNS."**
+- *Post:* **tirs. 29/12 kl. 15 ET.** T119 NOODLE, T129 HOVER og T147 er alle "julegaven driller", så Instruktøren vælger kun én. Ellers søn. 3/1.
+- *Pas på:* **snoren kommer aldrig om halsen.** Mumie-viklingen sidder løst om arme og ben. Yo-yoen rammer ingen og intet vindue. Intet yo-yo-mærke og ingen kendt trick-skabers navn.
 
 **T149 PRESTO – "You keep looking at your sleeve"**
 - *Træner:* at få en mønt til at forsvinde med sit nye tryllesæt. Hver gang stirrer han på sin skjulte hånd, så hele publikum kigger samme sted hen. Hvert **PRESTO** er Toby, der slår ud med hånden og råber, mens hele familien i sofaen peger på hans venstre ærme på samme tid (låst kamera på familien, og anime-råbet プレスト!).
@@ -185,30 +187,30 @@
 7. **Vinduet er godt:** lør. 26/12 kl. 11 ET, dagen efter jul, når de store familie-aftener begynder. Hvis den ikke kan nås, virker den uændret 2.–3/1.
 
 **Top 3 i dag:** ⭐T145 GRAB (18, 26/12) · T148 ERASE (17, 4/1) · T146 HOWL (17, 2/1).
-**Produktionsrækkefølge (forslag):** T104 FLOMP (20/12) → T109 SPLOOT (21/12) → T118 WAAH (22/12) → T127 PEEL (23/12) → T128 TUG (25/12) → **⭐T145 GRAB (26/12)** → T121 PEDAL, T141 SMOOTH *eller* T149 PRESTO (27/12) → **T133 OW (28/12)** → T139 GUTTER (29/12) → T134 PIZZA (30/12) → T147 TIE *eller* T122 DROP (31/12) → **⭐T140 WAVE (1/1)** → T146 HOWL (2/1) → **T148 ERASE (4/1)**. Instruktøren beslutter. Hvis der kun er tid til tre nye klip mellem jul og nytår, skal det være T145, T133 og T140.
+**Produktionsrækkefølge (forslag):** T104 FLOMP (20/12) → T109 SPLOOT (21/12) → T118 WAAH (22/12) → T127 PEEL (23/12) → T128 TUG (25/12) → **⭐T145 GRAB (26/12)** → T121 PEDAL, T141 SMOOTH *eller* T149 PRESTO (27/12) → **T133 OW (28/12)** → T139 GUTTER *eller* T147 YO (29/12) → T134 PIZZA (30/12) → T122 DROP (31/12) → **⭐T140 WAVE (1/1)** → T146 HOWL (2/1) → **T148 ERASE (4/1)**. Instruktøren beslutter. Hvis der kun er tid til tre nye klip mellem jul og nytår, skal det være T145, T133 og T140.
 
 ### Stil-signaler
 - **Skabelonen lever, og den lever længe:** "In this town … except me" er *Peaking* igen (Virlo 19/12) efter *Fading* dagen før. Tallene svinger, men formatet "verden + undtagelsen på 2 s" holder. Vi bruger det med Tobys egne ord og leger med formatets "regel" (T147 "Grandma's rule …"), uden at kopiere linjen.
 - **Konflikt inden for 5 s og en kommentar-krog til sidst** er de to ting, Virlos Roblox-historie-agent fremhæver. Vores frame 0 med én mod mange klarer det første, og krogen ("LOUD GRABBER OR SNEAKY GRABBER?") skal være et valg mellem to, så det er let at svare.
-- **Låst kamera i omkvædet:** ovenfra på bordet (T145), ovenfra på pulten (T148), bag Toby mod højttaleren (T146), i spejlet (T147), på familien i sofaen (T149) og fra siden med hele figuren (T150). Gentagelsen er joken, og den femte gang bryder mønsteret.
-- **Twisten er et ægte, lille trick:** sig det ikke højt, skriv dagens dato, syng mod publikum og ikke mod højttaleren, hold den tynde ende stille, se hvor du vil have dem til at se, og frem-tilbage i stedet for rundt. Seeren kan bruge rådet samme dag, og det er vores forsvar mod "inauthentic content".
+- **Låst kamera i omkvædet:** ovenfra på bordet (T145), ovenfra på pulten (T148), bag Toby mod højttaleren (T146), i gulvhøjde ved yo-yoen (T147), på familien i sofaen (T149) og fra siden med hele figuren (T150). Gentagelsen er joken, og den femte gang bryder mønsteret.
+- **Twisten er et ægte, lille trick:** sig det ikke højt, skriv dagens dato, syng mod publikum og ikke mod højttaleren, lad den hænge, se hvor du vil have dem til at se, og frem-tilbage i stedet for rundt. Seeren kan bruge rådet samme dag, og det er vores forsvar mod "inauthentic content".
 - **Stille triumf er en ny farve:** T145 (stille ske) og T146 (synge for de andre) slutter på ro i stedet for på et stort brag. Det giver variation efter mange "stor finale"-klip.
-- **Anime-råb:** GRAB er kort og desperat, HOWL er langt og hylende (blødt i lydsporet), TIE er stramt og bestemt, ERASE er hvæsende og hurtigt, PRESTO er teatralsk, og AROUND er svimlende og langt.
+- **Anime-råb:** GRAB er kort og desperat, HOWL er langt og hylende (blødt i lydsporet), YO er kort og selvsikkert (og forkert), ERASE er hvæsende og hurtigt, PRESTO er teatralsk, og AROUND er svimlende og langt.
 
 ### Advarsler
 - **Ingen brands, rigtige steder eller personer:**
   - T145: intet kortmærke, kun en generisk kortbagside.
   - T146: ingen rigtig sang, melodi eller sangtekst, og intet karaoke-mærke.
-  - T147: ingen mærker på slips eller tøj.
+  - T147: intet yo-yo-mærke og ingen kendt trick-skaber.
   - T148: intet skolenavn eller logo.
   - T149: ingen kendt tryllekunstner og intet tryllesæt-mærke.
   - T150: intet fitness-mærke.
   - NFL-hold, ligaen, bowl-navne og spillet fra Virlos liste nævnes aldrig.
-- **Ingen kopierede linjer:** ingen "huss", "In this town", "In my hood", "while they're out partying" eller "The cat is fine"-agtige efterlinjer i manus. T147 har bevidst ingen trin-remse som referencens "Fold, fold, tuck, roll".
+- **Ingen kopierede linjer:** ingen "huss", "In this town", "In my hood", "while they're out partying" eller "The cat is fine"-agtige efterlinjer i manus. Ingen af præmisserne har en trin-remse som referencens "Fold, fold, tuck, roll".
 - **Advertiser-venligt og sikkert:**
   - T145: der spilles ikke om penge, ingen bliver ramt, og ingen gafler i spillet.
   - T146: ingen skinger lyd i lydsporet, og intet går i stykker.
-  - T147: intet stramt om halsen og ingen kvælnings-gags. Ingen alkohol.
+  - T147: snoren aldrig om halsen, og yo-yoen rammer ingen.
   - T148: ingen ydmygelse af elever eller lærer.
   - T149: ingen ild, knive eller farlige tricks.
   - T150: stiv, komisk hofte-animation og hele figuren i billedet.
@@ -216,8 +218,9 @@
   - T145 og T104 FLOMP er begge familiespil. 20/12 og 26/12 giver 6 dage imellem, og det er ok.
   - T146 og T137 MUMBLE handler begge om at synge. Lav ikke begge på 31/12 og 2/1, så flyt T146 til 27/12, hvis T137 vælges.
   - T149 er en kig-vending ligesom T139 og T143. Lav kun én pr. uge.
+  - T147 YO, T119 NOODLE og T129 HOVER er alle "julegaven driller". Lav kun én af dem 29/12.
   - T148 og T136 SKID foregår begge i skolen i første skoleuge (4/1 og 6/1). Rummene er forskellige (klasselokale og gymnastiksal), så det er ok.
-  - Bedstemors spisestue og stue er med i T145, T146, T147 og T150, og den er også brugt i mange tidligere. Varier lyset (aften, nytår og weekend-dag) og kameravinklen, så det ikke ser ud som samme klip.
+  - Bedstemors spisestue og stue er med i T145, T146 og T150, og den er også brugt i mange tidligere. Varier lyset (aften, nytår og weekend-dag) og kameravinklen, så det ikke ser ud som samme klip.
 - **Usikre tal og kilder:**
   - Virlos status skifter fra dag til dag (*Fading* 18/12 og *Peaking* 19/12), og tallene er ikke uafhængigt tjekket.
   - Vejrudsigten er fra 17/12 og *"remains subject to significant changes"*.
@@ -226,7 +229,7 @@
   - Skoledatoerne er fra rapport #24–#26.
 - **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #24 (16/12) er fjernet. Den ligger i git-historikken.
 
-**Kilder:** [Virlo – TikTok trends of December 2026 (data 19/12)](https://virlo.ai/trends/2026-12) · [Virlo – Roblox Storytelling-agent (data til 3/12)](https://virlo.ai/agents/roblox-storytelling-cg2spb) · [Sports Illustrated – NFL Christmas Day schedule 2026](https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch) · [RusTourismNews/AccuWeather – Major Christmas storm could disrupt travel (17/12)](https://www.rustourismnews.com/2026/12/17/major-christmas-storm-could-disrupt-travel-across-the-united-states/) · [AccuWeather – Christmas 2026 could be one of the least snowy in more than 20 years](https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130) · [GameRules – Spoons rules](https://gamerules.com/rules/spoons-rules/) · [GameOnFamily – How to play spoons](https://gameonfamily.com/how-to-play-spoons/) · [Shure – How to control feedback in a sound system](https://www.shure.com/en-us/insights/how-to-control-feedback-in-a-sound-system/) · [Yamaha – How to fight feedback, part 1](https://hub.yamaha.com/proaudio/pa-how-to/how-to-fight-feedback-part-1) · [Wikipedia – Four-in-hand knot](https://en.wikipedia.org/wiki/Four-in-hand_knot) · [The Tie Bar – How to tie a four-in-hand](https://www.thetiebar.com/how-to-tie/four-in-hand) · [Gopher Sport – Hula hoop tips, tricks and games](https://blog.gophersport.com/hula-hoop-tips-tricks-and-games-to-play-interactive/) · [SheKnows – Beginner hula hoop moves](https://www.sheknows.com/health-and-wellness/articles/1046147/beginner-hula-hoop-moves-to-try/) · [MasterClass – What is misdirection in magic](https://www.masterclass.com/articles/what-is-misdirection-in-magic-learn-about-types-of-misdirection-used-in-magic-and-5-tips-for-using-misdirection) · [Scientific American – Magic and the brain](https://www.scientificamerican.com/article/magic-and-the-brain/) · Skoledatoer, Kwanzaa, Quitter's Day, college-football-slutspillet og T121–T144-kilderne: se rapport #25–#27 nedenfor.
+**Kilder:** [Virlo – TikTok trends of December 2026 (data 19/12)](https://virlo.ai/trends/2026-12) · [Virlo – Roblox Storytelling-agent (data til 3/12)](https://virlo.ai/agents/roblox-storytelling-cg2spb) · [Sports Illustrated – NFL Christmas Day schedule 2026](https://www.si.com/nfl/nfl-christmas-day-schedule-2026-teams-times-how-to-watch) · [RusTourismNews/AccuWeather – Major Christmas storm could disrupt travel (17/12)](https://www.rustourismnews.com/2026/12/17/major-christmas-storm-could-disrupt-travel-across-the-united-states/) · [AccuWeather – Christmas 2026 could be one of the least snowy in more than 20 years](https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130) · [GameRules – Spoons rules](https://gamerules.com/rules/spoons-rules/) · [GameOnFamily – How to play spoons](https://gameonfamily.com/how-to-play-spoons/) · [Shure – How to control feedback in a sound system](https://www.shure.com/en-us/insights/how-to-control-feedback-in-a-sound-system/) · [Yamaha – How to fight feedback, part 1](https://hub.yamaha.com/proaudio/pa-how-to/how-to-fight-feedback-part-1) · [Gentry Stein – Why won't my yo-yo come back?](https://gentrystein.com/blogs/yoyochampion-blog/why-won-t-my-yo-yo-come-back-common-causes-and-easy-fixes) · [HowStuffWorks – Yo-yo basics](https://entertainment.howstuffworks.com/yo-yo-basics.htm/printable) · [Gopher Sport – Hula hoop tips, tricks and games](https://blog.gophersport.com/hula-hoop-tips-tricks-and-games-to-play-interactive/) · [SheKnows – Beginner hula hoop moves](https://www.sheknows.com/health-and-wellness/articles/1046147/beginner-hula-hoop-moves-to-try/) · [MasterClass – What is misdirection in magic](https://www.masterclass.com/articles/what-is-misdirection-in-magic-learn-about-types-of-misdirection-used-in-magic-and-5-tips-for-using-misdirection) · [Scientific American – Magic and the brain](https://www.scientificamerican.com/article/magic-and-the-brain/) · Skoledatoer, Kwanzaa, Quitter's Day, college-football-slutspillet og T121–T144-kilderne: se rapport #25–#27 nedenfor.
 
 ---
 ## 19. dec. 2026 (lørdag) – Idéspejder-rapport #27: præmisser til Toby (T139–T144)
