@@ -6,34 +6,34 @@
 *Kontekst siden rapport #29 (21/12):*
 - **Der er stadig ingen nye klip-commits siden 13/12** (*Christmas Pickle*). Køen er fuld, og budgettet er højst ca. 8 renders om måneden. **Kalenderen er en ønskeliste, ikke en plan.** Rækkefølgen fra i går gælder stadig for julen: **⭐T151 LAVA (27/12)**, T145 GRAB og T140 WAVE (1/1). Dagens seks præmisser er lavet til **januar**, hvor køen er tyndest efter skolestart.
 - **Formatet topper nu:** Virlo (data 22/12) viser "In this town everybody goes out partying except me" som ***Peaking*** (1.830 videoer, 1.604 skabere, nr. 2 i december). I går var den *Rising*. Der er to nye varianter: "In This Town Everyone Plays [et kendt spil] Except Me" og "**In This Town Roblox Story**" (kun navne, ingen tal). Det bekræfter, at klods-looket hører til formatet. Når en trend topper, falder den typisk igen. **I januar skal Tobys første linjer derfor bære sig selv**, også uden "except me"-genkendelsen (se Stil-signaler).
-- **Vejret er vådt, ikke hvidt.** FOX Weather (opdateret 21/12): snestorm i Plains og Midwest 22.–23/12, måske den varmeste juleaften nogensinde i øst, og derefter temperaturer *"25 to 30 degrees below average"* i Rockies og Plains. Severe Weather Europe (19/12) venter, at varmen vender tilbage til hele landet hen over nytår. FOX (15/12): modellerne *"hint at a weakening polar vortex in January"*, men en Super El Niño gør vinteren rekordvarm de fleste steder indtil nu, og *"how much cold air could be felt … is unknown"*. **Konklusion:** januar ligner regn, sjap og korte kuldeperioder. Derfor handler dagens præmisser om våde sko, duggede ruder, tørre læber og indendørs aftener. Kun T160 kræver ægte kulde, og den er en joker.
+- **Vejret er vådt, ikke hvidt.** FOX Weather (opdateret 21/12): snestorm i Plains og Midwest 22.–23/12, måske den varmeste juleaften nogensinde i øst, og derefter temperaturer *"25 to 30 degrees below average"* i Rockies og Plains. Severe Weather Europe (19/12) venter, at varmen vender tilbage til hele landet hen over nytår. FOX (15/12): modellerne *"hint at a weakening polar vortex in January"*, men en Super El Niño gør vinteren rekordvarm de fleste steder indtil nu, og *"how much cold air could be felt … is unknown"*. **Konklusion:** januar ligner regn, sjap og korte kuldeperioder. Derfor handler dagens præmisser om vinterjakker, duggede ruder, tør luft og indendørs aftener med popcorn og sodavand. Kun T160 kræver ægte kulde, og den er en joker.
 - **Biografen:** *Avengers: Doomsday* og *Dune: Part Three* gav den bedste weekend nogensinde i amerikanske biografer (BoxOfficePro 20/12: $365M og $78M). Alle teenagere går i biografen i ferien, og popcorn er overalt. **Vi nævner aldrig filmene.** Vi bruger kun følelsen "filmaften" (T159).
 - Stilbiblen gælder stadig: kanalen hedder **TOBY'S CRAZY WORLD**, bedstemor er "Gandalf" (hun viser vejen, men gør aldrig arbejdet for ham), Danseren er kun med, når han har en rolle, omkvædet er et anime-råb (katakana), og længden er 40–45 s (115–125 ord).
 
-**Brugte lydord:** alle fra rapport #29 + LAVA, SALSA, CHECK, SORRY, PINK og HIGHLIGHT. **Nye i dag:** SOGGY, BRICK, SMOKE, PERCENT, OUCH og FOG. Jeg har tjekket dem alle som hele ord med store bogstaver mod hele `git log -p` for `crew/`, `clips/` og `design/`, og alle har 0 træffere.
-- Fravalgt: **DARK** (står i en hook i store bogstaver: "WHOLE STREET DARK."), **LOW** (står i en kommentar i scene-koden), **SWISH** (16 træffere), **SQUISH** og **DRIP** (har træffere og ligger for tæt på SQUELCH), **CHARGE** og **BATTERY** (har træffere), **FREEZE** (T126) og **POP** (har træffere).
-- Katakana til anime-råbet: SOGGY ソギー · BRICK ブリック · SMOKE スモーク · PERCENT パーセント · OUCH アウチ · FOG フォグ.
+**Brugte lydord:** alle fra rapport #29 + LAVA, SALSA, CHECK, SORRY, PINK og HIGHLIGHT. **Nye i dag:** JAM, FIZZ, SMOKE, PERCENT, OUCH og FOG. Jeg har tjekket dem alle som hele ord med store bogstaver mod hele `git log -p` for `crew/`, `clips/` og `design/`, og alle har 0 træffere.
+- Fravalgt: **SOGGY** og **BRICK** (lydordene var rene, men præmisserne faldt i tjekket, se nedenfor), **DARK** (står i en hook i store bogstaver: "WHOLE STREET DARK."), **LOW** (står i en kommentar i scene-koden), **SWISH** (16 træffere), **SQUISH** og **DRIP** (har træffere og ligger for tæt på SQUELCH), **CHARGE** og **BATTERY** (har træffere), **FREEZE** (T126) og **POP** (har træffere).
+- Katakana til anime-råbet: JAM ジャム · FIZZ フィズ · SMOKE スモーク · PERCENT パーセント · OUCH アウチ · FOG フォグ.
 
-**Emner der allerede er brugt (genbruges ikke):** T1–T156, A–H og de 16 klip. Jeg har trukket alle tidligere præmis-linjer ud af git-historikken. Dagens seks emner har 0 træffere som præmis: våde sneakers, frikast, popcorn, en telefon, der dør i kulden, tørre læber og en dugget forrude.
-- Tjekket og fravalgt, fordi de allerede er brugt: **frosne sæbebobler** (T106 PIP), **papir-snefnug** (T124 SQUARE), **puslespil** (T88 THERE), **jonglering** (T142 CATCH), **at blive vågen til midnat** (T113 NOD), **handsker** (T85 LEFT, og lag-på-lag er klippet *Eleven Coats*), **æg** (T59 CRACK), **pandekager** (T117 STICK) og **taknemmeligheds-kort** (T72 MWAH).
-- Fravalgt af andre grunde: **snørebånd, der går op** (Berkeley-studiet fra 2017 viser, at *begge* knuder går op, når man går, så tricket "slå sløjfen den anden vej" kan ikke bære en twist), **"brain freeze" med is** (lav tidsrelevans, og "spis hurtigst" kan efterlignes), **at spinde en basketball på fingeren** (svagere end frikastet) og **"Piggyback flip"** (Virlo *Rising*, men farligt at efterligne).
+**Emner der allerede er brugt (genbruges ikke):** T1–T156, A–H og de 16 klip. Jeg har trukket alle tidligere præmis-linjer ud af git-historikken. Dagens seks emner har 0 træffere som præmis: en lynlås, der sidder fast, en sodavandsdåse, der sprøjter, popcorn, en telefon, der dør i kulden, tørre læber og en dugget forrude.
+- Tjekket og fravalgt, fordi de allerede er brugt: **frosne sæbebobler** (T106 PIP), **papir-snefnug** (T124 SQUARE), **puslespil** (T88 THERE), **jonglering** (T142 CATCH), **at blive vågen til midnat** (T113 NOD), **handsker** (T85 LEFT, og lag-på-lag er klippet *Eleven Coats*), **æg** (T59 CRACK), **pandekager** (T117 STICK) og **taknemmeligheds-kort** (T72 MWAH), **underhånds-frikast / "granny shot"** (T24 BONK "I shoot like a grandma", og rapport #27 fravalgte den af samme grund) og **våde hvide sneakers i regnvejr** (T57 HOP, som rapport #29 også nævnte). De to sidste skrev jeg først som T157 og T158 i dag, men de faldt i det sidste tjek og er skiftet ud.
+- Fravalgt af andre grunde: **snørebånd, der går op** (Berkeley-studiet fra 2017 viser, at *begge* knuder går op, når man går, så tricket "slå sløjfen den anden vej" kan ikke bære en twist), **"brain freeze" med is** (lav tidsrelevans, og "spis hurtigst" kan efterlignes), **at spinde en basketball på fingeren** (for tæt på T24 BONK og T143 HERE) og **"Piggyback flip"** (Virlo *Rising*, men farligt at efterligne).
 
 **Mønster-tjek:**
-- Første linjer: ingen starter med "Every", "In this town", "Grandma's house." eller "New Year's Eve.". To starter med en tidsangivelse ("First week back.", "Twelve movie nights …"), én med et sted og en temperatur ("Bus stop."), én med "Free throws.", én med "People think …" og én med "I got …".
-- **Bedstemor vender 4 af 6** (T157, T158, T161 og T162), og hun gør noget forskelligt med kroppen hver gang: hun krøller avispapir og propper det helt ned i snuden på én sko, hun skyder et frikast underhånds mellem knæene, hun holder en læbepomade op og trykker sine egne læber sammen, og hun peger fra bagsædet på knappen med snefnugget. **T159 vendes af Sister**, der lytter og holder to fingre op. **T160 vendes af Jay**, der trækker en varm telefon op fra inderlommen. Danseren er ikke med i dag.
-- **Tobys fejl varierer:** T157 tørrer på radiatoren, T158 skyder hårdere, T159 venter på det sidste majskorn, T160 bærer flere powerbanks, T161 slikker mere, og T162 tørrer med ærmet og skruer op for varmen. Fire af seks er stadig "mere er ikke bedre". **T158 og T160 bryder mønsteret:** i T158 handler det om stolthed (granny-skuddet ser pinligt ud), og i T160 om *hvor* telefonen er, ikke hvor meget.
+- Første linjer: ingen starter med "Every", "In this town", "Grandma's house." eller "New Year's Eve.". To starter med en tidsangivelse ("First cold week.", "Twelve movie nights …"), én med et sted og en temperatur ("Bus stop."), én med en fest ("Football party …"), én med "People think …" og én med "I got …".
+- **Bedstemor vender 4 af 6** (T157, T158, T161 og T162), og hun gør noget forskelligt med kroppen hver gang: hun gnider en blyant op og ned ad lynlåsen, hun stiller sin egen dåse på bordet og folder hænderne, hun holder en læbepomade op og trykker sine egne læber sammen, og hun peger fra bagsædet på knappen med snefnugget. **T159 vendes af Sister**, der lytter og holder to fingre op. **T160 vendes af Jay**, der trækker en varm telefon op fra inderlommen. Danseren er ikke med i dag.
+- **Tobys fejl varierer:** T157 hiver hårdere, T158 banker hårdere, T159 venter på det sidste majskorn, T160 bærer flere powerbanks, T161 slikker mere, og T162 tørrer med ærmet og skruer op for varmen. Fem af seks er "mere er ikke bedre". Det er kanalens kerne, men twistene er seks forskellige ægte tricks. **T160 bryder mønsteret:** den handler om *hvor* telefonen er, ikke hvor meget. Instruktøren bør stadig skifte med T140 WAVE og T143 HERE, som har andre buer.
 
 ### Nyt siden i går (kort)
 1. **Virlo (data 22/12):** "partying except me" er *Peaking* (1.830 videoer, 1.604 skabere). Nye varianter uden tal: "Everyone Plays [kendt spil] Except Me" og "In This Town Roblox Story". "While they're out partying btw" er stadig arkiveret.
    - *Brug:* formatet er på toppen nu. I januar skal første linje virke på egen hånd: et absurd billede og et tal inden for 2 s.
 2. **FOX Weather (opd. 21/12), Severe Weather Europe (19/12) og FOX (15/12):** se konteksten ovenfor.
-   - *Brug:* "vådt og sjappet" i stedet for "sne" i januar. T157 og T162 passer til netop det vejr.
+   - *Brug:* "vådt og fugtigt" i stedet for "sne" i januar. T162 (duggede ruder) og T161 (tør luft indenfor) passer til netop det vejr.
 3. **BoxOfficePro (20/12):** bedste biografweekend nogensinde.
    - *Brug:* filmaften og popcorn (T159), uden at nævne filmene.
-4. **Våde sko (Nike, "The 2 best ways to dry your shoes"):** *"Crumple up the newspaper … stuff the newspaper all the way into the toe of the shoe"*, og *"you may need to replace the newspapers a few times"*. Om varme: *"High heat can also damage the glue"*, og tørretumbleren kan få skoene til at *"shrink"*.
-   - *Brug:* T157 SOGGY (kilden er kun til rapporten, og der er intet mærke i klippet).
-5. **Underhånds-frikast (Discover Magazine, fysikprofessor Peter Brancazio og Tom Steiger, University of Washington):** en højere bue giver *"a much smaller window"* for overhånd, mens underhånd giver mere bue og backspin, der *"freeze[s] the ball at the rim"*. Det er også mere stabilt, *"because you're holding the ball with both hands."* NOVA (PBS) og Indiana Public Media siger det samme.
-   - *Brug:* ⭐T158 BRICK. Ingen rigtig spiller nævnes.
+4. **Lynlåsen, der sidder fast (Bob Vila og Nike):** *"Rubbing a pencil over the front and back sides of the zipper's teeth should ease the friction"*, for grafit er *"a fantastic dry lubricant"*. Man skal trække langsomt og *"not … pull too hard"*, og man skal tjekke, om stof sidder fast i tænderne.
+   - *Brug:* T157 JAM (kilderne er kun til rapporten, og der er intet mærke i klippet).
+5. **Sodavandsdåsen, der sprøjter (Live Science og Mental Floss):** i et forsøg med 1.031 dåser (et preprint fra 2019, med øl) gjorde det ingen forskel at banke på dåsen. Live Science: lad en rystet dåse stå et par minutter, så boblerne kan gå op, og åbn den langsomt. Mental Floss: *"the best plan of attack is to let the drink sit for a bit."*
+   - *Brug:* ⭐T158 FIZZ (kun sodavand i klippet).
 6. **Popcorn (Tasting Table og Whirlpools produkthjælp):** *"stop your microwave once there are between two to three seconds per pop."* Popcorn-knappen på ovnen brænder dem tit, fordi den ikke kan måle fugt.
    - *Brug:* T159 SMOKE.
 7. **Telefoner i kulde (CBS Minnesota og AccuWeather):** batteriets kemiske reaktion går langsommere i kulde, og en telefon, der slukker, er måske kun "kold død" og kommer tilbage, når den bliver varm. AccuWeather: telefoner bør ikke være under *"32 degrees"* (°F), og man skal holde den i en lomme, så kropsvarmen holder den varm.
@@ -60,18 +60,18 @@
 | lør. 2/1 | Sidste ferieweekend. Fester og karaoke | T146 HOWL *eller* T152 SALSA (11 ET) |
 | søn. 3/1 | Aftenen før skolestart: alle vasker tøj | **T155 PINK (11 ET)** |
 | man. 4/1 | Skolestart mange steder. Alle skriver det forkerte årstal | **T148 ERASE (15 ET)** |
-| tirs. 5/1 | Første regn- og sjapdag i skolen. Houston starter | **T157 SOGGY (15 ET)** (T78 FIT, T130 SCRAMBLE og T69 GONG går i backlog) |
+| tirs. 5/1 | Første kolde jakke-morgen ved bussen. Houston starter | **T157 JAM (15 ET)** (T78 FIT, T130 SCRAMBLE og T69 GONG går i backlog) |
 | ons. 6/1 | Første idrætstimer efter ferien | **T136 SKID (15 ET)** |
-| tors. 7/1 | Første skoleuge. Skolernes basketball-kampe starter igen | **⭐ T158 BRICK (15 ET)** (T64 CHUNK går i backlog) |
+| tors. 7/1 | Første skoleuge | T64 CHUNK (15 ET) |
 | fre. 8/1 | Quitter's Day (nytårsforsætterne dør) | T142 CATCH, T132 STEP *eller* T70 THWAP (15 ET) |
-| lør. 9/1 | Kolde weekend-aftener indendørs. Filmaften | **T159 SMOKE (11 ET)** *eller* T153 CHECK |
-| søn. 10/1 | Sidste runde i fodboldens grundspil | T126 FREEZE *eller* T153 CHECK (11 ET) |
+| lør. 9/1 | Kolde weekend-dage indendørs | T123 SLURP, T144 SAG, T150 AROUND *eller* **T153 CHECK** (11 ET) |
+| søn. 10/1 | **Sidste runde i fodboldens grundspil: sofa-fester** | **⭐ T158 FIZZ (11 ET)** (T126 FREEZE går i backlog) |
 | man. 11/1 | LA starter efter ferien. Tør luft fra radiatorerne | **T161 OUCH (15 ET)** *eller* T91 CRINK |
 | tirs. 12/1 | Basketball-sæsonen er i gang | **T143 HERE** *eller* T114 DIP (15 ET) |
 | ons. 13/1 | Midt i januar. **Joker:** hvis polarhvirvlen sender kulde ned | **T160 PERCENT (15 ET)** morgenen efter, at kulden er varslet. Ellers T124 SQUARE eller T111 CLOP |
 | tors. 14/1 | Første semifinale | T131 SQUELCH (15 ET) |
 | fre. 15/1 | Anden semifinale. Langweekenden begynder | T150 AROUND *eller* T139 GUTTER, hvis de ikke er gået ud |
-| lør. 16/1 | Langweekend. Øvekørsel og læseweekend | T149 PRESTO *eller* T162 FOG, hvis den ikke er gået ud |
+| lør. 16/1 | Langweekend. Filmaften og øvekørsel | **T159 SMOKE (11 ET)** *eller* T162 FOG, hvis den ikke er gået ud |
 | søn. 17/1 | Læseweekend: finals 19.–29/1 mange steder | **T156 HIGHLIGHT (11 ET)** |
 | man. 18/1 | MLK Day (fridag, kun respektfuld baggrund, ingen joke om dagen) | Ingen upload foreslået. T156 kan flyttes hertil kl. 15 ET |
 | tirs. 19/1 | Finals begynder mange steder | T160 PERCENT, hvis kulden er kommet. Ellers T161 OUCH, hvis den ikke er gået ud |
@@ -79,56 +79,56 @@
 ### 6 præmisser til Toby (T157–T162)
 | # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
 |---|---|---|---|---|---|---|---|
-| **T158 ⭐** | "Free throws. My whole team makes them. Mine are bricks. Forty in a row." | **BRICK** | 5 | 4 | 5 | 5 | **19** |
-| T157 | "First week back. Everybody's sneakers dry overnight. Mine are still a pond." | **SOGGY** | 4 | 4 | 4 | 5 | **17** |
+| **T158 ⭐** | "Football party at our house. Every can opens with a click. Mine opens like a fire hose." | **FIZZ** | 5 | 4 | 5 | 5 | **19** |
+| T157 | "First cold week. Everybody zips up and goes. I've been half inside my coat since Tuesday." | **JAM** | 4 | 4 | 5 | 5 | **18** |
 | T162 | "I got my learner's permit over break. Dad's windshield stays clear. Mine turns into a cloud." | **FOG** | 4 | 4 | 4 | 5 | **17** |
 | T161 | "People think I never smile because I'm serious. It's not personality. It's my lips." | **OUCH** | 4 | 4 | 5 | 4 | **17** |
 | T159 | "Twelve movie nights this break. My family's popcorn comes out white. Mine comes out charcoal." | **SMOKE** | 4 | 4 | 4 | 5 | **17** |
 | T160 | "Bus stop. Nine degrees. Every phone survives. Mine dies at sixty-three percent." | **PERCENT** | 4 | 3 | 3 | 4 | **14** |
 
-**T158 ⭐ BRICK – "Shoot it like a granny"**
-- *Træner:* frikast til skolens første kamp efter ferien. Toby skyder tusind skud hver aften i indkørslen, hårdere og hårdere, med perfekt overhånds-form fra en plakat. Bolden rammer ringen som en mursten hver eneste gang. Hvert **BRICK** er bolden, der banker ind i ringen, så hele kurven ryster og bolden flyver væk (låst kamera under kurven, der kigger op på Tobys alvorlige ansigt ved straffekastlinjen, og anime-råbet ブリック!).
-- *Plant (frame 0):* skolens gymnastiksal. Hele holdet står i en række, og bag hver spiller hænger en grøn flueben-skærm. Bag Toby står en klods-mur af røde mursten, der vokser med en sten for hvert skud. Toby holder bolden med et ekstremt alvorligt ansigt.
-- *Fast vending:* **"Harder. Higher. Prouder."** Til sidst: "Lower. Softer. Granny."
-- *Tre-regel:* "I hit the backboard. The ceiling. Coach's coffee." Efterlinje: "Coach switched to a lid."
-- *Fejl → twist → triumf (én linje):* skuddene bliver hårdere, og muren bag ham bliver højere, til den når loftet. "Forty shots. Forty bricks. One wall." → i indkørslen tager bedstemor (Gandalf) bolden, holder den med begge hænder mellem knæene og skyder et blødt, højt underhånds-skud, der går rent i (0,4 s pause): **"Shoot it like a granny."** Toby: "…You *are* a granny." → til kampen skyder Toby underhånds. Hallen bliver helt stille, og så går bolden rent ind. Sidste BRICK: Jay griner af ham og skyder sit eget frikast overhånds, og det er Jays bold, der banker ind i ringen.
-- *Payoff + hale:* hele salen jubler, og muren bag Toby falder sammen til en lille trappe, som han står på. Bedstemor sidder på tilskuerpladserne og smiler vidende, og Toby har fladt ansigt med bolden under armen. Ca. 1 s uden ord. Kommentar-krog: **"WOULD YOU SHOOT GRANNY STYLE?"**
-- *Loop:* "Free throws. My whole team makes them. Now I do too. Granny style."
-- *Hvorfor tidsrelevant:* skolernes basketball-sæson kører fra december til marts, og kampene starter igen i første skoleuge. "Granny-skuddet" er en klassisk debat, som teenagere kender. Fysikken er ægte: højere bue og backspin, og bolden "fryser" på ringen (Discover Magazine, NOVA/PBS og Indiana Public Media).
-- *Hvorfor det er Toby:* han vil se cool ud og har trænet hårdere. Løsningen ser pinlig ud og virker. "Except me"-energien vender: til sidst er han den eneste, der skyder sådan, og den eneste, der rammer.
-- *Lore:* bedstemor er bogstaveligt talt "granny". Det er stilbibelens Gandalf-rolle som ordspil, og hun viser det med sit eget skud uden at skyde for ham til kampen. Jay er payoff. Danseren er ikke med.
-- *Sæt (2, findes delvist):* indkørslen ved Tobys hus med en kurv over garagen (huset findes) og skolens gymnastiksal (*Penguin Walk* eller *School Christmas*-skolen, ellers en ny hal med kurv og tilskuerpladser). *Nyt:* en kurv med net, en basketball uden logo og klods-muren, der vokser.
-- *Hook 0–2 s:* mursten-muren bag Toby og grønne flueben bag alle de andre. Første BRICK ved ca. 1,3 s. Overlay: **"40 SHOTS. 40 BRICKS."**
-- *Post:* **tors. 7/1 kl. 15 ET.** Den virker til og med februar, så den kan også bruges 12/1, hvis T143 HERE bliver lavet først. Hold 3 dage mellem T158 og T143, fordi begge handler om basketball.
-- *Pas på:* **intet liga-, hold- eller skomærke.** Ingen rigtig spiller nævnes eller vises, heller ikke ham, der er kendt for granny-skuddet. Kilderne nævner ham, men han er ikke med i klippet. Trænerens kaffe vælter ikke ud over nogen, kun låget bliver ramt. Ingen hån mod bedstemor: hun er den sejeste i salen.
+**T158 ⭐ FIZZ – "Let it sit"**
+- *Træner:* at være familiens "drinks guy" til fodbold-søndagen. Toby løber med fyrre dåser i rygsækken fra garagen til stuen, og så banker han på hver dåse, før han åbner den, fordi "alle ved, at det virker". Han banker hårdere og hårdere, med en ske og til sidst med en trommerulle. Hver dåse sprøjter som en brandslange. Hvert **FIZZ** er en dåse, der åbner med et sprøjt lige op i Tobys ansigt, mens han står helt stille (låst kamera i brysthøjde over for Toby, og anime-råbet フィズ!).
+- *Plant (frame 0):* stuen til fodbold-søndag. Hele familien sidder tør i sofaen og åbner deres dåser med et lille "klik". Midt i billedet står Toby drivvåd i en hvid sprøjt-søjle af sodavand, med en ske i den ene hånd og et ekstremt alvorligt ansigt.
+- *Fast vending:* **"Tap, tap, tap."** Til sidst: "Wait, wait, wait."
+- *Tre-regel:* "I tapped the top. The sides. The fridge." Efterlinje: "The fridge was fine. It wasn't the fridge."
+- *Fejl → twist → triumf (én linje):* jo hårdere han banker, jo højere sprøjter det, og til sidst rammer det loftslampen. "Forty cans. Forty taps each. One sticky ceiling." → bedstemor (Gandalf) tager én dåse fra hans rygsæk, stiller den på bordet, folder hænderne og venter med et lille smil, mens uret på væggen tikker (0,4 s pause): **"Tapping does nothing. Let it sit."** → Toby stiller alle dåserne på række og venter. Han åbner den første langsomt med et lille "psst", og den er helt rolig. Sidste FIZZ: Jay kommer løbende ind med sin egen dåse, banker hårdt på den tre gange og sprøjter sig selv i ansigtet.
+- *Payoff + hale:* familien skåler med rolige dåser, og dåserne står i en lang række på bordet og "hviler". Jay er drivvåd, bedstemor smiler vidende, og Toby har fladt ansigt med et viskestykke på skulderen. Ca. 1 s uden ord. Kommentar-krog: **"DO YOU STILL TAP YOUR CAN?"**
+- *Loop:* "Football party at our house. Every can opens with a click. Now mine do too."
+- *Hvorfor tidsrelevant:* fodbold-søndagene i januar (sidste runde i grundspillet søn. 10/1 og slutspillet bagefter) er de største sofa-fester i amerikanske familier, og alle har prøvet en dåse, der sprøjter. At banke på dåsen er en myte, som næsten alle tror på: i et forsøg med 1.031 dåser gjorde det ingen forskel, og det, der virker, er at lade dåsen stå et par minutter og åbne den langsomt (Live Science). Mental Floss siger det samme: *"let the drink sit for a bit."*
+- *Hvorfor det er Toby:* han tror, mere banken er løsningen. Løsningen er at gøre ingenting.
+- *Lore:* bedstemor (Gandalf, med sin egen dåse og foldede hænder) og Jay som payoff. Danseren er ikke med.
+- *Sæt (1–2, findes):* stuen (*Christmas Pickle*-stuen med et tv, der kun viser et grønt felt) og evt. garagen til løbeturen. *Nyt:* sodavandsdåser uden mærke i klare farver, en sprøjt-søjle (enkel partikel- eller rør-form) og et viskestykke.
+- *Hook 0–2 s:* familien klikker tørt, og Toby står i sprøjt-søjlen. Første FIZZ ved ca. 1,2 s. Overlay: **"40 CANS. 40 EXPLOSIONS."**
+- *Post:* **søn. 10/1 kl. 11 ET**, før kampene (T126 FREEZE, som også er en fodbold-søndag, går i backlog). Klippet virker på alle fodbold-søndage til og med finalen i februar.
+- *Pas på:* **ingen øl og ingen alkohol** (forsøget brugte øl, men det står kun i rapporten). Intet sodavands- eller holdmærke, ingen rigtige hold på tv'et og intet liga-logo. Sprøjtet er sodavand og ikke farligt: ingen dåse eksploderer, ingen rammes i øjnene, og ingen ryster dåser mod andre med vilje. Ingen trommeskeer mod nogen.
 
-**T157 SOGGY – "Paper drinks it"**
-- *Træner:* at holde sine nye hvide julesneakers perfekte i den første uge efter ferien, i regn og sjap. Toby tørrer dem hurtigere og hurtigere: på radiatoren, under hårtørreren og foran ventilatoren på fuld styrke. De krymper, bliver krøllede, og sålen begynder at klappe som en mund. Hvert **SOGGY** er Tobys skridt på skolegangen, hvor vandet sprøjter ud af skoen som fra en svamp (låst kamera i gulvhøjde, der kigger op ad gangen, og anime-råbet ソギー!).
-- *Plant (frame 0):* skolegangen. Alle elever går på tørre, hvide sko, og der er et spor af vandpytter bag præcis én person. Det er Toby, der står med et ekstremt alvorligt ansigt, mens det drypper fra hans sokker.
-- *Fast vending:* **"More heat."** Til sidst: "No heat."
-- *Tre-regel:* "I tried the heater. The hair dryer. Dad's car vents." Efterlinje: "Dad's car smells like shoe now."
-- *Fejl → twist → triumf (én linje):* hver morgen er skoene mere krympede og stadig våde. "Five mornings. Five puddles. One flapping sole." → bedstemor krøller roligt avispapir sammen, propper det helt ned i snuden på den ene sko og rækker ham resten af avisen (0,4 s pause): **"Paper drinks it. Change it at bedtime."** Toby kigger på avisen: "What is this?" Bedstemor: "A newspaper." → Toby propper den anden sko selv, skifter papiret før han går i seng, og om morgenen er skoene tørre. Sidste SOGGY: Jay hopper med vilje ned i den største vandpyt, og Toby rækker ham stille en krøllet side avis.
-- *Payoff + hale:* skolegangen med tørre fodspor og Toby i hvide sko. Jay står med avis i begge sko, og bedstemor læser avisen derhjemme og smiler vidende. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"HOW DO YOU DRY YOUR SHOES?"**
-- *Loop:* "First week back. Everybody's sneakers dry overnight. Mine too. Thanks to a newspaper."
-- *Hvorfor tidsrelevant:* nye sko er en af de mest almindelige julegaver, og første skoleuge (4.–8/1) bliver våd og sjappet i år på grund af Super El Niño (FOX). Rådet er ægte: krøllet avispapir helt ned i snuden og nyt papir, når det er vådt, mens høj varme kan skade limen og få skoene til at krympe (Nike, "best way to dry shoes").
-- *Hvorfor det er Toby:* han tror, mere varme er hurtigere. Løsningen er papir og ingen varme.
-- *Lore:* bedstemor (Gandalf, med avisen) og Jay som payoff. "What is this?" om avisen er en mild generations-joke, hvor bedstemor vinder.
-- *Sæt (2, findes):* skolegangen (*School Christmas*) og Tobys værelse eller bedstemors køkken. *Nyt:* hvide sneakers uden logo, en klappende sål, vandpytter og en avis uden rigtig avisnavn.
-- *Hook 0–2 s:* sporet af vandpytter bag kun Toby. Første SOGGY ved ca. 1,2 s. Overlay: **"WHOLE SCHOOL: DRY. ME: POND."**
-- *Post:* **tirs. 5/1 kl. 15 ET.** Den virker hele januar, når det regner.
-- *Pas på:* **intet skomærke og intet rigtigt avisnavn.** Ingen sko i ovnen eller mikrobølgeovnen, og der er ingen ild. Radiatoren er kun en grå klods, og hårtørreren rører ikke vand. Glat gulv: Toby glider ikke og falder ikke. Den klappende sål er komik, ikke en skade.
+**T157 JAM – "Pencil, not muscle"**
+- *Træner:* at være først på bussen i den første kolde skoleuge. Alle lyner jakken og går, men Tobys lynlås sidder fast halvvejs. Han hiver hårdere og hårdere, og til sidst sidder han fast *inde i* jakken hele dagen. Han spiser frokost gennem kraven og rækker hånden op i timen gennem et ærmehul. Hvert **JAM** er Toby, der hiver i lynlåsen med hele kroppen, mens den ikke flytter sig (låst kamera tæt på lynlåsen under hans hage, og anime-råbet ジャム!).
+- *Plant (frame 0):* busstoppestedet om morgenen. Alle børn står med lynede jakker, og Toby står med jakken trukket halvt op over hovedet som en skildpadde. Kun hans øjne og et ekstremt alvorligt ansigt kigger ud.
+- *Fast vending:* **"Harder pull."** Til sidst: "Softer pull." ("Harder." er brugt i T147, og "Stronger grip." i T152, så ordlyden er bevidst anderledes.)
+- *Tre-regel:* "I pulled it at the bus stop. In math. At lunch." Efterlinje: "Lunch was soup. Through the collar."
+- *Fejl → twist → triumf (én linje):* lynlåsen sidder fast i fem morgener, og til sidst sidder han fast i jakken til idrætstimen. "Five mornings. Zero zips. One very warm gym class." → bedstemor tager en blyant fra køkkenbordet, gnider den langsomt op og ned ad lynlåsens tænder og rækker ham blyanten (0,4 s pause): **"Pencil, not muscle. Slow."** → Toby gnider selv blyanten på den anden side og trækker roligt, og lynlåsen glider hele vejen op i ét ryk. Sidste JAM: Sister sidder fast i sin lille jakke ved busstoppestedet, og Toby gnider stille blyanten på hendes lynlås.
+- *Payoff + hale:* bussen kommer, og Toby er den første, der stiger på med jakken lynet. Sister står ved siden af ham med lynet jakke og blyanten i hånden, og bedstemor vinker vidende fra vinduet. Toby har fladt ansigt med blyanten bag øret. Ca. 1 s uden ord. Kommentar-krog: **"WHAT'S YOUR STUCK ZIPPER STORY?"**
+- *Loop:* "First cold week. Everybody zips up and goes. Me too. With a pencil."
+- *Hvorfor tidsrelevant:* første skoleuge efter ferien (4.–8/1) er jakke-morgener ved busstoppestedet, og vinterjakkens lynlås sidder fast for alle på et tidspunkt. Rådet er ægte: grafit fra en blyant er et tørt smøremiddel, man gnider på begge sider af tænderne, og man skal trække langsomt og ikke for hårdt (Bob Vila). Nike siger det samme.
+- *Hvorfor det er Toby:* han tror, mere kraft er løsningen. Løsningen er en blyant og ro.
+- *Lore:* bedstemor (Gandalf, med blyanten) og Sister som payoff. Danseren er ikke med. *Eleven Coats* (T7 PUFF) handlede om at have mange jakker på. Her handler det om én lynlås, og jakken er en anden farve.
+- *Sæt (2, findes):* busstoppestedet ved Tobys hus og bedstemors køkken. Skolegangen eller kantinen (*School Christmas*) kan bruges til tre-reglen. *Nyt:* en jakke med en lynlås (en tandet stribe og en skyder) og en blyant.
+- *Hook 0–2 s:* alle med lynede jakker, og Toby som en skildpadde. Første JAM ved ca. 1,3 s. Overlay: **"EVERYONE: ZIPPED. ME: TRAPPED."**
+- *Post:* **tirs. 5/1 kl. 15 ET.** Den virker hele januar og februar på kolde morgener.
+- *Pas på:* **intet jakke- eller lynlåsmærke.** Toby får aldrig lynlåsen i huden og kommer aldrig til skade, og han kan altid trække vejret i jakken. Kraven er åben ved munden. Ingen saks, og ingen klipper jakken op.
 
 **T162 FOG – "The cold button too"**
 - *Træner:* den perfekte første øvetur med far i indkørslen. Toby har læst hele kørebogen tre gange og kan alle reglerne udenad, men bilen kommer aldrig ud af indkørslen. Forruden dugger til, så snart han trækker vejret, fordi han er nervøs og trækker vejret meget. Han tørrer med ærmet, skruer varmen helt op og prøver at holde vejret. Hvert **FOG** er forruden, der bliver helt hvid på et sekund (låst kamera på motorhjelmen, der kigger ind gennem ruden på Tobys alvorlige ansigt, og anime-råbet フォグ!).
 - *Plant (frame 0):* indkørslen om morgenen. Fars side af forruden er klar, og Tobys side er en helt hvid sky. I skyen ses kun et lille kigge-hul og Tobys alvorlige øjne. Begge har sikkerhedsselen på.
 - *Fast vending:* **"Ten and two. Mirrors. Breathe."** Til sidst: "Ten and two. Mirrors. Button."
 - *Tre-regel:* "I wiped it with my sleeve. My hat. Dad's tie." Efterlinje: "Dad has a meeting. With streaks."
-- *Fejl → twist → triumf (én linje):* hver gang han tørrer, dugger den mere til, og til sidst er alle ruder hvide. "Six tries. Six clouds. Zero feet." → bedstemor læner sig frem fra bagsædet og peger roligt på knappen med det lille snefnug (0,4 s pause): **"Heat and the cold button. Together. It dries the air."** → Toby trykker selv på knappen, slukker for "recirkulering" og ser ruden blive klar fra bunden og op. Bilen ruller fire meter ned ad indkørslen, og far klapper. Sidste FOG: Jay sidder på bagsædet, puster på sideruden og tegner en smiley.
+- *Fejl → twist → triumf (én linje):* hver gang han tørrer, dugger den mere til, og til sidst er alle ruder hvide. "Six tries. Six clouds. Zero feet." → bedstemor læner sig frem fra bagsædet og peger roligt på knappen med det lille snefnug (0,4 s pause): **"Heat and the cold button. Together. It dries the air."** → Toby trykker selv på knappen, slukker for "recirkulering" og ser ruden blive klar fra bunden og op. Bilen ruller fire meter ned ad indkørslen, og far klapper. Sidste FOG: Sister sidder i sin autostol på bagsædet, puster på sideruden og tegner en smiley.
 - *Payoff + hale:* forruden er helt klar, og bilen står fire meter længere nede ad indkørslen. Far jubler med armene oppe, og bedstemor smiler vidende på bagsædet. Toby har fladt ansigt og hænderne på rattet. Ca. 1 s uden ord. Kommentar-krog: **"WHO TAUGHT YOU THE DEFOG TRICK?"**
 - *Loop:* "I got my learner's permit over break. Dad's windshield stays clear. Now mine does too."
 - *Hvorfor tidsrelevant:* mange 15–16-årige øvekører med deres forældre i juleferien, og januar er højsæson for duggede ruder, fordi det er fugtigt og koldt i år. Rådet er ægte: AC'en sammen med varmen og ingen recirkulering (AAA Club Alliance), fordi AC'en tørrer luften (Family Handyman).
 - *Hvorfor det er Toby:* han kan alle reglerne udenad, men det, der stopper ham, er hans eget åndedræt. Løsningen er én knap.
-- *Lore:* bedstemor (Gandalf, peger fra bagsædet) og far. Jay er payoff. T15 BUMP ("I'm still parking") handlede også om kørsel, men om at parkere. Det her handler om ruden, og bilen kører kun ned ad indkørslen.
+- *Lore:* bedstemor (Gandalf, peger fra bagsædet) og far. Sister er payoff. T15 BUMP ("I'm still parking") handlede også om kørsel, men om at parkere. Det her handler om ruden, og bilen kører kun ned ad indkørslen.
 - *Sæt (2):* Tobys indkørsel (huset findes) og en bil set indefra. *Nyt:* en klods-bil uden mærke med instrumentbræt, rat og en knap med et snefnug, og et dug-materiale på ruden, der kan fade ind og ud.
 - *Hook 0–2 s:* fars klare halvdel af ruden og Tobys hvide sky. Første FOG ved ca. 1,3 s. Overlay: **"DAD'S SIDE: CLEAR. MINE: CLOUD."**
 - *Post:* **tirs. 29/12 kl. 15 ET** eller lør. 16/1 kl. 11 ET.
@@ -163,7 +163,7 @@
 - *Lore:* Sister er twisten (bedstemor hviler i dag), og Jay er payoff. Danseren er ikke med.
 - *Sæt (2, findes):* stuen og køkkenet (fra T151 eller *Christmas Pickle*). *Nyt:* en popcorn-pose uden mærke, sorte og hvide popcorn og en grå røgsky.
 - *Hook 0–2 s:* familiens hvide skåle og Tobys sorte skål i en grå sky. Første SMOKE ved ca. 1,3 s. Overlay: **"THEIRS: WHITE. MINE: CHARCOAL."**
-- *Post:* **lør. 9/1 kl. 11 ET.** Hold mindst 10 dage efter T151 LAVA (27/12), fordi begge foregår ved mikrobølgeovnen. Brug en anden vinkel: i T151 er kameraet inde i ovnen, og i T159 er det fra sofaen.
+- *Post:* **lør. 16/1 kl. 11 ET** (filmaften i langweekenden), ellers lør. 9/1. Læg den ikke i samme weekend som T158 FIZZ (begge er snack-klip). Hold mindst 10 dage efter T151 LAVA (27/12), fordi begge foregår ved mikrobølgeovnen. Brug en anden vinkel: i T151 er kameraet inde i ovnen, og i T159 er det fra sofaen.
 - *Pas på:* **ingen flammer og ingen ild,** kun en grå sky og en røgalarm, der bipper. Ingen popcorn- eller ovnmærke, og ingen rigtig film på tv'et (kun et blåt lys). Intet metal i ovnen. Ingen nævner filmene fra biograferne.
 
 **T160 PERCENT – "Inside pocket" (joker til en kuldebølge)**
@@ -171,66 +171,69 @@
 - *Plant (frame 0):* busstoppestedet ved daggry. Alle børn kigger på lysende skærme, og der er frost på skiltet. Toby står med en sort skærm, tre powerbanks om halsen og et ekstremt alvorligt ansigt.
 - *Fast vending:* **"More power."** Til sidst: "More pocket."
 - *Tre-regel:* "I brought three chargers. Two batteries. Dad's car battery." Efterlinje: "Dad walked to work."
-- *Fejl → twist → triumf (én linje):* jo flere batterier, jo hurtigere ser telefonen ud til at dø. "Five mornings. Five dead phones. Zero dead batteries." → Jay trækker en varm telefon op fra sin inderlomme og putter Tobys telefon ind i Tobys egen inderlomme (0,4 s pause): **"Phones get cold, bro. Keep it on you."** → telefonen vågner ved kropsvarmen, og næste morgen står der 63 %, når bussen kommer. Sidste PERCENT: Sister viser stolt sin telefon-legetøj, der også er "død", og Toby putter den ind i sin lomme for hende.
+- *Fejl → twist → triumf (én linje):* jo flere batterier, jo hurtigere ser telefonen ud til at dø. "Five mornings. Five dead phones. Zero dead batteries." → Jay trækker en varm telefon op fra sin inderlomme og putter Tobys telefon ind i Tobys egen inderlomme (0,4 s pause): **"Phones get cold, bro. Keep it on you."** → telefonen vågner ved kropsvarmen, og næste morgen står der 63 %, når bussen kommer. Sidste PERCENT: fars telefon dør på vej ud til bilen, og Toby putter den stille ind i fars inderlomme.
 - *Payoff + hale:* bussen kommer, og Toby stiger på med 63 %. De tre powerbanks hænger på busstoppestedets skilt. Jay giver ham en knyttet næve, og Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"WHAT PERCENT DOES YOUR PHONE DIE AT?"**
 - *Hvorfor tidsrelevant:* *kun hvis der kommer en kuldebølge.* FOX (15/12) ser tegn på en svækket polarhvirvel i januar, men Super El Niño gør det usikkert. Rådet er ægte: batteriets kemi bliver langsom i kulden, og telefonen bør holdes i en lomme, hvor kropsvarmen holder den varm (CBS Minnesota og AccuWeather).
 - *Hvorfor det er Toby:* han tror, at mere strøm er løsningen. Løsningen er varme.
-- *Lore:* Jay er twisten (han er den kloge her), og Sister er payoff. Bedstemor er ikke med.
+- *Lore:* Jay er twisten (han er den kloge her), og far er payoff. Bedstemor er ikke med.
 - *Sæt (1, findes delvist):* busstoppestedet (fra *Eleven Coats*, hvis det findes der, ellers et skilt og et fortov foran Tobys hus). *Nyt:* et batteri-ikon i klodser, tre powerbanks og en telefon uden mærke.
 - *Hook 0–2 s:* alle skærme lyser, og Tobys er sort. Første PERCENT ved ca. 1,4 s. Overlay: **"63% → DEAD."**
 - *Post:* **først når der er varslet kulde (under 32 °F) i den nordlige del af USA.** Postes morgenen efter kl. 15 ET. Hvis kulden ikke kommer i januar, så gem den til februar.
 - *Pas på:* **intet telefon- eller operatørmærke.** Ingen bilbatteri-joke i billedet, den siges kun. Ingen frostskader, og Toby har handsker på til sidst. Lav ikke klippet uden en ægte kuldebølge, for så falder tidsrelevansen.
 
-### ⭐ Valg til næste video: **T158 "Shoot it like a granny" (BRICK)**
-1. **Twisten er den sjoveste i dag, og den passer til stilbiblen:** bedstemor er bogstaveligt talt "granny", og hendes underhånds-skud er Gandalf-rollen som ordspil. Hun viser det med sit eget skud og spiller ikke kampen for ham. Tobys "…You *are* a granny." er en ren deadpan-linje.
-2. **Talk-værdien er højest (5):** "would you shoot granny style?" er en ægte debat, som deler kommentarfeltet i to. Det er let at svare på og godt for algoritmen.
-3. **Tricket er ægte fysik:** mere bue og backspin, der "fryser" bolden på ringen (Discover, NOVA/PBS og Indiana Public Media). Seeren kan prøve det i sin egen indkørsel samme aften.
-4. **Den bryder "mere er ikke bedre"-mønsteret:** Tobys problem er stolthed, ikke mængde. Det giver Instruktøren variation efter T151–T156, som alle var "mindre er mere".
-5. **Frame 0 kan læses uden lyd:** grønne flueben bag alle andre og en voksende mursten-mur bag Toby. Omkvædet BRICK er også teenager-slang for et skud, der rammer ringen.
-6. **Vinduet er langt og ligger i den tynde del af køen:** basketball-sæsonen kører til marts, og første skoleuge (tors. 7/1 kl. 15 ET) har ingen stærk præmis endnu. Klippet er heller ikke afhængigt af vejret.
+### ⭐ Valg til næste video: **T158 "Let it sit" (FIZZ)**
+1. **Talk-værdien er højest (5):** næsten alle banker på dåsen, før de åbner den. Twisten afliver en myte, som seeren selv tror på, og det deler kommentarfeltet i "jeg banker stadig" og "jeg vidste det". Krogen "DO YOU STILL TAP YOUR CAN?" er let at svare på.
+2. **Tricket er ægte og kan bruges med det samme:** i et forsøg med 1.031 dåser gjorde banken ingen forskel, og det, der virker, er at lade dåsen stå og åbne den langsomt (Live Science og Mental Floss). Seeren kan prøve det til den næste fodboldkamp.
+3. **Bedstemors vending er ren Gandalf:** hun gør ingenting. Hun stiller sin egen dåse, folder hænderne og venter. "Tapping does nothing. Let it sit." er kort, roligt og viser vejen uden at gøre arbejdet for ham.
+4. **Frame 0 kan læses uden lyd:** en tør familie, der klikker, og en drivvåd Toby midt i en hvid sprøjt-søjle med en ske i hånden.
+5. **Omkvædet skifter mening:** FIZZ er først Tobys katastrofe og til sidst Jays, fordi Jay stadig banker.
+6. **Billig at bygge og vinduet er godt:** stuen findes (*Christmas Pickle*), og der skal kun bruges dåser uden mærke og én sprøjt-form. Søn. 10/1 kl. 11 ET er sidste runde i grundspillet, og klippet virker på alle fodbold-søndage frem til finalen.
 
-**Top 3 i dag:** ⭐T158 BRICK (19, 7/1) · T157 SOGGY (17, 5/1) · T162 FOG (17, 29/12 eller 16/1).
-**Produktionsrækkefølge (forslag, hvis der kun er få renders):** **⭐T151 LAVA (27/12)** → T145 GRAB → **⭐T140 WAVE (1/1)** → T154 SORRY (31/12) → T155 PINK (3/1) → T148 ERASE (4/1) → **⭐T158 BRICK (7/1)** → T157 SOGGY (5/1, hvis der er tid) → T156 HIGHLIGHT (17/1). Instruktøren beslutter.
+**Top 3 i dag:** ⭐T158 FIZZ (19, 10/1) · T157 JAM (18, 5/1) · T162 FOG (17, 29/12 eller 16/1).
+**Produktionsrækkefølge (forslag, hvis der kun er få renders):** **⭐T151 LAVA (27/12)** → T145 GRAB → **⭐T140 WAVE (1/1)** → T154 SORRY (31/12) → T155 PINK (3/1) → T148 ERASE (4/1) → T157 JAM (5/1) → **⭐T158 FIZZ (10/1)** → T156 HIGHLIGHT (17/1). Instruktøren beslutter.
 
 ### Stil-signaler
-- **Formatet topper nu** ("partying except me" er *Peaking*, Virlo 22/12). "In This Town Roblox Story" er en navngiven variant, så klods-looket hører til formatet. I januar skal første linje virke uden genkendelsen af trenden: et tal og et absurd kontrast-billede inden for 2 s (40 mursten, en vandpyt, en hvid sky, 63 %).
-- **Frame 0 som en "dem mod mig"-delt skærm:** grønne flueben mod mursten (T158), tørre sko mod vandpytter (T157), fars klare rude mod Tobys sky (T162), hvide skåle mod en sort skål (T159) og lysende skærme mod en sort skærm (T160). Det er hurtigst at læse på en telefon.
-- **Låst kamera i omkvædet, og i dag gerne lavt eller udefra:** under kurven (T158), i gulvhøjde (T157), på motorhjelmen ind gennem ruden (T162), nærbillede af ansigtet (T161), fra sofaen (T159) og ved busstoppestedet (T160).
-- **Twisten er et ægte, lille trick:** skyd underhånds, avispapir uden varme, AC sammen med varmen, stop med at slikke, stop ved to sekunder, og telefonen i inderlommen. Seeren kan bruge rådet samme dag, og det er vores forsvar mod "inauthentic content".
+- **Formatet topper nu** ("partying except me" er *Peaking*, Virlo 22/12). "In This Town Roblox Story" er en navngiven variant, så klods-looket hører til formatet. I januar skal første linje virke uden genkendelsen af trenden: et tal og et absurd kontrast-billede inden for 2 s (40 dåser, en skildpadde-jakke, en hvid sky, 63 %).
+- **Frame 0 som en "dem mod mig"-delt skærm:** tørre dåser mod en sprøjt-søjle (T158), lynede jakker mod en skildpadde (T157), fars klare rude mod Tobys sky (T162), hvide skåle mod en sort skål (T159), lysende skærme mod en sort skærm (T160) og grinende ansigter mod ét fladt (T161). Det er hurtigst at læse på en telefon.
+- **Låst kamera i omkvædet, og i dag gerne tæt og udefra:** i brysthøjde over for Toby (T158), tæt på lynlåsen under hagen (T157), på motorhjelmen ind gennem ruden (T162), nærbillede af ansigtet (T161), fra sofaen (T159) og ved busstoppestedet (T160).
+- **Twisten er et ægte, lille trick:** lad dåsen stå, blyant på lynlåsen, AC sammen med varmen, stop med at slikke, stop ved to sekunder, og telefonen i inderlommen. Seeren kan bruge rådet samme dag, og det er vores forsvar mod "inauthentic content". **T158 er også en myte-dræber**, og det er en ny farve for kanalen.
 - **Lore-guld:** T161 giver en sjov forklaring på Tobys flade ansigt. Brug den kun én gang, og gerne som et "fan-svar" i kommentarerne bagefter.
-- **Anime-råb:** BRICK er hårdt og klodset, SOGGY er vådt og trist, FOG er blødt og hviskende, OUCH er kort og stikkende, SMOKE er hostende, og PERCENT er langt og døende som batteriet.
+- **Anime-råb:** FIZZ er sprøjtende og hvæsende, JAM er kort og anstrengt, FOG er blødt og hviskende, OUCH er kort og stikkende, SMOKE er hostende, og PERCENT er langt og døende som batteriet.
 
 ### Advarsler
 - **Ingen brands, rigtige steder eller personer:**
-  - T158: intet liga-, hold- eller skomærke, og ingen rigtig spiller (heller ikke den, der er kendt for granny-skuddet).
-  - T157: intet skomærke og intet rigtigt avisnavn. Nike er kun kilde i rapporten.
+  - T158: intet sodavands-, hold- eller liga-mærke, og ingen rigtige hold på tv'et.
+  - T157: intet jakke- eller lynlåsmærke. Nike og Bob Vila er kun kilder i rapporten.
   - T162: intet bilmærke og intet officielt førerprøve-materiale.
   - T161: intet pomade-mærke.
   - T159: intet popcorn- eller ovnmærke, og ingen rigtig film. *Avengers*, *Dune* og spillet fra Virlos liste nævnes aldrig i et klip.
   - T160: intet telefon- eller operatørmærke.
 - **Ingen kopierede linjer:** ingen "huss", "In this town", "In my hood", "while they're out partying" eller "The cat is fine"-agtige efterlinjer i manus. Ingen trin-remse som referencens "Fold, fold, tuck, roll".
 - **Advertiser-venligt og sikkert:**
-  - T157: ingen sko i ovnen eller mikrobølgeovnen, og ingen falder på det våde gulv.
+  - T158: **ingen øl og ingen alkohol** (forsøget brugte øl, men det står kun i rapporten). Ingen dåse eksploderer, og ingen bliver ramt i øjnene.
+  - T157: Toby kan altid trække vejret i jakken, og ingen saks.
   - T162: kun indkørslen, sikkerhedssele på, ingen trafik og ingen telefon ved rattet.
   - T159: ingen flammer, kun røg og en røgalarm.
   - T161: tegneserie-revner uden blod og ingen kys-jokes.
   - T160: ingen frostskader.
-  - T158: ingen bliver ramt af bolden.
 - **Mønster-risiko:**
   - T159 og T151 foregår begge ved mikrobølgeovnen. Hold mindst 10 dage imellem og brug forskellige vinkler.
-  - T158 og T143 handler begge om basketball. Hold mindst 3 dage imellem.
-  - T157 og T161 foregår begge i skolen i første halvdel af januar. Hold mindst 5 dage imellem.
+  - T158 og T159 er begge snack-klip i stuen. Læg dem ikke i samme weekend (10/1 og 16/1 er ok).
+  - T158 og T126 FREEZE foregår begge til fodbold-søndag. T126 går i backlog, hvis T158 laves.
+  - T157 og T161 foregår begge i skolen i første halvdel af januar. Der er 6 dage imellem (5/1 og 11/1), og det er ok.
+  - T157 og T160 foregår begge ved busstoppestedet. T160 er en joker og kommer tidligst 13/1.
   - T162 og T15 BUMP handler begge om kørsel, men T15 er ikke lavet, og vinklen er en anden (ruden og ikke parkering).
-  - Bedstemor vender 4 af 6. Jay er twist i T160 og payoff i fire, så han er med i 5 af 6. Det er ok, men læg ikke T158, T157 og T161 lige efter hinanden.
+  - Bedstemor vender 4 af 6. Jay er med i 4 af 6 (T158, T159, T160 og T161), og Sister i 3 (T157, T159 og T162).
 - **Usikre tal og kilder:**
   - Virlos status skifter fra dag til dag (*Rising* 21/12 og *Peaking* 22/12), og tallene er ikke uafhængigt tjekket.
   - Vejr-kilderne er uenige om kulden efter jul (FOX: kulde i Rockies og Plains, Severe Weather Europe: varme hen over nytår). Polarhvirvlen i januar er kun et "hint". T160 er derfor en joker.
+  - Dåse-forsøget (1.031 dåser) brugte øl og er et preprint fra 2019. Live Science og Mental Floss siger dog det samme om sodavand. Manus siger kun "Tapping does nothing", ikke et tal.
   - Berkeley-studiet om snørebånd er grunden til, at vi droppede den præmis. Det er ikke en kilde til et klip.
-  - Granny-skuddet er "mere præcist" ifølge fysikere i artiklerne. Det er ikke et løfte i manus, og Toby siger kun, at det virkede for ham.
-  - "Forty shots", "twelve nights" og "sixty-three percent" er historiens valg, ikke fakta.
+  - "Forty cans", "twelve nights" og "sixty-three percent" er historiens valg, ikke fakta.
+  - Datoen for slutspillets første weekend har jeg ikke tjekket i dag. Derfor bruger T158 den sidste grundspils-søndag (10/1, fra rapport #23).
 - **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #26 (18/12) er fjernet. Den ligger i git-historikken.
 
-**Kilder:** [Virlo – TikTok trends of December 2026 (data 22/12)](https://virlo.ai/trends/2026-12) · [FOX Weather – Christmas week storm to impact travel across 35+ states (opd. 21/12)](https://foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding) · [Severe Weather Europe – Christmas winter storm Arabella (19/12)](https://severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk/) · [FOX Weather – Another polar vortex disruption could challenge Super El Niño's grip on winter (15/12)](https://www.foxweather.com/weather-news/possible-polar-vortex-disruption-janauary-2027) · [BoxOfficePro – Best domestic weekend ever (20/12)](https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/) · [Nike – The 2 best ways to dry your shoes](https://www.nike.com/a/best-way-dry-shoes) · [Discover Magazine – Physics proves it: everyone should shoot granny-style](https://discovermagazine.com/the-sciences/physics-proves-it-everyone-should-shoot-granny-style) · [NOVA (PBS) – Could the physics of free throws have won the Cavs the Finals?](https://www.pbs.org/wgbh/nova/article/could-a-free-throw-have-won-the-cavs-the-finals/) · [Indiana Public Media – The granny shot](https://indianapublicmedia.org/amomentofscience/the-granny-shot/) · [Tasting Table – The 2-second rule for microwave popcorn](https://www.tastingtable.com/1274039/wo-second-rule-microwave-popcorn-done) · [Whirlpool – How to improve popcorn performance](https://producthelp.whirlpool.com/Cooking/Microwaves/Product_Info/Microwave_Product_Information/How_to_Improve_Popcorn_Performance) · [CBS Minnesota – Why do cell phones die in the cold?](https://www.cbsnews.com/amp/minnesota/news/why-do-cell-phones-die-in-the-cold) · [AccuWeather – 6 ways to protect your phone from freezing temps](https://www.accuweather.com/en/accuweather-ready/6-ways-to-protect-your-phone-from-freezing-temps/650606) · [American Academy of Dermatology – Heal dry, chapped lips](https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips) · [AAA Club Alliance – The best ways to defog your vehicle's windows](https://cluballiance.aaa.com/the-extra-mile/advice/car/defog-your-vehicles-windows) · [Family Handyman – The fastest way to defog your windshield](https://www.familyhandyman.com/article/the-fastest-way-to-defog-your-windshield/) · [PBS NewsHour – The science behind why shoelace knots fail (fravalgt præmis)](https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail) · Skoledatoer, eksamensdatoer, Kwanzaa, Quitter's Day, college-football-slutspillet, NFL og T145–T156-kilderne: se rapport #27–#29 nedenfor.
+**Kilder:** [Virlo – TikTok trends of December 2026 (data 22/12)](https://virlo.ai/trends/2026-12) · [FOX Weather – Christmas week storm to impact travel across 35+ states (opd. 21/12)](https://foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding) · [Severe Weather Europe – Christmas winter storm Arabella (19/12)](https://severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk/) · [FOX Weather – Another polar vortex disruption could challenge Super El Niño's grip on winter (15/12)](https://www.foxweather.com/weather-news/possible-polar-vortex-disruption-janauary-2027) · [BoxOfficePro – Best domestic weekend ever (20/12)](https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/) · [Live Science – Does tapping on a soda can really stop it from exploding?](https://www.livescience.com/34159-tap-soda-can-carbonation.html) · [Mental Floss – Does tapping a soda can really prevent it fizzing over?](https://www.mentalfloss.com/science/physics/does-tapping-soda-can-really-prevent-it-fizzing-over) · [Bob Vila – How to fix a stuck zipper](https://www.bobvila.com/articles/how-to-fix-a-stuck-zipper) · [Nike – How to fix a zipper](https://www.nike.com/a/how-to-fix-a-broken-zipper) · [Tasting Table – The 2-second rule for microwave popcorn](https://www.tastingtable.com/1274039/wo-second-rule-microwave-popcorn-done) · [Whirlpool – How to improve popcorn performance](https://producthelp.whirlpool.com/Cooking/Microwaves/Product_Info/Microwave_Product_Information/How_to_Improve_Popcorn_Performance) · [CBS Minnesota – Why do cell phones die in the cold?](https://www.cbsnews.com/amp/minnesota/news/why-do-cell-phones-die-in-the-cold) · [AccuWeather – 6 ways to protect your phone from freezing temps](https://www.accuweather.com/en/accuweather-ready/6-ways-to-protect-your-phone-from-freezing-temps/650606) · [American Academy of Dermatology – Heal dry, chapped lips](https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips) · [AAA Club Alliance – The best ways to defog your vehicle's windows](https://cluballiance.aaa.com/the-extra-mile/advice/car/defog-your-vehicles-windows) · [Family Handyman – The fastest way to defog your windshield](https://www.familyhandyman.com/article/the-fastest-way-to-defog-your-windshield/) · [PBS NewsHour – The science behind why shoelace knots fail (fravalgt præmis)](https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail) · Skoledatoer, eksamensdatoer, Kwanzaa, Quitter's Day, college-football-slutspillet, NFL (10/1) og T145–T156-kilderne: se rapport #27–#29 nedenfor.
 
 ---
 ## 21. dec. 2026 (mandag) – Idéspejder-rapport #29: præmisser til Toby (T151–T156)
