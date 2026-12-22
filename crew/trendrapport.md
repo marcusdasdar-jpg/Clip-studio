@@ -1,6 +1,238 @@
 # Trendrapport (Agent 4 – Trendspejderen)
 
 ---
+## 22. dec. 2026 (tirsdag) – Idéspejder-rapport #30: præmisser til Toby (T157–T162)
+
+*Kontekst siden rapport #29 (21/12):*
+- **Der er stadig ingen nye klip-commits siden 13/12** (*Christmas Pickle*). Køen er fuld, og budgettet er højst ca. 8 renders om måneden. **Kalenderen er en ønskeliste, ikke en plan.** Rækkefølgen fra i går gælder stadig for julen: **⭐T151 LAVA (27/12)**, T145 GRAB og T140 WAVE (1/1). Dagens seks præmisser er lavet til **januar**, hvor køen er tyndest efter skolestart.
+- **Formatet topper nu:** Virlo (data 22/12) viser "In this town everybody goes out partying except me" som ***Peaking*** (1.830 videoer, 1.604 skabere, nr. 2 i december). I går var den *Rising*. Der er to nye varianter: "In This Town Everyone Plays [et kendt spil] Except Me" og "**In This Town Roblox Story**" (kun navne, ingen tal). Det bekræfter, at klods-looket hører til formatet. Når en trend topper, falder den typisk igen. **I januar skal Tobys første linjer derfor bære sig selv**, også uden "except me"-genkendelsen (se Stil-signaler).
+- **Vejret er vådt, ikke hvidt.** FOX Weather (opdateret 21/12): snestorm i Plains og Midwest 22.–23/12, måske den varmeste juleaften nogensinde i øst, og derefter temperaturer *"25 to 30 degrees below average"* i Rockies og Plains. Severe Weather Europe (19/12) venter, at varmen vender tilbage til hele landet hen over nytår. FOX (15/12): modellerne *"hint at a weakening polar vortex in January"*, men en Super El Niño gør vinteren rekordvarm de fleste steder indtil nu, og *"how much cold air could be felt … is unknown"*. **Konklusion:** januar ligner regn, sjap og korte kuldeperioder. Derfor handler dagens præmisser om våde sko, duggede ruder, tørre læber og indendørs aftener. Kun T160 kræver ægte kulde, og den er en joker.
+- **Biografen:** *Avengers: Doomsday* og *Dune: Part Three* gav den bedste weekend nogensinde i amerikanske biografer (BoxOfficePro 20/12: $365M og $78M). Alle teenagere går i biografen i ferien, og popcorn er overalt. **Vi nævner aldrig filmene.** Vi bruger kun følelsen "filmaften" (T159).
+- Stilbiblen gælder stadig: kanalen hedder **TOBY'S CRAZY WORLD**, bedstemor er "Gandalf" (hun viser vejen, men gør aldrig arbejdet for ham), Danseren er kun med, når han har en rolle, omkvædet er et anime-råb (katakana), og længden er 40–45 s (115–125 ord).
+
+**Brugte lydord:** alle fra rapport #29 + LAVA, SALSA, CHECK, SORRY, PINK og HIGHLIGHT. **Nye i dag:** SOGGY, BRICK, SMOKE, PERCENT, OUCH og FOG. Jeg har tjekket dem alle som hele ord med store bogstaver mod hele `git log -p` for `crew/`, `clips/` og `design/`, og alle har 0 træffere.
+- Fravalgt: **DARK** (står i en hook i store bogstaver: "WHOLE STREET DARK."), **LOW** (står i en kommentar i scene-koden), **SWISH** (16 træffere), **SQUISH** og **DRIP** (har træffere og ligger for tæt på SQUELCH), **CHARGE** og **BATTERY** (har træffere), **FREEZE** (T126) og **POP** (har træffere).
+- Katakana til anime-råbet: SOGGY ソギー · BRICK ブリック · SMOKE スモーク · PERCENT パーセント · OUCH アウチ · FOG フォグ.
+
+**Emner der allerede er brugt (genbruges ikke):** T1–T156, A–H og de 16 klip. Jeg har trukket alle tidligere præmis-linjer ud af git-historikken. Dagens seks emner har 0 træffere som præmis: våde sneakers, frikast, popcorn, en telefon, der dør i kulden, tørre læber og en dugget forrude.
+- Tjekket og fravalgt, fordi de allerede er brugt: **frosne sæbebobler** (T106 PIP), **papir-snefnug** (T124 SQUARE), **puslespil** (T88 THERE), **jonglering** (T142 CATCH), **at blive vågen til midnat** (T113 NOD), **handsker** (T85 LEFT, og lag-på-lag er klippet *Eleven Coats*), **æg** (T59 CRACK), **pandekager** (T117 STICK) og **taknemmeligheds-kort** (T72 MWAH).
+- Fravalgt af andre grunde: **snørebånd, der går op** (Berkeley-studiet fra 2017 viser, at *begge* knuder går op, når man går, så tricket "slå sløjfen den anden vej" kan ikke bære en twist), **"brain freeze" med is** (lav tidsrelevans, og "spis hurtigst" kan efterlignes), **at spinde en basketball på fingeren** (svagere end frikastet) og **"Piggyback flip"** (Virlo *Rising*, men farligt at efterligne).
+
+**Mønster-tjek:**
+- Første linjer: ingen starter med "Every", "In this town", "Grandma's house." eller "New Year's Eve.". To starter med en tidsangivelse ("First week back.", "Twelve movie nights …"), én med et sted og en temperatur ("Bus stop."), én med "Free throws.", én med "People think …" og én med "I got …".
+- **Bedstemor vender 4 af 6** (T157, T158, T161 og T162), og hun gør noget forskelligt med kroppen hver gang: hun krøller avispapir og propper det helt ned i snuden på én sko, hun skyder et frikast underhånds mellem knæene, hun holder en læbepomade op og trykker sine egne læber sammen, og hun peger fra bagsædet på knappen med snefnugget. **T159 vendes af Sister**, der lytter og holder to fingre op. **T160 vendes af Jay**, der trækker en varm telefon op fra inderlommen. Danseren er ikke med i dag.
+- **Tobys fejl varierer:** T157 tørrer på radiatoren, T158 skyder hårdere, T159 venter på det sidste majskorn, T160 bærer flere powerbanks, T161 slikker mere, og T162 tørrer med ærmet og skruer op for varmen. Fire af seks er stadig "mere er ikke bedre". **T158 og T160 bryder mønsteret:** i T158 handler det om stolthed (granny-skuddet ser pinligt ud), og i T160 om *hvor* telefonen er, ikke hvor meget.
+
+### Nyt siden i går (kort)
+1. **Virlo (data 22/12):** "partying except me" er *Peaking* (1.830 videoer, 1.604 skabere). Nye varianter uden tal: "Everyone Plays [kendt spil] Except Me" og "In This Town Roblox Story". "While they're out partying btw" er stadig arkiveret.
+   - *Brug:* formatet er på toppen nu. I januar skal første linje virke på egen hånd: et absurd billede og et tal inden for 2 s.
+2. **FOX Weather (opd. 21/12), Severe Weather Europe (19/12) og FOX (15/12):** se konteksten ovenfor.
+   - *Brug:* "vådt og sjappet" i stedet for "sne" i januar. T157 og T162 passer til netop det vejr.
+3. **BoxOfficePro (20/12):** bedste biografweekend nogensinde.
+   - *Brug:* filmaften og popcorn (T159), uden at nævne filmene.
+4. **Våde sko (Nike, "The 2 best ways to dry your shoes"):** *"Crumple up the newspaper … stuff the newspaper all the way into the toe of the shoe"*, og *"you may need to replace the newspapers a few times"*. Om varme: *"High heat can also damage the glue"*, og tørretumbleren kan få skoene til at *"shrink"*.
+   - *Brug:* T157 SOGGY (kilden er kun til rapporten, og der er intet mærke i klippet).
+5. **Underhånds-frikast (Discover Magazine, fysikprofessor Peter Brancazio og Tom Steiger, University of Washington):** en højere bue giver *"a much smaller window"* for overhånd, mens underhånd giver mere bue og backspin, der *"freeze[s] the ball at the rim"*. Det er også mere stabilt, *"because you're holding the ball with both hands."* NOVA (PBS) og Indiana Public Media siger det samme.
+   - *Brug:* ⭐T158 BRICK. Ingen rigtig spiller nævnes.
+6. **Popcorn (Tasting Table og Whirlpools produkthjælp):** *"stop your microwave once there are between two to three seconds per pop."* Popcorn-knappen på ovnen brænder dem tit, fordi den ikke kan måle fugt.
+   - *Brug:* T159 SMOKE.
+7. **Telefoner i kulde (CBS Minnesota og AccuWeather):** batteriets kemiske reaktion går langsommere i kulde, og en telefon, der slukker, er måske kun "kold død" og kommer tilbage, når den bliver varm. AccuWeather: telefoner bør ikke være under *"32 degrees"* (°F), og man skal holde den i en lomme, så kropsvarmen holder den varm.
+   - *Brug:* T160 PERCENT.
+8. **Tørre læber (American Academy of Dermatology):** *"Stop licking, biting, and picking at your lips. As saliva evaporates, your lips become drier."* Når man får lyst til at slikke, skal man *"try applying a non-irritating lip balm instead."*
+   - *Brug:* T161 OUCH.
+9. **Dugget forrude (AAA Club Alliance og Family Handyman):** AAA: *"put your AC on full heat and direct the air … onto your glass"* og *"turn off the air recirculation mode"*. At tørre med hånden *"will likely leave annoying streaks"*. Family Handyman: AC'en virker som en affugter.
+   - *Brug:* T162 FOG.
+
+### Kalender – 22. dec. 2026 til 19. jan. 2027 (ét klip om dagen, Instruktøren beslutter – se kø-advarslen øverst)
+| Dato | Øjeblik for amerikanske teenagere | Forslag til upload |
+|---|---|---|
+| tirs. 22/12 | Snestorm i Plains og Midwest, uvejr i Deep South | **T118 WAAH (15 ET)** |
+| ons. 23/12 | Travleste trafikdag. Gaverne pakkes ind | **T127 PEEL (15 ET)** |
+| tors. 24/12 | Juleaften. Rekordvarme i øst, sne i Midtvesten | ***Christmas Pickle* PICKLE (11 ET)** |
+| fre. 25/12 | Juledag. Kulden kommer ind i Rockies og Plains. Tre NFL-kampe | **T128 TUG (11 ET)** |
+| lør. 26/12 | Kwanzaa begynder (kun respektfuld baggrund). Familie-spilleaftener | **T145 GRAB (11 ET)** |
+| søn. 27/12 | Rester-dag nummer to | **⭐ T151 LAVA (11 ET)** |
+| man. 28/12 | Byggesættene bliver bygget | **T133 OW (15 ET)** |
+| tirs. 29/12 | Julegaverne bliver prøvet af. Øvekørsel i indkørslen med far | T139 GUTTER, T147 YO *eller* **T162 FOG** (15 ET) |
+| ons. 30/12 | Første kvartfinale. Skiferie. Varmen vender tilbage | **T134 PIZZA (15 ET)** |
+| tors. 31/12 | Nytårsaften. Familiefester | **T154 SORRY (11 ET)** *eller* T122 DROP, T93 BOOM eller T137 MUMBLE |
+| fre. 1/1 | Nytårsdag med tre kvartfinaler | **⭐ T140 WAVE (11 ET)** |
+| lør. 2/1 | Sidste ferieweekend. Fester og karaoke | T146 HOWL *eller* T152 SALSA (11 ET) |
+| søn. 3/1 | Aftenen før skolestart: alle vasker tøj | **T155 PINK (11 ET)** |
+| man. 4/1 | Skolestart mange steder. Alle skriver det forkerte årstal | **T148 ERASE (15 ET)** |
+| tirs. 5/1 | Første regn- og sjapdag i skolen. Houston starter | **T157 SOGGY (15 ET)** (T78 FIT, T130 SCRAMBLE og T69 GONG går i backlog) |
+| ons. 6/1 | Første idrætstimer efter ferien | **T136 SKID (15 ET)** |
+| tors. 7/1 | Første skoleuge. Skolernes basketball-kampe starter igen | **⭐ T158 BRICK (15 ET)** (T64 CHUNK går i backlog) |
+| fre. 8/1 | Quitter's Day (nytårsforsætterne dør) | T142 CATCH, T132 STEP *eller* T70 THWAP (15 ET) |
+| lør. 9/1 | Kolde weekend-aftener indendørs. Filmaften | **T159 SMOKE (11 ET)** *eller* T153 CHECK |
+| søn. 10/1 | Sidste runde i fodboldens grundspil | T126 FREEZE *eller* T153 CHECK (11 ET) |
+| man. 11/1 | LA starter efter ferien. Tør luft fra radiatorerne | **T161 OUCH (15 ET)** *eller* T91 CRINK |
+| tirs. 12/1 | Basketball-sæsonen er i gang | **T143 HERE** *eller* T114 DIP (15 ET) |
+| ons. 13/1 | Midt i januar. **Joker:** hvis polarhvirvlen sender kulde ned | **T160 PERCENT (15 ET)** morgenen efter, at kulden er varslet. Ellers T124 SQUARE eller T111 CLOP |
+| tors. 14/1 | Første semifinale | T131 SQUELCH (15 ET) |
+| fre. 15/1 | Anden semifinale. Langweekenden begynder | T150 AROUND *eller* T139 GUTTER, hvis de ikke er gået ud |
+| lør. 16/1 | Langweekend. Øvekørsel og læseweekend | T149 PRESTO *eller* T162 FOG, hvis den ikke er gået ud |
+| søn. 17/1 | Læseweekend: finals 19.–29/1 mange steder | **T156 HIGHLIGHT (11 ET)** |
+| man. 18/1 | MLK Day (fridag, kun respektfuld baggrund, ingen joke om dagen) | Ingen upload foreslået. T156 kan flyttes hertil kl. 15 ET |
+| tirs. 19/1 | Finals begynder mange steder | T160 PERCENT, hvis kulden er kommet. Ellers T161 OUCH, hvis den ikke er gået ud |
+
+### 6 præmisser til Toby (T157–T162)
+| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
+|---|---|---|---|---|---|---|---|
+| **T158 ⭐** | "Free throws. My whole team makes them. Mine are bricks. Forty in a row." | **BRICK** | 5 | 4 | 5 | 5 | **19** |
+| T157 | "First week back. Everybody's sneakers dry overnight. Mine are still a pond." | **SOGGY** | 4 | 4 | 4 | 5 | **17** |
+| T162 | "I got my learner's permit over break. Dad's windshield stays clear. Mine turns into a cloud." | **FOG** | 4 | 4 | 4 | 5 | **17** |
+| T161 | "People think I never smile because I'm serious. It's not personality. It's my lips." | **OUCH** | 4 | 4 | 5 | 4 | **17** |
+| T159 | "Twelve movie nights this break. My family's popcorn comes out white. Mine comes out charcoal." | **SMOKE** | 4 | 4 | 4 | 5 | **17** |
+| T160 | "Bus stop. Nine degrees. Every phone survives. Mine dies at sixty-three percent." | **PERCENT** | 4 | 3 | 3 | 4 | **14** |
+
+**T158 ⭐ BRICK – "Shoot it like a granny"**
+- *Træner:* frikast til skolens første kamp efter ferien. Toby skyder tusind skud hver aften i indkørslen, hårdere og hårdere, med perfekt overhånds-form fra en plakat. Bolden rammer ringen som en mursten hver eneste gang. Hvert **BRICK** er bolden, der banker ind i ringen, så hele kurven ryster og bolden flyver væk (låst kamera under kurven, der kigger op på Tobys alvorlige ansigt ved straffekastlinjen, og anime-råbet ブリック!).
+- *Plant (frame 0):* skolens gymnastiksal. Hele holdet står i en række, og bag hver spiller hænger en grøn flueben-skærm. Bag Toby står en klods-mur af røde mursten, der vokser med en sten for hvert skud. Toby holder bolden med et ekstremt alvorligt ansigt.
+- *Fast vending:* **"Harder. Higher. Prouder."** Til sidst: "Lower. Softer. Granny."
+- *Tre-regel:* "I hit the backboard. The ceiling. Coach's coffee." Efterlinje: "Coach switched to a lid."
+- *Fejl → twist → triumf (én linje):* skuddene bliver hårdere, og muren bag ham bliver højere, til den når loftet. "Forty shots. Forty bricks. One wall." → i indkørslen tager bedstemor (Gandalf) bolden, holder den med begge hænder mellem knæene og skyder et blødt, højt underhånds-skud, der går rent i (0,4 s pause): **"Shoot it like a granny."** Toby: "…You *are* a granny." → til kampen skyder Toby underhånds. Hallen bliver helt stille, og så går bolden rent ind. Sidste BRICK: Jay griner af ham og skyder sit eget frikast overhånds, og det er Jays bold, der banker ind i ringen.
+- *Payoff + hale:* hele salen jubler, og muren bag Toby falder sammen til en lille trappe, som han står på. Bedstemor sidder på tilskuerpladserne og smiler vidende, og Toby har fladt ansigt med bolden under armen. Ca. 1 s uden ord. Kommentar-krog: **"WOULD YOU SHOOT GRANNY STYLE?"**
+- *Loop:* "Free throws. My whole team makes them. Now I do too. Granny style."
+- *Hvorfor tidsrelevant:* skolernes basketball-sæson kører fra december til marts, og kampene starter igen i første skoleuge. "Granny-skuddet" er en klassisk debat, som teenagere kender. Fysikken er ægte: højere bue og backspin, og bolden "fryser" på ringen (Discover Magazine, NOVA/PBS og Indiana Public Media).
+- *Hvorfor det er Toby:* han vil se cool ud og har trænet hårdere. Løsningen ser pinlig ud og virker. "Except me"-energien vender: til sidst er han den eneste, der skyder sådan, og den eneste, der rammer.
+- *Lore:* bedstemor er bogstaveligt talt "granny". Det er stilbibelens Gandalf-rolle som ordspil, og hun viser det med sit eget skud uden at skyde for ham til kampen. Jay er payoff. Danseren er ikke med.
+- *Sæt (2, findes delvist):* indkørslen ved Tobys hus med en kurv over garagen (huset findes) og skolens gymnastiksal (*Penguin Walk* eller *School Christmas*-skolen, ellers en ny hal med kurv og tilskuerpladser). *Nyt:* en kurv med net, en basketball uden logo og klods-muren, der vokser.
+- *Hook 0–2 s:* mursten-muren bag Toby og grønne flueben bag alle de andre. Første BRICK ved ca. 1,3 s. Overlay: **"40 SHOTS. 40 BRICKS."**
+- *Post:* **tors. 7/1 kl. 15 ET.** Den virker til og med februar, så den kan også bruges 12/1, hvis T143 HERE bliver lavet først. Hold 3 dage mellem T158 og T143, fordi begge handler om basketball.
+- *Pas på:* **intet liga-, hold- eller skomærke.** Ingen rigtig spiller nævnes eller vises, heller ikke ham, der er kendt for granny-skuddet. Kilderne nævner ham, men han er ikke med i klippet. Trænerens kaffe vælter ikke ud over nogen, kun låget bliver ramt. Ingen hån mod bedstemor: hun er den sejeste i salen.
+
+**T157 SOGGY – "Paper drinks it"**
+- *Træner:* at holde sine nye hvide julesneakers perfekte i den første uge efter ferien, i regn og sjap. Toby tørrer dem hurtigere og hurtigere: på radiatoren, under hårtørreren og foran ventilatoren på fuld styrke. De krymper, bliver krøllede, og sålen begynder at klappe som en mund. Hvert **SOGGY** er Tobys skridt på skolegangen, hvor vandet sprøjter ud af skoen som fra en svamp (låst kamera i gulvhøjde, der kigger op ad gangen, og anime-råbet ソギー!).
+- *Plant (frame 0):* skolegangen. Alle elever går på tørre, hvide sko, og der er et spor af vandpytter bag præcis én person. Det er Toby, der står med et ekstremt alvorligt ansigt, mens det drypper fra hans sokker.
+- *Fast vending:* **"More heat."** Til sidst: "No heat."
+- *Tre-regel:* "I tried the heater. The hair dryer. Dad's car vents." Efterlinje: "Dad's car smells like shoe now."
+- *Fejl → twist → triumf (én linje):* hver morgen er skoene mere krympede og stadig våde. "Five mornings. Five puddles. One flapping sole." → bedstemor krøller roligt avispapir sammen, propper det helt ned i snuden på den ene sko og rækker ham resten af avisen (0,4 s pause): **"Paper drinks it. Change it at bedtime."** Toby kigger på avisen: "What is this?" Bedstemor: "A newspaper." → Toby propper den anden sko selv, skifter papiret før han går i seng, og om morgenen er skoene tørre. Sidste SOGGY: Jay hopper med vilje ned i den største vandpyt, og Toby rækker ham stille en krøllet side avis.
+- *Payoff + hale:* skolegangen med tørre fodspor og Toby i hvide sko. Jay står med avis i begge sko, og bedstemor læser avisen derhjemme og smiler vidende. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"HOW DO YOU DRY YOUR SHOES?"**
+- *Loop:* "First week back. Everybody's sneakers dry overnight. Mine too. Thanks to a newspaper."
+- *Hvorfor tidsrelevant:* nye sko er en af de mest almindelige julegaver, og første skoleuge (4.–8/1) bliver våd og sjappet i år på grund af Super El Niño (FOX). Rådet er ægte: krøllet avispapir helt ned i snuden og nyt papir, når det er vådt, mens høj varme kan skade limen og få skoene til at krympe (Nike, "best way to dry shoes").
+- *Hvorfor det er Toby:* han tror, mere varme er hurtigere. Løsningen er papir og ingen varme.
+- *Lore:* bedstemor (Gandalf, med avisen) og Jay som payoff. "What is this?" om avisen er en mild generations-joke, hvor bedstemor vinder.
+- *Sæt (2, findes):* skolegangen (*School Christmas*) og Tobys værelse eller bedstemors køkken. *Nyt:* hvide sneakers uden logo, en klappende sål, vandpytter og en avis uden rigtig avisnavn.
+- *Hook 0–2 s:* sporet af vandpytter bag kun Toby. Første SOGGY ved ca. 1,2 s. Overlay: **"WHOLE SCHOOL: DRY. ME: POND."**
+- *Post:* **tirs. 5/1 kl. 15 ET.** Den virker hele januar, når det regner.
+- *Pas på:* **intet skomærke og intet rigtigt avisnavn.** Ingen sko i ovnen eller mikrobølgeovnen, og der er ingen ild. Radiatoren er kun en grå klods, og hårtørreren rører ikke vand. Glat gulv: Toby glider ikke og falder ikke. Den klappende sål er komik, ikke en skade.
+
+**T162 FOG – "The cold button too"**
+- *Træner:* den perfekte første øvetur med far i indkørslen. Toby har læst hele kørebogen tre gange og kan alle reglerne udenad, men bilen kommer aldrig ud af indkørslen. Forruden dugger til, så snart han trækker vejret, fordi han er nervøs og trækker vejret meget. Han tørrer med ærmet, skruer varmen helt op og prøver at holde vejret. Hvert **FOG** er forruden, der bliver helt hvid på et sekund (låst kamera på motorhjelmen, der kigger ind gennem ruden på Tobys alvorlige ansigt, og anime-råbet フォグ!).
+- *Plant (frame 0):* indkørslen om morgenen. Fars side af forruden er klar, og Tobys side er en helt hvid sky. I skyen ses kun et lille kigge-hul og Tobys alvorlige øjne. Begge har sikkerhedsselen på.
+- *Fast vending:* **"Ten and two. Mirrors. Breathe."** Til sidst: "Ten and two. Mirrors. Button."
+- *Tre-regel:* "I wiped it with my sleeve. My hat. Dad's tie." Efterlinje: "Dad has a meeting. With streaks."
+- *Fejl → twist → triumf (én linje):* hver gang han tørrer, dugger den mere til, og til sidst er alle ruder hvide. "Six tries. Six clouds. Zero feet." → bedstemor læner sig frem fra bagsædet og peger roligt på knappen med det lille snefnug (0,4 s pause): **"Heat and the cold button. Together. It dries the air."** → Toby trykker selv på knappen, slukker for "recirkulering" og ser ruden blive klar fra bunden og op. Bilen ruller fire meter ned ad indkørslen, og far klapper. Sidste FOG: Jay sidder på bagsædet, puster på sideruden og tegner en smiley.
+- *Payoff + hale:* forruden er helt klar, og bilen står fire meter længere nede ad indkørslen. Far jubler med armene oppe, og bedstemor smiler vidende på bagsædet. Toby har fladt ansigt og hænderne på rattet. Ca. 1 s uden ord. Kommentar-krog: **"WHO TAUGHT YOU THE DEFOG TRICK?"**
+- *Loop:* "I got my learner's permit over break. Dad's windshield stays clear. Now mine does too."
+- *Hvorfor tidsrelevant:* mange 15–16-årige øvekører med deres forældre i juleferien, og januar er højsæson for duggede ruder, fordi det er fugtigt og koldt i år. Rådet er ægte: AC'en sammen med varmen og ingen recirkulering (AAA Club Alliance), fordi AC'en tørrer luften (Family Handyman).
+- *Hvorfor det er Toby:* han kan alle reglerne udenad, men det, der stopper ham, er hans eget åndedræt. Løsningen er én knap.
+- *Lore:* bedstemor (Gandalf, peger fra bagsædet) og far. Jay er payoff. T15 BUMP ("I'm still parking") handlede også om kørsel, men om at parkere. Det her handler om ruden, og bilen kører kun ned ad indkørslen.
+- *Sæt (2):* Tobys indkørsel (huset findes) og en bil set indefra. *Nyt:* en klods-bil uden mærke med instrumentbræt, rat og en knap med et snefnug, og et dug-materiale på ruden, der kan fade ind og ud.
+- *Hook 0–2 s:* fars klare halvdel af ruden og Tobys hvide sky. Første FOG ved ca. 1,3 s. Overlay: **"DAD'S SIDE: CLEAR. MINE: CLOUD."**
+- *Post:* **tirs. 29/12 kl. 15 ET** eller lør. 16/1 kl. 11 ET.
+- *Pas på:* **intet bilmærke og intet rigtigt førerprøve-materiale.** Bilen kører kun ned ad sin egen indkørsel, langsomt og med sikkerhedssele på. Der er ingen vej, ingen trafik og ingen telefon i hånden. Toby holder kun vejret kort som komik og bliver ikke svimmel. Ingen kør-dårligt-jokes om andre.
+
+**T161 OUCH – "Stop licking"**
+- *Træner:* at have perfekte læber hele vinteren. Toby slikker dem hele tiden for at holde dem "fugtige", og jo mere han slikker, jo mere revner de. Derfor har han lært sig selv aldrig at smile. **Det forklarer hans berømte flade ansigt.** Hvert **OUCH** er nogen, der siger noget sjovt, og Tobys mundvige, der bevæger sig en millimeter, hvorefter læberne revner som tør jord (låst nærbillede af Tobys klodsansigt, og anime-råbet アウチ!).
+- *Plant (frame 0):* frokostbordet i skolen. Alle griner med åbne munde, og Toby sidder i midten med et helt fladt ansigt og læber, der ligner et ørkenkort med revner.
+- *Fast vending:* **"Keep them wet."** Til sidst: "Keep them covered."
+- *Tre-regel:* "I licked them in class. At dinner. In my sleep." Efterlinje: "My pillow is also chapped."
+- *Fejl → twist → triumf (én linje):* jo mere han slikker, jo flere revner, og nu kan han ikke engang sige ordet "cheese". "Four hundred licks. Zero smiles. One desert." → bedstemor holder en lille læbepomade uden mærke op, trykker sine egne læber sammen og smiler bredt (0,4 s pause): **"Spit dries. Stop licking. Use this."** → Toby holder op med at slikke, bruger pomaden, og efter en uge griner han for første gang i klippet. Sidste OUCH: Jay fortæller en joke, Toby griner højt, og det er Jay, der siger "ouch", fordi Jay har slikket sine egne læber hele vinteren.
+- *Payoff + hale:* frokostbordet griner, og Toby griner med. Så tager han sig sammen og vender tilbage til sit flade ansigt, men nu med vilje. Bedstemor smiler vidende, og Jay holder sig på munden. Ca. 1 s uden ord. Kommentar-krog: **"DO YOU LICK YOUR LIPS IN WINTER?"**
+- *Loop:* "People think I never smile because I'm serious. They're right now. My lips are fine."
+- *Hvorfor tidsrelevant:* tørre læber topper i januar, når luften er kold udenfor og radiatorerne tørrer luften indenfor. Rådet er ægte: når spyt fordamper, bliver læberne mere tørre, så man skal holde op med at slikke og bruge en læbepomade i stedet (American Academy of Dermatology).
+- *Hvorfor det er Toby:* han tror, mere fugt fra ham selv er løsningen. Den gør det værre. **Det er også lore:** en sjov forklaring på kanalens faste flade ansigt.
+- *Lore:* bedstemor (Gandalf, med pomaden og sit eget smil) og Jay som payoff. Danseren er ikke med.
+- *Sæt (2, findes):* skolens kantine eller klasselokale (*School Christmas*) og bedstemors køkken. *Nyt:* et revne-materiale på Tobys læber og en lille læbepomade uden mærke.
+- *Hook 0–2 s:* alle griner, og kun Toby har et fladt ansigt og revnede læber. Første OUCH ved ca. 1,4 s. Overlay: **"EVERYONE LAUGHS. I CAN'T."**
+- *Post:* **man. 11/1 kl. 15 ET.** Virker hele januar og februar.
+- *Pas på:* **intet pomade-mærke og ingen ingredienser eller medicin nævnt.** Revnerne er tegneserie-revner uden blod. Ingen hån mod hudproblemer. Det er kun Tobys egen vane, der er joken. Ingen kys-jokes (publikummet er 14–18).
+
+**T159 SMOKE – "Two seconds"**
+- *Træner:* at være familiens popcorn-chef til filmaften i juleferien. Toby har en regel: **"No kernel left behind."** Han venter, til hvert eneste majskorn er poppet, og trykker på flere og flere minutter. Hver gang kommer posen ud sort. Hvert **SMOKE** er mikrobølgeovnens låge, der åbner, en grå sky, der vælter ud, og hele familien, der vifter med viskestykker (låst kamera fra sofaen, der kigger mod køkkenet, og anime-råbet スモーク!).
+- *Plant (frame 0):* stuen til filmaften. Hele familien sidder i sofaen med skåle af hvide popcorn, og alle kigger på Toby. Han står i en grå sky med en skål sorte klumper og et ekstremt alvorligt ansigt.
+- *Fast vending:* **"No kernel left behind."** Til sidst: "Some kernels stay behind."
+- *Tre-regel:* "I tried the popcorn button. The pizza button. All the buttons." Efterlinje: "The microwave and I aren't talking."
+- *Fejl → twist → triumf (én linje):* hver aften er skålen mere sort, og til sidst kommer der en grå sky ud af hans hættetrøje. "Twelve nights. Twelve bags. One very gray hoodie." → Sister (seks) stiller sig foran ovnen, lytter med hovedet på skrå og holder to fingre op, mens poppene bliver langsommere: pop … én, to … og så stopper hun ovnen (0,4 s pause): **"Two seconds. Then stop."** → Toby lytter selv, tæller "one, two" og stopper. Posen er fuld af hvide popcorn, og kun tre majskorn er ikke poppet. Sidste SMOKE: Jay kommer med sin egen pose og taster ti minutter ind, og Toby stopper ovnen stille og holder to fingre op.
+- *Payoff + hale:* hele familien med hvide popcorn i sofaen. Sister holder de tre majskorn op som trofæer, og Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"BURNT POPCORN OR UNPOPPED KERNELS?"**
+- *Loop:* "Twelve movie nights this break. My family's popcorn comes out white. Mine too."
+- *Hvorfor tidsrelevant:* juleferien og januar er filmaftenernes højsæson. Biograferne har lige haft den største weekend nogensinde (BoxOfficePro), og weekenderne i januar bliver kolde og våde. Rådet er ægte: stop ovnen, når der går to til tre sekunder mellem hvert pop (Tasting Table og Whirlpools produkthjælp).
+- *Hvorfor det er Toby:* han vil have det sidste majskorn med. Løsningen er at stoppe, før det sidste korn popper.
+- *Lore:* Sister er twisten (bedstemor hviler i dag), og Jay er payoff. Danseren er ikke med.
+- *Sæt (2, findes):* stuen og køkkenet (fra T151 eller *Christmas Pickle*). *Nyt:* en popcorn-pose uden mærke, sorte og hvide popcorn og en grå røgsky.
+- *Hook 0–2 s:* familiens hvide skåle og Tobys sorte skål i en grå sky. Første SMOKE ved ca. 1,3 s. Overlay: **"THEIRS: WHITE. MINE: CHARCOAL."**
+- *Post:* **lør. 9/1 kl. 11 ET.** Hold mindst 10 dage efter T151 LAVA (27/12), fordi begge foregår ved mikrobølgeovnen. Brug en anden vinkel: i T151 er kameraet inde i ovnen, og i T159 er det fra sofaen.
+- *Pas på:* **ingen flammer og ingen ild,** kun en grå sky og en røgalarm, der bipper. Ingen popcorn- eller ovnmærke, og ingen rigtig film på tv'et (kun et blåt lys). Intet metal i ovnen. Ingen nævner filmene fra biograferne.
+
+**T160 PERCENT – "Inside pocket" (joker til en kuldebølge)**
+- *Træner:* at være den eneste med strøm, mens man venter på skolebussen i kulden. Toby har tre powerbanks og to opladere og holder telefonen klar i hånden uden handske, men den dør hver morgen ved 63 %. Hvert **PERCENT** er batteri-ikonet, der falder i store klodser fra 63 til 0, og skærmen, der bliver sort (låst kamera ved busstoppestedet, og anime-råbet パーセント!).
+- *Plant (frame 0):* busstoppestedet ved daggry. Alle børn kigger på lysende skærme, og der er frost på skiltet. Toby står med en sort skærm, tre powerbanks om halsen og et ekstremt alvorligt ansigt.
+- *Fast vending:* **"More power."** Til sidst: "More pocket."
+- *Tre-regel:* "I brought three chargers. Two batteries. Dad's car battery." Efterlinje: "Dad walked to work."
+- *Fejl → twist → triumf (én linje):* jo flere batterier, jo hurtigere ser telefonen ud til at dø. "Five mornings. Five dead phones. Zero dead batteries." → Jay trækker en varm telefon op fra sin inderlomme og putter Tobys telefon ind i Tobys egen inderlomme (0,4 s pause): **"Phones get cold, bro. Keep it on you."** → telefonen vågner ved kropsvarmen, og næste morgen står der 63 %, når bussen kommer. Sidste PERCENT: Sister viser stolt sin telefon-legetøj, der også er "død", og Toby putter den ind i sin lomme for hende.
+- *Payoff + hale:* bussen kommer, og Toby stiger på med 63 %. De tre powerbanks hænger på busstoppestedets skilt. Jay giver ham en knyttet næve, og Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"WHAT PERCENT DOES YOUR PHONE DIE AT?"**
+- *Hvorfor tidsrelevant:* *kun hvis der kommer en kuldebølge.* FOX (15/12) ser tegn på en svækket polarhvirvel i januar, men Super El Niño gør det usikkert. Rådet er ægte: batteriets kemi bliver langsom i kulden, og telefonen bør holdes i en lomme, hvor kropsvarmen holder den varm (CBS Minnesota og AccuWeather).
+- *Hvorfor det er Toby:* han tror, at mere strøm er løsningen. Løsningen er varme.
+- *Lore:* Jay er twisten (han er den kloge her), og Sister er payoff. Bedstemor er ikke med.
+- *Sæt (1, findes delvist):* busstoppestedet (fra *Eleven Coats*, hvis det findes der, ellers et skilt og et fortov foran Tobys hus). *Nyt:* et batteri-ikon i klodser, tre powerbanks og en telefon uden mærke.
+- *Hook 0–2 s:* alle skærme lyser, og Tobys er sort. Første PERCENT ved ca. 1,4 s. Overlay: **"63% → DEAD."**
+- *Post:* **først når der er varslet kulde (under 32 °F) i den nordlige del af USA.** Postes morgenen efter kl. 15 ET. Hvis kulden ikke kommer i januar, så gem den til februar.
+- *Pas på:* **intet telefon- eller operatørmærke.** Ingen bilbatteri-joke i billedet, den siges kun. Ingen frostskader, og Toby har handsker på til sidst. Lav ikke klippet uden en ægte kuldebølge, for så falder tidsrelevansen.
+
+### ⭐ Valg til næste video: **T158 "Shoot it like a granny" (BRICK)**
+1. **Twisten er den sjoveste i dag, og den passer til stilbiblen:** bedstemor er bogstaveligt talt "granny", og hendes underhånds-skud er Gandalf-rollen som ordspil. Hun viser det med sit eget skud og spiller ikke kampen for ham. Tobys "…You *are* a granny." er en ren deadpan-linje.
+2. **Talk-værdien er højest (5):** "would you shoot granny style?" er en ægte debat, som deler kommentarfeltet i to. Det er let at svare på og godt for algoritmen.
+3. **Tricket er ægte fysik:** mere bue og backspin, der "fryser" bolden på ringen (Discover, NOVA/PBS og Indiana Public Media). Seeren kan prøve det i sin egen indkørsel samme aften.
+4. **Den bryder "mere er ikke bedre"-mønsteret:** Tobys problem er stolthed, ikke mængde. Det giver Instruktøren variation efter T151–T156, som alle var "mindre er mere".
+5. **Frame 0 kan læses uden lyd:** grønne flueben bag alle andre og en voksende mursten-mur bag Toby. Omkvædet BRICK er også teenager-slang for et skud, der rammer ringen.
+6. **Vinduet er langt og ligger i den tynde del af køen:** basketball-sæsonen kører til marts, og første skoleuge (tors. 7/1 kl. 15 ET) har ingen stærk præmis endnu. Klippet er heller ikke afhængigt af vejret.
+
+**Top 3 i dag:** ⭐T158 BRICK (19, 7/1) · T157 SOGGY (17, 5/1) · T162 FOG (17, 29/12 eller 16/1).
+**Produktionsrækkefølge (forslag, hvis der kun er få renders):** **⭐T151 LAVA (27/12)** → T145 GRAB → **⭐T140 WAVE (1/1)** → T154 SORRY (31/12) → T155 PINK (3/1) → T148 ERASE (4/1) → **⭐T158 BRICK (7/1)** → T157 SOGGY (5/1, hvis der er tid) → T156 HIGHLIGHT (17/1). Instruktøren beslutter.
+
+### Stil-signaler
+- **Formatet topper nu** ("partying except me" er *Peaking*, Virlo 22/12). "In This Town Roblox Story" er en navngiven variant, så klods-looket hører til formatet. I januar skal første linje virke uden genkendelsen af trenden: et tal og et absurd kontrast-billede inden for 2 s (40 mursten, en vandpyt, en hvid sky, 63 %).
+- **Frame 0 som en "dem mod mig"-delt skærm:** grønne flueben mod mursten (T158), tørre sko mod vandpytter (T157), fars klare rude mod Tobys sky (T162), hvide skåle mod en sort skål (T159) og lysende skærme mod en sort skærm (T160). Det er hurtigst at læse på en telefon.
+- **Låst kamera i omkvædet, og i dag gerne lavt eller udefra:** under kurven (T158), i gulvhøjde (T157), på motorhjelmen ind gennem ruden (T162), nærbillede af ansigtet (T161), fra sofaen (T159) og ved busstoppestedet (T160).
+- **Twisten er et ægte, lille trick:** skyd underhånds, avispapir uden varme, AC sammen med varmen, stop med at slikke, stop ved to sekunder, og telefonen i inderlommen. Seeren kan bruge rådet samme dag, og det er vores forsvar mod "inauthentic content".
+- **Lore-guld:** T161 giver en sjov forklaring på Tobys flade ansigt. Brug den kun én gang, og gerne som et "fan-svar" i kommentarerne bagefter.
+- **Anime-råb:** BRICK er hårdt og klodset, SOGGY er vådt og trist, FOG er blødt og hviskende, OUCH er kort og stikkende, SMOKE er hostende, og PERCENT er langt og døende som batteriet.
+
+### Advarsler
+- **Ingen brands, rigtige steder eller personer:**
+  - T158: intet liga-, hold- eller skomærke, og ingen rigtig spiller (heller ikke den, der er kendt for granny-skuddet).
+  - T157: intet skomærke og intet rigtigt avisnavn. Nike er kun kilde i rapporten.
+  - T162: intet bilmærke og intet officielt førerprøve-materiale.
+  - T161: intet pomade-mærke.
+  - T159: intet popcorn- eller ovnmærke, og ingen rigtig film. *Avengers*, *Dune* og spillet fra Virlos liste nævnes aldrig i et klip.
+  - T160: intet telefon- eller operatørmærke.
+- **Ingen kopierede linjer:** ingen "huss", "In this town", "In my hood", "while they're out partying" eller "The cat is fine"-agtige efterlinjer i manus. Ingen trin-remse som referencens "Fold, fold, tuck, roll".
+- **Advertiser-venligt og sikkert:**
+  - T157: ingen sko i ovnen eller mikrobølgeovnen, og ingen falder på det våde gulv.
+  - T162: kun indkørslen, sikkerhedssele på, ingen trafik og ingen telefon ved rattet.
+  - T159: ingen flammer, kun røg og en røgalarm.
+  - T161: tegneserie-revner uden blod og ingen kys-jokes.
+  - T160: ingen frostskader.
+  - T158: ingen bliver ramt af bolden.
+- **Mønster-risiko:**
+  - T159 og T151 foregår begge ved mikrobølgeovnen. Hold mindst 10 dage imellem og brug forskellige vinkler.
+  - T158 og T143 handler begge om basketball. Hold mindst 3 dage imellem.
+  - T157 og T161 foregår begge i skolen i første halvdel af januar. Hold mindst 5 dage imellem.
+  - T162 og T15 BUMP handler begge om kørsel, men T15 er ikke lavet, og vinklen er en anden (ruden og ikke parkering).
+  - Bedstemor vender 4 af 6. Jay er twist i T160 og payoff i fire, så han er med i 5 af 6. Det er ok, men læg ikke T158, T157 og T161 lige efter hinanden.
+- **Usikre tal og kilder:**
+  - Virlos status skifter fra dag til dag (*Rising* 21/12 og *Peaking* 22/12), og tallene er ikke uafhængigt tjekket.
+  - Vejr-kilderne er uenige om kulden efter jul (FOX: kulde i Rockies og Plains, Severe Weather Europe: varme hen over nytår). Polarhvirvlen i januar er kun et "hint". T160 er derfor en joker.
+  - Berkeley-studiet om snørebånd er grunden til, at vi droppede den præmis. Det er ikke en kilde til et klip.
+  - Granny-skuddet er "mere præcist" ifølge fysikere i artiklerne. Det er ikke et løfte i manus, og Toby siger kun, at det virkede for ham.
+  - "Forty shots", "twelve nights" og "sixty-three percent" er historiens valg, ikke fakta.
+- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #26 (18/12) er fjernet. Den ligger i git-historikken.
+
+**Kilder:** [Virlo – TikTok trends of December 2026 (data 22/12)](https://virlo.ai/trends/2026-12) · [FOX Weather – Christmas week storm to impact travel across 35+ states (opd. 21/12)](https://foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding) · [Severe Weather Europe – Christmas winter storm Arabella (19/12)](https://severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk/) · [FOX Weather – Another polar vortex disruption could challenge Super El Niño's grip on winter (15/12)](https://www.foxweather.com/weather-news/possible-polar-vortex-disruption-janauary-2027) · [BoxOfficePro – Best domestic weekend ever (20/12)](https://www.boxofficepro.com/weekend-box-office-avengers-doomsday-and-dune-part-three-combine-to-drive-best-domestic-weekend-ever/) · [Nike – The 2 best ways to dry your shoes](https://www.nike.com/a/best-way-dry-shoes) · [Discover Magazine – Physics proves it: everyone should shoot granny-style](https://discovermagazine.com/the-sciences/physics-proves-it-everyone-should-shoot-granny-style) · [NOVA (PBS) – Could the physics of free throws have won the Cavs the Finals?](https://www.pbs.org/wgbh/nova/article/could-a-free-throw-have-won-the-cavs-the-finals/) · [Indiana Public Media – The granny shot](https://indianapublicmedia.org/amomentofscience/the-granny-shot/) · [Tasting Table – The 2-second rule for microwave popcorn](https://www.tastingtable.com/1274039/wo-second-rule-microwave-popcorn-done) · [Whirlpool – How to improve popcorn performance](https://producthelp.whirlpool.com/Cooking/Microwaves/Product_Info/Microwave_Product_Information/How_to_Improve_Popcorn_Performance) · [CBS Minnesota – Why do cell phones die in the cold?](https://www.cbsnews.com/amp/minnesota/news/why-do-cell-phones-die-in-the-cold) · [AccuWeather – 6 ways to protect your phone from freezing temps](https://www.accuweather.com/en/accuweather-ready/6-ways-to-protect-your-phone-from-freezing-temps/650606) · [American Academy of Dermatology – Heal dry, chapped lips](https://www.aad.org/public/everyday-care/skin-care-basics/dry/heal-dry-chapped-lips) · [AAA Club Alliance – The best ways to defog your vehicle's windows](https://cluballiance.aaa.com/the-extra-mile/advice/car/defog-your-vehicles-windows) · [Family Handyman – The fastest way to defog your windshield](https://www.familyhandyman.com/article/the-fastest-way-to-defog-your-windshield/) · [PBS NewsHour – The science behind why shoelace knots fail (fravalgt præmis)](https://www.pbs.org/newshour/science/science-behind-shoelace-knot-doomed-fail) · Skoledatoer, eksamensdatoer, Kwanzaa, Quitter's Day, college-football-slutspillet, NFL og T145–T156-kilderne: se rapport #27–#29 nedenfor.
+
+---
 ## 21. dec. 2026 (mandag) – Idéspejder-rapport #29: præmisser til Toby (T151–T156)
 
 *Kontekst siden rapport #28 (20/12):*
@@ -685,242 +917,3 @@
 - **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #23 (15/12) er fjernet. Den ligger i git-historikken.
 
 **Kilder:** [FBSchedules – College Football Playoff sets 2026-27 schedule, kickoff times](https://fbschedules.com/college-football-playoff-sets-2026-27-schedule-kickoff-times-tv-designations/) · [Farkas, Helbing & Vicsek – Mexican waves in an excitable medium, *Nature* 419 (2002), PDF](https://nature.berkeley.edu/garbelottoat/wp-content/uploads/Farkas_et_al-2002-Nature.pdf) · [Nature – Mexican waves in an excitable medium (abstract)](https://www.nature.com/articles/419131a) · [Severe Weather Europe – White Christmas 2026 forecast (opd. 17/12)](https://www.severe-weather.eu/global-weather/white-christmas-2026-forecast-snow-odds-winter-storm-before-holidays-united-states-canada-europe-fa/) · [AccuWeather – Christmas 2026 could be one of the least snowy in more than 20 years](https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130) · [Virlo – TikTok trends of December 2026 (data 18/12)](https://virlo.ai/trends/2026-12) · [SocialPilot – TikTok trends December 2026](https://www.socialpilot.co/it/blog/tiktok-trends) · [Tubefilter – YouTube annual recap 2026 (1/12)](https://www.tubefilter.com/2026/12/01/youtube-annual-recap-2026/) · [BuzzFeed – TikTok trends that defined 2026 (4/12)](https://www.buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026) · [BowlingBall.com BowlVersity – Spot bowling for beginners](https://www.bowlingball.com/BowlVersity/spot-bowling-for-beginners) · [MakeUseOf – The best way to apply a screen protector](https://www.makeuseof.com/tag/how-to-apply-screen-protector/) · [Topend Sports – 3 ball juggling, step by step](https://www.topendsports.com/sport/juggling/howto.htm) · [wikiHow (Kiwix-spejl) – Juggle three balls](https://kiwix.lema.org/wikihow_en_maxi_2023-03/Juggle-Three-Balls) · [Pretty Providence – How to build the best blanket fort](https://prettyprovidence.com/how-to-build-blanket-fort-tips-tricks) · [IKEA – Tips and ideas for building a blanket fort](https://www.ikea.com/eg/en/rooms/living-room/how-to/tips-and-ideas-for-building-a-blanket-fort-pubc57c6ac0/) · Skoledatoer, Kwanzaa, Quitter's Day, Kvadrantiderne, AAA-trafikdage og T121–T138-kilderne: se rapport #24–#26 nedenfor.
-
----
-## 18. dec. 2026 (fredag) – Idéspejder-rapport #26: præmisser til Toby (T133–T138)
-
-*Kontekst siden rapport #25 (17/12):*
-- Ingen nye klip-commits siden 13/12 (*Christmas Pickle*). Køen fra rapport #25 står uændret. I dag er det sidste skoledag mange steder, Ugly Sweater Day og "Dunesday" (to store filmpremierer, som vi aldrig nævner). Forslaget til i dag er stadig T77 DAP kl. 15 ET.
-- **Juleugens vejr er skarpere nu (AccuWeather 16.–17/12, FOX Weather opd. 16/12):**
-  - Kun **19–21 % af USA ventes at have sne juledag**, og det kan blive den mindst snedækkede jul i over 20 år (10-års-snit 38 %).
-  - **Øst:** dårlige odds for sne. Juleaften og juledag giver regn fra Golfkysten og Sydøst op til Mid-Atlantic, med risiko for kraftige tordenbyger og strømsvigt.
-  - **Midtvesten:** sne er mulig 23.–25/12, men den smelter sandsynligvis før juledag om morgenen.
-  - **Vest og Rockies:** de bedste chancer for hvid jul og "fremragende skiforhold". Bagefter kommer kulde i Rockies, Sydvest og Plains.
-  - *Brug:* indendørs præmisser er stadig vejrsikre (4 af 6 i dag). **T134 PIZZA foregår på en skitur i bjergene**, så den modsiger ikke den grønne jul i øst.
-- Stilbiblen gælder stadig: kanalnavnet er **TOBY'S CRAZY WORLD** (opgaveteksten og `branding/tryhard-toby/` siger "Tryhard Toby"). Bedstemor er "Gandalf", Danseren er kun med, når han har en rolle, omkvædet råbes som anime-råb (katakana), og længden er 40–45 s (115–125 ord).
-
-**Brugte lydord:** alle fra rapport #25 + PEEL, TUG, HOVER, SCRAMBLE, SQUELCH og STEP. **Nye i dag:** OW, PIZZA, ZEST, SKID, MUMBLE og WRONG. Alle er tjekket som hele ord med store bogstaver mod hele `git log -p` for `crew/`, `clips/` og `design/`, og alle har 0 træffere.
-- Fravalgt: **BEEP** (brugt i D1) og **TAP** (står på listen over brugte lydord), **HUH** (det hørte til charades, som er droppet, se nedenfor), **SEVEN** (findes allerede i *Backyard Rink*-overlayet "SEVEN WINTERS") og **PIVOT** (for tæt på en kendt tv-scene).
-- WOW (T61) bruges i T133 kun som det allersidste ord, hvor OW bliver til WOW. Det er ikke omkvædet.
-- Katakana til anime-råbet: OW オウ · PIZZA ピザ · ZEST ゼスト · SKID スキッド · MUMBLE マンブル · WRONG ロング.
-
-**Emner der allerede er brugt (genbruges ikke):** T1–T132, A–H og de 16 klip. Jeg trak alle tidligere præmis-linjer ud af git-historikken, og disse idéer faldt i tjekket i dag:
-- **charades til julefesten:** droppet to gange før (for tæt på T104 FLOMP og T49 MEH)
-- **at skrive det nye år rigtigt (2027):** emnet er nyt, men det bedste lydord (SEVEN) er brugt, og jeg fandt ingen ægte Gandalf-vending
-- **sorte øjenbønner nytårsdag:** for tæt på T90 DONE (bedstemors nytårsregel)
-- **12 vindruer ved midnat:** kvælningsrisiko, når man spiser hurtigt, så den er ikke advertiser-sikker
-- **papirrulle-sværdkamp:** fravalgt før (kamp)
-- **returnering af julegaver:** ingen sjov besættelse, og det kan virke utaknemmeligt
-
-Dagens seks emner har 0 træffere som præmis: byggeklodser og lommelygte, skitur, appelsin i strømpen, shuttle-løb ("beep test" og "shuttle"), den gamle midnatssang ("auld" og "old song") og wifi-kode ("wifi", "wi-fi", "password" og "router").
-
-**Mønster-tjek:**
-- Første linjer: ingen starter med "Every" eller "Christmas gift:". Ingen bruger "In this town", "In my hood", "while they're out partying", "since July", "She's six" eller "forty". To starter med en tidsangivelse ("Christmas night." og "Ski trip."), og to starter med et sted ("First week back." og "Grandma's house.").
-- **Bedstemor vender 4 af 6** (T133, T134, T135 og T137), og hun gør noget forskelligt med kroppen hver gang: lægger en lommelygte fladt på gulvet, løfter Tobys hage med en skistav, sætter tommelfingeren under skrællen, og krydser armene og tager hans hænder. **T136 vendes af Jay**, og **T138 af bedstefar**, der vender routeren om (det er hans hus og hans gamle seddel).
-- **Danseren har en rolle i T136:** han løber shuttle-løbet dansende og drejer på linjen i takt, uden at sige noget.
-- **Tobys fejl varierer:** T133 leder med fødderne i mørket, T134 laver for bred en pizza og kigger ned, T135 river skrællen af for hurtigt, T136 spurter fra første bip og løber over linjen, T137 vil have alle til at kunne ordene, og T138 taster en kode, der aldrig var den rigtige.
-
-### Nyt siden i går (kort)
-1. **"In this town … except me" står stadig som *Fading* (Virlo, data 17/12):** 1.573 skabere i alt, først set 27/10. "In this town everyone plays GTA 6 except me" og "In my hood everybody crying over they ex" står uden tal. Ingen nye animerede historie-formater er dukket op på Virlos december-side.
-   - *Brug:* ordlyden er brugt op, men vores egne linjer, faste figurer og omkvæd holder.
-2. **Hooked (Roblox på TikTok):** de stærkeste historie-videoer er stadig en "In this town"-serie (@talesbyyoshi, 2,2–6,0 mio. visninger, #robloxstory og #3danimation). Ellers er Roblox-feedet horror-historier og spil-klip.
-   - *Brug:* vi kopierer ingen linjer derfra. Det bekræfter bare, at 3D-klodsfigurer + fast serie-skabelon virker.
-3. **TikTok Next 2027 (Tubefilter 10/12):** TikTok spår "lore drops", altså historier og verdener, der bygges op over mange videoer (micro-dramaer), og at 68 % af brugerne vil have, at afsenderen svarer i kommentarerne.
-   - *Brug:* vores tilbagevendende familie (bedstemor, Jay, Sister, Ben, Danseren) er netop "lore". Svar på kommentar-krogen under hvert klip.
-4. **SocialPilot (15/12):** "In My Hood"-animationerne (11.–13/12) og lyde som "Everything On Fire" dominerer stadig. Vlogmas tæller ned til jul (#vlogmas 2,88 mio.).
-5. **Byggesæt er julens legetøj (Circana 12/11 og 11/11):** i USA steg legetøjssalget 20 % jan.–sep., og byggesæt steg 17 %. I UK steg byggesæt 32 %.
-   - *Brug:* T133 OW. En byggeklods-borg i en klodsverden er visuelt perfekt.
-6. **Lommelygten på gulvet (House Digest):** læg lommelygten på siden på gulvet og drej den langsomt rundt. Små ting kaster lange skygger, så du kan se dem.
-   - *Brug:* T133 OW. Bedstemors "Light low." er det rigtige råd.
-7. **Skiskole (REI):** man stopper med en kile, "also called the triangle or pizza", og "Look toward where you're going, not down at your skis."
-   - *Brug:* T134 PIZZA. Bedstemors "Look where you're going." er et ordret skilærer-råd.
-8. **Appelsinen i julestrømpen (The Kitchn):** traditionen forklares med St. Nikolaus' guld, med depressionen i 1930'erne og med at frisk frugt var sjælden om vinteren. Ofte ligger der en clementin i tåen. **En skræl i ét stykke (Spoon University):** sæt tommelfingeren ind mellem skræl og frugt, drej frugten langsomt, og hold strimlen bred, så spiralen ikke knækker.
-   - *Brug:* T135 ZEST.
-9. **Shuttle-løbet i idrætstimen (Tennessee Dept. of Education og Topend Sports):** man løber 20 m (eller 15 m) mellem to linjer og skal røre linjen med én fod før hvert bip. Hvert minut kommer et tredobbelt bip, og tempoet stiger. To missede linjer, og så er man ude. Rådene er at holde sit eget tempo og ignorere de andre, kun lige røre linjen med én fod og dreje skarpt i stedet for at løbe en bue.
-   - *Brug:* T136 SKID. Testens rigtige navne er varemærker, så vi siger kun "the beep test".
-10. **Den gamle midnatssang (Scotland.org):** Burns sendte den til *Scots Musical Museum* i **1788**, så den er public domain. Ved starten af sidste vers ("And there's a hand, my trusty friend") krydser man armene og tager naboens hænder.
-    - *Brug:* T137 MUMBLE. Vi nævner ikke titlen i manus, kun "the old song".
-11. **Wifi-koden står på routeren (Online Tech Tips):** se på bunden, bagsiden eller siden af routeren. Den nuværende kode står som regel på mærkaten, under navne som "Wi-Fi Password", "Network Key" eller "WPA Key".
-    - *Brug:* T138 WRONG.
-
-### Kalender – 18. dec. 2026 til 15. jan. 2027 (ét klip om dagen, Instruktøren beslutter)
-| Dato | Øjeblik for amerikanske teenagere | Forslag til upload |
-|---|---|---|
-| fre. 18/12 | Sidste skoledag mange steder. Ugly Sweater Day. To store filmpremierer (nævnes aldrig) | T77 DAP (15 ET) |
-| lør. 19/12 | Ferien begynder | ***Backyard Rink* GLIDE (11 ET)** |
-| søn. 20/12 | Familiefester | T104 FLOMP (11 ET) |
-| man. 21/12 | Vintersolhverv | **T109 SPLOOT (15 ET)** |
-| tirs. 22/12 | Sidste julemandsbilleder. Stormen rammer Syden (niveau 2 af 5 for tordenbyger i Ark-La-Tex) | **T118 WAAH (15 ET)** |
-| ons. 23/12 | **Travleste trafikdag.** Familierne ankommer. Gaverne pakkes ind i aften. Sne mulig i Midtvesten 23.–25/12 | **T127 PEEL (15 ET)** |
-| tors. 24/12 | Juleaften. Regn i øst | ***Christmas Pickle* PICKLE (11 ET)** |
-| fre. 25/12 | Juledag. Kun ca. 20 % af USA har sne. Kulde i midten af landet | **T128 TUG (11 ET)** |
-| lør. 26/12 | Næsttravleste trafikdag. Strømperne er tømt. Kwanzaa begynder (kun respektfuld baggrund) | T115 NYA *eller* **T135 ZEST** (11 ET) |
-| søn. 27/12 | Julegaverne kommer udenfor | T121 PEDAL (11 ET) |
-| man. 28/12 | Kusinerne er stadig hos bedstemor. Byggesættene bliver bygget | **⭐ T133 OW (15 ET)** (T120 PEEK går i backlog) |
-| tirs. 29/12 | Julegaverne bliver prøvet af. Skiferie i Vesten | T119 NOODLE *eller* T129 HOVER (15 ET) |
-| ons. 30/12 | Nytårsaften i morgen. Skiferie | **T134 PIZZA** (15 ET) *eller* T81 HUP, T113 NOD eller T125 OVER |
-| tors. 31/12 | Nytårsaften | T122 DROP, T93 BOOM *eller* **T137 MUMBLE** (11 ET) |
-| fre. 1/1 | Nytårsdag | T90 DONE (11 ET) |
-| lør. 2/1 | Sidste ferieweekend. Mange er stadig hos bedstemor | **T138 WRONG** *eller* T124 SQUARE, T74 DIBS eller T112 CHIRP (11 ET) |
-| søn. 3/1 | Aftenen før skolestart | T116 SNOOZE (11 ET) |
-| man. 4/1 | Skolestart mange steder. Kvadrantiderne topper natten før | T78 FIT (15 ET) |
-| tirs. 5/1 | Houston starter | T130 SCRAMBLE *eller* T69 GONG (15 ET) |
-| ons. 6/1 | Første idrætstimer efter ferien | **T136 SKID (15 ET)** (T96 HAA og T106 PIP går i backlog) |
-| tors. 7/1 | Første skoleuge. Nymåne | T64 CHUNK (15 ET) |
-| fre. 8/1 | Quitter's Day (nytårsforsætterne dør) | T132 STEP *eller* T70 THWAP (15 ET) |
-| lør. 9/1 | Juletræerne står ved fortovet | T123 SLURP (11 ET) |
-| søn. 10/1 | Sidste runde i fodboldens grundspil | T126 FREEZE (11 ET) |
-| man. 11/1 | LA starter efter ferien | T91 CRINK (15 ET) |
-| tirs. 12/1 | Anden skoleuge | T114 DIP *eller* T111 CLOP (15 ET) |
-| ons. 13/1 | Midt i januar | T124 SQUARE (hvis den ikke gik ud 2/1) |
-| tors. 14/1 | Kolde indendørs-eftermiddage | T131 SQUELCH (15 ET) |
-| fre. 15/1 | Langt weekend-start (MLK Day man. 18/1) | Ledig: T136 SKID, hvis den ikke gik ud 6/1, ellers backlog |
-
-### 6 præmisser til Toby (T133–T138)
-| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
-|---|---|---|---|---|---|---|---|
-| **T133 ⭐** | "Christmas night. My castle has five thousand pieces. I have four thousand nine hundred ninety nine." | **OW** | 5 | 4 | 5 | 5 | **19** |
-| T134 | "Ski trip. My whole family is up the mountain. I'm down here. With the five year olds." | **PIZZA** | 4 | 4 | 5 | 5 | **18** |
-| T138 | "Grandma's house. Nine cousins. One wifi password. Grandpa wrote it down in nineteen ninety eight." | **WRONG** | 5 | 4 | 5 | 3 | **17** |
-| T136 | "First week back. Gym class. The beep test. Last year, I quit before the first beep." | **SKID** | 5 | 3 | 4 | 4 | **16** |
-| T135 | "There's an orange in every stocking. Grandma peels hers in one piece. Mine comes off in forty." | **ZEST** | 4 | 4 | 3 | 4 | **15** |
-| T137 | "Midnight on New Year's. My whole family sings the old song. Nobody knows the words." | **MUMBLE** | 4 | 4 | 4 | 3 | **15** |
-
-**T133 ⭐ OW – "Light low"**
-- *Træner:* at finde den sidste brik til sin byggeklods-borg på 5.000 dele. Toby har bygget hele juleaften og mangler én brik i porten. Hans metode er at gå barfodet rundt i stuen i mørket, for så finder fødderne brikkerne. Hvert **OW** er Toby, der træder på en brik og hopper på ét ben (låst kamera i gulvhøjde på hans fod, og anime-råbet オウ!). Det er aldrig den rigtige brik.
-- *Plant (frame 0):* stuen om natten med juletræets lys. Den kæmpestore borg står på sofabordet med et tydeligt hul i porten. Toby står helt stille på ét ben med et alvorligt ansigt, og brikker ligger spredt på tæppet.
-- *Fast vending:* **"Not that one."** Til sidst: "That one."
-- *Tre-regel 1:* "I searched the couch. The vacuum. Dad." Efterlinje: "Dad had eleven pieces. In his slippers."
-- *Tre-regel 2:* "I found a sock. A candy cane. The remote from twenty nineteen." Efterlinje: "Nobody missed the remote."
-- *Fejl → twist → triumf (én linje):* Toby træder på hver eneste brik i huset undtagen den rigtige og ender på gulvet midt i natten. "Six nights. Two hundred ows. One hole." → bedstemor slukker loftslyset, lægger sig ned og stiller en lommelygte fladt på tæppet, og en lille brik under juletræstæppet kaster en lang skygge hen over gulvet (0,4 s pause): **"Light low."** → Toby kravler hen, finder brikken og trykker den ind i porten. Sidste OW bliver til **"WOW"**, da Jay kommer ind og ser borgen tændt op.
-- *Payoff + hale:* hele familien ligger på maven i den mørke stue med hver sin lommelygte, og lysstrålerne fejer lavt hen over tæppet. Dad finder sine briller, og Sister finder en mønt. Borgen er færdig med lys i vinduerne. Toby har fladt ansigt med lommelygten, og bedstemor smiler. Ca. 1 s uden ord. Kommentar-krog: **"WHAT DID YOU FIND UNDER YOUR COUCH?"**
-- *Loop:* "Christmas night. My castle has five thousand pieces. I have five thousand."
-- *Hvorfor tidsrelevant:* byggesæt er årets juleleg (Circana: byggesæt +17 % i USA jan.–sep., +32 % i UK), og ugen efter jul bliver sættene bygget. At træde på en byggeklods er et af internettets mest kendte memes. Rådet er ægte: læg lommelygten fladt på gulvet, så små ting kaster lange skygger (House Digest). Klippet er indendørs og vejrsikkert.
-- *Hvorfor det er Toby:* han træner den forkerte metode (fødderne) med fuld alvor, og løsningen er lys fra den rigtige vinkel.
-- *Lore:* bedstemor (Gandalf, lommelygten), Jay (sidste WOW), Dad (tøflerne). Sister og Ben er kun med i payoff-billedet, så Sister-reglen holder (hun har hovedrollen i T121 dagen før).
-- *Sæt (2, findes):* stuen om natten (*Christmas Pickle*-stuen med juletræets lys, nu med gavepapir væk og borgen på bordet) og evt. gangen. *Nyt:* en borg af klodser (bygges af de samme klodser som figurerne), små løse brikker og en lommelygte med en lav lyskegle (en spotlight lige over gulvet giver de lange skygger gratis i Blender).
-- *Hook 0–2 s:* Toby står på ét ben foran borgen med hullet i porten, og første OW kommer ved ca. 1,4 s. Overlay: **"4,999 OF 5,000"**.
-- *Post:* **man. 28/12 kl. 15 ET** (T120 PEEK går i backlog). Fungerer til og med søn. 3/1.
-- *Pas på:* **intet byggeklods-mærke:** ingen logo på knopperne, ingen æske med tekst, ingen kendt figur og intet kendt sæt. Kun "my castle" og "pieces". Smerten er slapstick: Toby hopper og siger OW, men bløder aldrig og græder aldrig. Ingen hund eller lille barn putter brikker i munden. Lommelygten lyser aldrig nogen i øjnene.
-
-**T134 PIZZA – "Look where you're going"**
-- *Træner:* at stoppe på ski. Hele familien er oppe på det store bjerg, men Toby står i skiskolen med femårige. Hvert **PIZZA** er Toby, der råber "pizza!" og laver en kile så bred, at han ender i spagat eller glider baglæns (låst kamera lavt bag skispidserne, og anime-råbet ピザ!).
-- *Plant (frame 0):* bunden af en lille bakke. Femårige med hjelme suser forbi i perfekte små kiler, og Toby står i spagat med skiene i en kæmpe trekant og ser alvorlig ud. Oppe bag ham ser man det store bjerg og liften.
-- *Fast vending:* **"Wider."** Til sidst: "Up."
-- *Tre-regel:* "I pizza'd in the lodge. In the parking lot. In line for cocoa." Efterlinje: "The line moved. I didn't."
-- *Fejl → twist → triumf:* Toby laver den bredeste pizza i bakkens historie, kigger ned på skiene og glider baglæns hele vejen ned i sikkerhedshegnet (blødt). "Four days. Zero turns." → bedstemor i en neonfarvet retro-skidragt stopper ved siden af ham i en lille sky af sne og løfter hans hage med skistaven (0,4 s pause): **"Look where you're going."** → Toby kigger op, og skiene følger med. Han svinger, svinger og stopper med en lille kile. Sidste PIZZA: de femårige råber "PIZZA!" og klapper.
-- *Payoff + hale:* Toby og bedstemor sidder i liften på vej op ad det store bjerg. Toby har fladt ansigt med hjelm og briller, og bedstemor drikker kakao fra en termokop. Ca. 1 s uden ord. Kommentar-krog: **"PIZZA OR FRENCH FRIES?"**
-- *Hvorfor tidsrelevant:* juleferien er skiferie, og AccuWeather lover "fremragende skiforhold" i Vesten og Rockies, mens resten af landet får en grøn jul. "Pizza" er det rigtige skiskole-ord for kilen, og rådet er ordret fra REI: "Look toward where you're going, not down at your skis."
-- *Hvorfor det er Toby:* han træner kilen besat, men problemet er, hvor han kigger hen.
-- *Sæt (2, nye):* en lille skibakke med hegn og et stort bjerg i baggrunden (et hvidt terræn med blålig skygge, juletræer af klodser og en lift), samt evt. liften. **Sneen skal have blå skygger og klar sol**, så den ikke bliver udvasket hvid (stilbiblen). *Nyt:* ski, stave, hjelme og skibriller til alle, og bedstemors retro-dragt.
-- *Hook 0–2 s:* Toby i spagat på skiene, mens to femårige suser forbi. Første PIZZA ved ca. 1,3 s. Overlay: **"4 DAYS. 0 TURNS."**
-- *Post:* **ons. 30/12 kl. 15 ET**, ellers tirs. 29/12. Fungerer hele januar (skisæson).
-- *Pas på:* **hjelm på alle i alle skud.** Ingen rammer nogen, og faldene er bløde (sne og hegn med polstring). Intet skisted, skimærke eller liftkort-logo. Brug aldrig den kendte tegnefilms-replik om "pizza og pommes frites" ("…you're gonna have a bad time"). Kommentar-krogen er bare de to skiskole-ord. Bedstemor kører ikke vildt, hun kører roligt og sikkert.
-
-**T138 WRONG – "It's on the bottom"**
-- *Træner:* at taste bedstefars wifi-kode, som er 40 tegn lang og skrevet med blyant på en gammel seddel fra 1998. Sedlen er fra 1998, men routeren er ny. Ni kusiner venter på, at han får dem på nettet. Hvert **WRONG** er Toby, der taster hurtigt med tommelfingrene, og telefonen svarer med et rødt kryds (låst kamera ovenfra på telefonen i hans hænder, og anime-råbet ロング!).
-- *Plant (frame 0):* bedstemors stue. Ni kusiner sidder i sofaen med telefonerne løftet mod loftet. Toby står i midten med sedlen og telefonen og et alvorligt ansigt, og bag ham blinker en gammel router på reolen.
-- *Fast vending:* **"Is that a zero or an O?"** Til sidst: "It's an O."
-- *Tre-regel:* "I typed it on my phone. On Jay's phone. On the microwave." Efterlinje: "The microwave is online now."
-- *Fejl → twist → triumf:* Toby taster sedlens kode perfekt 60 gange i træk, men den virker ikke. Kusinerne er begyndt at lege med en kasse i stedet. "Sixty tries. Nine cousins. One microwave." → **bedstefar** tager routeren ned fra reolen og vender den om. På bunden sidder en mærkat med den rigtige kode (0,4 s pause): **"It's on the bottom."** → Toby taster koden fra mærkaten, og telefonerne ringer i ring. Sidste WRONG: Dad prøver den gamle seddel for sjov, og telefonen siger WRONG. Bedstefar krøller sedlen sammen.
-- *Payoff + hale:* stuen med alle kusinerne. Hver telefon lyser, men de har lagt dem fra sig og leger med kassen fra tidligere. Mikrobølgeovnen blinker "ONLINE". Toby har fladt ansigt, og bedstefar nikker. Ca. 1 s uden ord. Kommentar-krog: **"WHAT'S YOUR GRANDMA'S WIFI PASSWORD?"**
-- *Hvorfor tidsrelevant:* juleferien hos bedstemor (mange er der stadig 2/1), og alle teenagere kender jagten på wifi-koden i et fremmed hus. Rådet er ægte: den nuværende kode står som regel på mærkaten på routerens bund, bagside eller side (Online Tech Tips).
-- *Hvorfor det er Toby:* han træner at taste perfekt, men koden var aldrig den rigtige. Svaret sad på routeren hele tiden.
-- *Lore:* bedstefar (som i T127 og T14) får en lille vise-rolle i sit eget hus. Bedstemor er i baggrunden og smiler, så hun ikke bliver overbrugt (hun vender 4 af 6 i dag).
-- *Sæt (1–2, findes):* bedstemors stue (*Air Mattress*/*Christmas Pickle*-huset) og evt. køkkenet med mikrobølgeovnen. *Nyt:* en gammel router med små lys, en seddel og en mærkat (uden logo).
-- *Hook 0–2 s:* ni kusiner holder telefonerne op mod loftet, og Toby taster. Første WRONG ved ca. 1,5 s. Overlay: **"9 COUSINS. 0 BARS."**
-- *Post:* **lør. 2/1 kl. 11 ET** (sidste ferieweekend). Kan også gå tirs. 29/12, hvis Instruktøren dropper både T119 og T129.
-- *Pas på:* **ingen rigtig kode på skærmen**, kun prikker og et rødt kryds. Intet router-, internet- eller telefonmærke. Ingen app-skærme. Wifi-koden på mærkaten er en opfundet ord-kode og vises kun som slørede bogstaver. Budskabet er ikke "telefoner er onde". Payoff-billedet viser bare, at de leger sammen bagefter.
-
-**T136 SKID – "Just touch the line"**
-- *Træner:* shuttle-løbet ("the beep test") i første idrætstime efter ferien. Sidste år stoppede han før det første bip. Han har trænet hele ferien i gangen derhjemme, mellem køleskabet og hoveddøren, med mikrobølgeovnen som bip. Hvert **SKID** er Toby, der spurter for hurtigt, glider langt forbi linjen på strømperne eller sneakerne og skal løbe tilbage (låst kamera i gulvhøjde ved linjen, og anime-råbet スキッド!).
-- *Plant (frame 0):* skolens gymnastiksal. Hele klassen står på linjen, og Toby står i løbestilling med et ekstremt alvorligt ansigt. Ved siden af ham står Danseren med høretelefoner om halsen og nikker i takt.
-- *Fast vending:* **"Faster."** Til sidst: "Slower."
-- *Tre-regel:* "I ran to the fridge. To the door. To Jay's." Efterlinje: "Jay lives two miles away. I made the beep."
-- *Danseren:* han løber hele testen dansende og drejer på linjen i takt med bippene. Han siger aldrig noget.
-- *Fejl → twist → triumf:* Toby spurter fra første bip, skrider forbi linjen hver gang og ligger fladt på gulvet ved niveau tre. "Level three. Personal worst." → **Jay** sætter sig ved siden af ham og banker én fod let på linjen (0,4 s pause): **"Bro. Just touch the line."** → Toby løber roligt, rører linjen med én fod, drejer skarpt og løber tilbage. Han holder sit eget tempo og ignorerer de andre. Niveau seks, syv, otte. Sidste SKID: alle andre er stoppet, kun Toby og Danseren løber, og de drejer samtidig på linjen.
-- *Payoff + hale:* Toby og Danseren giver high five på linjen. Jay ligger på gulvet og giver tommelfingeren op. Toby har fladt ansigt og sved på panden, og tavlen viser "LEVEL 9". Ca. 1 s uden ord. Kommentar-krog: **"WHAT LEVEL DID YOU GET?"**
-- *Hvorfor tidsrelevant:* skolerne starter 4.–11/1, og shuttle-løbet er et af de mest kendte idrætsminder for amerikanske teenagere. Testen er ægte: man løber 20 m mellem to linjer, rører linjen før hvert bip, og tempoet stiger hvert minut (Tennessee Dept. of Education). Rådene er ægte: hold dit eget tempo, rør kun linjen med én fod, og drej skarpt (Topend Sports).
-- *Sæt (2, findes):* skolens gymnastiksal (*School Christmas* har en gym) og gangen derhjemme. *Nyt:* to linjer på gulvet, kegler og en tavle med niveauet.
-- *Hook 0–2 s:* hele klassen på linjen, og Toby i løbestilling. Bip, og Toby spurter og skrider forbi linjen ved ca. 1,5 s. Overlay: **"LAST YEAR: LEVEL 0."**
-- *Post:* **ons. 6/1 kl. 15 ET** (T96 HAA og T106 PIP går i backlog). Ellers fre. 15/1.
-- *Pas på:* **ingen testnavne:** de rigtige navne er varemærker. Brug aldrig testens kendte intro-tekst eller lyd (en meme-kopi) eller et bip-spor fra en rigtig test. Lav vores egen lille bip-lyd. Ingen kommentarer om vægt, krop eller udseende, og ingen kaster op eller besvimer. Toby ligger kun fladt på gulvet og trækker vejret tungt, og det er komisk. Danseren håner ingen.
-
-**T135 ZEST – "Thumb under"**
-- *Træner:* at skrælle appelsinen fra julestrømpen i ét stykke, ligesom bedstemor gør hvert år. Toby får 40 små stykker. Hvert **ZEST** er Toby, der river i skrællen, og et lille stykke flyver af og rammer noget (låst kamera tæt på appelsinen i hans hænder, og anime-råbet ゼスト!).
-- *Plant (frame 0):* stuen juledag om morgenen. Bedstemor holder en perfekt spiral af appelsinskræl op som en lille lampeskærm, og ved siden af hende sidder Toby med et bjerg af små skrælstykker i skødet.
-- *Fast vending:* **"One piece."** Til sidst: "One piece."
-- *Tre-regel:* "I peeled a hundred oranges. Thirty clementines. One lemon." Efterlinje: "The lemon was a mistake."
-- *Fejl → twist → triumf:* Toby river skrællen af med fuld fart, og hundrede små stykker flyver ud over stuen og lander i juletræet. "Nine days. Forty pieces. Every time." → bedstemor sætter stille tommelfingeren ind under skrællen på hans appelsin og drejer frugten langsomt (0,4 s pause): **"Thumb under. Turn the orange."** → Toby gør det langsomt, og skrællen kommer af i én lang spiral. Sidste ZEST: spiralen løftes op i lyset som en stjerne.
-- *Payoff + hale:* hele familien sidder med hver sin appelsin, og bedstemor og Toby holder hver sin perfekte spiral op. Toby har fladt ansigt, og de små skrælstykker hænger stadig i juletræet som pynt. Ca. 1 s uden ord. Kommentar-krog: **"DO YOU GET AN ORANGE IN YOUR STOCKING?"**
-- *Hvorfor tidsrelevant:* appelsinen eller clementinen i strømpens tå er en kendt amerikansk tradition (The Kitchn), og clementin-sæsonen er december og januar. "En skræl i ét stykke" er en tilfredsstillende genre for sig. Rådet er ægte: tommelfingeren ind under skrællen, drej frugten, og hold strimlen bred (Spoon University).
-- *Sæt (1, findes):* stuen med juletræet (*Christmas Pickle*-stuen i julemorgen-lys). *Nyt:* appelsiner (en kugle med tekstur), skrælstykker og en spiral-skræl (en snoet bånd-form).
-- *Hook 0–2 s:* bedstemors perfekte spiral ved siden af Tobys bunke af små stykker. Overlay: **"GRANDMA: 1 PIECE. ME: 40."**
-- *Post:* **lør. 26/12 kl. 11 ET** (Instruktøren vælger mellem T115 NYA og T135). Fungerer til og med 3/1.
-- *Pas på:* **ingen kniv i nærbillede** (Spoon-metoden starter med et lille snit, men vi viser kun tommelfingeren). Skrællen rammer ingens øjne. Saft-sprøjt i øjet er en klassisk joke, men vi bruger den ikke. Ingen frugtmærker eller klistermærker med tekst.
-
-**T137 MUMBLE – "Hold hands"**
-- *Træner:* at lære alle versene i den gamle midnatssang udenad, så familien endelig kan synge den rigtigt. Hvert **MUMBLE** er hele familien, der mumler sangen, mens Toby synger de rigtige ord højt alene (låst kamera på Toby midt i rækken, og anime-råbet マンブル!).
-- *Plant (frame 0):* stuen fem minutter i midnat. Toby står foran familien med en kæmpe plakat med sangteksten og en pegepind. Familien kigger på uret.
-- *Fast vending:* **"Verse two."** Til sidst: "No verse."
-- *Tre-regel:* "I made flashcards. A poster. Subtitles on the dog." Efterlinje: "The dog lay down in verse two."
-- *Fejl → twist → triumf:* ved midnat holder Toby plakaten op, men alle mumler alligevel. Han synger det femte vers alene, mens resten allerede krammer, og uret viser 00:04. "Five verses. One singer." → bedstemor tager plakaten ud af hans hænder, krydser armene og tager hans hænder (0,4 s pause): **"Nobody knows the words. Hold hands."** → hele familien krydser armene og står i ring, og alle mumler sammen. Sidste MUMBLE: Toby mumler også, og han smiler for første gang.
-- *Payoff + hale:* hele familien i en ring med krydsede arme, og plakaten ligger på gulvet. Jay og Danseren står i døren og er med i ringen. Toby har fladt ansigt og et lille smil. Ca. 1 s uden ord. Kommentar-krog: **"DO YOU KNOW THE WORDS?"**
-- *Hvorfor tidsrelevant:* nytårsaften (31/12), og den gamle sang synges ved midnat over hele USA, uden at nogen kan ordene. Fakta er ægte: Burns sendte den til *Scots Musical Museum* i 1788, og ved sidste vers krydser man armene og tager naboens hænder (Scotland.org).
-- *Sæt (1, findes):* stuen om natten (*Christmas Lights*-stuen). *Nyt:* en stor plakat med sløret tekst, en pegepind og et ur.
-- *Hook 0–2 s:* Toby med plakaten og pegepinden, og familien mumler. Første MUMBLE ved ca. 1,5 s. Overlay: **"5 VERSES. 0 SINGERS."**
-- *Post:* **tors. 31/12 kl. 11 ET** (Instruktøren vælger mellem T122 DROP, T93 BOOM og T137).
-- *Pas på:* sangteksten er public domain (1788), men **ingen kendt indspilning eller arrangement**. Vi synger maks. 3–4 ord ordret, resten er mumlen. Titlen nævnes ikke i manus. Ingen alkohol, champagne eller kys ved midnat. Glassene er kakaokopper.
-
-### ⭐ Valg til næste video: **T133 "Light low" (OW)**
-1. **Den højeste sum i dag (19), og frame 0 kan læses uden lyd:** en kæmpe borg med et hul i porten, og en teenager, der står på ét ben midt i en mark af brikker. Det er en umulig grænse (én brik ud af 5.000) og en konflikt på under 5 s, som Virlo siger er det, der virker.
-2. **Talk-value er maksimal:** at træde på en byggeklods i mørket er et af internettets ældste memes. Kommentar-krogen ("WHAT DID YOU FIND UNDER YOUR COUCH?") er nem at svare på, og TikTok Next siger, at 68 % vil have svar i kommentarerne.
-3. **Vendingen er visuel, overraskende og ægte:** den lave lyskegle og den lange skygge hen over tæppet er et smukt skud, og rådet virker (House Digest). Den slags råd, man kan bruge selv, er vores forsvar mod "inauthentic content"-reglen. Bedstemors "Light low." er kort, roligt og Gandalf-agtigt.
-4. **Omkvædet ændrer betydning:** OW er Tobys meningsløse metode, og til sidst bliver det til Jays WOW.
-5. **Klodsverdenen bliver meta:** en borg bygget af de samme klodser som figurerne er et billede, kun vores kanal kan lave.
-6. **Billig i Blender:** stuen findes (*Christmas Pickle*). Det nye er en borg af klodser, løse brikker og én spotlight lige over gulvet. Der er ingen sne, væske eller partikler, og den er vejrsikker.
-7. **Vinduet er godt:** 10 dage til man. 28/12 kl. 15 ET, og den holder til og med 3/1. Sister har kun en lille rolle, så den kolliderer ikke med T121 dagen før.
-
-**Top 3 i dag:** ⭐T133 OW (19, 28/12) · T134 PIZZA (18, 30/12) · T138 WRONG (17, 2/1).
-**Produktionsrækkefølge (forslag):** T104 FLOMP (20/12) → T109 SPLOOT (21/12) → **T118 WAAH (22/12, mest letfordærvelig)** → T127 PEEL (23/12) → T128 TUG (25/12) → T115 NYA *eller* T135 ZEST (26/12) → T121 PEDAL (27/12) → **⭐T133 OW (28/12)** → T134 PIZZA (30/12). Instruktøren beslutter. Hvis der kun er tid til ét nyt klip mellem jul og nytår, skal det være T133.
-
-### Stil-signaler
-- **Ordlyden er brugt op, formatet lever:** "In this town … except me" står stadig som *Fading* med 1.573 skabere (Virlo 17/12). Vores forskel er Tobys egne linjer, det faste cast og omkvæd, der aldrig er en trend-lyd.
-- **"Lore" er næste års ord (TikTok Next 2027):** historier, der bygges op over mange videoer. Lad familien gå igen med små detaljer (Dads tøfler, bedstefars router, bedstemors retro-skidragt), så seeren genkender huset.
-- **Låst kamera i omkvædet:** gulvhøjde på foden (T133), lavt bag skispidserne (T134), ovenfra på telefonen (T138), gulvhøjde ved linjen (T136), tæt på appelsinen (T135) og midt i rækken (T137). Gentagelsen er joken, og den femte bryder mønsteret.
-- **Twisten er et ægte, lille trick:** lommelygten fladt på gulvet, kig hvor du skal hen, koden står på bunden, rør kun linjen, tommelfingeren under skrællen, og hold i hånd. Seeren kan bruge rådet samme dag.
-- **Lys som fortælling:** T133 er et natklip, hvor twisten ER lyset (lav lyskegle, lange skygger). T134 skal have klar sol og blå skygger i sneen, så det aldrig bliver udvasket hvidt.
-- **Anime-råb:** OW er kort og smertefuldt, PIZZA er stolt og energisk, WRONG er langt og skuffet, SKID er hurtigt og glidende, ZEST er skarpt, og MUMBLE er lavt og brummende.
-
-### Advarsler
-- **Ingen brands, rigtige steder eller personer:**
-  - T133: **intet byggeklods-mærke**: ingen logo på knopperne, ingen æske, intet kendt sæt eller figur. Kun "my castle" og "pieces".
-  - T134: intet skisted, skimærke eller liftkort-logo.
-  - T138: intet router-, internet- eller telefonmærke og ingen rigtig kode.
-  - T136: **de rigtige testnavne er varemærker**. Vi siger kun "the beep test" og bruger ingen rigtig bip-lyd eller intro-tekst.
-  - T135: ingen frugtmærker eller klistermærker.
-  - T137: ingen kendt indspilning af sangen.
-  - Dagens to store filmpremierer og årets store spil nævnes aldrig.
-- **Ingen kopierede linjer:** ingen "huss", "In this town", "In my hood", "sweater on December 3rd" eller "while they're out partying" i manus. I T134 bruger vi **aldrig** tegnefilms-replikken "…you're gonna have a bad time". Kun de almindelige skiskole-ord "pizza" og "french fries".
-- **Advertiser-venligt og sikkert:**
-  - T133: smerten er slapstick, ingen blod eller gråd, og ingen dyr eller små børn med brikker i munden.
-  - T134: hjelm på alle i alle skud, bløde fald, og ingen rammer nogen.
-  - T136: ingen vægt, krop eller udseende, og ingen kaster op eller besvimer.
-  - T135: ingen kniv i nærbillede og intet saft i øjnene.
-  - T137: ingen alkohol eller kys ved midnat (kakaokopper).
-  - Kwanzaa (26/12–1/1) er kun respektfuld baggrund.
-- **Mønster-risiko:**
-  - T133, T135 og T137 bruger alle stuen. De skal have forskelligt lys: nat med juletræ (T133), julemorgen (T135) og nytårsnat med lyskæder (T137).
-  - T133 og T127 PEEL er begge "Toby leder efter noget lille om natten". De ligger 5 dage fra hinanden (23/12 og 28/12), og Instruktøren kan flytte T133 til 2/1, hvis det føles for tæt.
-  - T135 og T127 PEEL har begge "skræl"-billeder. Hvis begge laves, skal de have mindst 3 dage imellem (23/12 og 26/12 er lige på grænsen).
-  - T138 og T66 BZZ (11 telefoner, én oplader) foregår begge hos bedstemor med teknik. T66 er ikke planlagt, så det er ok.
-  - Sister er med i T121 (27/12), T125 (30/12) og T131 (14/1). I T133 er hun kun med i payoff-billedet.
-- **Vejret er prognoser:** sneprocenten og stormens spor er usikre (AccuWeather 16.–17/12, FOX Weather 16/12). Ingen titel må love sne, regn eller hvid jul. T134 viser sne i bjergene, ikke i Tobys by.
-- **Usikre tal og kilder:**
-  - Circanas tal: USA +20 % og byggesæt +17 % gælder jan.–sep. 2026. UK +32 % er fra Made for Mums, der gengiver Circana.
-  - Virlo og Hooked har egne tal, der ikke er uafhængigt tjekket.
-  - Jeg fandt ingen kilde på, hvornår skolerne holder shuttle-løbet. Derfor siger vi kun "first week back" som historiens valg, ikke som fakta.
-  - Lommelygte-tricket i House Digest handler om en skrue. Det samme princip gælder for alle små ting.
-- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #22 (13/12) er fjernet. Den ligger i git-historikken.
-
-**Kilder:** [AccuWeather – Christmas 2026 could be one of the least snowy in more than 20 years (16/12, opd. 17/12)](https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130) · [FOX Weather – Potentially powerful Christmas week storm (opd. 16/12)](https://www.foxweather.com/weather-news/potentially-powerful-christmas-week-storm-damaging-winds-heavy-rain-snow) · [Virlo – TikTok trends of December 2026 (data 17/12)](https://virlo.ai/trends/2026-12) · [Hooked – TikTok Roblox trends](https://www.hooked.so/trends/tiktok/roblox) · [SocialPilot – TikTok trends December 2026 (15/12)](https://www.socialpilot.co/blog/tiktok-trends) · [Tubefilter – TikTok Next 2027 predictions: discovery, lore drops (10/12)](https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/) · [Circana – U.S. toy market sales up 20% (12/11)](https://www.circana.com/post/led-by-collectibles-fandoms-and-adult-consumers-u-s-toy-market-sales-are-up-20-circana-reports) · [Made for Mums – Squishies and building sets on Christmas wish lists (11/11)](https://www.madeformums.com/news/product-news/squishies-and-building-sets-are-taking-over-christmas-wish-lists-and-theres-a-surprising-reason-why/) · [House Digest – Next time you lose a screw on the floor, try these tricks](https://housedigest.com/stories/next-time-you-lose-a-screw-on-the-floor-try-these-tricks) · [REI – How to ski](https://www.rei.com/learn/expert-advice/how-to-ski) · [The Kitchn – Why we put oranges in stockings at Christmas](https://www.thekitchn.com/heres-why-we-put-oranges-in-stockings-at-christmas-holiday-traditions-from-the-kitchn-213985) · [Spoon University – How to peel an orange in one piece](https://spoonuniversity.com/how-to/how-to-peel-an-orange-in-one-piece) · [Tennessee Dept. of Education – PACER one-pager (PDF)](https://tn.gov/content/dam/tn/education/documents/SW_CSH_PACER_PhysEd_1Pager.pdf) · [Topend Sports – Beep test tips](https://topendsports.com/testing/beep-tips.htm) · [Scotland.org – The history and words of Auld Lang Syne](https://www.scotland.org/inspiration/the-history-and-words-of-auld-lang-syne) · [Online Tech Tips – Find your router's default username and password](https://www.online-tech-tips.com/find-router-default-username-and-password-without-resetting/) · Skoledatoer, Kwanzaa, Quitter's Day, Kvadrantiderne, AAA-trafikdage og T121–T132-kilderne: se rapport #23–#25 nedenfor.
