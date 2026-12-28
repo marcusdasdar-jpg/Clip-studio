@@ -1,6 +1,276 @@
 # Trendrapport (Agent 4 – Trendspejderen)
 
 ---
+## 28. dec. 2026 (mandag) – Idéspejder-rapport #36: præmisser til Toby (T193–T198)
+
+*Kontekst siden rapport #35 (27/12):*
+- **Stadig ingen nye klip-commits siden 13/12** (*Christmas Pickle*). GitHub-minutterne nulstilles **fre. 1/1**, og januar-køen (8 renders) er fuld. Dagens præmisser er derfor **materiale til februar-budgettet** (renders fra 1/2) og backlog. Fire af dem har en dato i februar: Valentinsugen (T193), All-Star-weekenden med dunk-konkurrencen 19.–21/2 (T196), Random Acts of Kindness Day 17/2 (T198) og Heart Month (T194). Instruktøren beslutter.
+- **Virlo: hoved-trenden er nu Archived (data 27/12).** *"In this town everybody goes out partying except me"* er gået fra *Rising* (25/12) over *Peaking* (26/12) til **Archived** (1.856 videoer, 1.627 skabere). *"While they're out partying btw"* er også Archived (1.499). Skabelonen er altså officielt ved at være brugt op. Det bekræfter linjen fra de sidste rapporter: **Toby skal sælges på sin familie, sin lore og sine egne første linjer**, ikke på "In this town". "Boom Clap confetti pop" er stadig *Rising*.
+- **Markedet bliver oversvømmet af AI-lavede "Roblox-historier".** Masonry (3/12) har en guide til at lave dem med Claude, og der er YouTube-guides til at lave dem "uden Blender". oVideo (opdateret 20/12) beskriver formatet som "en underlig regel, en katastrofe og et twist" på 30–60 s og anbefaler cliffhangers med "part 2". **Vi laver ikke cliffhangers.** Marcus' regel er, at slutningen skal føles færdig (stilbiblen, 2/12). Vores forskel er lore, der går igen fra klip til klip (bedstemor, Sister, Jay og Danseren).
+- **Nytår: "6-7"-nedtællingen.** Trendrundown (27/12) lister bl.a. *"The 2026 to 2027 '6-7' countdown"* (årstallene ender på 6 og 7, så folk råber "six, seven" ved midnat), "12 grapes under the table" og "Boom Clap confetti pop". Vi kan ikke nå at rendere noget til 31/12 (ingen minutter i december), så det er kun et signal. T154 SORRY står stadig på 31/12 i kalenderen, hvis noget alligevel bliver klar.
+- **Vejret ved nytår (AccuWeather via Yahoo, 25/12):** *"by far the worst weather across the nation for New Year's Eve will be in the West"* (regn og risiko for oversvømmelse i Californien). Arktisk luft er *"noticeably absent"*, og Times Square ligger omkring frysepunktet. Nordøst er tørt. Dagens præmisser kræver intet vejr.
+- **College-fodbold: finalen er man. 25/1** i Las Vegas (FBSchedules). Semifinalerne er 14/1 og 15/1, som i kalenderen.
+- **Cursive er på vej tilbage i skolerne:** *"more than half of U.S. states now require or strongly encourage schools to teach students to read and write in cursive"*, mod 14 stater for ti år siden (Education Week via Yahoo). New Jersey og Pennsylvania vedtog love i 2026. Zaner-Bloser (marts 2026) skriver *"at least half"*. Det bruger **T193 SQUIGGLE**. I klippet nævner vi aldrig love eller politik.
+- Stilbiblen gælder stadig: kanalen hedder **TOBY'S CRAZY WORLD**. Bedstemor er "Gandalf" og bruges i de fleste historier: hun viser vejen, men gør aldrig arbejdet for ham. Danseren er kun med, når han har en rolle. Omkvædet er et anime-råb (katakana), og længden er 40–45 s (115–125 ord).
+
+**Brugte lydord:** alle fra rapport #35 + CAP, FLICK, SPURT, SPIN, POCK og UNC. **Nye i dag:** SQUIGGLE, JUMP, PFFT, REACH, YOLK og THANKS. Jeg har tjekket dem alle som hele ord (uden forskel på store og små bogstaver) mod hele `git log -p` for `crew/`, `clips/`, `design/` og `engine3d/` (57.727 linjer), mod alle `"refrain"` i `clips/roblox/*/script.json`, mod alle omkvæd i præmis-tabellerne (189 ord) og mod de gamle lister over brugte lydord (i alt 243 forskellige ord):
+- **SQUIGGLE, PFFT og YOLK: 0 træffere.**
+- **JUMP, REACH og THANKS er aldrig brugt som omkvæd.** De findes kun som almindelige ord i kode og noter ("jump cut", "reach", "Jay says thanks" som efterlinje i T30).
+- Lydlighed:
+  - **PFFT ligner PUFF** (klip *Eleven Coats*) **og HUFF** (klip *Air Mattress*). Vokalen mangler helt (プフッ er kort og hvæsende, パフ er rund). Reserve: **WHEEZE** (0 træffere).
+  - **YOLK ligner YO (T147) og YOINK** (gammel liste). Det er dog et ordspil på æg. Reserve: **EGG** (aldrig brugt som omkvæd).
+  - **SQUIGGLE starter som SQUISH, SQUEEZE og SQUELCH** (alle brugt), men den er tre stavelser lang og lyder anderledes. Reserve: **WIGGLE** (aldrig brugt som omkvæd).
+  - **JUMP må ikke forveksles med JAM (T157).** Jeg valgte JUMP frem for **SKIP**, fordi SKIP ligger for tæt på SKID (T136).
+- Fravalgt: **SKIP** (for tæt på SKID), **SNEAK** og **TIPTOE** (emnet blev droppet, se nedenfor), **NINJA** (T67 var ninja-præmissen), **LEAP** (for blødt til et råb) og **BZZ** (brugt).
+- Katakana til anime-råbet: SQUIGGLE スクイグル · JUMP ジャンプ · PFFT プフッ · REACH リーチ · YOLK ヨーク · THANKS サンクス.
+
+**Emner der allerede er brugt (genbruges ikke):** T1–T192, A–H og de 16 klip. Jeg har søgt i alle præmis-rækker i git-historikken og i hele teksten. Dagens seks emner har 0 træffere som præmis: cursive 0 (kun `children_recursive` i kode), double dutch og "jump rope" 0, kazoo 0, dunk 0, "egg drop" 0 og "kindness" 0.
+- Tjekket og afgrænset, fordi noget ligner:
+  - **Bedstemors kort:** T72 MWAH handler om at skrive lange takkekort efter jul. T193 handler om at *læse* bedstemors kort i skråskrift.
+  - **Æg:** T59 CRACK handler om at slå æg ud med én hånd til julebagningen. T197 er fysiktimens faldskærms-konkurrence.
+  - **Fløjte og luft:** T52 FWEET handler om at lære at fløjte ("Just air."). T195 handler om et instrument, man skal nynne i og ikke blæse i, og twistet er det modsatte af T52.
+  - **Hop og basket:** T181 HEAVE (halvbane-skud) og T166 THUD (klatretov). T196 handler om at røre ringen, og T194 om at hoppe ind i tovene.
+  - **Skole-fællesskab:** T30 FWIP (candy cane grams) og T183 NICE (komplimenter). T198 handler om gode gerninger, hvor en anden får takken.
+- Fravalgt af andre grunde:
+  - **Tandfeen (National Tooth Fairy Day 28/2):** at liste sig op ad en knirkende trappe om natten er T67 HYAH.
+  - **"Picture day"-smil:** for tæt på T161 OUCH (Toby smiler aldrig på grund af sine læber).
+  - **Is til morgenmad (6/2) og "brain freeze":** fravalgt før (rapport #34), fordi "spis hurtigst" kan efterlignes.
+  - **King cake og Mardi Gras (9/2):** regionalt, religiøst og en kvælningsrisiko (plastikbaby i kagen).
+  - **100th day of school:** de fleste fejrer den ved at klæde sig ud som 100-årige, og det kan blive hån mod ældre.
+  - **"6-7" ved nytår:** kan ikke renderes før 31/12.
+
+**Mønster-tjek:**
+- **Første linjer:** ingen starter med "Every", "In this town" eller "Grandma's house.". Én starter med bedstemor ("Grandma writes me …"), én med et sted ("Gym class."), én med et tal ("Six grandmas …"), og tre med en dag eller uge ("Dunk contest weekend.", "Egg drop day.", "Kindness week."). Tre "dag/uge"-åbninger er mange, så T197 og T198 må ikke laves i samme uge.
+- **Hvem vender historien:** fem forskellige veje.
+  - **Bedstemor vender T193 og T194** (Gandalf, én kort sætning hver gang).
+  - **Far vender T195.** Det er første gang, far er den kloge. Ellers er han altid komik.
+  - **Mor vender T196.**
+  - **Jay vender T197.**
+  - **Sister vender T198.** Danseren har en rolle (han får alle takkene ved en fejl).
+- **Buer (spredt):** T193 "lad bogstaverne holde i hånd", T194 "vent på det nære tov", T195 "syng, lad være med at blæse", T196 "langt sidste skridt, så op", T197 "gør den langsom, ikke hård" og T198 "venlighed er at sætte sig ved siden af nogen". Kun T195 og T197 handler om mindre kraft, og løsningen er en anden hver gang.
+
+### Nyt siden i går (kort)
+1. **Virlo, månedsside (data 27/12):** "In this town …" er nu *Archived* (i går *Peaking*). "Boom Clap confetti pop" er stadig *Rising*.
+   - *Brug:* ingen "In this town"-åbning og ingen "btw". Konfetti-pop på triumf-beatet med egen grafik.
+2. **Masonry (3/12) og oVideo (opd. 20/12):** guides til at masseproducere "Roblox-historier" med AI. Konflikten skal stå på skærmen inden for 2 s, en udtryksfuld figur tæt på kameraet, ét lyst sted og et twist, man kan gætte ud fra titlen.
+   - *Brug:* vi gør allerede det meste. Vi laver ikke "part 2"-cliffhangers.
+3. **Trendrundown (27/12):** "6-7"-nedtællingen, 12 vindruer under bordet og "What's your wish for 2027?".
+   - *Brug:* kun et signal. Ingen af dem kan nå at blive renderet.
+4. **AccuWeather via Yahoo (25/12):** stormvejr i vest ved nytår, ingen arktisk kulde i øst.
+   - *Brug:* ingen vejr-præmisser.
+5. **FBSchedules:** college-fodboldens finale er man. 25/1 i Las Vegas.
+   - *Brug:* kun kalenderen.
+6. **Education Week via Yahoo og Zaner-Bloser (marts 2026):** over halvdelen af staterne kræver eller anbefaler cursive, mod 14 for ti år siden.
+   - *Brug:* T193 SQUIGGLE. Kommentar-krogen "CAN YOU READ CURSIVE?" deler generationerne.
+7. **wikiHow (double dutch):** hop ind, når det tov, der er tættest på dig, rammer jorden, og start ved siden af en af dem, der drejer, ikke midt for.
+   - *Brug:* T194's twist.
+8. **NPR (kazoo):** *"You have to hum — don't blow."* National Kazoo Day er 28/1.
+   - *Brug:* T195's twist (omformuleret, så vi ikke citerer).
+9. **NBA.com:** All-Star-weekenden er 19.–21/2 2027 i Phoenix med "All-Star Saturday Night" 20/2. **The Hoops Geek:** et en-fods-afsæt har *"a longer than usual second to last step"*, der sænker tyngdepunktet og forvandler fart til højde.
+   - *Brug:* T196's twist. Sig "dunk contest weekend", aldrig ligaens navn.
+10. **Science Buddies (egg drop):** æg går i stykker af det pludselige stop. Man beskytter dem ved at *"slowing the lander down as much as possible to begin with (e.g. by using a parachute)"* og ved at polstre.
+    - *Brug:* T197's twist.
+11. **National Day Calendar og Greater Good (Berkeley):** Random Acts of Kindness Day er 17/2 (startet i Denver i 1995). En analyse fra 2020 (Jung m.fl.) viser, at *"people witnessing altruism tended to follow suit themselves"*.
+    - *Brug:* T198's triumf (venligheden spreder sig, fordi folk kan se den).
+12. **health.gov (ODPHP):** februar er American Heart Month, og mange skoler holder hoppe-tov-dage med indsamling.
+    - *Brug:* T194. Programnavnet er et varemærke og nævnes ikke.
+
+### Kalender – 28. dec. 2026 til 25. jan. 2027 (ét klip om dagen, Instruktøren beslutter – se budget-noten øverst)
+| Dato | Øjeblik for amerikanske teenagere | Forslag til upload |
+|---|---|---|
+| **man. 28/12 (i dag)** | Byggesættene bliver bygget. Juleferie | **T133 OW (15 ET)** |
+| tirs. 29/12 | Julegaverne bliver prøvet. Øvekørsel | T162 FOG, T139 GUTTER *eller* T147 YO (15 ET) |
+| ons. 30/12 | Første CFP-kvartfinale | **T134 PIZZA (15 ET)** |
+| tors. 31/12 | Nytårsaften. Familiefester. "6-7"-nedtællingen trender. Storm i vest, tørt i øst | **T154 SORRY (11 ET)** |
+| fre. 1/1 | Nytårsdag med tre kvartfinaler. **GitHub-minutterne nulstilles** | **⭐ T140 WAVE (11 ET)**, kommentar-krog "WHAT'S YOUR WISH FOR 2027?" |
+| lør. 2/1 | Sidste store familiefest. "Pynten ned"-dagen | **⭐ T168 BUDDY (11 ET)** (renderes 1/1) |
+| søn. 3/1 | Sidste feriedag: hjemturen i bil, og lyskæderne pakkes væk | **⭐ T175 SNARL (11 ET)** *eller* T164 WOOZY |
+| man. 4/1 | Skolestart i NYC og Miami | **T163 TWIRL (15 ET)** |
+| tirs. 5/1 | Houston starter. Jakke-morgener ved bussen | **T157 JAM (15 ET)** |
+| ons. 6/1 | Helligtrekonger. Første idrætstimer | **T136 SKID (15 ET)** *eller* T175 SNARL, hvis den ikke tog 3/1 |
+| tors. 7/1 | Første skoleuge. Alle krammer hej | **T173 HMPH (15 ET)** *eller* T148 ERASE |
+| fre. 8/1 | Quitter's Day (nytårsforsætterne dør). Mange starter på træning og indendørs sport | T142 CATCH *eller* T70 THWAP (15 ET) |
+| lør. 9/1 | Gavekort og julepenge bliver brugt | **T171 KACHING (11 ET)** |
+| søn. 10/1 | Sidste grundspilsrunde i NFL | **⭐ T158 FIZZ (11 ET)** |
+| man. 11/1 | LA starter efter ferien. Tør luft fra radiatorerne | **T161 OUCH (15 ET)** *eller* T173 HMPH |
+| tirs. 12/1 | Basketball-sæsonen topper | T143 HERE *eller* T114 DIP (15 ET) |
+| ons. 13/1 | **Joker (svag):** kun hvis der alligevel kommer ægte kulde | T160 PERCENT. Ellers T124 SQUARE |
+| tors. 14/1 | CFP-semifinale 1 | T131 SQUELCH (15 ET) |
+| fre. 15/1 | CFP-semifinale 2. Langweekenden begynder | **T165 ROAR (15 ET)** |
+| lør. 16/1 | Wild card-lørdag | **⭐ T169 DUCK (11 ET)** |
+| søn. 17/1 | Wild card-søndag. Læseweekend før finals | **T156 HIGHLIGHT (11 ET)** |
+| man. 18/1 | MLK Day (fridag, kun respektfuld baggrund, ingen jokes om dagen) + wild card-mandag | Ingen upload foreslået |
+| tirs. 19/1 | Finals begynder mange steder | T172 RIFFLE *eller* T160 PERCENT (hvis kulden alligevel kom) |
+| ons. 20/1 | Finals | **T166 THUD (15 ET)** |
+| tors. 21/1 | Squirrel Appreciation Day. Finals-ugen er på sit værste | **T184 NIBBLE (15 ET)** *eller* T174 CRAM |
+| fre. 22/1 | Finals slutter mange steder | **T174 CRAM (15 ET)** *eller* T180 PAW |
+| lør. 23/1 | National Handwriting Day. Første weekend efter finals. Divisionsrunden i NFL (beregnet ud fra den store kamp 14/2) | **T182 CLAW (11 ET)** *eller* T180 PAW |
+| søn. 24/1 | National Compliment Day | **T183 NICE (11 ET)** |
+| man. 25/1 | **College-fodboldens finale** (Las Vegas, 19.30 ET) | T176 LIKE (15 ET), hvis der er en render tilovers. Ellers ingen |
+| *efter kalenderen* | Nyt semester med isbryder-lege, **National Kazoo Day tors. 28/1**, National Hot Chocolate Day 31/1, Groundhog Day 2/2, Valentinsugen, **den store kamp + Valentinsdag søn. 14/2 (første gang nogensinde)**, Presidents' Day 15/2, **Random Acts of Kindness Day ons. 17/2**, **All-Star-weekenden 19.–21/2**, Heart Month hele februar | **ons. 3/2 ⭐ T187 CAP (15 ET)** · fre. 5/2 T177 BOBBLE · lør. 6/2 T185 CONE · **man. 8/2 ⭐ T193 SQUIGGLE (15 ET)** · tirs. 9/2 T186 SAME · ons. 10/2 T188 FLICK · **lør. 13/2 T189 SPURT (11 ET)** · **ons. 17/2 T198 THANKS (15 ET)** · tors. 18/2 T190 SPIN · **lør. 20/2 T196 REACH (11 ET)** · søn. 21/2 T192 UNC · tirs. 23/2 T191 POCK · fre. 26/2 T194 JUMP · backlog: T197 YOLK, T195 PFFT (28/1, hvis Instruktøren bytter en januar-render) |
+
+### 6 præmisser til Toby (T193–T198)
+| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
+|---|---|---|---|---|---|---|---|
+| **T193 ⭐** | "Grandma writes me a Valentine every year. In cursive. Fifteen cards. I've read zero." | **SQUIGGLE** | 5 | 4 | 4 | 4 | **17** |
+| T196 | "Dunk contest weekend. My whole street dunks on driveway hoops. I can touch the net. The bottom of it." | **REACH** | 4 | 4 | 4 | 5 | **17** |
+| T198 | "Kindness week. I've done four hundred good deeds. Every thank you goes to him." | **THANKS** | 4 | 4 | 4 | 4 | **16** |
+| T194 | "Gym class. Two ropes. Twenty nine kids jump in. I've been waiting at the edge since September." | **JUMP** | 4 | 3 | 4 | 5 | **16** |
+| T197 | "Egg drop day. Thirty eggs survive the bleachers. Mine doesn't survive my backpack." | **YOLK** | 4 | 2 | 4 | 5 | **15** |
+| T195 | "Six grandmas play kazoo in our living room every Thursday. Plus me. I've never made a sound." | **PFFT** | 3 | 2 | 5 | 4 | **14** |
+
+**T193 ⭐ SQUIGGLE – "Let them hold hands."**
+- *Træner:* at læse og skrive skråskrift (cursive) før Valentinsdag. Bedstemor har skrevet et Valentins-kort til ham hvert år i femten år, og han har aldrig kunnet læse ét. Toby tegner hvert bogstav for sig, langsomt og med lineal. Hvert **SQUIGGLE** er et ord, der bliver til en krøllet streg og (tegnefilms-logik) kravler af papiret som en orm (låst halvnær over skrivebordet, og anime-råbet スクイグル!). Væggen med krøllede ark er "måleren".
+- *Plant (frame 0):* Tobys værelse. En skoæske med femten røde konvolutter, alle åbnet. Toby sidder med lup og ordbog, og væggen bag ham er fuld af ark med krusseduller.
+- *Fast vending:* **"One letter at a time."** Til sidst: "All at once."
+- *Tre-regel:* "My T looked like a fish hook. My G looked like a pretzel. My name looked like a phone cord." Efterlinje: "Grandma knew what a phone cord was. Nobody else did."
+- *Fejl → twist → triumf (én linje):* jo mere omhyggeligt han tegner hvert bogstav for sig, jo mere ligner det orme. "Two hundred pages. Zero words. Dad thinks I'm drawing earthquakes." → Bedstemor lægger sin hånd over hans og skriver hans navn i ét stræk uden at løfte pennen (0,4 s pause): **"Don't draw the letters. Let them hold hands."** → Toby skriver i ét stræk, og nu kan han også læse. Alle femten kort siger det samme: "Go to a party, sweetheart." Han skriver sit første kort tilbage i skråskrift: "Only if you come." Sidste SQUIGGLE: Jay viser stolt, at han også kan skrive skråskrift. Det er én lang krusedulle, og Toby nikker høfligt.
+- *Payoff + hale:* familiens lille Valentins-fest i stuen. Bedstemor danser med kortet i hånden, og Toby står ved siden af hende med fladt ansigt og en kop punch. Ca. 1 s uden ord. Kommentar-krog: **"CAN YOU READ CURSIVE?"**
+- *Loop:* "Grandma writes me a Valentine every year. In cursive. This year I wrote back."
+- *Hvorfor tidsrelevant:* Valentinsugen, og cursive er på vej tilbage: over halvdelen af staterne kræver eller anbefaler det nu, mod 14 for ti år siden, og New Jersey og Pennsylvania vedtog love i 2026 (Education Week via Yahoo, Zaner-Bloser). National Handwriting Day (23/1) kan nævnes i beskrivelsen. Tidsscoren er 4, fordi Valentinsdag er en fast dato, mens cursive-nyheden er en langsom trend.
+- *Hvorfor det er Toby:* han tegner, hvor han burde lade det flyde. Og bedstemors kort har hele tiden sagt det samme som kanalens tagline. Det er et loop for faste seere.
+- *Lore:* **bedstemor er Gandalf** og siger kun én sætning. Kortene ("Go to a party") vender kanalens tagline ("Everyone's out partying. Except me."). Jay er payoff. Danseren er ikke med.
+- *Sæt (3, findes):* Tobys værelse, bedstemors stue og stuen til festen (fra *Christmas Pickle*). *Nyt:* femten røde konvolutter, kort med skråskrift (gratis skrifttype med OFL-licens, stor og læselig) og en lup.
+- *Hook 0–2 s:* en skoæske med femten kort, en lup og en væg af krusseduller. Første SQUIGGLE ved ca. 1,3 s (første linje er lang). Overlay: **"15 CARDS. CAN'T READ ONE."**
+- *Post:* **man. 8/2 kl. 15 ET** (ugen før Valentinsdag, når kortene bliver skrevet). Kan renderes allerede 1/2.
+- *Pas på:* **ingen politik:** klippet nævner aldrig love, stater eller skole-debatten. Kortteksten i triumfen skal kunne læses af seerne (stor skrift + undertekst). Ingen kort-mærker. Bedstemor bliver aldrig gjort til grin for at være "gammeldags". Hun er eksperten.
+
+**T196 REACH – "Long last step. Get low. Then up."**
+- *Træner:* at røre ringen (ti fod) på familiens kurv i indkørslen i den weekend, hvor den store dunk-konkurrence er på tv (All-Star-weekenden 19.–21/2). Toby hopper fra stillestående, hundredvis af gange. Hvert **REACH** er hans fingre, der strækker sig mod ringen og kun når nettets nederste kant (låst total fra fortovet, og anime-råbet リーチ!). Tape-mærkerne på garagevæggen, der stiger en tomme ad gangen, er "måleren".
+- *Plant (frame 0):* gaden ved huset. I hver indkørsel hopper og dunker naboer på deres kurve, og Jay laver et højt hop. Under Tobys kurv står Toby med fingerspidserne lige ved nettets nederste kant.
+- *Fast vending:* **"Jump higher."** Til sidst: "Step longer."
+- *Tre-regel:* "I ate more protein. More bananas. More of Jay's bananas." Efterlinje: "Jay wants his bananas back."
+- *Fejl → twist → triumf (én linje):* jo mere han hopper fra stillestående, jo mere træt bliver han, og intet sker. "Nine hundred jumps. One inch. Mostly hair." → Mor (sprang højdespring på high school, foto på køleskabet) tager tre skridt tilløb, gør det sidste skridt langt og lavt og rører ringen med en flad hånd (0,4 s pause): **"Long last step. Get low. Then up."** → Toby tager tilløb, sænker sig i det lange sidste skridt og rører ringen. Hele gaden jubler (konfetti-pop). Sidste REACH: Sister sidder på fars skuldre og "dunker" en blød bold, og Toby giver hende en high five.
+- *Payoff + hale:* det øverste tape-mærke med teksten "RIM!" og ringen, der stadig gynger lidt. Mor nikker fra indkørslen. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"CAN YOU TOUCH THE RIM?"**
+- *Loop:* "Dunk contest weekend. My whole street dunks. I touch the rim. Some of it."
+- *Hvorfor tidsrelevant:* All-Star-weekenden er 19.–21/2 2027 i Phoenix med "All-Star Saturday Night" 20/2 (NBA.com). Tricket er ægte: et en-fods-afsæt har *"a longer than usual second to last step"*, der sænker tyngdepunktet og forvandler fart til højde (The Hoops Geek).
+- *Hvorfor det er Toby:* han tror, at problemet er benene. Løsningen er tilløbet.
+- *Lore:* **mor er den kloge**, og bedstemor holder fri (hun er Gandalf i T193 og T194). Far og Sister er payoff. Jay er naboen, der allerede kan. Danseren er ikke med.
+- *Sæt (2, findes):* gaden og indkørslen (fra *Snow Shovel* og *Christmas Lights*) og køkkenet med køleskabet. *Nyt:* en generisk kurv på stang og tape-mærker på garagevæggen.
+- *Hook 0–2 s:* naboer, der hopper overalt, og Toby ved nettets nederste kant. Første REACH ved ca. 1,2 s. Overlay: **"I TOUCH THE NET."**
+- *Post:* **lør. 20/2 kl. 11 ET** (konkurrence-lørdagen). T191 POCK flyttes til 23/2.
+- *Pas på:* **sig "dunk contest weekend"**, aldrig ligaens navn. Ingen hold, spillere, logoer eller trøjer med numre. Ingen hænger i ringen, og ingen hopper fra tage, skraldespande eller mennesker. Bløde landinger.
+
+**T198 THANKS – "Kind is sitting next to someone."**
+- *Træner:* at være den venligste på skolen i "kindness week" omkring Random Acts of Kindness Day (ons. 17/2). Toby laver kæmpe, hemmelige gode gerninger kl. 5 om morgenen. Hvert **THANKS** er hele skolegangen, der råber "THANKS!" – til Danseren, som tilfældigvis står ved siden af og danser (låst halvtotal i gangen, og anime-råbet サンクス!). Bunken af takkekort og cupcakes ved Danserens fødder er "måleren".
+- *Plant (frame 0):* skolegangen. Alle skabe skinner, alle jakker hænger pænt, og der hænger et stort banner med "KINDNESS WEEK". Danseren står med høretelefoner og danser midt i en bunke takkekort. Toby står i baggrunden med en klud og fladt ansigt.
+- *Fast vending:* **"Bigger. Earlier."** Til sidst: "Smaller. Closer."
+- *Tre-regel:* "I wiped every locker. Folded the whole lost and found. Washed the principal's car." Efterlinje: "The principal thanked him too. He nodded. To the beat."
+- *Fejl → twist → triumf (én linje):* jo større gerning, jo mere tak til den forkerte. "Four hundred good deeds. Zero thank yous. He has a fan club now." → Ved middagen fortæller Sister, hvad hendes klasse gør (0,4 s pause): **"At my school, kind is when you sit next to the new kid."** → Toby sætter sig ved siden af den nye elev, der sidder alene i kantinen. Den nye siger "Thanks" – til Toby. Næste dag er bordet fuldt, fordi alle så det. Sidste THANKS: Danseren går over og giver Toby hele bunken af takkekort og nikker.
+- *Payoff + hale:* et fuldt kantinebord, hvor den nye elev griner. Toby sidder med bunken af kort og fladt ansigt, og Danseren danser glad i baggrunden. Ca. 1 s uden ord. Kommentar-krog: **"WHAT'S THE KINDEST THING SOMEONE DID FOR YOU?"**
+- *Loop:* "Kindness week. I did one good deed. One thank you. Mine."
+- *Hvorfor tidsrelevant:* Random Acts of Kindness Day er 17/2, og ugen omkring den er en fast "kindness week" mange steder (National Day Calendar). Triumfen er ægte: folk, der ser venlighed, gør det selv bagefter (Jung m.fl. 2020 via Greater Good).
+- *Hvorfor det er Toby:* han tryhard'er selv venlighed. Løsningen er den mindste gerning, der kan ses.
+- *Lore:* **Sister er den kloge** (som i T192), og **Danseren har en rigtig rolle** (han får takken ved en fejl og giver den videre). Bedstemor holder fri. Jay kan sidde ved bordet til sidst.
+- *Sæt (3):* skolegangen med skabe (ny, men simpel), kantinen (deles med T188, hvis den bliver bygget) og køkkenet (findes). *Nyt:* takkekort, cupcakes og et banner.
+- *Hook 0–2 s:* en skinnende gang, Danseren i en bunke takkekort og Toby med en klud. Første THANKS ved ca. 1,1 s. Overlay: **"HE GETS MY THANKS."**
+- *Post:* **ons. 17/2 kl. 15 ET** (selve dagen).
+- *Pas på:* **den nye elev bliver aldrig hånet** og er ikke "ensom" på en trist måde. Tobys gerninger skader ikke noget (han tørrer af og folder, han maler ikke). Ingen foundations, hashtags eller rigtige skoler.
+
+**T194 JUMP – "Go when the near rope hits."**
+- *Træner:* at hoppe ind i double dutch til skolens hoppe-tov-dag i februar (Heart Month). Toby løber direkte ind midt for med lukkede øjne. Hvert **JUMP** er ham, der springer ind og bliver viklet ind i tovene som en burrito (et nik til *Burrito Folder*) (låst total fra hjørnet af hallen, og anime-råbet ジャンプ!). Antallet af viklinger er "måleren".
+- *Plant (frame 0):* idrætshallen. To tov svinger, og børnene hopper ind og ud som et urværk. Toby står ved kanten i startposition med svedbånd, og kalenderen bag ham viser "SEPT → FEB".
+- *Fast vending:* **"Run in fast."** Til sidst: "Wait for it."
+- *Tre-regel:* "I tied up the turners. The teacher. The basketball hoop." Efterlinje: "The hoop's still tied. They play soccer now."
+- *Fejl → twist → triumf (én linje):* jo hurtigere han løber ind, jo mere viklet bliver han. "Forty tries. Forty burritos. The gym teacher calls me lunch." → Bedstemor (by-mester i double dutch, foto i stuen) henter ham, tager selv en tov-ende og drejer. Hun nikker i takt (0,4 s pause): **"Stand by my shoulder. Go when the near rope hits the ground."** → Toby står ved siden af hende, venter, til det nære tov rammer gulvet, og hopper ind med samlede fødder. Tredive hop, og hele klassen tæller. Sidste JUMP: Jay løber ind midt for og bliver en burrito, og Toby peger stille på det nære tov.
+- *Payoff + hale:* Toby midt i tovene, hjerte-balloner i hallen, og bedstemor drejer med et vidende smil. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"COULD YOU EVER JUMP IN?"**
+- *Loop:* "Gym class. Two ropes. Thirty kids jump in. I count."
+- *Hvorfor tidsrelevant:* februar er American Heart Month, og mange skoler holder hoppe-tov-dage med indsamling (health.gov). Tricket er ægte: hop ind, når det nære tov rammer jorden, og start ved siden af en, der drejer, ikke midt for (wikiHow). Tidsscoren er 3, fordi det er hele måneden og ikke én dag.
+- *Hvorfor det er Toby:* han løber ind, hvor han burde vente. Løsningen er timing.
+- *Lore:* **bedstemor er Gandalf** og drejer selv tovet, men hopper ikke for ham. Jay er payoff. Danseren er ikke med.
+- *Sæt (2):* idrætshallen (deles med T165, T166, T177, T181, T186 og T191, hvis den bliver bygget) og bedstemors stue (findes, kort indklip af fotoet). *Nyt:* to tov, hjerte-balloner og et svedbånd.
+- *Hook 0–2 s:* et urværk af hoppende børn og Toby i startposition. Første JUMP ved ca. 1,1 s. Overlay: **"WAITING SINCE SEPTEMBER."**
+- *Post:* **fre. 26/2 kl. 15 ET** (backlog, sidst i Heart Month). Den kan fylde en hvilken som helst hverdag i februar.
+- *Pas på:* **tovene vikler sig kun om arme og krop, aldrig om halsen.** Bløde fald. Double dutch vises som en sport med respekt (ingen stereotyper), og bedstemor er eksperten. Programnavnet nævnes ikke.
+
+**T197 YOLK – "Don't make it tough. Make it slow."**
+- *Træner:* at få sit æg til at overleve fysiktimens "egg drop" fra øverste række på tribunen. Toby bygger panser: hårdere og tungere. Hvert **YOLK** er en ny rustning, der lander med et hårdt bump, og så siver blommen ud (gul splat-grafik) (låst total fra gulvet under tribunen, og anime-råbet ヨーク!). Tavlen "TOBY: 0 EGGS" og stakken af tomme æggebakker er "måleren".
+- *Plant (frame 0):* idrætshallen. Tredive små faldskærme daler roligt ned fra tribunen, og eleverne jubler over hele æg. Toby står med en rygsæk, der drypper gult.
+- *Fast vending:* **"Make it tougher."** Til sidst: "Make it slower."
+- *Tre-regel:* "I put it in a lunchbox. A helmet. A safe." Efterlinje: "The safe dented the floor. The egg still broke."
+- *Fejl → twist → triumf (én linje):* jo hårdere skal, jo hårdere stop. "Nine designs. Nine omelets. Mom stopped buying eggs." → Jay binder fire snore til en plastikpose og lader sin sandwich dale roligt ned fra tribunen (0,4 s pause): **"Don't make it tough. Make it slow."** → Toby smider panseret og bygger en pose-faldskærm med et lille bur af sugerør. Ægget daler ned og lander helt. Sidste YOLK: lærerens eget demo-æg i et stålkrus knuses, og Toby rækker ham stille en pose.
+- *Payoff + hale:* Tobys hele æg på en lille pude med en guldmedalje, og klassen klapper. Jay spiser sin sandwich. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"DID YOUR EGG SURVIVE?"**
+- *Loop:* "Egg drop day. Thirty one eggs survive the bleachers. Mine floats."
+- *Hvorfor tidsrelevant:* egg drop er et klassisk fysik- og STEM-projekt i vinter- og forårssemestret. Tricket er ægte: æg går i stykker af det pludselige stop, så man bremser med en faldskærm og polstrer (Science Buddies). Tidsscoren er kun 2, fordi emnet ikke er knyttet til en dato.
+- *Hvorfor det er Toby:* han tror, at hårdere er sikrere. Løsningen er at bremse.
+- *Lore:* **Jay er den kloge.** Bedstemor holder fri. Danseren er ikke med.
+- *Sæt (3):* idrætshallen med tribune (deles), Tobys værelse og køkkenet (findes). *Nyt:* plastikposer, sugerør, æg og en guldmedalje.
+- *Hook 0–2 s:* tredive rolige faldskærme og Tobys dryppende rygsæk. Første YOLK ved ca. 1,1 s. Overlay: **"MY EGG NEVER MAKES IT."**
+- *Post:* **backlog** (fx en hverdag i marts). Ikke samme uge som T198, fordi begge starter med "… day/week".
+- *Pas på:* **ingen kaster æg på mennesker**, ingen tage eller vinduer (kun tribunen med læreren), og intet rammer et ansigt.
+
+**T195 PFFT – "It's not a whistle. Sing to it."**
+- *Træner:* at spille kazoo i bedstemors kazoo-band til koncerten på National Kazoo Day (tors. 28/1) i forsamlingshuset. Toby blæser, som om det var en ballon. Hvert **PFFT** er kun luft: kinderne puster sig op, og bedstemødrenes noder blæser af stativerne (låst halvtotal af bandet i rundkreds, og anime-råbet プフッ!). Nodearkene rundt om i stuen er "måleren".
+- *Plant (frame 0):* bedstemors stue. Seks bedstemødre sidder i rundkreds og spiller kazoo, og bedstemor dirigerer med en strikkepind. Toby sidder med røde, oppustede kinder, og nodeark flyver gennem luften.
+- *Fast vending:* **"Blow harder."** Til sidst: "Hum."
+- *Tre-regel:* "I blew the music off the stands. Out the birthday candles. Off one grandma's glasses." Efterlinje: "She says she plays better without them."
+- *Fejl → twist → triumf (én linje):* jo hårdere han blæser, jo mere stille bliver det. "Three weeks. Zero notes. Six very patient grandmas." → Far (spillede i skolens marching band, foto på væggen) tager en kazoo og nynner sin gamle skolesang ind i den, så den summer (0,4 s pause): **"It's not a whistle, bud. It's a microphone. Sing to it."** → Toby nynner, og kazooen summer. Ved koncerten får han en solo, og seks bedstemødre nikker. Sidste PFFT: Jay låner en kazoo og blæser, og Toby siger stille: "Hum."
+- *Payoff + hale:* forsamlingshuset med banneret "KAZOO DAY". Toby står midt i rundkredsen med sin kazoo, og bedstemor dirigerer med et vidende smil. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"DID YOU KNOW YOU HUM INTO A KAZOO?"**
+- *Loop:* "Six grandmas play kazoo in our living room every Thursday. Plus me. Now it's seven."
+- *Hvorfor tidsrelevant:* National Kazoo Day er 28/1 (NPR). Fakta er ægte: en kazoo-producent siger i NPR, at man skal nynne og ikke blæse. Tidsscoren er kun 2, fordi 28/1 ligger uden for januar-budgettet. Den kan bruges uden dato, eller på 28/1, hvis Instruktøren bytter en januar-render.
+- *Hvorfor det er Toby:* han blæser, hvor han burde synge. Twistet er det modsatte af T52 (fløjt, hvor der kun kom luft).
+- *Lore:* **far er den kloge for første gang.** Bedstemor er bandleder, men det er far, der vender historien. Jay er payoff. Danseren er ikke med.
+- *Sæt (2):* bedstemors stue (findes) og forsamlingshuset (genbrug af scenen eller klasseværelset fra *School Christmas* med et banner). *Nyt:* kazooer, nodestativer og nodeark.
+- *Hook 0–2 s:* seks bedstemødre, der spiller, og Toby med oppustede kinder midt i et nodeark-tornado. Første PFFT ved ca. 1,2 s. Overlay: **"SIX GRANDMAS. ZERO NOTES."**
+- *Post:* **backlog** (eller tors. 28/1 kl. 15 ET, hvis der er en render).
+- *Pas på:* **ingen kendte sange eller melodier** (fars "skolesang" er en egen melodi). Bedstemødrene bliver aldrig gjort til grin for deres alder. De er eksperterne. Ingen kazoo-mærker. Toby bliver ikke svimmel eller ser syg ud.
+
+### ⭐ Valg til næste video: **T193 "Let them hold hands." (SQUIGGLE)**
+1. **Bedstemor er Gandalf, præcis som stilbiblen vil have det:** hun lægger sin hånd over hans og viser, hvordan bogstaverne hænger sammen. Hun gør ikke arbejdet for ham. Han skriver selv kortet tilbage.
+2. **Den stærkeste debat-krog i rapporten:** "CAN YOU READ CURSIVE?" deler generationerne (mange teenagere har aldrig lært det, deres forældre har). Det giver lange kommentarer og svar på svar.
+3. **Den styrker kanalen:** alle femten kort siger "Go to a party", altså kanalens tagline vendt om, og Toby svarer "Only if you come". Nye seere får en sød slutning, og faste seere får en joke mere.
+4. **Tidsrelevant to gange:** Valentinsugen (fast dato) og cursive-comebacket i skolerne (over halvdelen af staterne).
+5. **Billig:** alle tre sæt findes (Tobys værelse, bedstemors stue og stuen fra *Christmas Pickle*). Kun kort, konvolutter og en lup er nye.
+6. **Risikoen** er, at skråskrift er svær at vise på en telefon. Kortteksten i triumfen skal stå stort og med undertekst. **T196 REACH (17) er lige så stærk**, men den er låst til 20/2, kræver en hel gade med hoppende naboer og skal holdes helt fri af ligaens navn.
+
+**Top 3 i dag:** ⭐T193 SQUIGGLE (17, 8/2) · T196 REACH (17, 20/2) · T198 THANKS (16, 17/2).
+**Produktionsrækkefølge (forslag):** januar er uændret: **⭐T151 LAVA** → **⭐T140 WAVE (1/1)** → **⭐T168 BUDDY (2/1, renderes 1/1)** → **⭐T175 SNARL (3/1)** → T163 TWIRL (4/1) → T171 KACHING (9/1) → **⭐T158 FIZZ (10/1)** → **⭐T169 DUCK (16/1)**. **Februar-budgettet (8 renders fra 1/2)** kan være: ⭐T187 CAP (3/2), T185 CONE (6/2), **⭐T193 SQUIGGLE (8/2)**, T188 FLICK (10/2), **T189 SPURT (13/2, skal med)**, T198 THANKS (17/2), T196 REACH (20/2) og én af T186 SAME, T176 LIKE, T179 SOLO og T177 BOBBLE. Hvis Valentinsugen bliver for tæt (SQUIGGLE 8/2, FLICK 10/2 og SPURT 13/2), er FLICK den, der skal ud. Instruktøren beslutter.
+
+### Stil-signaler
+- **Skabelonen er Archived (Virlo 27/12), og AI-kopierne vælter ind (Masonry, oVideo):** jo flere der laver "Roblox-historier", jo vigtigere er det, der ikke kan kopieres: Tobys familie, bedstemor som Gandalf og de små referencer mellem klippene (T193's kort, T194's burrito-nik).
+- **Ingen "part 2"-cliffhangers:** konkurrenterne anbefaler dem (oVideo), men Marcus vil have en færdig slutning. Vi giver i stedet en payoff + ca. 1 s hale + loop.
+- **Kommentar-kroge, der beder om deltagelse:** "CAN YOU READ CURSIVE?" (T193), "CAN YOU TOUCH THE RIM?" (T196), "WHAT'S THE KINDEST THING SOMEONE DID FOR YOU?" (T198) og "DID YOUR EGG SURVIVE?" (T197).
+- **En synlig "måler" i hvert omkvæd:** krøllede ark på væggen (T193), tape-mærker på garagen (T196), en bunke takkekort ved den forkerte (T198), tov-viklinger (T194), tomme æggebakker (T197) og nodeark i luften (T195).
+- **Frame 0 som "dem mod mig":** femten kort mod en lup, en gade af dunkere mod nettets nederste kant, en skinnende gang mod en Danser i takkekort, et urværk af hoppere mod en dreng ved kanten, tredive faldskærme mod en dryppende rygsæk og seks spillende bedstemødre mod oppustede kinder.
+- **Den kloge skifter:** bedstemor (T193 og T194), far (T195, første gang), mor (T196), Jay (T197) og Sister (T198).
+- **Konfetti-pop på triumf-beatet** ("Boom Clap confetti pop" er stadig *Rising*): gaden jubler i T196, klassen tæller i T194 og æg-medaljen i T197. Egen grafik og ingen kendt musik.
+- **Anime-råb:** SQUIGGLE er langt og vrikkende, REACH er strakt og stigende, THANKS er mange glade stemmer på én gang (som CAP), JUMP er kort og sprødt, YOLK er rundt og vådt, og PFFT er en lille, hvæsende fuser.
+
+### Advarsler
+- **Ingen brands, rigtige steder eller personer:**
+  - T196: **sig "dunk contest weekend", aldrig ligaens navn.** Ingen hold, spillere, logoer, numre eller rigtige haller.
+  - T194: hoppe-tov-programmet fra Heart Month er et varemærke og nævnes ikke.
+  - T198: ingen foundations, hashtags (#RAKday) eller rigtige skoler.
+  - T193: ingen kort-mærker, og skrifttypen skal have en gratis licens (OFL).
+  - T195: ingen kazoo-mærker og ingen kendte melodier.
+  - T197: ingen pose- eller æggemærker.
+  - Ingen film eller spil fra julen (*Doomsday*, *Dune*, *Jumanji*, GTA 6) bliver vist eller nævnt.
+- **Ingen kopierede linjer eller trends:** ingen "huss", "In this town", "You see", "while they're out partying" eller "The cat is fine"-agtige efterlinjer. Ingen "6-7"-råb, "Boom Clap"-lyd eller "wish for 2027"-lyd. NPR's kazoo-citat bliver omformuleret ("It's not a whistle … Sing to it."). Gandalf-sætningerne siges kun én gang.
+- **Advertiser-venligt og sikkert:**
+  - T193: ingen politik om cursive-love.
+  - T194: tovene rører aldrig halsen, og der er kun bløde fald.
+  - T195: Toby bliver ikke svimmel, og bedstemødrene bliver ikke hånet.
+  - T196: ingen hænger i ringen eller hopper fra høje ting.
+  - T197: ingen æg på mennesker og ingen tage eller vinduer.
+  - T198: den nye elev bliver aldrig hånet, og intet bliver ødelagt.
+- **Mønster-risiko:**
+  - T194 JUMP og T196 REACH handler begge om at hoppe. Hold mindst en uge imellem.
+  - T193 SQUIGGLE, T188 FLICK og T189 SPURT ligger alle i Valentinsugen. Lav højst to af dem.
+  - T197 og T198 starter begge med "… day/week". Ikke i samme uge.
+  - Bedstemor er Gandalf i T193 og T194. Hvis begge bliver lavet tæt på hinanden, skal hendes sætninger lyde forskelligt (det gør de allerede).
+  - Idrætshallen bruges nu af T165, T166, T177, T181, T186, T191, T194 og T197. Lav højst to klip i hallen inden for én uge.
+- **Usikre tal og kilder:**
+  - Virlos status skifter dagligt og er ikke uafhængigt tjekket (25/12 *Rising*, 26/12 *Peaking*, 27/12 *Archived*).
+  - Antallet af stater med cursive-krav er Education Weeks og Zaner-Bloser's tal (Zaner-Bloser sælger selv håndskrift-materialer).
+  - Random Acts of Kindness Day 17/2 er en uofficiel "awareness"-dag. Datoen for 2027 er regnet ud fra den faste dato.
+  - Den præcise dato for dunk-konkurrencen er ikke offentliggjort. NBA.com siger kun "All-Star Saturday Night" 20/2.
+  - NFL's divisionsrunde 23.–24/1 er stadig regnet baglæns fra den store kamp 14/2.
+  - "Fifteen cards", "nine hundred jumps", "four hundred good deeds", "forty burritos", "nine omelets" og "six grandmas" er historiens valg, ikke fakta.
+- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #32 (24/12) er fjernet. Den ligger i git-historikken.
+
+**Kilder:** [Virlo – TikTok trends of December 2026 (data 27/12)](https://virlo.ai/trends/2026-12) · [Trendrundown – New Year's Eve TikTok trends (27/12)](https://trendrundown.com/x/new-years-eve-tiktok-trends) · [Masonry – Make Roblox-style story Shorts with Claude (3/12)](https://masonry.so/blog/roblox-story-shorts-with-claude) · [oVideo – Roblox story video generator, "In This Town" style (opd. 20/12)](https://ovideo.io/resources/roblox-story-video-generator) · [AccuWeather via Yahoo – New Year's Eve forecast: West faces stormiest weather (25/12)](https://www.yahoo.com/news/weather-news/articles/years-eve-forecast-west-faces-170522316.html) · [FBSchedules – CFP 2026-27 schedule, kickoff times](https://fbschedules.com/college-football-playoff-sets-2026-27-schedule-kickoff-times-tv-designations/amp/) · [Yahoo – Cursive handwriting is making a big comeback (ca. marts 2026)](https://www.yahoo.com/news/articles/cursive-handwriting-making-big-comeback-110235720.html) · [Zaner-Bloser – Which states have cursive laws (marts 2026)](https://www.zaner-bloser.com/blog/ela/which-states-have-cursive-handwriting-laws-and-why) · [National Today – National Handwriting Day 23/1 2027](https://nationaltoday.com/national-handwriting-day/) · [wikiHow – Jump Double Dutch](https://kiwix.lema.org/wikihow_en_maxi_2023-03/Jump-Double-Dutch) · [health.gov (ODPHP) – American Heart Month in school](https://odphp.health.gov/news/blog/2016/02/american-heart-month-engage-in-heart-healthy) · [NPR – Buzz bin: where kazoos come from (National Kazoo Day 28/1)](https://www.npr.org/2015/01/28/382169337/buzz-bin-a-proper-look-at-where-kazoos-come-from) · [National Day Calendar – National Kazoo Day](https://nationaldaycalendar.com/celebrations/national-kazoo-day-january-28) · [NBA.com – NBA All-Star 2027 FAQ (19.–21/2, Phoenix)](https://www.nba.com/news/nba-all-star-faq-2027) · [The Hoops Geek – How to dunk](https://www.thehoopsgeek.com/how-to-dunk) · [Science Buddies – Egg drop](https://www.sciencebuddies.org/stem-activities/egg-drop) · [National Day Calendar – Random Acts of Kindness Week](https://www.nationaldaycalendar.com/national-day/national-random-acts-of-kindness-week-week-of-february-17) · [Greater Good (Berkeley) – How kindness spreads in a community (2020)](https://greatergood.berkeley.edu/article/item/how_kindness_spreads_in_a_community) · Skoledatoer, playoff-datoer, Quitter's Day, Squirrel Appreciation Day, National Compliment Day, Valentinsdag/den store kamp og T163–T192-kilderne: se rapport #33–#35 nedenfor og rapport #32 i git-historikken.
+
+---
 ## 27. dec. 2026 (søndag) – Idéspejder-rapport #35: præmisser til Toby (T187–T192)
 
 *Kontekst siden rapport #34 (26/12):*
@@ -769,258 +1039,3 @@
 - **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #29 (21/12) er fjernet. Den ligger i git-historikken.
 
 **Kilder:** [Virlo – TikTok trends of December 2026 (data 24/12)](https://virlo.ai/trends/2026-12) · [Virlo – The In This Town Roblox Story Trend (data 14.–23/12)](https://virlo.ai/trends/in-this-town-roblox-story) · [Growthcurve – Huss Huss Huss and the TikTok copycat that took week two (9/12)](https://growthcurve.co/huss-huss-huss-in-this-town-meme) · [Severe Weather Europe – Christmas Winter Storm Arabella (19/12)](https://severe-weather.eu/global-weather/christmas-arctic-blast-winter-storm-arabella-cold-outbreak-united-states-december-2026-mk) · [nss g-club – New Year's resolutions 2027 (22/12)](https://www.nssgclub.com/en/lifestyle/48019/new-years-eve-2027-resolutions) · [YouGov – What tech do kids want this holiday season (17/12)](https://yougov.com/en-us/articles/56190-what-tech-do-kids-want-this-holiday-season-and-what-do-parents-plan-to-give) · [Neighbor – More than half of Americans say it's OK to keep holiday decorations up past Jan. 1](https://www.neighbor.com/storage-blog/half-americans-say-ok-keep-holiday-decorations-past-jan-1/) · [Ace Hardware – How to store Christmas lights without tangles](https://www.acehardware.com/tips/holiday/lights/how-to-store-christmas-lights-without-tangles/) · [Bob Vila – How to store Christmas lights](https://www.bobvila.com/articles/how-to-store-christmas-lights/) · [Toastmasters Magazine – 9 surprising ways you can benefit from a pause (aug. 2023)](https://www.toastmasters.org/Magazine/Magazine%20Issues/2023/Aug/Power%20Pauses) · [Rose State College – Mascot Acting Bible](https://rose.edu/wp-content/uploads/2025/01/MascotActingBible.pdf) · [Hogtown Mascots – Mascot body language secrets](https://hogtownmascots.com/mascot-body-language-secrets-non-verbal-techniques-that-win-crowds/) · [Popular Science – Make better hot chocolate](https://www.popsci.com/make-better-hot-chocolate/) · [Mashed – The real reason your hot chocolate is grainy](https://mashed.com/296485/the-real-reason-your-hot-chocolate-is-grainy) · [National Day Calendar – National Hot Chocolate Day (31/1)](https://www.nationaldaycalendar.com/national-day/national-hot-chocolate-day-january-31) · [Carnegie Mellon Eberly Center – Designing group projects](https://www.cmu.edu/teaching/designteach/teach/instructionalstrategies/groupprojects/design.html) · [University of Michigan LSA – Assigning roles in student groups](https://sites.lsa.umich.edu/learningteachingconsulting/2020/03/26/assigning-roles-in-student-groups/) · [Dogster – National Train Your Dog Month](https://www.dogster.com/dog-training/national-train-your-dog-month/) · [AKC – Small training sessions for busy people](https://www.akc.org/expert-advice/training/small-training-sessions-training-ideas-for-busy-people/) · Skoledatoer, playoff-datoer (FBSchedules), Kwanzaa, Quitter's Day, AAA og T157–T174-kilderne: se rapport #30–#32 nedenfor og rapport #29 i git-historikken.
-
----
-## 24. dec. 2026 (torsdag, juleaften) – Idéspejder-rapport #32: præmisser til Toby (T169–T174)
-
-*Kontekst siden rapport #31 (23/12):*
-- **Stadig ingen nye klip-commits siden 13/12** (*Christmas Pickle*). GitHub-minutterne nulstilles **fre. 1/1**, og januar har plads til ca. 8 renders. Køen fra rapport #31 fylder allerede januar, så **dagens seks præmisser er lavet til midt og sidst i januar** (playoffs, finals, science fair), hvor kalenderen er tyndest. Instruktøren beslutter.
-- **Advarsel om formatet:** Growthcurve (9/12) har fulgt "In this town"-originalen og den største kopi. Kopien, der holdt sig stramt til skabelonen, gik fra ca. 103 mio. visninger i uge 2 til **4,7 mio. i uge 4**, og kommentarerne vendte ("in this town is genuinely slop now"). Originalen *"drifted to other stories"* og holdt ved. Bureauets konklusion: *"The kits sell the template … the part that wore out in three weeks."* **Konsekvens for os:** historien, familien og det ægte trick er produktet. Skabelonen er bare emballagen. Tallene er bureauets egne og hænger ikke helt sammen (se Advarsler).
-- **Virlo (data 23/12):** "In this town everybody goes out partying except me" er stadig ***Peaking*** (1.834 videoer, nr. 2 i december). Nye *Rising*: "Piggyback flip" (fravalgt i #31, risiko for skader), "Shoulder carry mirror selfie" og "**Boom Clap confetti pop**" (et konfetti-pop på et beat, se Stil-signaler). Der er ingen nytårs-trends på listen endnu.
-- **Ny lyd-trend: "Tsundere Hmph"** (Fast Company, 22/12). Det er en kort dans: spark, stamp, korslagte arme og hovedet drejet væk, til et "hmph" på 10 sekunder. Den startede med en kanin-video med over 10 mio. visninger. Ordet passer perfekt til vores anime-råb (på japansk er tsundere-lyden フン). Det bruger **T173 HMPH**. Vi bruger kun *ordet og gestussen* (armene over kors og hovedet væk), ikke lyden eller koreografien.
-- **Vejret: julen bliver brun, og så kommer kulden.** FOX Weather (opd. 22/12): regn i øst juleaften (2–3 inches i New York, Boston og Philadelphia) og mulig rekordvarme. Juledag falder temperaturen mindst 15 grader i den østlige halvdel, og i Rockies, Southwest og Plains bliver det **25–30 grader under normalen**. AccuWeather (16/12): kun 19–21 % snedække juledag, *"one of the least snow-covered in more than two decades"*. Januar: CPC hælder mod varmere end normalt i den nordlige del af USA (El Niño). En svækket polarhvirvel er mulig, men *"the simulations differ widely"* (The Watchers, 18/12). **Dagens præmisser kræver derfor intet vejr.**
-- **Playoff-datoerne er nu slået op** (FBSchedules): **wild card lør. 16. – man. 18/1**, divisional 23.–24/1, conference-finaler søn. 31/1 og **Super Bowl LXI søn. 14/2** (SoFi Stadium). Det bekræfter udledningen i #31.
-- **Penge i julegave:** Venmo/Talker Research (14/12, 2.000 Gen Z, 9.–11/11): **52,6 %** ønsker sig helst penge, og **44,6 %** vil bruge dem på noget, de har lyst til. Lige efter jul brænder pengene i lommen, og det bruger **T171 KACHING**.
-- **Film og spil i januar:** den eneste teen-film er YA-filmatiseringen ***Children of Blood and Bone*** (15/1, prognose 13–20 mio. dollars, BoxofficePro 18/12). Spil: ingen store fælles øjeblikke før 26.–28/1 (TheReviewGeek 21/12). Ingen af delene bruges i præmisserne (det er brands).
-- Stilbiblen gælder stadig: kanalen hedder **TOBY'S CRAZY WORLD**. Bedstemor er "Gandalf": hun viser vejen, men gør aldrig arbejdet for ham. Danseren er kun med, når han har en rolle. Omkvædet er et anime-råb (katakana), og længden er 40–45 s (115–125 ord).
-
-**Brugte lydord:** alle fra rapport #31 + BUDDY, SHOOT, TWIRL, ROAR, THUD og WOOZY. **Nye i dag:** DUCK, BLORP, KACHING, RIFFLE, HMPH og CRAM. Jeg har tjekket dem alle som hele ord (uden forskel på store og små bogstaver) mod hele `git log -p` for `crew/`, `clips/` og `design/` og mod `KANA` i `engine3d/tts_paced.py`: **0 træffere for alle seks.**
-- Fravalgt: **SNORE** (30 træffere), **WOBBLE**, **WHIRR**, **CLACK**, **TICK**, **SWISH**, **TAP** og **DING** (har træffere), **BUZZ** (lyder som BZZ fra T66) og **FLOP** (fravalgt før, for tæt på FLOMP og PLOP).
-- Lydlighed: **HMPH ligger tæt på HMM (T50)**, men betyder noget andet (fornærmet i stedet for tænksom). Hvis Instruktøren synes, de er for tætte, er reserven **SCOFF**.
-- Katakana til anime-råbet: DUCK ダック · BLORP ブロープ · KACHING カチーン · RIFFLE リフル · HMPH フン · CRAM クラム.
-
-**Emner der allerede er brugt (genbruges ikke):** T1–T168, A–H og de 16 klip. Jeg har søgt i alle præmis-rækker i git-historikken (194 rækker) og i hele teksten. Dagens seks emner har 0 træffere som præmis: football-spiral, science fair-vulkan, julegavepenge og udsalg, at blande kort, at "spille cool" efter ferien og at tage en nat uden søvn før finals.
-- Tjekket og fravalgt, fordi de allerede er brugt: **blok-tårnet** (T63 TOK), **termostaten** (T29 BRRR), **at slå æg ud** (T59 CRACK), **at skrive det forkerte årstal** (T148 ERASE), **pandekager** (T117), **juggling** (T142), **fingerfløjt** (T52), **takkekort** (T72) og **frosne sæbebobler** (T106 PIP).
-- Fravalgt af andre grunde:
-  - **Stavekonkurrence:** skole-konkurrencerne er kun for 8. klasse og yngre (under 15 år, spellingbee.com), så den rammer ikke 14–18-årige.
-  - **Mælkekartoner i kantinen:** god idé, men der er kun svage kilder til tricket, og "noget, der ikke vil åbne" ligner T158 FIZZ for meget. Den kan bruges som reserve.
-  - **Snehule eller iglo:** kræver ægte kulde, som ikke er lovet, og huler kan styrte sammen (ikke noget at efterligne).
-  - **Snørebånd:** var allerede fravalgt i en tidligere rapport, fordi tricket ikke holder.
-
-**Mønster-tjek:**
-- **Første linjer:** ingen starter med "Every", "In this town" eller "Grandma's house.". To starter med en tid ("Playoff weekend.", "Finals week."), én med et sted ("Science fair."), én med en ting ("Christmas money."), én med en person ("Grandma shuffles …") og én med et tal ("Two weeks off.").
-- **Hvem vender historien:**
-  - Bedstemor vender 3 af 6 (T170, T172 og T174), og hun gør noget forskelligt med kroppen hver gang: hun hælder halvt og halvt i et glas, hun lægger sine tommelfingre på hans, og hun slukker hans lampe.
-  - **Danseren vender T169** uden ord (han viser en løs hånd og peger på sin pegefinger).
-  - **Jay vender T173.**
-  - **Sister vender T171** (hun har sparet sine penge).
-- **Bue-advarsel:** 4 af 6 er "langsommere eller løsere er bedre" (T169, T171, T172 og T174). T170 er "balance i stedet for mere", og T173 er "forkert idé om at være cool". Instruktøren bør sprede dem mellem januars andre buer.
-
-### Nyt siden i går (kort)
-1. **Growthcurve (9/12):** skabelon-kopien faldt fra ca. 103 mio. til 4,7 mio. visninger på to uger. Originalen skiftede til nye historier og holdt ved.
-   - *Brug:* hold fast i Tobys familie og lore. Ingen klip må kunne byttes ud med en hvilken som helst kit-video.
-2. **Fast Company (22/12):** "Tsundere Hmph" breder sig globalt.
-   - *Brug:* T173 HMPH (kun ordet og gestussen).
-3. **Virlo (23/12):** "partying except me" *Peaking*. "Boom Clap confetti pop" *Rising*.
-   - *Brug:* konfetti-pop på triumf-beatet (Stil-signaler).
-4. **FBSchedules:** wild card 16.–18/1, Super Bowl LXI 14/2.
-   - *Brug:* ⭐T169 DUCK (16/1). Den kan genbruges til Super Bowl-weekenden.
-5. **Venmo/Talker (14/12):** 52,6 % af Gen Z ønsker sig helst penge, og 44,6 % vil bruge dem på noget, de har lyst til.
-   - *Brug:* T171 KACHING.
-6. **Football-spiralen (UAlbany 1/10/2026 og USA Football):** UAlbany: *"Fully palming it leads to over-gripping, which kills your spin rate"*, og pegefingeren er *"the last point of contact on release, creating a tight spiral."* USA Football: *"You should be able to see a gap through the palm"*, og pegefingeren er *"the last finger on release."*
-   - *Brug:* ⭐T169 DUCK.
-7. **Vulkanen (Science News Explores, 2020):** for meget eddike med for lidt natron, eller omvendt, giver *"a small volcano"*. Med sæbe *"the bubbles will catch in the soap. The reaction produces a big fwoosh of foam."*
-   - *Brug:* T170 BLORP.
-8. **24-timers-reglen (University of Rochester Medical Center, EAP):** *"Wait 24 hours before buying to see if you still want it."*
-   - *Brug:* T171 KACHING.
-9. **At blande kort (wikiHow, Riffle and Bridge Shuffle):** *"Release the cards in a 'riffle' by slowly moving your thumbs upward and outward"*, og så broen: åbn fingrene lidt, så kortene falder som et vandfald.
-   - *Brug:* T172 RIFFLE.
-10. **"The liking gap" (Boothby, Cooney, Sandstrom og Clark, Psychological Science 2018):** folk undervurderer konsekvent, hvor meget den anden kunne lide dem efter en samtale. Det gælder også nye kollegieværelses-kammerater over flere måneder. Scientific American: *"others like us more than we know."*
-    - *Brug:* T173 HMPH.
-11. **Søvn og eksamen (American Academy of Sleep Medicine og Sleep Foundation):** AASM: *"Getting a full night of sleep after studying may help your brain 'consolidate' new information."* Sleep Foundation: *"Pulling an all-nighter can impair cognitive performance"*, og teenagere skal have 8–10 timer.
-    - *Brug:* T174 CRAM.
-
-### Kalender – 24. dec. 2026 til 21. jan. 2027 (ét klip om dagen, Instruktøren beslutter – se budget-noten øverst)
-| Dato | Øjeblik for amerikanske teenagere | Forslag til upload |
-|---|---|---|
-| tors. 24/12 | Juleaften. Regn og rekordvarme i øst, snestorm-risiko i Upper Midwest | ***Christmas Pickle* PICKLE (11 ET)** |
-| fre. 25/12 | Juledag. Kulden kommer bag stormen (25–30 grader under normalen i Plains og Rockies) | **T128 TUG (11 ET)** |
-| lør. 26/12 | Kwanzaa begynder (kun respektfuld baggrund). Udsalg og byttedage, julegavepengene brænder | **T145 GRAB (11 ET)** |
-| søn. 27/12 | Rester-dag nummer to | **⭐ T151 LAVA (11 ET)** |
-| man. 28/12 | Byggesættene bliver bygget | **T133 OW (15 ET)** |
-| tirs. 29/12 | Julegaverne bliver prøvet. Øvekørsel | T162 FOG, T139 GUTTER *eller* T147 YO (15 ET) |
-| ons. 30/12 | Første CFP-kvartfinale (19:30 ET) | **T134 PIZZA (15 ET)** |
-| tors. 31/12 | Nytårsaften. Familiefester | **T154 SORRY (11 ET)** |
-| fre. 1/1 | Nytårsdag med tre kvartfinaler. **GitHub-minutterne nulstilles** | **⭐ T140 WAVE (11 ET)** |
-| lør. 2/1 | Sidste ferieweekend. Den sidste store familiefest | **⭐ T168 BUDDY (11 ET)** (renderes 1/1) |
-| søn. 3/1 | AAA-periodens sidste dag: hjemturen i bil | **T164 WOOZY (11 ET)** |
-| man. 4/1 | Skolestart i NYC og Miami | **T163 TWIRL (15 ET)** |
-| tirs. 5/1 | Houston starter. Jakke-morgener ved bussen | **T157 JAM (15 ET)** |
-| ons. 6/1 | Første idrætstimer | **T136 SKID (15 ET)** |
-| tors. 7/1 | Første skoleuge. Alle krammer hej | **T173 HMPH (15 ET)** *eller* T148 ERASE |
-| fre. 8/1 | Quitter's Day (nytårsforsætterne dør) | T142 CATCH *eller* T70 THWAP (15 ET) |
-| lør. 9/1 | Første weekend efter ferien. Gavekort og julepenge bliver brugt | **T171 KACHING (11 ET)** (T167 SHOOT er tidløs og rykker til lør. 23/1) |
-| søn. 10/1 | **Sidste grundspilsrunde i NFL** (alle kampe i dag) | **⭐ T158 FIZZ (11 ET)** |
-| man. 11/1 | LA starter efter ferien. Tør luft fra radiatorerne | **T161 OUCH (15 ET)** *eller* T173 HMPH (hvis den ikke tog 7/1) |
-| tirs. 12/1 | Basketball-sæsonen topper | T143 HERE *eller* T114 DIP (15 ET) |
-| ons. 13/1 | **Joker:** kun hvis der kommer ægte kulde | T160 PERCENT. Ellers T124 SQUARE |
-| tors. 14/1 | CFP-semifinale 1 (Orange Bowl 19:30 ET) | T131 SQUELCH (15 ET) |
-| fre. 15/1 | CFP-semifinale 2 (Sugar Bowl). YA-filmpremiere (nævnes ikke). Langweekenden begynder | **T165 ROAR (15 ET)** |
-| lør. 16/1 | **Wild card-lørdag** (nu bekræftet) | **⭐ T169 DUCK (11 ET)** (T159 SMOKE går i backlog) |
-| søn. 17/1 | Wild card-søndag. Læseweekend før finals | **T156 HIGHLIGHT (11 ET)** |
-| man. 18/1 | MLK Day (fridag, kun respektfuld baggrund, ingen jokes om dagen) + wild card-mandag | Ingen upload foreslået |
-| tirs. 19/1 | Finals begynder mange steder | T160 PERCENT (hvis kulden er kommet) *eller* T172 RIFFLE |
-| ons. 20/1 | Finals. Nye idræts-moduler nærmer sig | **T166 THUD (15 ET)** |
-| tors. 21/1 | Finals-ugen er på sit værste | **T174 CRAM (15 ET)** (4 dage efter T156 HIGHLIGHT) |
-| *efter kalenderen* | Science fair-sæson (fx regionale frister 31/1, finaler i februar). Super Bowl 14/2 | **T170 BLORP** (fx tirs. 26/1). T169 DUCK kan bruges igen til Super Bowl-weekenden, hvis den ikke tog 16/1 |
-
-### 6 præmisser til Toby (T169–T174)
-| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
-|---|---|---|---|---|---|---|---|
-| **T169 ⭐** | "Playoff weekend. Every cousin throws a perfect spiral. Mine quacks." | **DUCK** | 4 | 5 | 5 | 5 | **19** |
-| T171 | "Christmas money. My little sister made hers last a month. I made mine last one aisle." | **KACHING** | 5 | 4 | 5 | 4 | **18** |
-| T170 | "Science fair. Thirty volcanoes. Twenty nine erupt. Mine burps." | **BLORP** | 4 | 3 | 5 | 5 | **17** |
-| T173 | "Two weeks off. Everyone came back hugging. I came back cool." | **HMPH** | 5 | 4 | 4 | 4 | **17** |
-| T174 | "Finals week. My whole class sleeps eight hours. I've slept eight minutes. Total." | **CRAM** | 5 | 4 | 4 | 4 | **17** |
-| T172 | "Grandma shuffles cards like a waterfall. I shuffle like a leaf blower." | **RIFFLE** | 3 | 3 | 4 | 5 | **15** |
-
-**T169 ⭐ DUCK – "Loose hands"**
-- *Træner:* at kaste den perfekte spiral til familiens football-kamp i haven på wild card-lørdag, hvor alle fætre og kusiner kaster som profferne. Toby tror, at mere kraft giver mere spin. Han klemmer bolden med hele hånden, træner grebet med en håndtræner og kaster så hårdt, han kan. Bolden slingrer rundt som en "wounded duck". Hvert **DUCK** er bolden, der tumler ende over ende mod kameraet, mens hele familien dukker sig på én gang (låst lavt kamera bag tilskuerne, og anime-råbet ダック!).
-- *Plant (frame 0):* haven. Fem fætre kaster perfekte spiraler i en række, og i midten står Toby med bolden klemt helt ind i håndfladen. Hans bold slingrer forbi, og en lille "QUACK?"-boble hænger over den.
-- *Fast vending:* **"Squeeze. Aim. Fire."** Til sidst: "Loose. Aim. Fire."
-- *Tre-regel:* "I hit the fence. The grill. The blow up reindeer." Efterlinje: "He's lying down now. He needed it."
-- *Fejl → twist → triumf (én linje):* jo hårdere han klemmer, jo mere slingrer bolden. "Two hundred throws. Two hundred ducks. One very flat reindeer." → Danseren griber en af Tobys ænder med én hånd uden at stoppe med at danse, holder bolden løst, så man kan se et hul mellem hånd og bold, og kaster en perfekt spiral. Han vrikker med fingrene og peger på sin pegefinger (0,4 s pause). Toby (voice-over): **"Gap in the palm. Pointer leaves last."** → Toby slipper grebet, og bolden snurrer stille hele vejen over haven til Jay i "end zone". Familien jubler. Sidste DUCK: far kaster en slingrende bold, og Toby siger roligt "Duck." Hele familien dukker sig.
-- *Payoff + hale:* Toby på skuldrene af fætrene (lavt og trygt), bolden snurrer i luften over dem, og Danseren danser videre i baggrunden. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"SPIRAL OR DUCK?"**
-- *Loop:* "Playoff weekend. Every cousin throws a perfect spiral. Mine too. No quack."
-- *Hvorfor tidsrelevant:* wild card-weekenden er 16.–18/1 (FBSchedules), og Super Bowl LXI er 14/2. Den gamle kamp i haven ved playoff-festen er en ægte amerikansk vane. Tricket er ægte: hold bolden løst med et lille hul i hånden, og lad pegefingeren slippe sidst (UAlbany og USA Football).
-- *Hvorfor det er Toby:* han tror, at kraft giver spin. Løsningen er en løs hånd.
-- *Lore:* **Danseren får en rigtig rolle** som den uventede mester med de løse hænder. Han siger intet, men viser det. Jay er modtageren, og far giver den sidste "duck". Bedstemor holder fri (hun kan heppe fra terrassen).
-- *Sæt (2, findes):* haven bag huset (fra *Backyard Rink* og *Christmas Pickle*, med vinterpynt og de oppustelige figurer fra T109) og evt. stuen med football-festen (deles med T158 FIZZ). *Nyt:* en football (oval med hvide striber og snørebånd, intet logo), en håndtræner og en oppustelig rensdyr-figur, der kan synke sammen.
-- *Hook 0–2 s:* fem perfekte spiraler mod én slingrende bold med "QUACK?". Første DUCK ved ca. 1,2 s. Overlay: **"5 SPIRALS. 1 DUCK."**
-- *Post:* **lør. 16/1 kl. 11 ET** (wild card-lørdag). Den skal ligge mindst 6 dage fra T158 FIZZ (10/1), som også er en football-fest. Reserve: lør. 13/2 (dagen før Super Bowl), og så skiftes "Playoff weekend" ud med "Big game weekend".
-- *Pas på:* **ingen hold, farver, logoer, ligaer eller spillernavne.** Bolden rammer aldrig et menneske, kun ting, og folk dukker sig i god tid. Rensdyret er luft og plastik, og ingen dyr kommer til skade. Det er tackle-fri leg i haven.
-
-**T171 KACHING – "Wait one day"**
-- *Træner:* at blive verdens hurtigste til udsalg. Toby har fået julepenge og øver sig i at nå alle tilbud på dagen efter jul: sprint med en indkøbsvogn i gangen derhjemme, og han tager tid på sig selv ved kassen. Hvert **KACHING** er kasseapparatets skuffe, der springer op, mønter, der flyver, og Tobys pung, der bliver én tak tyndere (låst kamera over kassen, og anime-råbet カチーン!).
-- *Plant (frame 0):* stuen dagen efter jul. Lillesøster (Sister) sidder med en tyk sparegris, og Toby sidder ved siden af med en flad pung og en bunke poser med mærkelige ting. Ud af pungen flyver en lille møl.
-- *Fast vending:* **"See it. Want it. Buy it."** Til sidst: "See it. Want it. Wait."
-- *Tre-regel:* "I bought a left handed spatula. A singing fish. Nine phone cases." Efterlinje: "For my old phone. It's very protected now."
-- *Fejl → twist → triumf (én linje):* jo hurtigere han køber, jo hurtigere er pengene væk, og så ser han det eneste, han virkelig ville have: et skateboard i vinduet. "Forty deals. Zero dollars. One skateboard. Still in the window." → Sister tager en gul seddel, skriver "TOMORROW" med store, skæve bogstaver og klistrer den på hans pande (0,4 s pause): **"Wait one day. Still want it? Then buy it."** → Toby bytter alle tingene tilbage med kvitteringerne og sætter "TOMORROW"-sedler på alt, han får lyst til. Dagen efter vil han ikke have nogen af dem. Kun skateboardet er der stadig. Sidste KACHING: Jay kommer med en kæmpe oppustelig flamingo midt i januar, og Toby klistrer stille en "TOMORROW"-seddel på den.
-- *Payoff + hale:* Toby på skateboardet ned ad fortovet, Sister med sparegrisen under armen og en "TOMORROW"-seddel på hans pung. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"WHAT DID YOUR CHRISTMAS MONEY BECOME?"**
-- *Loop:* "Christmas money. My little sister made hers last a month. Me too. Almost."
-- *Hvorfor tidsrelevant:* januar er måneden med gavekort, julepenge og udsalg, og 52,6 % af Gen Z ønsker sig helst penge (Venmo/Talker, 14/12). Rådet er ægte og kan bruges med det samme: vent 24 timer, og se, om du stadig vil have det (University of Rochester Medical Center).
-- *Hvorfor det er Toby:* han tror, at fart er en sejr. Løsningen er at vente én dag.
-- *Lore:* **Sister er den kloge** (hun er seks og sparer alt), og det er en god variation fra bedstemor. Jay er payoff. Bedstemor kan sidde i baggrunden med et vidende smil.
-- *Sæt (2):* stuen (findes) og **en butiksgang med kasse** (ny: hylder med opdigtede ting, "SALE"-skilte uden butiksnavn og en kasse med skuffe). *Nyt:* en pung, der kan blive tyndere i fire trin, gule sedler og en sparegris.
-- *Hook 0–2 s:* Sisters tykke sparegris mod Tobys flade pung med en møl. Første KACHING ved ca. 1,3 s. Overlay: **"SISTER: 1 MONTH. ME: 1 AISLE."**
-- *Post:* **lør. 9/1 kl. 11 ET** (den første weekend efter ferien, hvor gavekortene bliver brugt). T167 SHOOT er tidløs og rykker til lør. 23/1.
-- *Pas på:* **ingen rigtige butikker, mærker eller logoer**, og ingen pengebeløb, der kan opfattes som reklame. Ingen skubben eller trængsel i butikken (Toby sprinter kun i en tom gang). Det er ikke økonomisk rådgivning, bare Sisters regel.
-
-**T170 BLORP – "Even, then soap"**
-- *Træner:* at have den største vulkan til skolens science fair. Toby mener, at mere natron giver mere bang: en kop, fem kopper, en hel pose, en trillebør. Vulkanen bobler kun lidt. Hvert **BLORP** er en enkelt lille brun boble, der popper op af krateret og falder sammen, mens Toby står bagved med sikkerhedsbriller og et fladt ansigt (låst lavt kamera ved krateret, og anime-råbet ブロープ!).
-- *Plant (frame 0):* skolens gymnastiksal med science fair. Tredive vulkaner står på række, og 29 sprøjter skum. Den sidste er Tobys, en kæmpe vulkan med en lille "blorp"-boble over sig.
-- *Fast vending:* **"More is more."** Til sidst: "Even is more."
-- *Tre-regel:* "I tested it in the kitchen. The bathtub. Dad's boot." Efterlinje: "Dad's boot fizzes when he walks now."
-- *Fejl → twist → triumf (én linje):* jo mere natron, jo mindre udbrud. "Nine bags of soda. One cup of vinegar. Zero lava." → ved køkkenbordet hælder bedstemor lige meget i to glas, rører en enkelt dråbe opvaskemiddel i og ser på ham (0,4 s pause): **"Not more. Even. Then one drop of soap."** → til science fair blander Toby lige meget og én dråbe sæbe, og skummet vælter ud over bordet som en blød lyserød lava. Han vinder det blå bånd. Sidste BLORP: Jay har hældt hele posen natron i sin vulkan, og den siger "blorp". Toby rækker ham stille eddiken.
-- *Payoff + hale:* Toby med det blå bånd og sikkerhedsbriller på panden ved siden af en vulkan, der stadig skummer stille. Bedstemor står på tilskuerpladsen med et vidende smil. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"WHAT WAS YOUR SCIENCE FAIR PROJECT?"**
-- *Loop:* "Science fair. Thirty volcanoes. Thirty erupt. Mine the most."
-- *Hvorfor tidsrelevant:* science fairs i skolerne ligger i januar og februar, før de regionale konkurrencer (fx frist 31/1 og finale 16/2 ved Mississippi State). Natron-vulkanen er den mest berømte og mest kliché-agtige science fair-idé i USA, og det er hele joken. Tricket er ægte: med et skævt forhold mellem eddike og natron bliver vulkanen lille, og sæbe giver "a big fwoosh of foam" (Science News Explores).
-- *Hvorfor det er Toby:* han tror, at mere er bedre. Løsningen er balance og én lille dråbe.
-- *Lore:* bedstemor (Gandalf, hælder halvt og halvt) og Jay som payoff. Danseren er ikke med.
-- *Sæt (2):* bedstemors køkken (findes) og gymnastiksalen med science fair-borde (kan deles med idrætshallen fra T165 og T166, hvis den bliver bygget). *Nyt:* en vulkan i papmaché, skum-simulering (bløde partikler i lyserød eller orange, ikke rød) og sikkerhedsbriller.
-- *Hook 0–2 s:* 29 skummende vulkaner og én med en lille "blorp". Første BLORP ved ca. 1,2 s. Overlay: **"29 ERUPT. MINE BURPS."**
-- *Post:* **tirs. 26/1 kl. 15 ET** (efter kalenderen, midt i science fair-sæsonen). Den kan også ligge i begyndelsen af februar.
-- *Pas på:* **sikkerhedsbriller hele tiden**, kun natron, eddike og opvaskemiddel, og manus nævner ingen andre kemikalier. Skummet er ikke rødt (det må ikke ligne blod eller ild), og ingen får det i ansigtet. Ingen mærker på opvaskemidlet.
-
-**T173 HMPH – "Say hi first"**
-- *Træner:* at være cool, når skolen starter igen. Toby har øvet sig i to uger foran spejlet: armene over kors, hagen op, hovedet drejet væk og et kort "hmph". Han tror, at cool betyder, at man aldrig hilser først. Første skoledag går alle andre rundt og krammer, og Toby står helt alene. Hvert **HMPH** er Toby, der slår armene over kors og drejer hovedet væk med anime-glimmerstriber, mens en klassekammerat langsomt træder baglæns (låst halvtotal på gangen, og anime-råbet フン!).
-- *Plant (frame 0):* skolegangen efter ferien. Grupper af elever krammer, og der er hjerter i luften. Midt på gangen står Toby med armene over kors og hovedet drejet væk og en tom cirkel på en meter omkring sig.
-- *Fast vending:* **"Cool people don't say hi first."** Til sidst: "Cool people say hi first."
-- *Tre-regel:* "I hmphed at my teacher. The bus driver. My own reflection." Efterlinje: "My reflection hmphed back. We're not talking."
-- *Fejl → twist → triumf (én linje):* jo mere cool han er, jo færre taler til ham. "Two weeks of practice. One hundred hmphs. Zero hellos." → Jay, der kender alle, lægger en arm om ham og nikker mod de andre (0,4 s pause): **"Bro. They like you more than you think. Say hi first."** → Toby siger et lille "Hi" til den nærmeste, og hun lyser op. Snart står han midt i gruppen. Sidste HMPH: hjemme slår hunden Buddy poterne over kors og vender hovedet væk, fordi Toby kommer sent. Toby siger "Hi, Buddy", og Buddy smelter.
-- *Payoff + hale:* gruppebillede på gangen med Toby i midten, Jay der griner og glimmerstriberne, der nu er hjerter. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"DO YOU SAY HI FIRST?"**
-- *Loop:* "Two weeks off. Everyone came back hugging. Me too. I said hi first."
-- *Hvorfor tidsrelevant:* skolestarten efter ferien (4.–5/1 og 11/1 i LA) og "Tsundere Hmph"-trenden (Fast Company, 22/12). Rådet er ægte: folk undervurderer, hvor meget andre kan lide dem efter en samtale ("the liking gap", Boothby m.fl., Psychological Science 2018).
-- *Hvorfor det er Toby:* han har trænet en forkert idé om, hvad cool er. Løsningen er det modsatte.
-- *Lore:* **Jay er den kloge** (han kender alle). Hunden Buddy er payoff (lore fra T168). Bedstemor holder fri. Danseren kan danse i baggrunden på gangen og være den eneste, der vinker til Toby i frame 0.
-- *Sæt (2, findes):* skolegangen med skabe (fra *Static Zap* og *School Christmas*) og entréen hjemme. *Nyt:* glimmerstriber og hjerte-grafik og en "korslagte arme"-pose til Toby, Jay og Buddy.
-- *Hook 0–2 s:* krammende grupper mod Toby alene med en tom cirkel om sig. Første HMPH ved ca. 1,2 s. Overlay: **"EVERYONE: HUGS. ME: HMPH."**
-- *Post:* **tors. 7/1 kl. 15 ET** (første skoleuge), så T148 ERASE flytter til backlog. Ellers man. 11/1, når LA starter. Trenden kan dø hurtigt, så jo før, jo bedre, men klippet virker også uden den.
-- *Pas på:* **ingen kopi af dansen** (spark-stamp-arme tre gange) og ingen brug af lyden. Kun ordet "hmph" og gestussen. Ingen romantik (hjerterne er venskab, og "hun lyser op" er venlighed). Ingen hån mod lærere eller ansatte. Toby er "cool" og ikke ond.
-
-**T174 CRAM – "Sleep saves it"**
-- *Træner:* at få topkarakter til finals ved at læse hele natten i en uge. Toby har flashcards tapet på alt: på køleskabet, i bruseren og på hundens ryg. Han tror, at søvn er spild af tid. Hvert **CRAM** er Toby, der presser endnu et flashcard ind under huen, og kortene vælter ud af huen og ørerne som en overfyldt skuffe (låst nærbillede af Tobys hoved med en "hjerne"-måler over sig, der allerede står på FULL, og anime-råbet クラム!).
-- *Plant (frame 0):* klokken 3 om natten. Klassekammeraterne sover i deres vinduer i baggrunden, og alle lys er slukket. Kun Tobys vindue lyser, og han sidder med flashcards stikkende ud under huen og trætte, flade øjne.
-- *Fast vending:* **"Sleep is for summer."** Til sidst: "Sleep is for finals."
-- *Tre-regel:* "I studied at dinner. In the shower. At the dentist." Efterlinje: "The dentist knows the periodic table now."
-- *Fejl → twist → triumf (én linje):* jo mere han læser, jo mindre husker han, og ved eksamen kan han kun skrive sit navn. "Seven nights. Nine hundred cards. One answer: my name. Spelled wrong." → klokken 2 om natten tager bedstemor stille det sidste kort ud af hans hånd, slukker lampen og trækker dynen op (0,4 s pause): **"Study. Then sleep. Sleep saves it."** → næste aften læser Toby én gang og sover otte timer. Til eksamen flyder svarene, og han får et A. Sidste CRAM: til en sleepover sidder Jay med telefonen og flashcards klokken 3, og Toby slukker stille hans lampe.
-- *Payoff + hale:* Toby sover med et fladt, tilfreds ansigt, eksamenspapiret med et stort A ligger på natbordet, og bedstemor lukker døren med et vidende smil. Hunden Buddy sover ved fodenden. Ca. 1 s uden ord. Kommentar-krog: **"ALL NIGHTER OR SLEEP?"**
-- *Loop:* "Finals week. My whole class sleeps eight hours. Me too. Nine."
-- *Hvorfor tidsrelevant:* finals begynder mange steder i den tredje uge af januar (19/1 og frem). Rådet er ægte: en god nats søvn efter læsning kan hjælpe hjernen med at "konsolidere" det nye (AASM), og at læse hele natten svækker hjernen (Sleep Foundation). Teenagere skal have 8–10 timer.
-- *Hvorfor det er Toby:* han tror, at flere timer med bogen giver flere point. Løsningen er at sove.
-- *Lore:* bedstemor (Gandalf, slukker lampen og trækker dynen op), Jay som payoff og hunden Buddy (med flashcards på ryggen i tre-reglen). Danseren er ikke med.
-- *Sæt (2, findes):* Tobys værelse og klasseværelset (fra *School Christmas*). *Nyt:* flashcards, der stikker ud under huen (huen bliver på, Tobys look ændres ikke), en "hjerne"-måler og en udsigt over gaden med vinduer om natten.
-- *Hook 0–2 s:* en sovende gade og ét oplyst vindue med Toby fuld af flashcards. Første CRAM ved ca. 1,3 s. Overlay: **"CLASS: 8 HOURS. ME: 8 MINUTES."**
-- *Post:* **tors. 21/1 kl. 15 ET** (finals-ugen). Hold den mindst 4 dage fra T156 HIGHLIGHT (17/1), der også handler om finals.
-- *Pas på:* **ingen energidrikke, ingen kaffe-mærker og ingen piller.** Ingen sammenligning med at være fuld (selvom Sleep Foundation bruger den). Det er ikke medicinsk rådgivning, kun bedstemors korte råd. Toby er træt, ikke syg.
-
-**T172 RIFFLE – "Slow thumbs"**
-- *Træner:* at blande kortene til familiens kortaften. Toby bøjer kortene, så hårdt han kan, og prøver at blande hurtigere end bedstemor. Kortene eksploderer ud over hele stuen. Hvert **RIFFLE** er en sky af kort, der flyver op fra Tobys hænder som konfetti, set lige ovenfra (låst kamera over bordet, og anime-råbet リフル!).
-- *Plant (frame 0):* spisebordet. Bedstemor blander kortene som et vandfald (et perfekt bro-fald), og over for hende sidder Toby i en regn af kort. Et kort sidder fast på hans hue.
-- *Fast vending:* **"Faster hands."** Til sidst: "Slower thumbs."
-- *Tre-regel:* "Cards in the soup. In the ceiling fan. On Buddy." Efterlinje: "Buddy is the queen of hearts now."
-- *Fejl → twist → triumf (én linje):* jo hurtigere han blander, jo flere kort på gulvet. "Fifty two cards. Fifty two pickups. Every Sunday." → bedstemor lægger sine tommelfingre på hans og løfter dem langsomt, så kortene falder ét ad gangen (0,4 s pause): **"Slow thumbs. Let them fall."** → Toby blander langsomt, kortene fletter sig sammen, og han laver broen, så de falder som et vandfald. Familien gisper, og han deler ud. Sidste RIFFLE: Sister prøver og laver en regn af kort, og Toby lægger stille sine tommelfingre på hendes.
-- *Payoff + hale:* hele familien om bordet med kort i hænderne, Toby der deler ud, og bedstemor med et vidende smil. Buddy har stadig hjerter-dame på ryggen. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"CAN YOU DO THE WATERFALL?"**
-- *Loop:* "Grandma shuffles cards like a waterfall. Now I do too."
-- *Hvorfor tidsrelevant:* kolde weekend-aftener i januar og familiens spilleaftener. Tidsscoren er kun 3, fordi det ikke er knyttet til en dato, så den er en tidløs reserve. Tricket er ægte: slip kortene langsomt med tommelfingrene, og lav broen (wikiHow).
-- *Hvorfor det er Toby:* han tror, at fart er færdighed. Løsningen er langsomme tommelfingre.
-- *Lore:* bedstemor (Gandalf, tommelfinger på tommelfinger), Sister som payoff og hunden Buddy. Danseren er ikke med.
-- *Sæt (1, findes):* spisestuen (fra *Christmas Pickle* og T167). *Nyt:* et sæt spillekort (uden mærke, med enkle kulørtegn) og en kort-partikel-sky.
-- *Hook 0–2 s:* bedstemors vandfald mod Tobys kort-regn. Første RIFFLE ved ca. 1,2 s. Overlay: **"GRANDMA: WATERFALL. ME: STORM."**
-- *Post:* **tirs. 19/1 kl. 15 ET** eller en weekend i februar. Den skal ligge mindst en uge fra T145 GRAB (26/12) og T167 SHOOT (23/1), fordi alle tre er familiespil ved bordet.
-- *Pas på:* **ingen væddemål, ingen penge på bordet, ingen poker eller casino-look.** Det er et almindeligt familiespil. Ingen spillekort-mærker.
-
-### ⭐ Valg til næste video: **T169 "Loose hands" (DUCK)**
-1. **Omkvædet har dobbelt betydning:** en "duck" er en slingrende football, og "Duck!" er det, man råber, når den kommer. Det sidste DUCK, hvor Toby selv råber "Duck." til fars kast, er dagens bedste callback.
-2. **Tidspunktet er nu bekræftet:** wild card-lørdag 16/1 (FBSchedules), og klippet kan genbruges til Super Bowl-weekenden 13.–14/2. Det giver to chancer.
-3. **Tricket er ægte og kan bruges med det samme:** hold bolden løst med et lille hul i hånden, og lad pegefingeren slippe sidst (UAlbany 2026 og USA Football). Seeren kan prøve det i haven samme dag.
-4. **Danseren får endelig en rolle med mening:** den glade danser med de løse hænder er den, der kan kaste. Det er ny lore uden ord, og det giver bedstemor en pause.
-5. **Visuelt det stærkeste:** en hel familie, der dukker sig på én gang, er et sjovt og tydeligt billede, der kan læses uden lyd.
-6. **Billig at bygge:** haven og huset findes, og fætrene er `Townie`. Det nye er en football og et rensdyr, der kan synke sammen.
-7. **Risikoen** er, at den kommer seks dage efter T158 FIZZ (10/1), som også er en football-fest. Rummene er forskellige (haven og stuen), men Instruktøren kan flytte DUCK til 13/2. Back-up er **T171 KACHING** (9/1).
-
-**Top 3 i dag:** ⭐T169 DUCK (19, 16/1) · T171 KACHING (18, 9/1) · T170 BLORP (17, 26/1) – T173 HMPH (17) er den hurtigste, hvis Instruktøren vil ramme trenden.
-**Produktionsrækkefølge (forslag, hvis der kun er få renders):** **⭐T151 LAVA (27/12)** → **⭐T140 WAVE (1/1)** → **⭐T168 BUDDY (2/1, renderes 1/1)** → T163 TWIRL (4/1) → T171 KACHING (9/1) → **⭐T158 FIZZ (10/1)** → T165 ROAR (15/1) → **⭐T169 DUCK (16/1)**. Det er 8 renders i januar, hvis LAVA og WAVE renderes i december. T157 JAM og T156 HIGHLIGHT går i backlog, hvis budgettet er brugt. Instruktøren beslutter.
-
-### Stil-signaler
-- **Historien er vandgraven, ikke skabelonen (Growthcurve):** kopien, der kun kørte skabelonen, mistede 95 % af sine visninger på to uger. Tobys verden skal kunne genkendes på detaljerne: Buddy med hjerter-dame på ryggen, Sisters sparegris, bedstemors halvt-og-halvt-glas og Danseren med de løse hænder. Undgå "In this town"-åbningen helt i januar, og byg i stedet på faste personer.
-- **Konfetti-pop på triumf-beatet (Virlo: "Boom Clap confetti pop" er *Rising*):** når måleren springer (spiralen lander, skummet vælter ud, sedlen siger TOMORROW), kan et lille konfetti-pop på beatet gøre triumfen synlig uden lyd. Brug egen grafik og ingen kendt musik.
-- **Anime-gestus (Fast Company: "Tsundere Hmph"):** korslagte arme og hovedet drejet væk er lige nu et genkendeligt "anime"-signal. Det passer til vores katakana-råb. Brug gestussen, aldrig dansen.
-- **En synlig "måler" i hvert omkvæd:** en flad rensdyr-figur (T169), en tyndere pung (T171), skum-højde (T170), en tom cirkel om Toby (T173), en hjerne-måler på FULL (T174) og kort på gulvet (T172).
-- **Frame 0 som "dem mod mig":** fem spiraler mod én and, en sparegris mod en flad pung, 29 vulkaner mod én "blorp", krammende grupper mod en tom cirkel, en sovende gade mod ét lyst vindue og et vandfald mod en kort-regn.
-- **Den kloge skifter:** Danseren (T169), Sister (T171), Jay (T173) og bedstemor (T170, T172 og T174). Det gør januar mindre forudsigelig og bygger hele familien op.
-- **Anime-råb:** DUCK er kort og forskrækket, BLORP er vådt og skuffet, KACHING er lyst og metallisk, RIFFLE er hurtigt og flagrende, HMPH er fornærmet og kort (フン!), og CRAM er tungt og presset.
-
-### Advarsler
-- **Ingen brands, rigtige steder eller personer:**
-  - T169: ingen NFL-hold, farver, logoer eller spillere. Wild card og Super Bowl nævnes kun i rapporten.
-  - T171: ingen butikker, mærker eller betalings-apps (Venmo er kun en kilde).
-  - T170: ingen mærker på natron, eddike eller opvaskemiddel.
-  - T174: ingen energidrikke eller kaffe-mærker.
-  - Filmen og spillene i januar nævnes aldrig i klippene.
-- **Ingen kopierede linjer eller trends:** ingen "huss", "In this town", "You see", "while they're out partying" eller "The cat is fine"-agtige efterlinjer. T173: ikke "Tsundere Hmph"-lyden og ikke koreografien (spark-stamp-arme tre gange). Ingen trin-remse: T169's "Gap in the palm. Pointer leaves last." siges kun én gang.
-- **Advertiser-venligt og sikkert:**
-  - T169: bolden rammer aldrig mennesker, og der er ingen tacklinger.
-  - T170: sikkerhedsbriller, kun køkkenting og intet rødt skum.
-  - T171: ingen trængsel i butikken, og det er ikke økonomisk rådgivning.
-  - T172: ingen væddemål og intet casino.
-  - T173: ingen romantik og ingen hån mod ansatte.
-  - T174: ingen piller og ingen sammenligning med at være fuld.
-- **Mønster-risiko:**
-  - T169 DUCK (16/1) og T158 FIZZ (10/1) er begge football-fester. Der er 6 dage imellem og forskellige rum. Hvis det er for tæt, flyttes DUCK til 13/2.
-  - T174 CRAM (21/1) og T156 HIGHLIGHT (17/1) er begge finals. Der er 4 dage imellem.
-  - T173 HMPH, T163 TWIRL, T157 JAM og T148 ERASE er alle første skoleuge. Hvis HMPH tager 7/1, går ERASE i backlog.
-  - T172 RIFFLE, T145 GRAB og T167 SHOOT er alle familiespil ved bordet. Spred dem mindst en uge.
-  - Bue: 4 af 6 er "langsommere eller løsere er bedre". Spred dem.
-- **Usikre tal og kilder:**
-  - Growthcurve er et bureau, der sælger kreative ydelser, og dets egne tal hænger ikke sammen (originalen har 204,1 mio. i ét diagram og 106 mio. i et andet).
-  - Virlos status og tal skifter dagligt og er ikke uafhængigt tjekket.
-  - Venmo/Talker er en undersøgelse bestilt af en betalings-app.
-  - "Tsundere Hmph" er en hurtig trend og kan være væk om to uger. Klippet virker også uden den.
-  - Polarhvirvlen (The Watchers) er usikker. CPC hælder mod varmt i nord. T160 PERCENT er stadig en joker.
-  - Science fair-datoer varierer fra skole til skole. Mississippi State er kun et eksempel.
-  - AASM's artikel er fra 2007 (opd. 2016), men rådet støttes af Sleep Foundation og forskningen i søvn og hukommelse.
-  - "Two hundred throws", "forty deals", "nine bags", "one hundred hmphs", "nine hundred cards" og "fifty two pickups" er historiens valg, ikke fakta.
-- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #28 (20/12) er fjernet. Den ligger i git-historikken.
-
-**Kilder:** [Virlo – TikTok trends of December 2026 (data 23/12)](https://virlo.ai/trends/2026-12) · [Growthcurve – Huss Huss Huss and the TikTok copycat that took week two (9/12)](https://growthcurve.co/huss-huss-huss-in-this-town-meme) · [Fast Company – What is 'Tsundere Hmph'? (22/12)](https://fastcompany.com/91655085/what-is-tsundere-hmph-inside-the-bizarre-trend-taking-over-tiktok) · [FOX Weather – Christmas week storm to impact travel across 35+ states (opd. 22/12)](https://foxweather.com/weather-news/christmas-week-storm-travel-over-35-states-snow-severe-storms-flooding) · [AccuWeather – Christmas 2026 could be one of the least snowy in more than 20 years (16/12)](https://www.accuweather.com/en/winter-weather/white-christmas-forecast-2026-where-it-will-snow/1974130) · [The Watchers – Arctic polar vortex could weaken in January 2027 (18/12)](https://watchers.news/2026/12/18/arctic-polar-vortex-could-weaken-to-a-third-of-its-normal-strength-in-january-2027/) · [FBSchedules – NFL Playoff Schedule](https://fbschedules.com/nfl-playoff-schedule/) · [Venmo/PayPal Newsroom – Money tops Gen Z's holiday wish list (14/12)](https://newsroom.paypal-corp.com/2026-12-14-Money-Tops-Gen-Zs-Holiday-Wish-List-as-They-Budget-for-Time-Together-this-Holiday-Season) · [BoxofficePro – Long range forecast: January 2027 (18/12)](https://www.boxofficepro.com/long-range-forecast-children-of-blood-and-bone-the-beekeeper-2-river-kick-off-2027/) · [TheReviewGeek – January 2027 game releases (21/12)](https://www.thereviewgeek.com/january-2027-game-releases/) · [BuzzFeed – TikTok trends that defined 2026 (4/12)](https://www.buzzfeed.com/beccamonaghan/biggest-tiktok-trends-2026) · [UAlbany – Experts explain the science of a perfect pass (1/10/2026)](https://www.albany.edu/news-center/news/2026-ualbany-experts-explain-science-perfect-pass) · [USA Football – How to properly grip a football](https://blogs.usafootball.com/blog/3965/how-to-properly-grip-a-football) · [Science News Explores – Study acid-base chemistry with at-home volcanoes (2020)](https://www.snexplores.org/article/study-acid-base-chemistry-volcanoes-experiment) · [Mississippi State – Regional Science Fair, Upper Fair 2027](https://www.sciencefair.msstate.edu/upper-fair) · [University of Rochester Medical Center – Tame your impulsive spending](https://www.urmc.rochester.edu/eap/news-and-events/blog/april-2025/tame-your-impulsive-spending) · [wikiHow – Riffle and Bridge Shuffle](https://kiwix.lema.org/wikihow_en_maxi_2023-03/Riffle-and-Bridge-Shuffle) · [Scientific American – People like you more than you know](https://www.scientificamerican.com/blog/illusion-chasers/people-like-you-more-than-you-know/) · [PubMed – The Liking Gap in Conversations (Psychological Science, 2018)](https://pubmed.ncbi.nlm.nih.gov/30183512/) · [AASM Sleep Education – Final exams: Is sleep the secret to better grades?](https://sleepeducation.org/final-exams-is-sleep-the-secret-to-better-grades/) · [Sleep Foundation – Final exams and sleep](https://www.sleepfoundation.org/school-and-sleep/final-exams-and-sleep) · [Scripps National Spelling Bee – How it works (fravalgt præmis)](https://spellingbee.com/node/40) · Skoledatoer, Kwanzaa, Quitter's Day, AAA og T157–T168-kilderne: se rapport #29–#31 nedenfor og rapport #28 i git-historikken.
