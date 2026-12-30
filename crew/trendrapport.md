@@ -1,6 +1,279 @@
 # Trendrapport (Agent 4 – Trendspejderen)
 
 ---
+## 30. dec. 2026 (onsdag) – Idéspejder-rapport #38: præmisser til Toby (T205–T210)
+
+*Kontekst siden rapport #37 (29/12):*
+- **Stadig ingen nye klip-commits siden 13/12** (*Christmas Pickle*). GitHub-minutterne nulstilles **fre. 1/1**, og januar-køen (8 renders) er fuld. Dagens præmisser er derfor **materiale til februar-budgettet** (renders fra 1/2) og backlog. Instruktøren beslutter.
+- **"Huss" er blevet et almindeligt ord for "locking in" (vigtigst i dag):**
+  - YPulse og Yahoo (begge 21/12) skriver, at "huss huss huss" nu bruges bredt som lyden af at give den gas. Det er blevet et kampråb for nytårsforsætter og "winter arc", ligesom "The Great Lock In" (2025).
+  - Tallene: originalen fra 13/11 har over 116 mio. visninger, lyden er brugt i mere end 620.000 TikTok-videoer (Songseek), og Dictionary.com har lavet et uformelt opslag (18/12).
+  - The Influencer Program (uge 28/12) har **"Huss Huss Huss Locked In"** på sin top 10: en tegnefilmsstemme siger, at kun én i byen arbejder hårdt.
+  - *Hvad det betyder for os:* **januar er "lock-in"-måned.** "Alle fester, jeg træner" passer perfekt til tiden lige nu, og Toby er netop den figur. Men ordet er nu alles, så vi skal ikke sige "huss", "locked in" eller "winter arc" i den talte tekst. Vi skal vinde på lore.
+- **Growthcurve (9/12) har set på efterlignerne:** en kopi-konto (opslag fra 20/11) slog originalen i uge 2 med 103 mio. visninger mod 8,8 mio. Kopien havde ingen lore, og publikum opdagede det fra dag ét. Dens visninger faldt brat efter to uger, og **formatet var slidt op efter cirka tre uger**. Korte lyd-formater spredte sig længere end den lange historie. Det bekræfter linjen: **Tobys familie og faste figurer er det, der ikke kan kopieres.**
+- **Virlo (data 29/12):** ingen "Roblox story"-format på ugens liste. Varianten *"In this town everybody's easy except me and my bros"* lå nr. 5 i ugen 14.–20/12 (32 skabere om dagen) og er nu væk igen. Friske formater lige nu er bl.a. "What's your wish for 2027?", "Curl your toes rhythm game" og "2026 Travel Wrapped". "Boom Clap confetti pop" er stadig *Peaking*.
+- **The Influencer Program (uge 28/12) har også "Copy the Monkey Challenge":** en tøjabe lander i en sjov stilling, og gruppen kopierer den. Det er næsten præcis **T104 FLOMP** (bedstemor kaster et tøjrensdyr). T104 er en jule-præmis, men legen kan flyttes til en familie-spilleaften i januar. Sangen fra trenden må **aldrig** bruges.
+- **Vejret (opdateret):**
+  - **Fox Weather (opd. 29/12):** nytårsaften er tør i øst (lave 30'ere °F). Nordlige stater får koldt vejr med chance for sne, og nor'easters kan komme langs østkysten. Den vestlige del får regn og tung bjergsne. En storm tværs over landet kan komme frem til ca. 6/1.
+  - **iHeart (27/12) om Old Farmer's Almanac:** "snestorm-vinduer" 6.–8/1 (østkysten), 16.–17/1 (nordøst) og 24.–26/1 (De Store Søer). **Det er en almanak, ikke en videnskabelig prognose.** Samme artikel nævner, at NOAA's januar-prognose (17/12) hælder mod varmere end normalt i nord, og at NOAA opdaterer den 31/12. T201 IGLOO er stadig kun en joker.
+- **Nye datoer i kalenderen:**
+  - **Robot-sæsonen starter lør. 9/1 kl. 12 ET.** Det er den store skole-robotkonkurrences kickoff, hvor årets opgave bliver afsløret. Det er baggrunden for **T205 TOPPLE**. Vi nævner aldrig organisationens navn eller opgavens navn.
+  - Fra National Day Calendar: National Trivia Day 4/1, **National Static Electricity Day 9/1** (vores klip *Static Zap* passer til dagen), National Vision Board Day 9/1, National Hat Day 15/1, Opposite Day og Bubble Wrap Day 25/1, National Puzzle Day 29/1 og **Escape Day 30/1** (T208).
+- Stilbiblen gælder stadig: kanalen hedder **TOBY'S CRAZY WORLD**. Bedstemor er "Gandalf" og bruges i de fleste historier: hun viser vejen, men gør aldrig arbejdet for ham. Danseren er kun med, når han har en rolle. Omkvædet er et anime-råb (katakana), og længden er 40–45 s (115–125 ord).
+
+**Brugte lydord:** alle fra rapport #37 + FLING, YEEHAW, IGLOO, SQUAWK, MORE og SCOOT. **Nye i dag:** TOPPLE, SLAP, DRIBBLE, KACHUNK, SPLINTER og FUMBLE. Jeg har tjekket dem alle som hele ord (uden forskel på store og små bogstaver) mod hele `git log -p --all` for `crew/`, `clips/`, `design/` og `engine3d/` (58.771 linjer), mod alle `"refrain"` i `clips/roblox/*/script.json` (16 klip), mod præmis-tabellerne (T25–T204) og mod den lange liste over brugte lydord fra de første rapporter:
+- **TOPPLE, DRIBBLE, KACHUNK, SPLINTER og FUMBLE: 0 træffere.**
+- **SLAP er aldrig brugt som omkvæd.** Det findes kun som almindeligt ord i kode og noter ("slap the knees" i en scene-fil, og det danske ord "slap").
+- Lydlighed:
+  - **SLAP ligner SPLAT** (et af de 16 klip), men det er et andet ord og en anden handling (et mavestød på vandet mod noget, der bliver kastet). Reserve: **BELLYFLOP** (0 træffere).
+  - **DRIBBLE starter som DRIP** (brugt), men det lyder anderledes (ドリブル mod ドリップ), og ordet er selve handlingen. Reserve: **PATTER** (0 træffere).
+  - **KACHUNK valgte jeg frem for JIGGLE**, fordi JIGGLE lyder som JINGLE (brugt). KACHUNK ligner CHUNK (T64), men lyden er tungere og har tre stavelser. Reserve: **JIGGLE**, hvis Instruktøren ikke synes, rimet er et problem.
+  - **SPLINTER** starter med "spl" ligesom SPLAT, SPLOOSH og SPLOOT, men er et langt ord med en anden betydning (træ, der knækker). Reserve: **CRACKLE** (0 træffere).
+  - **TOPPLE** og **FUMBLE** ligner intet brugt.
+- Fravalgt: **WHIRR**, **BEEP**, **CLICK**, **CREAK**, **DING** og **SNIP** (alle brugt), **TIMBER** (står i *Biggest Snowman*-overlayet), **SMACK** (fravalgt før pga. slang), **JIGGLE** (lyder som JINGLE), **TONK** (for tæt på PONK og TOK), **BONG** og **DONG** (slang).
+- Katakana til anime-råbet: TOPPLE トップル · SLAP スラップ · DRIBBLE ドリブル · KACHUNK カチャンク · SPLINTER スプリンター · FUMBLE ファンブル.
+
+**Emner der allerede er brugt (genbruges ikke):** T1–T204, A–H og de 16 klip. Jeg har søgt i alle præmis-rækker og *Træner*-linjer i git-historikken. Dagens seks emner har 0 træffere som præmis: robotics 0, escape room 0, popsicle/bridge 0 (som præmis), baton/relay 0, belly flop 0 og free throw 0.
+- Tjekket og fravalgt, fordi det ligner noget brugt:
+  - **"Sleepmaxxing" (at træne sig til at falde i søvn):** for tæt på **T68 BAA** ("Christmas Eve, nobody in my house sleeps. Except me. I trained all year.") og T116 SNOOZE.
+  - **Spelling bee:** de fleste skoler har det kun op til 8. klasse (noteret før), så det passer dårligt til 14–18-årige.
+  - **Houseplant Appreciation Day (10/1):** en døende plante, som Toby passer for meget, ligger for tæt på **T62 GLUG** (juletræet, hvor han er "sygeplejerske").
+  - **Personlig træner for far (nytårsforsæt):** for tæt på **T70 THWAP** (forsætter, der dør anden fredag i januar).
+- Tjekket og afgrænset, fordi noget ligner:
+  - **Robotter:** T128 TUG (en legetøjsrobot i plastik), T129 HOVER (drone) og T119 NOODLE (3D-printer). T205 er en skolerobot til en konkurrence, og twistet er at øve sig i at køre den.
+  - **Basketball:** T143 HERE (dans på storskærmen), T181 HEAVE (skud fra midten) og T196 REACH (dunk). T207 handler om straffekast og en alt for lang rutine.
+  - **Mavestød i vand:** T101 SPLOOSH er vandpytter. T206 er udspring i en svømmehal.
+  - **Byggeri, der falder sammen:** T144 SAG (pudefort) og T201 IGLOO (sneblokke). T209 er en bro af ispinde, og twistet er trekanter.
+  - **Løb:** T71 VROOM (spurt med kuffert) og T136 SKID (beep-testen). T210 er stafetskiftet.
+  - **Låse:** T64 CHUNK (skabskode) og T163 TWIRL (skab). T208 er et escape room, og twistet er at sige det, man finder, højt.
+- **Mønster-tjek:**
+  - **Første linjer:** ingen starter med "Every", "In this town" eller "Grandma's house.". To starter med et sted ("Physics class.", "Indoor track."), én med en sæson ("Robotics season."), én med et stævne ("Swim team tryouts."), én med selve handlingen ("Free throws.") og én med Jay ("Jay's birthday is an escape room."). "Physics class." ligner "Ceramics class." (T199), så de to skal ikke ligge i samme uge.
+  - **Hvem vender historien:** Sister (T205, uden ord – hun viser det), bedstemor (T206 og T209), far (T207), Jay (T208) og mor (T210).
+  - **Buer (spredt):** T205 "øv dig i at køre den, ikke i at bygge mere på", T206 "kroppen følger øjnene", T207 "en rutine er ikke lang, den er ens", T208 "sig det, du finder, højt", T209 "firkanter folder, trekanter gør ikke" og T210 "kig ikke tilbage, hold hånden stille". T207 og T205 er *ikke* "mindre kraft"-twistet (T195, T197): det handler om at gøre det samme hver gang og om at øve sig.
+
+### Nyt siden i går (kort)
+1. **YPulse og Yahoo (21/12), Dictionary.com (18/12):** "huss" betyder nu "at give den gas" og er nytårets lock-in-råb. Originalen har 116 mio.+ visninger, og lyden er brugt i 620.000+ videoer.
+   - *Brug:* januar er vores måned. Vi bruger temaet (Toby træner, mens alle andre fester), men ikke ordene.
+2. **The Influencer Program (uge 28/12):** "Huss Huss Huss Locked In", "Copy the Monkey Challenge", "A Random Day In Year Recap" (bedst indtil start januar) og "1 Girl 4 Seasons" (bedst omkring nytår).
+   - *Brug:* T104 FLOMP kan blive aktuel som familie-spilleaften (uden trendens sang). Års-recap er allerede T48 SWIPE.
+3. **Growthcurve (9/12):** kopier uden lore falder efter to uger, og formatet holder cirka tre uger.
+   - *Brug:* lore i hvert klip (bedstemors badehætte i T206, fars kaffekrus i T207, Sister ved fjernbetjeningen i T205).
+4. **Virlo (29/12):** ingen Roblox-format på listen i denne uge. "In this town … except me and my bros" var nr. 5 i ugen 14.–20/12.
+   - *Brug:* stadig ingen "In this town"-åbning.
+5. **Fox Weather (opd. 29/12) og iHeart/Old Farmer's Almanac (27/12):** tørt og koldt nytår i øst, chance for sne i nord, nor'easters mulige. Almanakken giver sne-vinduer 6.–8/1, 16.–17/1 og 24.–26/1, men NOAA hælder mod varmt i nord.
+   - *Brug:* ingen sne-præmis i dag. T201 IGLOO er stadig kun en joker.
+6. **Robot-konkurrencens kickoff (lør. 9/1 kl. 12 ET), og dens guide om at blive en bedre fører:** *"One of the most impactful ways to improve driving skills is practice."* Holdene behøver ikke en færdig robot for at begynde at øve.
+   - *Brug:* T205's twist.
+7. **USMS (udspring for begyndere):** hagen ned mod brystet, armene strakt over hovedet med overarmene mod ørerne, og rul ind med fingerspidserne først. *"Water depth is the limiting factor"*: man skal lære det i dybt vand med træner og livredder.
+   - *Brug:* T206's twist og sikkerhedsreglerne.
+8. **NBA's officielle regel 9:** skytten skal *"attempt the free throw within 10 seconds"*. **Lonsdale & Tam (2008, PubMed):** hvor lang rutinen er, gør ingen forskel for, om skuddet går i (*"No difference was observed in the success rates of shots associated with brief, long, and regular duration routines."*). Studiets egen pointe er, at det vigtige er at gøre det samme hver gang.
+   - *Brug:* T207's fejl (10-sekunders-fløjtet) og twist. High school-reglen er efter vores viden også 10 sekunder, **men den er ikke tjekket mod regelbogen**.
+9. **The Escape Game (blog) om typiske fejl:** dårlig kommunikation og folk, der arbejder alene. *"Talking to each other can prevent some major time-wasting mistakes."*
+   - *Brug:* T208's twist. Kilden er et firma, så navnet nævnes aldrig.
+10. **Science Buddies (ispinde-trusser):** *"The triangle, however, has zero degrees of freedom."* En firkant kan vippe over til et parallelogram.
+    - *Brug:* T209's twist.
+11. **Human Kinetics (stafetskift):** den, der tager imod, starter med at løbe, når den indkommende løber rammer mærket, og holder hånden helt stille. *"The incoming runner can see the hand, and it is this runner's job to put the stick in the right place."*
+    - *Brug:* T210's twist.
+12. **National Day Calendar (januar 2027):** Trivia Day 4/1, Static Electricity Day 9/1, Vision Board Day 9/1, Hat Day 15/1, Opposite Day og Bubble Wrap Day 25/1, Puzzle Day 29/1 og Escape Day 30/1.
+    - *Brug:* *Static Zap* kan få en ny chance på 9/1 (se kalenderen). Escape Day er T208's dato. De andre er kun kalender.
+
+### Kalender – 30. dec. 2026 til 27. jan. 2027 (ét klip om dagen, Instruktøren beslutter – se budget-noten øverst)
+| Dato | Øjeblik for amerikanske teenagere | Forslag til upload |
+|---|---|---|
+| **ons. 30/12 (i dag)** | Første CFP-kvartfinale. "Huss"/lock-in-snakken før nytår topper | **T134 PIZZA (15 ET)** |
+| tors. 31/12 | Nytårsaften. Familiefester. "6-7"-nedtællingen trender. Tørt og koldt i øst. NOAA opdaterer januar-prognosen | **T154 SORRY (11 ET)** |
+| fre. 1/1 | Nytårsdag med tre kvartfinaler. "What's your wish for 2027?" er frisk. **GitHub-minutterne nulstilles** | **⭐ T140 WAVE (11 ET)**, kommentar-krog "WHAT'S YOUR WISH FOR 2027?" |
+| lør. 2/1 | Sidste store familiefest. "Pynten ned"-dagen. National Play Outside Day | **⭐ T168 BUDDY (11 ET)** (renderes 1/1) |
+| søn. 3/1 | Sidste feriedag: hjemturen i bil, og lyskæderne pakkes væk. Storm på vej tværs over landet | **⭐ T175 SNARL (11 ET)** *eller* T164 WOOZY |
+| man. 4/1 | Skolestart i NYC og Miami. National Trivia Day | **T163 TWIRL (15 ET)** |
+| tirs. 5/1 | Houston starter. Jakke-morgener ved bussen | **T157 JAM (15 ET)** |
+| ons. 6/1 | Helligtrekonger. Første idrætstimer. Almanakkens første sne-vindue (6.–8/1, østkysten – ikke en prognose) | **T136 SKID (15 ET)** *eller* T175 SNARL, hvis den ikke tog 3/1 |
+| tors. 7/1 | Første skoleuge. Alle krammer hej | **T173 HMPH (15 ET)** *eller* T148 ERASE |
+| fre. 8/1 | Quitter's Day (nytårsforsætterne dør). Biograf-premiere | T142 CATCH *eller* T70 THWAP (15 ET) |
+| lør. 9/1 | **Robot-sæsonens kickoff (12 ET).** Gavekort og julepenge bliver brugt ("Feliz Navi Dollars"-trenden). Static Electricity Day og Vision Board Day | **T171 KACHING (11 ET)**. *Gratis ekstra:* hvis *Static Zap* allerede ligger på kanalen, så fastgør en kommentar eller lav et community-opslag om Static Electricity Day (ingen render) |
+| søn. 10/1 | Sidste grundspilsrunde i NFL | **⭐ T158 FIZZ (11 ET)** |
+| man. 11/1 | LA starter efter ferien. Tør luft fra radiatorerne | **T161 OUCH (15 ET)** *eller* T173 HMPH |
+| tirs. 12/1 | Basketball-sæsonen topper | T143 HERE *eller* T114 DIP (15 ET) |
+| ons. 13/1 | **Joker (svag):** kun hvis der alligevel kommer ægte kulde | T160 PERCENT. Ellers T124 SQUARE |
+| tors. 14/1 | CFP-semifinale 1 | T131 SQUELCH (15 ET) |
+| fre. 15/1 | CFP-semifinale 2. Langweekend og stor biografweekend. National Hat Day | **T165 ROAR (15 ET)** |
+| lør. 16/1 | Wild card-lørdag. Almanakkens sne-vindue i nordøst (16.–17/1) | **⭐ T169 DUCK (11 ET)** |
+| søn. 17/1 | Wild card-søndag. Læseweekend før finals | **T156 HIGHLIGHT (11 ET)** |
+| man. 18/1 | MLK Day (fridag, kun respektfuld baggrund, ingen jokes om dagen) + wild card-mandag | Ingen upload foreslået |
+| tirs. 19/1 | Finals begynder mange steder | T172 RIFFLE *eller* T160 PERCENT (hvis kulden alligevel kom) |
+| ons. 20/1 | Finals | **T166 THUD (15 ET)** |
+| tors. 21/1 | Squirrel Appreciation Day. Finals-ugen er på sit værste | **T184 NIBBLE (15 ET)** *eller* T174 CRAM |
+| fre. 22/1 | Finals slutter mange steder | **T174 CRAM (15 ET)** *eller* T180 PAW |
+| lør. 23/1 | National Handwriting Day og National Pie Day. Første weekend efter finals. Divisionsrunden i NFL | **T182 CLAW (11 ET)** *eller* T180 PAW |
+| søn. 24/1 | National Compliment Day. Almanakkens sne-vindue ved De Store Søer (24.–26/1) | **T183 NICE (11 ET)** |
+| man. 25/1 | **College-fodboldens finale** (Las Vegas, 19.30 ET). Opposite Day og Bubble Wrap Day. Mange steder starter 2. semester | T176 LIKE (15 ET), hvis der er en render tilovers. Ellers ingen |
+| tirs. 26/1 | 2. semester i gang. **Mulig kulde sidst i januar** (usikkert scenarie) | Ingen render tilbage. **T201 IGLOO** kun hvis Instruktøren bytter en januar-render og der faktisk ligger sne |
+| ons. 27/1 | Nye valgfag og projekter i gang (robotholdene bygger, fysiktimerne starter nye projekter) | Ingen render tilbage |
+| *efter kalenderen* | **National Kazoo Day tors. 28/1**, Puzzle Day 29/1, biograf-premiere 29/1, **Escape Day lør. 30/1**, National Hot Chocolate Day 31/1, Groundhog Day 2/2, **Lunar New Year lør. 6/2**, Valentinsugen, **den store kamp + Valentinsdag søn. 14/2 (første gang nogensinde)**, Presidents' Day 15/2, **Random Acts of Kindness Day ons. 17/2**, **All-Star-weekenden 19.–21/2**, **National Chili Day tors. 25/2**, Heart Month hele februar, basketball-sæsonens slutspurt, indendørs atletik og svømmesæson, robotholdenes byggesæson | **tirs. 2/2 ⭐ T200 YEEHAW (15 ET)** · ons. 3/2 ⭐ T187 CAP · tors. 4/2 T202 SQUAWK · fre. 5/2 T177 BOBBLE · lør. 6/2 T185 CONE · **søn. 7/2 T208 KACHUNK (11 ET)** · man. 8/2 ⭐ T193 SQUIGGLE · tirs. 9/2 T186 SAME · ons. 10/2 T188 FLICK · **fre. 12/2 ⭐ T207 DRIBBLE (15 ET)** · lør. 13/2 T189 SPURT · **tirs. 16/2 T205 TOPPLE (15 ET)** · ons. 17/2 T198 THANKS · tors. 18/2 T190 SPIN · lør. 20/2 T196 REACH · søn. 21/2 T192 UNC · man. 22/2 T199 FLING · tirs. 23/2 T191 POCK · tors. 25/2 T203 MORE · fre. 26/2 T194 JUMP · lør. 27/2 T204 SCOOT · joker: **T201 IGLOO** (kun ved rigtig sne) · backlog: **tirs. 2/3 T209 SPLINTER (15 ET)**, **T206 SLAP**, **T210 FUMBLE**, T197 YOLK, T195 PFFT |
+
+### 6 præmisser til Toby (T205–T210)
+| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
+|---|---|---|---|---|---|---|---|
+| **T207 ⭐** | "Free throws. My teammates bounce twice and shoot. I bounce twenty seven times. Then the whistle." | **DRIBBLE** | 5 | 3 | 5 | 4 | **17** |
+| T205 | "Robotics season. Thirty robots roll across the floor. Ours lies down." | **TOPPLE** | 3 | 4 | 5 | 5 | **17** |
+| T208 | "Jay's birthday is an escape room. Every group gets out in an hour. We got out when they turned the lights on." | **KACHUNK** | 4 | 3 | 4 | 4 | **15** |
+| T206 | "Swim team tryouts. Twenty kids dive in like pencils. I land like a pancake." | **SLAP** | 4 | 2 | 5 | 4 | **15** |
+| T209 | "Physics class. Thirty bridges hold the bucket. Mine holds its breath." | **SPLINTER** | 4 | 2 | 4 | 5 | **15** |
+| T210 | "Indoor track. Seven relay teams pass the baton. Ours drops it. Then kicks it." | **FUMBLE** | 3 | 3 | 4 | 4 | **14** |
+
+**T207 ⭐ DRIBBLE – "Three bounces. Breathe. Shoot."**
+- *Træner:* straffekast på skolens hold (JV). Toby har bygget en rutine på 27 trin før hvert skud: prik, prik, prik, en snurretur, han retter hue-pomponen, salutterer til kurven, binder skoen og holder en lille tale til ringen. Hvert **DRIBBLE** er den lynhurtige række af prik (POV ned på bolden, hurtige klip og anime-råbet ドリブル!). Det slutter med dommerens fløjt, fordi de 10 sekunder er gået, før han overhovedet skyder. Tavlen "VIOLATIONS: 6" og dommerens fingre, der tæller ned, er "måleren".
+- *Plant (frame 0):* hjemmebanen, fyldt tribune. Toby står på straffekastlinjen midt i et prik. Dommeren holder alle ti fingre i vejret med fløjten i munden, og holdkammeraterne sidder keder sig på gulvet. Toby har fladt ansigt.
+- *Fast vending:* **"One more bounce."** Til sidst: "Shoot."
+- *Tre-regel:* "I added a spin. A salute. A little speech to the rim." Efterlinje: "The rim never answers."
+- *Fejl → twist → triumf (én linje):* jo længere rutinen bliver, jo flere fløjt får han, og han når aldrig at skyde. "Twenty seven bounces. Six whistles. Zero shots." → Far står i indkørslen om aftenen med kaffekrus i den ene hånd. Han prikker tre gange, trækker vejret og scorer uden at se op fra kruset (0,4 s pause): **"Bud. A routine isn't long. It's the same. Three bounces. Breathe. Shoot."** → Toby skærer ned til tre prik og gør det samme hver gang. I sidste kamp, med ét sekund tilbage, scorer han, og holdet vinder. Sidste DRIBBLE: Jay står på linjen og begynder på sin egen rutine med 27 trin, og Toby holder stille tre fingre op.
+- *Payoff + hale:* holdet om Toby. Far sidder i tribunen med kaffekrus og nikker én gang. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"WHAT'S YOUR FREE THROW ROUTINE?"**
+- *Loop:* "Free throws. My teammates bounce twice and shoot. I bounce three times. And score."
+- *Hvorfor tidsrelevant:* high school-basketball topper i januar og februar (konference-kampe, slutspil fra sidst i februar – generel viden). Fejlen er ægte: skytten skal skyde inden for 10 sekunder (NBA regel 9; high school-reglen er efter vores viden den samme, men ikke tjekket). Twistet passer med forskningen: hvor lang rutinen er, gør ingen forskel (Lonsdale & Tam 2008), det vigtige er at gøre det samme hver gang. Og det rammer januars lock-in-stemning: Toby giver den gas på det forkerte. Tidsscoren er 3, fordi det ikke er en bestemt dato.
+- *Hvorfor det er Toby:* han tror, at en længere rutine er en bedre rutine. Han tryhard'er forberedelsen og glemmer at skyde.
+- *Lore:* **far er den kloge** (efter T195 og T204, nu med sit eget kendetegn: kaffekruset, han aldrig sætter fra sig). Jay er payoff. Bedstemor holder fri. Danseren er ikke med.
+- *Sæt (2, findes):* idrætshallen (deles, nu med tribune og tavle) og indkørslen med kurv (fra *Snow Shovel*, uden sne). *Nyt:* tavle med "VIOLATIONS", en dommer (generisk Townie med fløjte) og et kaffekrus.
+- *Hook 0–2 s:* Toby midt i et prik og dommeren med ti fingre i vejret. Første DRIBBLE ved ca. 1,3 s (lang første linje). Overlay: **"27 BOUNCES. 0 SHOTS."**
+- *Post:* **fre. 12/2 kl. 15 ET** (februar-budgettet, ugen før All-Star-weekenden). Kan også bytte med en januar-render, hvis Instruktøren vil have den i sæsonens top.
+- *Pas på:* **ingen rigtige hold, ligaer, sko eller logoer** (heller ingen NBA- eller college-farver). Dommeren er venlig, ikke latterlig. Ingen tal i den talte tekst ("twenty seven", ikke "27"). Idrætshallen er meget brugt (se Advarsler).
+
+**T205 TOPPLE – "Arms down. Then drive."**
+- *Træner:* skolens robothold, der har seks uger til at bygge en robot efter kickoff. Toby bygger en arm mere og en arm mere: fjorten arme, en klo, en stige og en kopholder. Han kører den aldrig. Hvert **TOPPLE** er robotten, der løfter en arm og vælter langsomt om på siden (låst lav vidvinkel på banen, og anime-råbet トップル!). Holdets tavle "ARMS: 14 · MATCHES FINISHED: 0" er "måleren".
+- *Plant (frame 0):* konkurrence-banen (tape på et tæppe i et klasselokale/værksted). Tredive små, lave robotter kører rundt. Midt på banen ligger Tobys høje robot på siden med alle fjorten arme i vejret. Toby står med fjernbetjeningen og fladt ansigt.
+- *Fast vending:* **"Add one more arm."** Til sidst: "Drive it."
+- *Tre-regel:* "I built a claw. A ladder. A cupholder." Efterlinje: "Nobody on the team drinks anything."
+- *Fejl → twist → triumf (én linje):* jo flere arme, jo mere topvægtig bliver den, og han har aldrig øvet sig i at køre den. "Fourteen arms. Zero matches finished. Coach calls it the tree." → Hjemme i køkkenet tager Sister (seks år, har kørt sin fjernstyrede bil hver dag siden jul) fjernbetjeningen, folder alle armene ned og kører robotten lavt og hurtigt rundt om køkkenbordet i perfekte ottetaller. Hun siger kun (0,4 s pause): **"Arms down. Then drive."** → Toby skruer tretten arme af og øver sig i at køre hver aften (måler: "HOURS DRIVEN"). Holdet vinder sin første kamp. Sidste TOPPLE: Jays robot har en diskokugle på toppen og vælter. Toby skruer stille diskokuglen af.
+- *Payoff + hale:* en lille pokal på robotten, og Sister sidder på holdets bord med sin fjernstyrede bil. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"WERE YOU EVER ON A ROBOTICS TEAM?"**
+- *Loop:* "Robotics season. Thirty one robots roll across the floor. Ours has one arm. It wins."
+- *Hvorfor tidsrelevant:* den store skolerobot-konkurrence har kickoff **lør. 9/1 kl. 12 ET**, og holdene bygger hele februar. Konkurrencens egen guide siger, at øvelse er en af de vigtigste måder at blive en bedre fører på, og at man kan begynde uden en færdig robot. At en høj robot med tunge arme vælter, er almindelig fysik (tyngdepunkt – ikke tjekket mod en kilde). Tidsscoren er 4, fordi der er en rigtig dato.
+- *Hvorfor det er Toby:* han bygger, hvor han burde øve sig. Han tryhard'er robotten og glemmer at lære at køre den.
+- *Lore:* **Sister er den kloge, men uden et spørgsmål og uden et råd** (efter T192, T198 og T203): hun *viser* det med sin egen fjernstyrede bil. Jay er payoff. Bedstemor holder fri. Danseren er ikke med.
+- *Sæt (2, findes):* klasselokalet/værkstedet (fra *School Christmas*, med tape-bane) og køkkenet. *Nyt:* robotter (simple klodsfigurer på hjul), en fjernbetjening, en lille fjernstyret bil og en pokal.
+- *Hook 0–2 s:* tredive kørende robotter og én, der ligger ned med fjorten arme i vejret. Første TOPPLE ved ca. 1,1 s. Overlay: **"14 ARMS. 0 WINS."**
+- *Post:* **tirs. 16/2 kl. 15 ET** (midt i byggesæsonen). Kan bytte ind på 9/1, hvis Instruktøren hellere vil ramme kickoff-dagen end bruge T171 KACHING.
+- *Pas på:* **sig aldrig konkurrencens eller organisationens navn, årets opgave eller sponsorer.** Ingen logoer eller rigtige robotter. Robotterne vælter blødt og rammer ingen. Sister bruger kun fjernbetjeningen (intet værktøj til en seksårig).
+
+**T208 KACHUNK – "You found half of it. Say it."**
+- *Træner:* at vinde escape room til Jays fødselsdag. Toby har i ugevis løst gåder, koder og hemmelig skrift og har en væg fuld af hængelåse på sit værelse. I selve rummet arbejder han alene i et hjørne og siger ingenting. Hvert **KACHUNK** er Toby, der hiver i en hængelås med den forkerte kode (låst nærbillede af låsen, og anime-råbet カチャンク!). Nedtællings-uret på væggen er "måleren".
+- *Plant (frame 0):* et escape room som en generisk pirat-kahyt. Fem venner står samlet om et kort, og Toby står alene med front mod væggen og hiver i en lås. Uret viser 00:00, og døren med et grønt "EXIT"-skilt står åben. Toby har fladt ansigt.
+- *Fast vending:* **"I'll do it myself."** Til sidst: "Say it out loud."
+- *Tre-regel:* "I solved a riddle. A secret code. A lock that wasn't part of the game." Efterlinje: "It was the snack cupboard. They charged us."
+- *Fejl → twist → triumf (én linje):* jo mere han løser alene, jo længere tid tager det, fordi ingen ved, hvad han har fundet. "Nine locks opened. Zero rooms escaped. Jay's birthday is now two parties." → Jay ser hans noter (0,4 s pause): **"Bro. You found half the clues. You just never said them."** → Ved næste forsøg siger Toby alt højt: "Three red candles!" "Three is the last number!" Holdet kommer ud med ét sekund tilbage. Sidste KACHUNK: ved kagen kan Jay ikke åbne æsken, og Toby siger stille højt: "Pull the tab."
+- *Payoff + hale:* gruppebillede med skiltet "WE ESCAPED" og Toby i midten. Jay med fødselsdagshat. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"HAVE YOU EVER BEATEN AN ESCAPE ROOM?"**
+- *Loop:* "Jay's birthday is an escape room. Every group gets out in an hour. We got out talking."
+- *Hvorfor tidsrelevant:* Escape Day er lør. 30/1 (National Day Calendar, uofficiel dag), og indendørs fødselsdage er typiske i januar (generel viden). Twistet er ægte: den mest almindelige fejl er, at holdet ikke fortæller hinanden, hvad de har fundet (The Escape Game-bloggen). Tidsscoren er 3.
+- *Hvorfor det er Toby:* han træner alene til noget, man kun kan vinde sammen.
+- *Lore:* **Jay er den kloge** (anden gang efter T201) og samtidig fødselar. Twistet er "sig det", ikke "lyt" (T200), så det gentager ikke gårsdagens bue. Bedstemor holder fri. Danseren kan stå blandt vennerne, men har ingen rolle og skal derfor ikke danse.
+- *Sæt (2):* escape room (nyt, men simpelt: trævægge, kister, låse og et ur) og Tobys værelse (findes, med en væg af hængelåse). *Nyt:* hængelåse, et kort, tre røde stearinlys (LED-flammer) og et skilt.
+- *Hook 0–2 s:* fem venner sammen mod Toby alene ved væggen, og uret på 00:00. Første KACHUNK ved ca. 1,4 s (lang første linje). Overlay: **"WE NEVER GOT OUT."**
+- *Post:* **søn. 7/2 kl. 11 ET.** Kun lør. 30/1 (selve dagen), hvis Instruktøren bytter en januar-render.
+- *Pas på:* **ingen rigtige escape room-firmaer eller navne** (heller ikke det firma, der er kilde). Ingen føler sig fanget: døren til "EXIT" står åben hele tiden, og ingen er bange. Ingen dirkning af låse (han løser koder). Ingen brandslukkere eller nødudgange i jokes. Stearinlysene er LED.
+
+**T206 SLAP – "Your body goes where your eyes go."**
+- *Træner:* udspring til svømmeholdets prøvetræning. Toby kigger op mod den anden ende af bassinet, når han springer, og lander fladt på maven. Hvert **SLAP** er et mavestød med en kæmpe sprøjt-bølge, og hele tribunen krymper sig (låst halvtotal fra siden af bassinet, og anime-råbet スラップ!). Antallet af paraplyer, der kommer op på tribunen, er "måleren".
+- *Plant (frame 0):* svømmehallen. Tyve elever glider ned i vandet som blyanter. Toby ligger fladt på vandet midt i en kæmpe sprøjt, og første række på tribunen er drivvåd. Toby har fladt ansigt.
+- *Fast vending:* **"Eyes on the finish."** Til sidst: "Eyes on the bottom."
+- *Tre-regel:* "I soaked the coach. The timer. The kid selling pretzels." Efterlinje: "They're soft pretzels now."
+- *Fejl → twist → triumf (én linje):* jo mere han kigger frem mod målet, jo fladere lander han. "Forty dives. Forty pancakes. The bleachers bring umbrellas now." → Bedstemor (svømmer baner hver morgen kl. seks i badehætte med blomster) stiller sig på kanten ved det dybe vand, sænker hagen, strækker armene over ørerne og ruller ind uden en lyd (0,4 s pause): **"Chin down, sweetheart. Your body goes where your eyes go."** → Toby sænker hagen, kigger mod bunden og glider ind uden sprøjt. Han kommer på holdet. Sidste SLAP: Jay laver en kæmpe kanonkugle for at fejre det, og Toby rækker stille træneren et håndklæde.
+- *Payoff + hale:* holdlisten med Tobys navn. Bedstemor i badehætten giver tommelfingeren op fra baneløbet. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"HAVE YOU EVER DONE A BELLY FLOP?"**
+- *Loop:* "Swim team tryouts. Twenty one kids dive in like pencils. Me too."
+- *Hvorfor tidsrelevant:* svømning er en vintersport på mange high schools (generel viden, ikke tjekket mod en kalender). Tricket er ægte: hagen mod brystet, armene strakt over hovedet og ind med fingerspidserne først (USMS). Tidsscoren er 2.
+- *Hvorfor det er Toby:* han kigger på målet, hvor han burde kigge, hvor han skal hen.
+- *Lore:* **bedstemor er Gandalf** og får et nyt kendetegn: hun svømmer hver morgen (passer med hendes hula hoop i T150). Jay er payoff. Danseren er ikke med.
+- *Sæt (1, nyt):* svømmehallen med tribune. *Nyt:* vand, sprøjt, badehætte og paraplyer. **Vand og sprøjt er dyrt i Blender**, så Animatoren skal vurdere, om det kan gøres simpelt (fladt vand og sprøjt som partikler/klodser).
+- *Hook 0–2 s:* tyve pæne blyant-spring mod én kæmpe sprøjt. Første SLAP ved ca. 1,1 s. Overlay: **"I LAND LIKE A PANCAKE."**
+- *Post:* **backlog** (en hverdag kl. 15 ET i marts, når svømmesæsonen slutter).
+- *Pas på:* **udspring kun i dybt vand med træner og livredder i billedet** (USMS: vanddybden er det vigtigste). Ingen spring fra kanten ved det lave vand, ingen bliver rød eller kommer til skade. Ingen badetøjs-mærker. Ingen kropsjokes.
+
+**T209 SPLINTER – "Squares fold, sweetheart. Triangles don't."**
+- *Træner:* fysiktimens konkurrence med broer af ispinde. Toby bygger den smukkeste bro af firkanter med 900 pinde, glimmer og et lille tolderhus. Hvert **SPLINTER** er sand, der bliver hældt i spanden, mens broen vipper over til en skæv firkant og folder sammen i en sky af splinter (låst tæt på test-stativet, og anime-råbet スプリンター!). Tårnet af sammenfoldede broer i hjørnet er "måleren".
+- *Plant (frame 0):* fysiklokalet. Tredive broer holder hver en spand. Tobys bro ligger fladt som et sammenfoldet kortspil, og spanden står på gulvet. Toby har fladt ansigt.
+- *Fast vending:* **"Make it prettier."** Til sidst: "Make it triangles."
+- *Tre-regel:* "I painted it. Named it. Built a tiny toll booth." Efterlinje: "Nobody paid. Nobody could cross."
+- *Fejl → twist → triumf (én linje):* jo flere pinde og jo mere pynt, jo hurtigere folder den. "Nine hundred sticks. Six bridges. One very sad toll booth." → Bedstemor viser ham sin gamle havelåge, som hun byggede for fyrre år siden: én skrå planke på tværs. Hun trykker på en firkant af pinde, den vipper, og hun sætter én skrå pind i (0,4 s pause): **"Squares fold, sweetheart. Triangles don't."** → Toby bygger om med trekanter. Broen holder spanden og så en spand til. Han vinder. Sidste SPLINTER: Jays bro er lavet af saltstænger og folder, og Toby rækker ham stille én skrå pind.
+- *Payoff + hale:* broen med to spande og et bånd "1ST". Bedstemors havelåge i baggrunden af et indklip. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"DID YOU EVER BUILD A BRIDGE IN SCIENCE CLASS?"**
+- *Loop:* "Physics class. Thirty one bridges hold the bucket. Mine holds two."
+- *Hvorfor tidsrelevant:* nyt semester med nye projekter (generel viden). Tricket er ægte: en trekant kan ikke ændre form, en firkant kan vippe over til et parallelogram (Science Buddies). Tidsscoren er 2.
+- *Hvorfor det er Toby:* han gør den smukkere, når den skal gøres stærkere.
+- *Lore:* **bedstemor er Gandalf** (havelågen er et nyt lille lore-stykke). Jay er payoff. Danseren er ikke med.
+- *Sæt (2):* fysiklokalet (klasselokalet fra *School Christmas*) og bedstemors have/stue (findes). *Nyt:* ispinde-broer, et test-stativ, en spand sand og en havelåge.
+- *Hook 0–2 s:* tredive broer, der holder, mod én, der ligger fladt. Første SPLINTER ved ca. 1,1 s. Overlay: **"MINE FOLDED."**
+- *Post:* **tirs. 2/3 kl. 15 ET** (backlog). Ikke i samme uge som T199 FLING (22/2), fordi begge åbner med "… class." i klasselokalet.
+- *Pas på:* **ingen limpistol** (hvid lim, ingen forbrændinger). Ingen står på broen. Splinterne flyver aldrig mod nogens ansigt. Ingen rigtige skoler.
+
+**T210 FUMBLE – "Don't look back. Hold it still."**
+- *Træner:* stafetten på 4 × 200 m til indendørs atletik. Toby løber andet stræk. Han vender sig om for at se Jay komme, venter, griber og taber stafetten. Hvert **FUMBLE** er stafetten, der hopper hen ad banen, mens begge dykker efter den (låst lav vinkel i skifte-zonen, og anime-råbet ファンブル!). Trænerens clipboard "DROPS: 9" er "måleren".
+- *Plant (frame 0):* indendørs atletikbane. Syv hold skifter glat. Toby og Jay ligger på gulvet og rækker efter en stafet, der triller væk. Toby har fladt ansigt.
+- *Fast vending:* **"Watch it come."** Til sidst: "Trust it."
+- *Tre-regel:* "I practiced with a baton. A broom. Dad's TV remote." Efterlinje: "The remote works. The TV doesn't."
+- *Fejl → twist → triumf (én linje):* jo mere han kigger tilbage, jo langsommere bliver han, og jo flere gange taber de. "Nine races. Nine drops. Jay and I aren't talking. We're pointing." → Mor (løb sidste stræk på sin skoles stafethold, medalje i gangen) stiller ham op i køkkenet med hånden bagud og helt stille. Hun løber op bag ham og lægger et viskestykke i hans hånd, uden at han kigger (0,4 s pause): **"Don't look back. Go on the mark. Hold your hand still. It's his job to find it."** → Toby løber, når Jay rammer mærket, og holder hånden stille. Stafetten lander i hånden, og de vinder deres heat. Sidste FUMBLE: far rækker mor salatskålen ved middagen og kigger tilbage, og Toby holder stille sin hånd frem.
+- *Payoff + hale:* Toby og Jay med medaljer. Mors gamle medalje hænger ved siden af i gangen. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"HAVE YOU EVER DROPPED THE BATON?"**
+- *Loop:* "Indoor track. Eight relay teams pass the baton. Ours too."
+- *Hvorfor tidsrelevant:* indendørs atletik er en vintersport på mange high schools (generel viden). Tricket er ægte: den, der tager imod, starter på mærket og holder hånden stille, og det er den indkommende løbers job at lægge stafetten det rigtige sted (Human Kinetics). Tidsscoren er 3.
+- *Hvorfor det er Toby:* han vil kontrollere alt og stoler ikke på, at Jay kan gøre sin del.
+- *Lore:* **mor er den kloge** (efter T196 og T202). Jay er hans makker, og venskabet er en lille ekstra bue. Bedstemor holder fri. Danseren er ikke med.
+- *Sæt (2):* indendørs atletikbane (ny, men kan være en bane rundt i idrætshallen) og køkkenet (findes). *Nyt:* stafet, clipboard, medaljer og et viskestykke.
+- *Hook 0–2 s:* syv glatte skift mod to drenge på gulvet efter en trillende stafet. Første FUMBLE ved ca. 1,2 s. Overlay: **"OURS DROPS IT."**
+- *Post:* **backlog** (en lørdag kl. 11 ET i marts, når indendørs-mesterskaberne er).
+- *Pas på:* **ingen rammes af stafetten**, og ingen falder hårdt. Ingen sko- eller tøjmærker. Ingen rigtige skoler eller stævner.
+
+### ⭐ Valg til næste video: **T207 "Three bounces. Breathe. Shoot." (DRIBBLE)**
+1. **Den højeste talk-værdi i dag:** alle har set "ham med den lange rutine" ved straffekastlinjen, og "WHAT'S YOUR FREE THROW ROUTINE?" er et spørgsmål, som både spillere og tilskuere kan svare på.
+2. **Den reneste fejl i rapporten:** dommerens fløjt efter 10 sekunder er en ægte regel, er let at forstå uden lyd ("27 BOUNCES. 0 SHOTS.") og kan gentages i hvert omkvæd med tavlen som måler.
+3. **Det rammer januars lock-in-stemning uden at kopiere den:** "huss" er nu nytårets ord for at give den gas (YPulse/Yahoo 21/12). Toby giver den gas på det forkerte, og twistet er ægte: en rutine skal være ens, ikke lang (Lonsdale & Tam).
+4. **Far får et rigtigt lore-øjeblik:** kaffekruset, han aldrig sætter fra sig, og tre prik i indkørslen. Det er et lille kendetegn, som faste seere kan genkende, og som kopi-kanalerne ikke har.
+5. **Billig:** idrætshallen og indkørslen findes. Kun tavle, dommer og kaffekrus er nye.
+6. **Risikoen** er idrætshallen, som er meget brugt (se Advarsler), og at high school-reglen ikke er tjekket. **T205 TOPPLE (17) er næstbedst:** den har en rigtig dato (kickoff 9/1) og stærk visuel komik (fjorten arme, der vælter), men emnet er smallere.
+
+**Top 3 i dag:** ⭐T207 DRIBBLE (17, 12/2) · T205 TOPPLE (17, 16/2) · T208 KACHUNK (15, 7/2).
+**Produktionsrækkefølge (forslag):** januar er uændret: **⭐T151 LAVA** → **⭐T140 WAVE (1/1)** → **⭐T168 BUDDY (2/1, renderes 1/1)** → **⭐T175 SNARL (3/1)** → T163 TWIRL (4/1) → T171 KACHING (9/1) → **⭐T158 FIZZ (10/1)** → **⭐T169 DUCK (16/1)**. **Februar-budgettet (8 renders fra 1/2)** kan være: **⭐T200 YEEHAW (2/2)**, ⭐T187 CAP (3/2), T185 CONE (6/2), **⭐T193 SQUIGGLE (8/2)**, **⭐T207 DRIBBLE (12/2)**, **T189 SPURT (13/2, skal med)**, T198 THANKS (17/2) og T196 REACH (20/2). T207 tager den ottende plads, som i går var "én af T199 FLING, T202 SQUAWK og T203 MORE". T205 TOPPLE og T208 KACHUNK er de første reserver. Instruktøren beslutter.
+
+### Stil-signaler
+- **Januar er "lock-in"-måned (YPulse, Yahoo 21/12):** "huss" er blevet alles ord for at give den gas og et nytårs-råb. Toby er præcis den figur, så **januar og februar er det bedste tidspunkt for kanalen** – men vi siger ikke "huss", "locked in" eller "winter arc". Vores omkvæd er vores egne ord.
+- **Lore slår skabelon (Growthcurve 9/12):** kopien uden lore faldt brat efter to uger. Hvert klip skal have et lille genkendeligt familie-kendetegn: fars kaffekrus (T207), bedstemors badehætte (T206) og havelåge (T209), Sisters fjernstyrede bil (T205), mors medalje (T210).
+- **Krog i 2–3 s og undertekster til dem, der ser uden lyd:** overlayet skal kunne forstås alene ("27 BOUNCES. 0 SHOTS.", "14 ARMS. 0 WINS.", "WE NEVER GOT OUT.").
+- **Ingen "part 2"-cliffhangers:** Marcus vil have en færdig slutning. Vi giver en payoff + ca. 1 s hale + loop.
+- **Kommentar-kroge om seerens egen erfaring:** "WHAT'S YOUR FREE THROW ROUTINE?", "WERE YOU EVER ON A ROBOTICS TEAM?", "HAVE YOU EVER BEATEN AN ESCAPE ROOM?", "HAVE YOU EVER DONE A BELLY FLOP?", "DID YOU EVER BUILD A BRIDGE IN SCIENCE CLASS?" og "HAVE YOU EVER DROPPED THE BATON?".
+- **En synlig "måler" i hvert omkvæd:** tavlen med "VIOLATIONS" (T207), "ARMS: 14" (T205), nedtællings-uret (T208), paraplyer på tribunen (T206), tårnet af sammenfoldede broer (T209) og "DROPS" på clipboardet (T210).
+- **Frame 0 som "dem mod mig":** en fyldt tribune og en dommer med ti fingre, tredive kørende robotter mod én, der ligger ned, fem venner mod én ved væggen, tyve blyant-spring mod én sprøjt, tredive broer mod én flad og syv glatte skift mod to drenge på gulvet.
+- **Den kloge skifter:** far (T207), Sister uden ord (T205), Jay (T208), bedstemor (T206 og T209) og mor (T210).
+- **Konfetti-pop på triumf-beatet** ("Boom Clap confetti pop" er stadig *Peaking*): det sidste straffekast i T207, holdets første sejr i T205 og "WE ESCAPED" i T208. Egen grafik og ingen kendt musik.
+- **Anime-råb:** DRIBBLE er hurtigt og staccato, TOPPLE er langsomt og faldende, KACHUNK er tungt og stædigt, SLAP er kort og smertefuldt-komisk, SPLINTER er langt og knasende, og FUMBLE er klodset og panisk.
+
+### Advarsler
+- **Ingen brands, rigtige steder eller personer:**
+  - T205: **sig aldrig robot-konkurrencens eller organisationens navn**, årets opgave, sponsorer eller logoer. Sig "robotics team" eller "robot contest".
+  - T207: ingen rigtige hold, ligaer, college- eller NBA-farver, sko eller bolde med mærker.
+  - T208: ingen escape room-firmaer (heller ikke det, der er kilde).
+  - T206 og T210: ingen badetøjs-, sko- eller tøjmærker. Ingen rigtige skoler eller stævner.
+  - Trenden "Copy the Monkey Challenge" bruger en kendt sang. Hvis T104 FLOMP flyttes til januar, skal musikken være vores egen.
+- **Ingen kopierede linjer eller trends:** ingen "huss", "locked in", "winter arc", "In this town", "You see", "while they're out partying" eller "The cat is fine"-agtige efterlinjer. Ingen "6-7"-råb og ingen "Boom Clap"-lyd. Kilde-citaterne er omformuleret ("Your body goes where your eyes go.", "Squares fold. Triangles don't.", "It's his job to find it."). Gandalf-sætningerne siges kun én gang.
+- **Advertiser-venligt og sikkert:**
+  - T206: udspring kun i dybt vand med træner og livredder. Ingen kommer til skade, ingen kropsjokes.
+  - T208: ingen er fanget (døren til EXIT står åben), ingen dirker låse, ingen brandslukker-jokes, kun LED-lys.
+  - T205: robotterne vælter blødt, og Sister bruger ikke værktøj.
+  - T209: ingen limpistol, ingen står på broen.
+  - T210: ingen rammes af stafetten.
+  - T207: dommeren gøres ikke til grin.
+- **Mønster-risiko:**
+  - Idrætshallen bruges nu af T165, T166, T177, T181, T186, T191, T194, T197, T200 og T207 (og måske T210). Lav højst to klip i hallen inden for én uge. T200 (2/2) og T207 (12/2) ligger i forskellige uger.
+  - Bedstemor er Gandalf i T206 og T209. Lav dem ikke i samme uge.
+  - "Physics class." (T209) og "Ceramics class." (T199) har samme åbning, så T209 er lagt på tirs. 2/3, ugen efter T199 (22/2).
+  - Sister er "den kloge" for fjerde gang i T205, men denne gang uden ord. Hun må ikke blive den kloge i hvert klip.
+  - Klasselokalet fra *School Christmas* bruges nu af mange præmisser (T199, T202, T205, T209). Giv hvert sit eget kendetegn (drejeskiver, noder, tape-bane, test-stativ).
+- **Usikre tal og kilder:**
+  - High school-reglen om 10 sekunder ved straffekast er ikke tjekket mod regelbogen (NBA-reglen er tjekket).
+  - Lonsdale & Tam-studiet handler om professionelle spillere. Det siger, at længden ikke betyder noget, ikke at en kort rutine er bedre.
+  - Almanakkens sne-vinduer er ikke en videnskabelig prognose. NOAA hælder mod varmt i nord og opdaterer 31/12.
+  - The Influencer Program og Virlo er trend-sider med egne opgørelser, ikke uafhængigt tjekket. Songseek-tallet (620.000 videoer) kommer via Yahoo.
+  - Escape Day og Static Electricity Day er uofficielle "national days".
+  - Svømme- og atletiksæsonens tidspunkter er generel viden og varierer fra stat til stat.
+  - "Twenty seven bounces", "fourteen arms", "nine hundred sticks", "forty dives" og "nine drops" er historiens valg, ikke fakta.
+- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #34 (26/12) er fjernet. Den ligger i git-historikken.
+
+**Kilder:** [YPulse – Gen Z locking in now has a sound: huss huss huss (21/12)](https://www.ypulse.com/newsfeed/2026/12/21/gen-z-locking-in-now-has-a-sound-huss-huss-huss/) · [Yahoo – 'Huss huss huss' is the internet's latest way of locking in (21/12)](https://www.yahoo.com/entertainment/articles/huss-huss-huss-internets-latest-165050713.html) · [Growthcurve – Huss Huss Huss and the TikTok copycat that took week two (9/12)](https://growthcurve.co/huss-huss-huss-in-this-town-meme) · [Know Your Meme – Huss Huss Huss / In this town](https://knowyourmeme.com/memes/huss-huss-huss-in-this-town-everybody-goes-out-partying-except-me) · [The Influencer Program – TikTok trends this week (uge 28/12)](https://theinfluencerprogram.com/news/tiktok-trends/) · [Virlo – TikTok trends this week (data 29/12)](https://virlo.ai/trends) · [Virlo – TikTok trends of December 2026](https://virlo.ai/trends/2026-12) · [Fox Weather – New Year's forecast (opd. 29/12)](https://www.foxweather.com/weather-news/new-year-weather-outlook-super-el-nino-2027) · [iHeart – Old Farmer's Almanac January 2027 forecast (27/12)](https://www.iheart.com/content/2026-12-27-will-it-snow-in-january-old-farmers-almanac-reveals-dates-to-watch-68-aeo/) · [Robot-konkurrencens kickoff 9/1 2027](https://www.firstinspires.org/robotics/frc/kickoff) · [Robot-konkurrencens guide: Improving driver performance (PDF)](https://community.firstinspires.org/hubfs/web/program/frc/resources/improving-driver-performance.pdf) · [USMS – How to learn dive starts](https://www.usms.org/fitness-and-training/articles-and-videos/articles/how-to-learn-dive-starts) · [NBA – Rule No. 9: Free throws and penalties](https://official.nba.com/rule-no-9-free-throws-and-penalties) · [PubMed – Lonsdale & Tam 2008, pre-performance routines and free throws](https://pubmed.ncbi.nlm.nih.gov/17943592/) · [The Escape Game – What not to do in an escape room](https://theescapegame.com/blog/what-not-to-do-in-an-escape-room-common-fails/) · [Science Buddies – Popsicle stick trusses: what shape is strongest?](https://www.sciencebuddies.org/stem-activities/popsicle-stick-trusses-what-shape-is-strongest) · [Human Kinetics – Keys to a smooth baton handoff](https://us.humankinetics.com/blogs/excerpt/keys-to-secure-a-smooth-baton-handoff) · [National Day Calendar – January 2027, uge 2](https://nationaldaycalendar.com/january/days?week=2&year=2027) · [uge 3](https://nationaldaycalendar.com/january/days?week=3&year=2027) · [uge 4](https://nationaldaycalendar.com/january/days?week=4&year=2027) · [uge 5](https://nationaldaycalendar.com/january/days?week=5&year=2027) · Skoledatoer, playoff-datoer, Quitter's Day, Lunar New Year, National Chili Day, BoxOfficePro og T163–T204-kilderne: se rapport #35–#37 nedenfor og rapport #34 i git-historikken.
+
+---
 ## 29. dec. 2026 (tirsdag) – Idéspejder-rapport #37: præmisser til Toby (T199–T204)
 
 *Kontekst siden rapport #36 (28/12):*
@@ -805,257 +1078,3 @@
 - **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #31 (23/12) er fjernet. Den ligger i git-historikken.
 
 **Kilder:** [Virlo – TikTok trends of December 2026 (data 26/12)](https://virlo.ai/trends/2026-12) · [Virlo – In This Town Roblox Stories (data 26/12)](https://virlo.ai/trends/in-this-town-roblox-stories) · [NBC New York – Super Bowl 61: date, location (31/8)](https://www.nbcnewyork.com/news/sports/nfl/super-bowl-61-location-2027-host-stadium-date-time-watch-tv-stream/) · [HITC – Super Bowl LXI lands on Valentine's Day (14/8)](https://www.hitc.com/more-dudes-ditching-dates-for-the-tv-fans-go-wild-as-super-bowl-lxi-lands-on-valentines-day/) · [NIQ – How the 2027 Super Bowl and Valentine's Day overlap could shape shopper behavior (25/9)](https://nielseniq.com/global/en/insights/infographic/2026/niq-perspective-how-the-2027-super-bowl-and-valentines-day-overlap-could-shape-shopper-behavior/) · [Mental Floss – The top 24 Gen Alpha slang terms of 2026 (19/9)](https://www.mentalfloss.com/language/slang/top-gen-alpha-slang-2026) · [Digital Boom – January 2027 weather forecast (27/12, CPC-prognoser)](https://adigitalboom.com/news/january-2027-weather-forecast/) · [Pickleball.com – SFIA report: 24 million Americans playing (4/4)](https://pickleball.com/news/sfia-report-confirms-over-24-million-americans-playing-pickleball) · [PrepScholar – Two truths and a lie: good lies](https://blog.prepscholar.com/two-truths-and-a-lie-good-lies) · [Scholastic – Super Bowl Science: physics with paper footballs](https://scholastic.com/parents/school-success/learning-toolkit-blog/super-bowl-science-explore-physics-paper-footballs.html) · [Art of Manliness – How to play paper football](https://www.artofmanliness.com/living/games-tricks/how-to-play-paper-football/) · [Wilton – How to pipe a buttercream heart](https://wilton.com/how-to-pipe-a-buttercream-heart/WLTECH-40.html) · [Brit + Co – Spin a pen around your thumb](https://guides.brit.co/guides/spin-a-pen-around-your-thumb) · [AARP – Pickleball kitchen tips](https://www.aarp.org/family-relationships/pickleball-kitchen-tips/) · [Office Holidays – Groundhog Day 2027 (tirs. 2/2)](https://www.officeholidays.com/countries/usa/groundhog_day.php) · [Wayne State – Lunar New Year 6/2 2027](https://events.wayne.edu/2027/02/06/chinese-new-year-lunar-new-year-spring-festival-100007) · [NY DEC – How to ice fish (is-tykkelse, fravalgt)](https://www.dec.ny.gov/things-to-do/freshwater-fishing/learn-to-fish/tips-skills/how-to-ice-fish) · Skoledatoer, playoff-datoer, Quitter's Day, Squirrel Appreciation Day, National Compliment Day og T163–T186-kilderne: se rapport #32–#34 nedenfor og rapport #31 i git-historikken.
-
----
-## 26. dec. 2026 (lørdag, 2. juledag) – Idéspejder-rapport #34: præmisser til Toby (T181–T186)
-
-*Kontekst siden rapport #33 (25/12):*
-- **Stadig ingen nye klip-commits siden 13/12** (*Christmas Pickle*). GitHub-minutterne nulstilles **fre. 1/1**, og januar-køen (8 renders) er fuld. Dagens præmisser er derfor **materiale til sidst i januar og februar** (21/1–9/2), hvor kalenderen stadig har huller. Ingen af dem kræver en bestemt weekend i den fulde januar-kø, og ingen kræver vejr. Instruktøren beslutter.
-- **Virlo skifter status igen:** på månedssiden (data 25/12) står hoved-trenden *"In this town everybody goes out partying except me"* nu som **Rising** (1.854 videoer, først set 27/10), og *"While they're out partying btw"* er **Archived** (1.487). I går stod begge som *Peaking*. Tallene er samlede, ikke daglige, så vi kan ikke se, om kurven faktisk stiger. *Konklusion:* formatet lever stadig, men "btw"-linjen er død. Vi bruger ingen af de to linjer.
-- **Ny nytårs-trend: "What's your wish for 2027?"** (Virlo: først set 21/12, 230 videoer, 11,5 mio. visninger, topvideo 1,4 mio.). Formatet er en tekst, og så et klip af penge og luksus på beatet. *Vi kopierer det ikke*, men spørgsmålet "WHAT'S YOUR WISH FOR 2027?" kan bruges som kommentar-krog på nytårsklippet (T140 WAVE, 1/1).
-- **TikTok Next 2027 (Tubefilter 10/12):** TikTok beder partnere om *"deep, lore-rich sagas that can only be told across multiple videos"*. Det støtter vores fortsættelses-linje fra i går (T175 som del 2 af klip #5). I dag fortsætter **T185 CONE** T162 FOG (Tobys learner's permit), hvis FOG bliver lavet, og **T184 NIBBLE** bygger videre på bedstemors fuglebræt fra T112.
-- **Biografen i julen (Boxoffice Pro 23/12):** *Avengers: Doomsday* åbnede med 365,3 mio. dollars, *Dune: Part Three* er i uge to, og *Jumanji: Open World* havde premiere 25/12. Det er det, teenagerne snakker om i ferien, men **vi viser og nævner ingen film** (T31 LA har allerede brugt "den store film").
-- **Vejret: mildt nu, måske koldt sidst i januar.** CPC's uge 3–4-prognose (26/12–8/1, Men's Journal 12/12): varmest i Nordøst (70–80 % chance i det nordlige Maine) og ved De Store Søer. Golfkysten er koldere og vådere, og hele østkysten er våd. Beinsure (23/12) skriver om en mulig stratosfære-opvarmning midt i januar og *"a distinct late-January cold pattern"* i 22 af 101 ECMWF-kørsler. Det er et modelsignal, ikke en prognose. **T160 PERCENT er stadig joker.** Dagens præmisser kræver intet vejr.
-- **Januar og februar har fire små "dage", vi kan bruge:** Squirrel Appreciation Day **21/1** (startet af en vildtplejer i Asheville, North Carolina, første gang i 2002), National Compliment Day **24/1** (startet i 1998), Twin Day i vinterens spirit weeks (datoen varierer fra skole til skole) og halvbane-skud i pausen til basketballkampe (januar og februar).
-- Stilbiblen gælder stadig: kanalen hedder **TOBY'S CRAZY WORLD**. Bedstemor er "Gandalf" og bruges i de fleste historier: hun viser vejen, men gør aldrig arbejdet for ham. Danseren er kun med, når han har en rolle. Omkvædet er et anime-råb (katakana), og længden er 40–45 s (115–125 ord).
-
-**Brugte lydord:** alle fra rapport #33 + SNARL, LIKE, BOBBLE, CLUMP, SOLO og PAW. **Nye i dag:** HEAVE, CLAW, NICE, NIBBLE, CONE og SAME. Jeg har tjekket dem alle som hele ord (uden forskel på store og små bogstaver) mod hele `git log -p` for `crew/`, `clips/`, `design/` og `engine3d/`:
-- **HEAVE, CLAW og NIBBLE: 0 træffere.**
-- **NICE, CONE og SAME er aldrig brugt som omkvæd**, men findes som almindelige ord: NICE i en efterlinje i T162 ("Jay said it was nice") og i referencen ("a nice rock"), CONE kun som funktionsnavn i Blender-koden (`cone(...)`), og SAME i mange kamera-noter ("same framing").
-- Lydlighed: **CLAW ligner CLAP (T19), CLANG (T34), CLOP (T111), CLUNK (T108) og CLUMP (T178)** i starten. Det er OK, fordi råbet クロー er langt og åbent, men reserven er **GRABBY** (0 træffere). **NIBBLE må ikke forveksles med NOODLE (T119).**
-- Fravalgt: **SWISH**, **WHIRR** og **DING** (brugt), **NOM** (for tæt på NO T100 og NOD T113), **FWOOSH** (for tæt på WHOOSH), **WHIZ** (0 træffere, gemt som reserve) og **SPELL** (spelling bee er mest for 8.-klasse og yngre, så emnet blev droppet).
-- Katakana til anime-råbet: HEAVE ヒーブ · CLAW クロー · NICE ナイス · NIBBLE ニブル · CONE コーン · SAME セイム.
-
-**Emner der allerede er brugt (genbruges ikke):** T1–T180, A–H og de 16 klip. Jeg har søgt i alle præmis-rækker i git-historikken og i hele teksten. Dagens seks emner har 0 træffere som præmis: halvbane-skud i pausen ("half court" og "halftime" 0), kloautomat ("claw" 0), komplimenter ("compliment" 0), egernet ved fuglebrættet ("squirrel" og "feeder" 0), parallelparkering (kun brugt om "historiske paralleller") og Twin Day ("twin day" 0).
-- Tjekket og fravalgt, fordi de ligner noget, der er brugt: **storskærmen, der vælger en fan** (T143 HERE, men T181 handler om skuddet, ikke om at blive valgt), **granny-skud** (T24 BONK, så T181's trick er "benene til sidst", ikke underhånd), **at være ligeglad** (T49 MEH, nabo til Opposite Day 25/1, som derfor er droppet), **fuglebræt og fugle-tælling** (T112 CHIRP, men T184 handler om egernet) og **pyjamasdag** (twist i T35).
-- Fravalgt af andre grunde:
-  - **Træbils-race (pinewood derby):** varemærket "Pinewood Derby" tilhører spejderne, og emnet er mest for børn. Gemt som reserve med Sister (WHIZ).
-  - **Spelling bee:** de fleste skoler har det kun op til 8. klasse.
-  - **Nytårsaften (sms-kapløbet ved midnat):** kan ikke renderes før 1/1, og 31/12 har T154 SORRY.
-  - **Valentines-kort i klassen:** for tæt på T30 FWIP (candy cane grams) og T72 MWAH (lange kort).
-
-**Mønster-tjek:**
-- **Første linjer:** ingen starter med "Every", "In this town" eller "Grandma's house.". To starter med et sted eller en dag ("Halftime.", "Spirit week."), én med en mærkedag ("National Compliment Day."), én med et billede ("Empty parking lot.") og to med en person ("Jay has …", "Grandma feeds …").
-- **Hvem vender historien:** fem forskellige veje.
-  - **Bedstemor vender T183 og T185** (Gandalf: én kort sætning hver gang).
-  - **Far vender T181.** Det er første gang, far er den kloge. Han var aldrig god til basketball, men han ved, hvorfor Toby rammer forkert.
-  - **Danseren vender T182** uden ord (han peger på den lille præmie ved hullet).
-  - **Sister vender T184** med bedstemors målebånd. Bedstemor smiler i payoff.
-  - **Jay vender T186.**
-- **Buer (spredt):** T181 "benene til sidst", T182 "vælg den nemme, og stop i tide", T183 "sig hvorfor", T184 "afstand i stedet for mere grej", T185 "ét fast punkt, så drej" og T186 "kig, lad være med at tælle".
-
-### Nyt siden i går (kort)
-1. **Virlo, månedsside (data 25/12):** "In this town …" står som *Rising*, og "btw" er *Archived*.
-   - *Brug:* ingen "btw"-linjer. Byg videre på Tobys egen familie.
-2. **Virlo, "What's your wish for 2027?" (først set 21/12):** et nyt, tidligt nytårsformat.
-   - *Brug:* kun som kommentar-krog på T140 WAVE (1/1). Penge- og luksusbilleder bruger vi ikke.
-3. **Tubefilter, TikTok Next 2027 (10/12):** lore over flere videoer.
-   - *Brug:* fortsættelser (T175 → #5, T185 → T162, T184 → T112).
-4. **Breakthrough Basketball (rækkevidde):** *"most range-challenged shooters' problem isn't that they don't use their legs. It's that they use their legs too soon!"*
-   - *Brug:* T181 HEAVE.
-5. **Mental Floss (8 tips om kloautomater):** vælg en præmie, der stikker op og ikke er klemt fast, *"Don't drag something from the very end of the machine"*, og sæt en grænse (eksperten stopper efter ca. 10 forsøg).
-   - *Brug:* T182 CLAW.
-6. **Cornell (Bohns' undersøgelse i Personality and Social Psychology Bulletin) og TIME (2024):** folk *"underestimated how good their compliments would make people feel"*, og *"Details can elevate a so-so compliment to a great one."* National Compliment Day er 24/1 (timeanddate).
-   - *Brug:* T183 NICE.
-7. **Audubon (egern ved fuglebrættet):** *"The best weapon against a squirrel is a tape measure."* Stangen skal stå 8–10 fod fra træer og hegn, med en skærm 4–5 fod oppe. Squirrel Appreciation Day er 21/1 (Wikipedia).
-   - *Brug:* T184 NIBBLE.
-8. **New York DMV, kapitel 7 (parallelparkering):** *"When your front wheels are opposite the back bumper of the vehicle ahead, turn the steering wheel the other way."*
-   - *Brug:* T185 CONE.
-9. **YourTeen (Twin Day, 2024):** *"Twin Day is one of the most popular days in spirit week."*
-   - *Brug:* T186 SAME.
-
-### Kalender – 26. dec. 2026 til 23. jan. 2027 (ét klip om dagen, Instruktøren beslutter – se budget-noten øverst)
-| Dato | Øjeblik for amerikanske teenagere | Forslag til upload |
-|---|---|---|
-| **lør. 26/12 (i dag)** | Kwanzaa begynder (kun respektfuld baggrund). Udsalg, byttedage og biografen (julens store film) | **T145 GRAB (11 ET)** |
-| søn. 27/12 | Rester-dag nummer to. Mildt i Nordøst | **⭐ T151 LAVA (11 ET)** |
-| man. 28/12 | Byggesættene bliver bygget | **T133 OW (15 ET)** |
-| tirs. 29/12 | Julegaverne bliver prøvet. Øvekørsel | T162 FOG, T139 GUTTER *eller* T147 YO (15 ET) |
-| ons. 30/12 | Første CFP-kvartfinale | **T134 PIZZA (15 ET)** |
-| tors. 31/12 | Nytårsaften. Familiefester | **T154 SORRY (11 ET)** |
-| fre. 1/1 | Nytårsdag med tre kvartfinaler. **GitHub-minutterne nulstilles** | **⭐ T140 WAVE (11 ET)**, kommentar-krog "WHAT'S YOUR WISH FOR 2027?" |
-| lør. 2/1 | Sidste store familiefest. "Pynten ned"-dagen | **⭐ T168 BUDDY (11 ET)** (renderes 1/1) |
-| søn. 3/1 | Sidste feriedag: hjemturen i bil, og lyskæderne pakkes væk | **⭐ T175 SNARL (11 ET)** *eller* T164 WOOZY |
-| man. 4/1 | Skolestart i NYC og Miami | **T163 TWIRL (15 ET)** |
-| tirs. 5/1 | Houston starter. Jakke-morgener ved bussen | **T157 JAM (15 ET)** |
-| ons. 6/1 | Helligtrekonger. Første idrætstimer | **T136 SKID (15 ET)** *eller* T175 SNARL, hvis den ikke tog 3/1 |
-| tors. 7/1 | Første skoleuge. Alle krammer hej | **T173 HMPH (15 ET)** *eller* T148 ERASE |
-| fre. 8/1 | Quitter's Day (nytårsforsætterne dør) | T142 CATCH *eller* T70 THWAP (15 ET) |
-| lør. 9/1 | Gavekort og julepenge bliver brugt | **T171 KACHING (11 ET)** |
-| søn. 10/1 | Sidste grundspilsrunde i NFL | **⭐ T158 FIZZ (11 ET)** |
-| man. 11/1 | LA starter efter ferien. Tør luft fra radiatorerne | **T161 OUCH (15 ET)** *eller* T173 HMPH |
-| tirs. 12/1 | Basketball-sæsonen topper | T143 HERE *eller* T114 DIP (15 ET) |
-| ons. 13/1 | **Joker:** kun hvis der kommer ægte kulde | T160 PERCENT. Ellers T124 SQUARE |
-| tors. 14/1 | CFP-semifinale 1. Modellerne viser måske stratosfære-opvarmning | T131 SQUELCH (15 ET) |
-| fre. 15/1 | CFP-semifinale 2. Langweekenden begynder | **T165 ROAR (15 ET)** |
-| lør. 16/1 | Wild card-lørdag | **⭐ T169 DUCK (11 ET)** |
-| søn. 17/1 | Wild card-søndag. Læseweekend før finals | **T156 HIGHLIGHT (11 ET)** |
-| man. 18/1 | MLK Day (fridag, kun respektfuld baggrund, ingen jokes om dagen) + wild card-mandag | Ingen upload foreslået |
-| tirs. 19/1 | Finals begynder mange steder | T160 PERCENT (hvis kulden er kommet) *eller* T172 RIFFLE |
-| ons. 20/1 | Finals | **T166 THUD (15 ET)** |
-| tors. 21/1 | **Squirrel Appreciation Day.** Finals-ugen er på sit værste | **T184 NIBBLE (15 ET)** *eller* T174 CRAM (så går CRAM til 22/1) |
-| fre. 22/1 | Finals slutter mange steder. Sidste weekend i "Train Your Dog Month" | **T180 PAW (15 ET)** *eller* T174 CRAM |
-| lør. 23/1 | Første weekend efter finals. Divisionsrunden i NFL (beregnet ud fra Super Bowl 14/2) | **T182 CLAW (11 ET)** *eller* T167 SHOOT |
-| *efter kalenderen* | National Compliment Day 24/1, nyt semester, spirit weeks og pep rallies, National Hot Chocolate Day 31/1, Super Bowl 14/2. Mulig kulde sidst i januar (kun modelsignal) | **søn. 24/1 T183 NICE (11 ET)** · tirs. 26/1 T170 BLORP · tors. 28/1 T176 LIKE · **lør. 30/1 T181 HEAVE (11 ET)** · søn. 31/1 T178 CLUMP · tirs. 2/2 T179 SOLO · fre. 5/2 T177 BOBBLE · **lør. 6/2 ⭐ T185 CONE (11 ET)** · **tirs. 9/2 T186 SAME (15 ET)** |
-
-### 6 præmisser til Toby (T181–T186)
-| # | Første linje (Toby, deadpan, talt fra 0,0 s) | Omkvæd | Talk | Tid | Komik | Visuelt | **Sum** |
-|---|---|---|---|---|---|---|---|
-| **T185 ⭐** | "Empty parking lot. Six orange cones. Everybody else parks between them. I park on them." | **CONE** | 5 | 3 | 5 | 5 | **18** |
-| T181 | "Halftime. Everybody runs for snacks. I run for half court." | **HEAVE** | 4 | 4 | 5 | 5 | **18** |
-| T183 | "National Compliment Day. Everybody's being nice. My compliments make people run." | **NICE** | 5 | 3 | 5 | 4 | **17** |
-| T182 | "Jay has forty claw machine prizes. I have forty claw machine receipts." | **CLAW** | 5 | 2 | 4 | 5 | **16** |
-| T184 | "Grandma feeds forty birds. And one squirrel. The squirrel eats for forty." | **NIBBLE** | 3 | 3 | 5 | 5 | **16** |
-| T186 | "Spirit week. Twin day. Everybody matched their best friend. Jay and I matched. For one step." | **SAME** | 4 | 3 | 4 | 4 | **15** |
-
-**T185 ⭐ CONE – "Back bumper. Then turn."**
-- *Træner:* at parallelparkere til køreprøven. Toby har en learner's permit og øver på en tom parkeringsplads med seks orange kegler. Han tror, det handler om fart og kraft, så han bakker hurtigt ind og drejer rattet helt rundt med det samme. Hvert **CONE** er en kegle, der flyver i en flot bue fra kofangeren og lander på et nyt, absurd sted (på bilens tag, i en indkøbsvogn, på toppen af en lygtepæl). Låst total fra en lygtepæl, og anime-råbet コーン!
-- *Plant (frame 0):* den tomme parkeringsplads. Seks kegler står i en pæn firkant, og midt imellem holder Tobys families lille bil skævt med en kegle klemt fast under kofangeren. Far sidder på passagersædet med et fladt ansigt, og på bilens tag lige over ham står en kegle. Toby griber rattet med begge hænder.
-- *Fast vending:* **"Turn everything. Right now."** Til sidst: "Wait. Then turn."
-- *Tre-regel:* "I parked on the cones. The curb. A shopping cart." Efterlinje: "The cart was empty. Now it's a cone cart."
-- *Fejl → twist → triumf (én linje):* jo mere han drejer, jo flere kegler flyver. "Forty tries. Forty cones. We only brought six." → Bedstemor (hun lærte hele familien at køre) sætter sig på passagersædet, lægger en finger på sidespejlet og peger på kofangeren på keglen foran (0,4 s pause): **"Back bumper. Then turn."** → Toby bakker langsomt, venter til hans forhjul er ud for kofangeren, drejer, og bilen glider ind. Ingen kegler rører sig. Til prøven parkerer han perfekt, og censoren skriver et stort flueben. Sidste CONE: far prøver at parkere ved supermarkedet, en kegle flyver, og Toby lægger stille en finger på hans sidespejl.
-- *Payoff + hale:* bilen holder lige mellem keglerne, alle seks står, og bedstemor smiler vidende på passagersædet. Far står ved siden af med en kegle i hånden. Toby har fladt ansigt med kørekortet hævet. Ca. 1 s uden ord. Kommentar-krog: **"CAN YOU PARALLEL PARK?"**
-- *Loop:* "Empty parking lot. Six orange cones. Everybody else parks between them. Me too. Now."
-- *Hvorfor tidsrelevant:* januar er en ny start for køreskole og øvekørsel efter ferien, og mange 15–16-årige har lige fået deres permit (det er T162 FOG's lore). Parallelparkering er den del af prøven, alle frygter, og tricket er ægte: drej, når dine forhjul er ud for kofangeren på bilen foran (New York DMV). Tidsscoren er kun 3, fordi emnet ikke er knyttet til en dato.
-- *Hvorfor det er Toby:* han tror, at mere kraft er bedre. Løsningen er at vente på ét fast punkt.
-- *Lore:* **fortsættelse af T162 FOG**, hvis den bliver lavet (ellers står den alene). **Bedstemor er Gandalf** og siger kun én sætning. Far er komik, men aldrig hånet. Danseren er ikke med.
-- *Sæt (2):* en tom parkeringsplads (ny, men simpel: asfalt, hvide streger, lygtepæle) og en gade med kantsten til prøven (gaden fra *Snow Shovel* og *Christmas Lights*). *Nyt:* orange kegler og familiens bil (generisk, intet mærke).
-- *Hook 0–2 s:* seks pæne kegler, en skæv bil og en kegle på taget. Første CONE ved ca. 1,2 s. Overlay: **"I PARK ON THEM."**
-- *Post:* **lør. 6/2 kl. 11 ET** (weekend-øvekørsel). Den er ikke låst til en dato, så den kan også fylde et hul i januar, hvis et andet klip falder ud.
-- *Pas på:* **kun kegler bliver ramt.** Ingen biler, mennesker eller dyr bliver ramt, bilen kører meget langsomt, og der sidder altid en voksen med kørekort ved siden af Toby. Ingen bilmærker, ingen rigtig DMV, ingen rigtige vej- eller statsnavne. Farten er langsom, selvom keglerne flyver flot (det er tegnefilm-fysik).
-
-**T181 HEAVE – "Legs go last"**
-- *Træner:* halvbane-skuddet i pausen til skolens basketballkamp. Én fan bliver trukket ud til ét skud, og præmien er gratis tacos et helt år. Toby har kastet fire tusind skud fra indkørslen siden august, med én hånd over hovedet og med hele kroppen først. Hvert **HEAVE** er et skud, der flyver vildt forbi: ind i tagrenden, ned i naboens oppustelige snemand og ind gennem et åbent vindue i bilen. Låst total fra indkørslen, og anime-råbet ヒーブ!
-- *Plant (frame 0):* idrætshallen i pausen. Hele tribunen går ud efter snacks, men én person løber den modsatte vej mod midterlinjen: Toby, med en bold under armen og en tæller på håndleddet, der står på "4000".
-- *Fast vending:* **"Throw harder."** Til sidst: "Throw later."
-- *Tre-regel:* "I hit the gutter. The neighbor's snowman. Dad's sunroof." Efterlinje: "Dad didn't know he had a sunroof."
-- *Fejl → twist → triumf (én linje):* jo hårdere han kaster, jo længere forbi. "My name got called. One shot. The ball hit the scoreboard. The scoreboard said zero." → Far, der aldrig har været god til basketball, filmer ham i indkørslen og spoler tilbage i slowmotion (0,4 s pause): **"You jump. Then you throw. Your legs go first. They should go last."** → Toby bøjer i knæene, venter, og sender kraften fra benene sammen med bolden. Næste hjemmekamp bliver hans plads trukket igen: "Same seat. I never left it." Swish. Konfetti. Sidste HEAVE: far prøver at smide en avis op på verandaen, og den lander i tagrenden. Toby bøjer stille i knæene foran ham.
-- *Payoff + hale:* tribunen jubler, Toby står ved midterlinjen med en kæmpe taco-pakke (generisk), og far står i døren med telefonen, stolt. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"WOULD YOU MAKE IT FROM HALF COURT?"**
-- *Loop:* "Halftime. Everybody runs for snacks. Me too. Free. For a year."
-- *Hvorfor tidsrelevant:* basketballsæsonen topper i januar og februar, og halvbane-skud i pausen er en klassisk præmie-leg til skolekampe. Tricket er ægte: rækkevidde kommer fra benene, men de fleste bruger dem for tidligt (Breakthrough Basketball).
-- *Hvorfor det er Toby:* han tror, at kraft er det samme som at ramme. Løsningen er timing.
-- *Lore:* **far er den kloge for første gang.** Bedstemor ser kampen fra tribunen og nikker. Danseren er ikke med.
-- *Sæt (2):* indkørslen og huset (findes) og idrætshallen (deles med T165, T166 og T177, hvis den bliver bygget). *Nyt:* en tæller på håndleddet og en taco-pakke uden mærke.
-- *Hook 0–2 s:* hele tribunen går mod snacks, mens Toby løber mod midten. Første HEAVE ved ca. 1,2 s. Overlay: **"4000 SHOTS. 1 CHANCE."**
-- *Post:* **lør. 30/1 kl. 11 ET.** Det er 15 dage efter T165 ROAR (15/1) og 6 dage før T177 BOBBLE (5/2), som også foregår til en hjemmekamp. Instruktøren kan flytte HEAVE til efter 5/2.
-- *Pas på:* **ingen ødelagte ting, der koster penge** (soltaget er åbent, så bolden flyver ind, uden at noget går i stykker), og ingen bliver ramt i hovedet. Ingen rigtige skoler, hold, ligaer eller restaurantkæder.
-
-**T183 NICE – "Say why"**
-- *Træner:* at give flest komplimenter på National Compliment Day. Toby øver foran spejlet: tommelfinger op, fladt ansigt og ét hårdt "Nice." Hvert **NICE** er tommelfingeren, der skyder frem mod en ny person, mens personen viger tilbage (låst halvnær over Tobys skulder, og anime-råbet ナイス!).
-- *Plant (frame 0):* skolegangen. Overalt giver elever hinanden små sedler og smil. I midten står Toby med tommelfingeren op og et fladt ansigt, og tre elever bakker langsomt væk fra ham.
-- *Fast vending:* **"Say it louder."** Til sidst: "Say it smaller."
-- *Tre-regel:* "I complimented the lunch line. The janitor's mop. A fire drill." Efterlinje: "The fire drill left early."
-- *Fejl → twist → triumf (én linje):* jo flere "nice", jo færre smil. "Two hundred compliments by lunch. Zero smiles. One teacher called my mom." → Bedstemor lytter, stopper ham og siger noget lille og præcist til ham (0,4 s pause): **"You held the door for your sister. Every day. All year. That was kind."** Toby står helt stille. → Toby siger én præcis ting til hver: "You fixed the printer. Nobody saw. I did." Gangen bliver varm, og folk smiler. Sidste NICE: Jay råber "Nice!" til Toby, og Toby siger stille: "Why?"
-- *Payoff + hale:* gangen fuld af smil og små gule sedler med præcise komplimenter på Tobys skab. Bedstemor står ved udgangen og smiler vidende. Toby har fladt ansigt med én seddel i hånden. Ca. 1 s uden ord. Kommentar-krog: **"WHAT'S THE BEST COMPLIMENT YOU EVER GOT?"**
-- *Loop:* "National Compliment Day. Everybody's being nice. Mine make people stay."
-- *Hvorfor tidsrelevant:* National Compliment Day er søndag 24/1 (startet i 1998, timeanddate). Tricket er ægte: *"Details can elevate a so-so compliment to a great one"* (TIME), og folk undervurderer, hvor glade komplimenter gør andre, selv akavede (Cornell/Bohns). Tidsscoren er kun 3, fordi dagen er lille.
-- *Hvorfor det er Toby:* hans flade ansigt får "nice" til at lyde som en trussel. Løsningen er detaljen, ikke smilet, så han beholder sit flade ansigt.
-- *Lore:* **bedstemor er Gandalf** og giver selv et præcist kompliment, i stedet for at forklare. Jay er payoff. Danseren er ikke med.
-- *Sæt (2, findes):* skolegangen (fra *School Christmas*) og bedstemors stue. *Nyt:* små gule sedler.
-- *Hook 0–2 s:* venlige elever overalt og tre, der bakker væk fra Tobys tommelfinger. Første NICE ved ca. 1,1 s. Overlay: **"MY COMPLIMENTS SCARE PEOPLE."**
-- *Post:* **søn. 24/1 kl. 11 ET** (National Compliment Day).
-- *Pas på:* **ingen komplimenter om udseende eller krop** (kun om handlinger), og ingen hån mod de elever, der bakker væk. Læreren, der ringer til mor, er bekymret, ikke vred.
-
-**T182 CLAW – "Pick the easy one. Then stop."**
-- *Træner:* at vinde den kæmpe bamse bagerst i kloautomaten i arkadehallen. Jays hylde er fuld af små præmier, så Toby øver timing med en lampe, der svinger over sengen. Hvert **CLAW** er kloen, der falder, griber bamsen og slipper lige før hullet (låst nærbillede gennem glasset, og anime-råbet クロー!).
-- *Plant (frame 0):* arkadehallen. Jay står med armene fulde af små præmier, og ved siden af står Toby med en lang strimmel kvitteringer, der går hele vejen ned på gulvet.
-- *Fast vending:* **"One more try."** Til sidst: "Ten tries. Then stop."
-- *Tre-regel:* "The claw grabbed the bear. The air. My sleeve." Efterlinje: "My sleeve won. It's inside now."
-- *Fejl → twist → triumf (én linje):* jo flere forsøg, jo længere strimmel. "Forty tokens. Forty drops. One bear. Still at the back." → Danseren stopper ved automaten, banker på glasset og peger på en lille gul and, der ligger løst lige ved hullet, uden ord. Han løfter ti fingre (0,4 s pause). Toby (voice-over): **"The easy one. And ten. Not forty."** → Toby vælger den løse and, flytter kloen helt præcist og vinder på tredje forsøg. Han stopper der og giver anden til Sister. Sidste CLAW: Jay vil prøve den store bamse, og Toby holder stille ti fingre op.
-- *Payoff + hale:* Sister med anden, og Toby med en kort kvittering (tre forsøg). Danseren nikker. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"HAVE YOU EVER WON THE CLAW?"**
-- *Loop:* "Jay has forty claw machine prizes. I have one. And seven tokens left."
-- *Hvorfor tidsrelevant:* den sidste ferieuge og weekenderne i januar er arkadehal-tid med gavekort og julepenge. Tricket er ægte: vælg en præmie, der ligger løst og ikke er klemt fast, træk ikke noget fra den yderste ende, og sæt en grænse (Mental Floss, med to arkade-eksperter). Tidsscoren er kun 2, fordi emnet ikke er knyttet til en dato.
-- *Hvorfor det er Toby:* han vil have den største præmie og giver aldrig op. Løsningen er at vælge klogt og stoppe i tide.
-- *Lore:* **Danseren får en rolle** uden ord. Jay og Sister er med. Bedstemor holder fri.
-- *Sæt (2):* en arkadehal (ny: tre kloautomater, blinkende lys og ingen rigtige spil) og Tobys værelse (findes). *Nyt:* en kloautomat, plys-dyr (generiske, ingen kendte figurer) og en strimmel kvitteringer.
-- *Hook 0–2 s:* Jays arme fulde af præmier mod Tobys lange kvitteringsstrimmel. Første CLAW ved ca. 1,2 s. Overlay: **"40 RECEIPTS. 0 BEARS."**
-- *Post:* **lør. 23/1 kl. 11 ET** (første weekend efter finals). Ellers en hvilken som helst lørdag i februar.
-- *Pas på:* **ingen gambling-stemning.** Ingen penge på skærmen (kun tokens), og lektien er "sæt en grænse". Ingen kendte figurer i automaten og ingen arkadekæder.
-
-**T184 NIBBLE – "Ten feet"**
-- *Træner:* at beskytte bedstemors fuglebræt mod et egern på Squirrel Appreciation Day. Toby bygger mere og mere udstyr: et net, en lille bro, et tag, en alarm og et hegn af gafler. Hvert **NIBBLE** er egernet, der kommer igennem den nyeste forsvarsmur og spiser med kinderne fulde, mens fuglene ser på (låst total fra køkkenvinduet, og anime-råbet ニブル!).
-- *Plant (frame 0):* bedstemors have. Fuglebrættet er pakket ind i et vildt bygværk af net, tape og gafler, og ovenpå sidder ét tykt, glad egern og spiser. Fyrre fugle sidder i en række på hegnet og venter.
-- *Fast vending:* **"Build it bigger."** Til sidst: "Move it farther."
-- *Tre-regel:* "I built a roof. A moat. A tiny drawbridge." Efterlinje: "He used the drawbridge."
-- *Fejl → twist → triumf (én linje):* jo mere grej, jo flere veje ind. "Nine days. Nine walls. One very fat squirrel." → Sister (seks år) kommer ud med bedstemors målebånd og måler fra træet til fuglebrættet. Bedstemor smiler bag hende i døren (0,4 s pause). Sister: **"Ten feet. He can't jump ten feet."** → Toby flytter fuglebrættet ud på en glat stang ti fod fra træet med en skærm på. Egernet hopper og lander i sneen. Fuglene spiser. Sidste NIBBLE: egernet ser trist på Toby, og Toby lægger stille en majskolbe på hegnet bare til ham (det er jo hans dag).
-- *Payoff + hale:* fuglene spiser i ro, egernet spiser sin egen majskolbe på hegnet, Sister holder målebåndet højt, og bedstemor smiler vidende. Toby har fladt ansigt. Ca. 1 s uden ord. Kommentar-krog: **"TEAM BIRDS OR TEAM SQUIRREL?"**
-- *Loop:* "Grandma feeds forty birds. And one squirrel. Separately."
-- *Hvorfor tidsrelevant:* Squirrel Appreciation Day er torsdag 21/1 (siden 2002, Wikipedia), og vinteren er fuglebræt-sæson. Tricket er ægte: *"The best weapon against a squirrel is a tape measure"*, stangen skal stå 8–10 fod fra træer, og der skal være en skærm (Audubon). Tidsscoren er kun 3, fordi dagen er lille.
-- *Hvorfor det er Toby:* han tror, at mere grej er bedre. Løsningen er afstand.
-- *Lore:* **bygger videre på bedstemors fugle fra T112 CHIRP** (hvis den bliver lavet). Sister er den kloge med bedstemors målebånd, så bedstemor viser vejen gennem hende. Danseren er ikke med.
-- *Sæt (1, findes):* bedstemors have (fra *Biggest Snowman*). *Nyt:* et egern (ny model, klodset og rund), fuglebræt, stang med skærm, fugle i en række og en majskolbe.
-- *Hook 0–2 s:* et vildt bygværk med ét glad egern på toppen og fyrre fugle, der venter. Første NIBBLE ved ca. 1,1 s. Overlay: **"9 WALLS. 1 SQUIRREL."**
-- *Post:* **tors. 21/1 kl. 15 ET** (Squirrel Appreciation Day). Så går T174 CRAM til fre. 22/1, og T180 PAW til lør. 23/1 eller backlog.
-- *Pas på:* **egernet kommer aldrig til skade** (ingen fælder, ingen gift og intet, der skader, og når han falder, lander han blødt i sneen). Ingen fuglefoder-mærker. Gaflerne er en joke, ikke et våben (de vender væk).
-
-**T186 SAME – "Look. Don't count."**
-- *Træner:* at vinde "twin walk-off" til Twin Day i spirit week: par går over idrætshallen i perfekt takt, og tribunen stemmer. Jay har en gul hue med pompon og en grøn trøje på (som Toby), og Toby træner synkronisering med en metronom: samme skridt, samme vink og samme nys. Hvert **SAME** er Toby og Jay, der laver det samme træk side om side, og Toby er altid et halvt slag bagefter (låst total fra tribunen, og anime-råbet セイム!).
-- *Plant (frame 0):* idrætshallen. Par i matchende tøj går i takt over gulvet. Toby og Jay står klar: Jay i en kopi af Tobys tøj, og Toby med en metronom i hånden og lukkede øjne.
-- *Fast vending:* **"One, two, step."** Til sidst: "Look, step."
-- *Tre-regel:* "We matched our walk. Our wave. Our sneeze." Efterlinje: "Jay's sneeze was real. Mine was on beat."
-- *Fejl → twist → triumf (én linje):* jo mere han tæller, jo mere ude af takt. "Walk-off. Forty steps. We crashed on step two." → Jay stiller sig over for Toby, ansigt til ansigt, løfter én hånd og venter (0,4 s pause): **"Stop counting me. Look at me."** → de øver spejl-legen: Toby kigger på Jay i stedet for at tælle, og deres bevægelser bliver ens. Til walk-offen går de over gulvet som ét spejlbillede, og tribunen stemmer på dem. Sidste SAME: Sister og bedstemor går i perfekt takt ud til bilen uden at tælle, og Toby nikker stille.
-- *Payoff + hale:* Toby og Jay med et lille pokal-bånd, tribunen klapper, og bedstemor sidder på første række og smiler vidende. Toby har fladt ansigt, og Jay griner. Ca. 1 s uden ord. Kommentar-krog: **"WHO'S YOUR TWIN?"**
-- *Loop:* "Spirit week. Twin day. Everybody matched their best friend. Jay and I matched. Every step."
-- *Hvorfor tidsrelevant:* mange skoler holder spirit week til vinter-homecoming i januar og februar, og *"Twin Day is one of the most popular days in spirit week"* (YourTeen). Spejl-legen er en klassisk øvelse fra dramatimerne. Tidsscoren er kun 3, fordi datoen varierer fra skole til skole.
-- *Hvorfor det er Toby:* han tror, at præcision er at tælle. Løsningen er at se på den anden.
-- *Lore:* **Jay er den kloge** og bærer Tobys look for en dag. **Tobys eget look ændres ikke.** Bedstemor og Sister er payoff. Danseren er ikke med.
-- *Sæt (1–2):* idrætshallen (deles med T165, T166, T177 og T181, hvis den bliver bygget) og evt. Tobys værelse til træningen. *Nyt:* en metronom og Jays kopi-tøj (gul hue med pompon og grøn trøje).
-- *Hook 0–2 s:* par i perfekt takt og Toby med lukkede øjne og en metronom. Første SAME ved ca. 1,2 s. Overlay: **"WE MATCHED FOR 1 STEP."**
-- *Post:* **tirs. 9/2 kl. 15 ET** (spirit week-sæson). Mindst 4 dage fra T177 BOBBLE (5/2).
-- *Pas på:* **Jay skal kunne kendes i Tobys tøj** (hans røde kasket over huen eller i hånden, og hans egen hudfarve), så seerne ikke tror, at der er to Tobyer. Ingen hån mod par, der taber. Ingen kendte dansetrin.
-
-### ⭐ Valg til næste video: **T185 "Back bumper. Then turn." (CONE)**
-1. **Det mest universelle emne i dag:** alle 15–16-årige frygter parallelparkering, og de ældre seere husker det. Kommentar-krogen "CAN YOU PARALLEL PARK?" giver nemme svar.
-2. **Det stærkeste billede uden lyd:** kegler, der flyver i flotte buer og lander på taget, i en indkøbsvogn og på en lygtepæl. Det er en ny "måler" for hvert omkvæd og læses med det samme.
-3. **Tricket er ægte og kan bruges med det samme:** drej, når forhjulene er ud for kofangeren foran (New York DMV). Bedstemor siger det på fire ord, og hun er Gandalf, præcis som stilbiblen vil have det.
-4. **Den er ikke låst til en dato**, så den kan fylde det første hul i februar-budgettet (6/2) eller erstatte et januar-klip, der falder ud. Det gør T181 HEAVE ikke, fordi den konkurrerer med T165 ROAR og T177 BOBBLE om hjemmekamp-stemningen.
-5. **Billig at bygge:** en tom parkeringsplads er asfalt, streger og kegler, og gaden findes fra *Snow Shovel* og *Christmas Lights*. Kun bilen er ny (og kan genbruges i T162 FOG og T164 WOOZY).
-6. **Lore:** den kan være del 2 af T162 FOG, hvis FOG bliver lavet først. Det passer med TikToks egen 2027-prognose om lore over flere videoer.
-7. **Risikoen** er tidsscoren (3): emnet er ikke knyttet til en dag. Back-up er **T181 HEAVE** (18, 30/1), hvis Instruktøren vil have den højeste tidsscore.
-
-**Top 3 i dag:** ⭐T185 CONE (18, 6/2) · T181 HEAVE (18, 30/1) · T183 NICE (17, låst til 24/1). T182 CLAW har den højeste talk-værdi sammen med CONE og NICE, hvis Instruktøren vil have flest kommentarer.
-**Produktionsrækkefølge (forslag, uændret for januar):** **⭐T151 LAVA (27/12)** → **⭐T140 WAVE (1/1)** → **⭐T168 BUDDY (2/1, renderes 1/1)** → **⭐T175 SNARL (3/1)** → T163 TWIRL (4/1) → T171 KACHING (9/1) → **⭐T158 FIZZ (10/1)** → **⭐T169 DUCK (16/1)**. **Februar-budgettet** kan starte med T183 NICE (24/1, hvis der er plads i januar), ⭐T185 CONE, T176 LIKE, T179 SOLO og T177 BOBBLE. Instruktøren beslutter.
-
-### Stil-signaler
-- **"btw"-linjen er død, formatet lever (Virlo 25/12):** "While they're out partying btw" er *Archived*, mens "In this town … except me" står som *Rising*. Hold fast i Tobys egne første linjer og familien. Undgå både "In this town"-åbningen og "btw".
-- **Lore over flere videoer (TikTok Next 2027):** T185 → T162 (bilen og permit'en), T184 → T112 (bedstemors fugle). Instruktøren kan skrive "Part 2" i beskrivelsen, når et klip bygger videre på et andet.
-- **En synlig "måler" i hvert omkvæd:** flyvende kegler (T185), boldene der lander længere og længere væk (T181), elever der bakker væk (T183), kvitteringsstrimlen (T182), egernets kinder og bygværket (T184) og det halve slag mellem Toby og Jay (T186).
-- **Frame 0 som "dem mod mig":** pæne kegler mod en skæv bil, en tribune på vej mod snacks mod én, der løber mod midten, venlige elever mod en skræmmende tommelfinger, Jays præmier mod en kvitteringsstrimmel, fyrre fugle mod ét egern og par i takt mod en dreng med lukkede øjne.
-- **Den kloge skifter:** bedstemor (T183 og T185), far for første gang (T181), Danseren (T182), Sister med bedstemors målebånd (T184) og Jay (T186).
-- **Konfetti-pop på triumf-beatet** (Virlo: "Boom Clap confetti pop" er stadig *Rising*): swishet i T181, bilen, der glider ind i T185, og walk-offen i T186. Egen grafik og ingen kendt musik.
-- **Anime-råb:** HEAVE er langt og anstrengt, CLAW er skarpt og grådigt, NICE er hårdt og lidt for højt, NIBBLE er hurtigt og knasende, CONE er rundt og hult, og SAME er to stemmer på én gang (Toby lidt bagefter).
-
-### Advarsler
-- **Ingen brands, rigtige steder eller personer:**
-  - T181: ingen rigtige skoler, hold, ligaer eller restaurantkæder (tacos uden mærke).
-  - T182: ingen arkadekæder, kendte figurer eller spil i automaterne.
-  - T183: "National Compliment Day" nævnes kun i fortællingen og beskrivelsen, ikke som et brand.
-  - T184: ingen fuglefoder-mærker. "Squirrel Appreciation Day" nævnes kun som dagen.
-  - T185: ingen bilmærker, ingen rigtig DMV og ingen rigtige statsnavne.
-  - T186: ingen rigtige skoler og ingen kendte dansetrin.
-  - Ingen film fra julen (*Doomsday*, *Dune*, *Jumanji*) bliver vist eller nævnt.
-- **Ingen kopierede linjer eller trends:** ingen "huss", "In this town", "You see", "while they're out partying" eller "The cat is fine"-agtige efterlinjer. Ingen "One More Time"- eller "wish for 2027"-lyd. Ingen trin-remse: bedstemors "Back bumper. Then turn." og Sisters "Ten feet." siges kun én gang.
-- **Advertiser-venligt og sikkert:**
-  - T181: ingen bliver ramt i hovedet, og intet dyrt går i stykker.
-  - T182: ingen penge på skærmen, og lektien er at sætte en grænse.
-  - T183: kun komplimenter om handlinger, aldrig om udseende eller krop.
-  - T184: egernet kommer aldrig til skade.
-  - T185: kun kegler bliver ramt, farten er lav, og en voksen med kørekort sidder altid ved siden af.
-  - T186: ingen hån mod par, der taber.
-- **Mønster-risiko:**
-  - T181 HEAVE (30/1), T165 ROAR (15/1) og T177 BOBBLE (5/2) foregår alle til hjemmekampe i idrætshallen. Lav højst to af dem, eller flyt HEAVE til efter 5/2.
-  - T186 SAME (9/2) foregår også i idrætshallen. Mindst 4 dage fra BOBBLE.
-  - T184 NIBBLE (21/1) tager T174 CRAM's plads. CRAM går til 22/1, og T180 PAW til 23/1 eller backlog (og så går T182 CLAW til en lørdag i februar).
-  - T185 CONE og T162 FOG er begge kørsel. Hvis begge bliver lavet, skal FOG komme først, med mindst en uge imellem.
-  - Bedstemor er den kloge i T183 og T185. Hvis begge bliver lavet tæt på hinanden, kan T183's kompliment gives til mor.
-- **Usikre tal og kilder:**
-  - Virlos status skifter dagligt og er ikke uafhængigt tjekket (i går *Peaking*, i dag *Rising* og *Archived*).
-  - Beinsures kulde sidst i januar er et modelsignal (22 af 101 kørsler), ikke en prognose. CPC's kort er fra 11/12.
-  - NFL's divisionsrunde 23.–24/1 er regnet baglæns fra Super Bowl 14/2, ikke slået op i en officiel kalender.
-  - Spirit weeks, semesterstart og køreskole-start varierer fra skole til skole og stat til stat. National Compliment Day og Squirrel Appreciation Day er uofficielle "awareness"-dage.
-  - Mental Floss' kloautomat-tips kommer fra to arkade-entusiaster, ikke fra producenterne.
-  - "Four thousand shots", "forty tokens", "two hundred compliments", "nine walls", "forty tries" og "forty steps" er historiens valg, ikke fakta.
-- **Rapport-længde:** jeg beholder kun de 4 seneste sektioner, så rapport #30 (22/12) er fjernet. Den ligger i git-historikken.
-
-**Kilder:** [Virlo – TikTok trends of December 2026 (data 25/12)](https://virlo.ai/trends/2026-12) · [Virlo – The What's Your Wish for 2027? trend (data 21.–24/12)](https://virlo.ai/trends/whats-your-wish-for-2027) · [Tubefilter – TikTok Next 2027 predictions (10/12)](https://www.tubefilter.com/2026/12/10/tiktok-next-2027-predictions-discovery-lore-drops/) · [Boxoffice Pro – Weekend preview 25.–27/12 (23/12)](https://www.boxofficepro.com/weekend-preview-doomsday-to-rule-christmas-as-jumanji-open-world-rises/) · [Men's Journal – New Year's forecast, NOAA map (12/12)](https://www.mensjournal.com/news/new-years-forecast-noaa-map-warmth-cold-wet-states) · [Beinsure – Stratospheric warming in January 2027 (23/12)](https://beinsure.com/news/stratospheric-warming-january-bring-arctic-cold/) · [Breakthrough Basketball – Add range to your game](https://www.breakthroughbasketball.com/training/increased-shooting-range) · [Mental Floss – 8 tips for beating a claw machine](https://www.mentalfloss.com/article/65997/8-tips-beating-claw-machine) · [Cornell Evidence-Based Living – The psychology of compliments (2021)](https://evidencebasedliving.human.cornell.edu/2021/10/07/the-psychology-of-compliments-a-nice-word-goes-a-long-way) · [TIME – How to give good compliments (12/4 2024)](https://time.com/6963181/how-to-give-good-compliments/) · [timeanddate – Compliment Day (24/1)](https://www.timeanddate.com/holidays/fun/compliment-day) · [Audubon – How to stop squirrels from raiding your bird feeders](https://www.audubon.org/magazine/how-stop-squirrels-raiding-your-bird-feeders) · [Wikipedia – Squirrel Appreciation Day (21/1)](https://en.wikipedia.org/wiki/Squirrel_Appreciation_Day) · [New York DMV – Driver's manual, chapter 7: parallel parking](https://dmv.ny.gov/about-dmv/chapter-7-parallel-parking) · [YourTeen – Twin Day spirit week ideas (2024)](https://yourteenmag.com/teenager-school/teens-high-school/twin-day-spirit-week) · Skoledatoer, playoff-datoer, Kwanzaa, Quitter's Day og T157–T180-kilderne: se rapport #31–#33 nedenfor og rapport #30 i git-historikken.
-
